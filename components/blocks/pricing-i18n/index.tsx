@@ -990,9 +990,16 @@ export default function PricingI18n({
         index,
         details: getPlanDetails(index),
       }))
-      .filter((item) => item.details?.productInfo);
-    const selectedDetails = getPlanDetails(selectedPlanIndex) || modalPlans[0]?.details || null;
-    const selectedPlan = currentPlans[selectedPlanIndex] || modalPlans[0]?.plan;
+      .filter((item) => item.details?.productInfo && !item.details.productInfo.is_free);
+    const activeModalItem =
+      modalPlans.find((item) => item.index === selectedPlanIndex) ||
+      modalPlans.find((item) => item.details?.productInfo?.is_featured) ||
+      modalPlans[0] ||
+      null;
+    const activePlanIndex = activeModalItem ? activeModalItem.index : selectedPlanIndex;
+    const selectedDetails = activeModalItem?.details || null;
+    const selectedPlan = activeModalItem?.plan;
+    const isCompactModalList = modalPlans.length > 3;
     const selectedFeatures = Array.isArray(selectedPlan?.features)
       ? selectedPlan.features.slice(0, 10)
       : [];
@@ -1099,10 +1106,10 @@ export default function PricingI18n({
               )}
             </div>
 
-            <div className="flex flex-col gap-3">
+            <div className={isCompactModalList ? "flex flex-col gap-2" : "flex flex-col gap-3"}>
               {modalPlans.map(({ plan, index, details }) => {
                 if (!details) return null;
-                const selected = index === selectedPlanIndex;
+                const selected = index === activePlanIndex;
                 const songCount = getSongEstimate(details.finalCredits);
                 const songLabel = group === "yearly"
                   ? t('songs_per_year')
@@ -1139,7 +1146,9 @@ export default function PricingI18n({
                         product_id: details.productInfo.product_id,
                       });
                     }}
-                    className={`relative w-full rounded-lg border p-4 text-left transition-all sm:p-4 ${
+                    className={`relative w-full rounded-lg border text-left transition-all ${
+                      isCompactModalList ? "px-3.5 py-2.5" : "p-4 sm:p-4"
+                    } ${
                       selected
                         ? "border-amber-300/45 bg-[#171411] shadow-lg shadow-black/30"
                         : "border-[#3a3327] bg-[#14120f] hover:border-amber-300/35 hover:bg-[#171411]"
@@ -1195,16 +1204,8 @@ export default function PricingI18n({
               })}
             </div>
 
-            {selectedDetails?.productInfo?.is_free ? (
-              <Button
-                variant="outline"
-                className="mt-5 h-12 w-full rounded-lg text-base font-bold"
-                disabled
-              >
-                <span>{selectedPlan?.button_title}</span>
-              </Button>
-            ) : selectedDetails && (
-              <div className="mt-5 space-y-3">
+            {selectedDetails && (
+              <div className="sticky bottom-0 z-20 -mx-1 mt-4 space-y-3 border-t border-white/10 bg-[#0f0e0d]/95 px-1 pb-1 pt-3 backdrop-blur-sm">
                 {WAFFO_CHECKOUT_ENABLED && (
                   <WaffoPricingCheckout
                     productId={getWaffoBusinessProductId(
@@ -1222,7 +1223,7 @@ export default function PricingI18n({
                     disabled={isLoading}
                     onClick={() => {
                       if (isLoading) return;
-                      handleCheckout(selectedPlanIndex);
+                      handleCheckout(activePlanIndex);
                     }}
                   >
                     <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />

@@ -24,12 +24,14 @@ import {
   fetchEdgeCountryCodeOnce,
   shouldDefaultToOneTimePricing,
 } from "@/lib/pricing-region";
+import { isDownloadGatePricingContext } from "@/lib/music-audio-fallback";
 import {
   Check,
   ChevronDown,
   CreditCard,
   Gem,
   Loader2,
+  Lock,
   ShieldCheck,
   Sparkles,
   WalletCards,
@@ -210,6 +212,12 @@ export default function MobileStarterPricingModal() {
   const locale = useLocale();
   const t = useTranslations("mobile_starter_pricing_modal");
   const pricing = useTranslations("pricing");
+  const uploadT = useTranslations("upload");
+  const signT = useTranslations("sign_modal");
+  const isDownloadGate = isDownloadGatePricingContext(
+    loginContext.pricingModalContext,
+    appContext.pricingModalReason,
+  );
   const [purchaseType, setPurchaseType] = useState<PurchaseType>(
     DEFAULT_PURCHASE_TYPE,
   );
@@ -407,11 +415,21 @@ export default function MobileStarterPricingModal() {
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-5 pt-7 min-[390px]:px-5">
             <DialogHeader className="space-y-1.5 pr-11 text-start">
               <div className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.16em] text-fuchsia-300 [@media(max-height:720px)]:hidden">
-                <Sparkles aria-hidden="true" className="h-4 w-4" />
-                <span>{t("choose_title")}</span>
+                {isDownloadGate ? (
+                  <Lock aria-hidden="true" className="h-4 w-4 text-amber-300" />
+                ) : (
+                  <Sparkles aria-hidden="true" className="h-4 w-4" />
+                )}
+                <span>
+                  {isDownloadGate ? signT("feature_commercial") : t("choose_title")}
+                </span>
               </div>
               <DialogTitle className="text-[22px] font-black leading-tight tracking-tight text-white">
-                <span>{t("payment_title")}</span>
+                <span>
+                  {isDownloadGate
+                    ? `${uploadT("generation_progress.download_music")} · ${signT("feature_downloads")}`
+                    : t("payment_title")}
+                </span>
               </DialogTitle>
               <DialogDescription className="sr-only">
                 <span>{t("choose_description")}</span>

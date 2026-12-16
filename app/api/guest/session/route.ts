@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { getUserCredits } from "@/services/credit";
+import { getFreeCreditsByCountry } from "@/lib/country-strategy";
+import { normalizeTrustedIsoCountryCode } from "@/lib/music-audio-fallback";
 import {
   attachGuestCookies,
   checkEdgeRateLimit,
@@ -54,13 +56,16 @@ export async function POST(request: NextRequest) {
       }
     }
 
+    // Only trust Cloudflare's edge-populated cf-ipcountry header (never client-spoofable headers).
+    const countryCode = normalizeTrustedIsoCountryCode(request.headers.get("cf-ipcountry"));
+
     const { session, cookiesToSet } = await ensureGuestSession({
       reqHeaders: request.headers,
       browserFingerprint: body?.browser_fp,
     });
 
     let trialGranted = false;
-    if (mode === "trial") {
+    if (mode === "trial" && getFreeCreditsByCountry(countryCode) > 0) {
       trialGranted = await claimGuestTrialCredits(session.tokenHash);
     }
 

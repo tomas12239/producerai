@@ -417,6 +417,10 @@ export function GeneratorForm({
     if (isGeneratingRef.current) return;
     isGeneratingRef.current = true;
     let keepLock = false;
+    if (typeof window !== "undefined") {
+      (window as unknown as { __produceraiGenerationActive?: boolean }).__produceraiGenerationActive = true;
+      window.dispatchEvent(new CustomEvent("producerai:user-engaged"));
+    }
 
     try {
     // 双轨防薅免登录体验（Dola AI 设备指纹+墓碑表 + VideoAny DAW-1413 免登录付费）

@@ -10,6 +10,11 @@ import { useState, useRef, useEffect } from "react";
 import { useAppContext } from "@/contexts/app";
 import { downloadRemoteMedia } from "@/lib/client-media-download";
 import { canDownloadGeneratedMusic } from "@/lib/music-download-gate";
+import {
+  attemptSameOriginAudioFallback,
+  isPlayRejectionRecoverable,
+  isStalePrimaryAudioError,
+} from "@/lib/music-audio-fallback";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 
@@ -64,25 +69,47 @@ export function GenerationProgress() {
     // 如果点击的是当前播放的轨道，则暂停
     if (playingTrackId === trackId) {
       if (audioRefs.current[trackId]) {
+        audioRefs.current[trackId].dataset.wantPlay = "";
         audioRefs.current[trackId].pause();
       }
       setPlayingTrackId(null);
     } else {
       // 停止当前播放的轨道
       if (playingTrackId && audioRefs.current[playingTrackId]) {
+        audioRefs.current[playingTrackId].dataset.wantPlay = "";
         audioRefs.current[playingTrackId].pause();
       }
 
       // 播放新轨道
-      if (audioRefs.current[trackId]) {
+      const targetAudio = audioRefs.current[trackId];
+      if (targetAudio) {
         trackAnalyticsEvent("ResultPreviewed", {
           tool: "music_generator",
           result_type: "music",
         });
         setCurrentTime(0);
-        audioRefs.current[trackId].currentTime = 0;
+        targetAudio.currentTime = 0;
+        targetAudio.dataset.wantPlay = "1";
         setPlayingTrackId(trackId);
-        void Promise.resolve(audioRefs.current[trackId].play()).catch(() => {
+        void Promise.resolve(targetAudio.play()).catch((err) => {
+          if (targetAudio.dataset.fallbackRecovering === "1") return;
+          const trackUrl =
+            displayTracks.find((item) => item.id === trackId)?.audio_url ||
+            targetAudio.currentSrc ||
+            targetAudio.src;
+          if (
+            targetAudio.dataset.wantPlay === "1" &&
+            isPlayRejectionRecoverable(err) &&
+            attemptSameOriginAudioFallback(targetAudio, trackUrl, {
+              shouldResume: true,
+              onResumed: () => setPlayingTrackId(trackId),
+              onFailed: () =>
+                setPlayingTrackId((current) => (current === trackId ? null : current)),
+            })
+          ) {
+            return;
+          }
+          targetAudio.dataset.wantPlay = "";
           setPlayingTrackId((current) => (current === trackId ? null : current));
         });
       }
@@ -90,6 +117,9 @@ export function GenerationProgress() {
   };
 
   const handleAudioEnded = (trackId: string) => {
+    if (audioRefs.current[trackId]) {
+      audioRefs.current[trackId].dataset.wantPlay = "";
+    }
     if (playingTrackId === trackId) {
       setPlayingTrackId(null);
     }
@@ -409,14 +439,41 @@ export function GenerationProgress() {
         {currentTrack && isPlayerVisible && (
           <div className="fixed bottom-4 left-1/2 z-50 w-[calc(100%-1rem)] max-w-4xl -translate-x-1/2 sm:bottom-6 sm:w-[92%]">
             <audio
+              key={`${currentTrack.id}:${currentTrack.audio_url}`}
               ref={(el) => {
                 if (el) {
                   audioRefs.current[currentTrack.id] = el;
                 }
               }}
               src={currentTrack.audio_url}
-              onLoadedData={() => recordMusicPlayback(currentTrack.audio_url,true)}
-              onError={() => recordMusicPlayback(currentTrack.audio_url,false)}
+              onLoadedData={(e) => {
+                e.currentTarget.dataset.fallbackRecovering = "";
+                recordMusicPlayback(currentTrack.audio_url, true);
+              }}
+              onError={(e) => {
+                const audioEl = e.currentTarget;
+                if (isStalePrimaryAudioError(audioEl)) {
+                  return;
+                }
+                const shouldResume =
+                  audioEl.dataset.wantPlay === "1" || playingTrackId === currentTrack.id;
+                if (
+                  attemptSameOriginAudioFallback(audioEl, currentTrack.audio_url, {
+                    shouldResume,
+                    onResumed: () => setPlayingTrackId(currentTrack.id),
+                    onFailed: () =>
+                      setPlayingTrackId((current) =>
+                        current === currentTrack.id ? null : current
+                      ),
+                  })
+                ) {
+                  return;
+                }
+                audioEl.dataset.fallbackRecovering = "";
+                audioEl.dataset.wantPlay = "";
+                setPlayingTrackId((current) => (current === currentTrack.id ? null : current));
+                recordMusicPlayback(currentTrack.audio_url, false);
+              }}
               onEnded={() => {
                 handleAudioEnded(currentTrack.id);
                 if (currentTrackIndex < displayTracks.length - 1) {
@@ -514,7 +571,11 @@ export function GenerationProgress() {
 
                   <button
                     onClick={() => {
-                      audioRefs.current[currentTrack.id]?.pause();
+                      const activeAudio = audioRefs.current[currentTrack.id];
+                      if (activeAudio) {
+                        activeAudio.dataset.wantPlay = "";
+                        activeAudio.pause();
+                      }
                       setPlayingTrackId(null);
                       setIsPlayerVisible(false);
                     }}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useSession } from "next-auth/react";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
@@ -102,6 +102,8 @@ export function NewUserGiftModal({ className }: NewUserGiftModalProps) {
   const appContext = useAppContext();
   const currentUser = appContext?.user;
   const showSignModal = Boolean(appContext?.showSignModal);
+  const showPricingModal = Boolean(appContext?.showPricingModal);
+  const hasUserEngagedRef = useRef(false);
   const [open, setOpen] = useState(false);
   const [dontRemind, setDontRemind] = useState(false);
   const [isSigningIn, setIsSigningIn] = useState(false);
@@ -134,12 +136,50 @@ export function NewUserGiftModal({ className }: NewUserGiftModalProps) {
   const isAuthenticated = status === "authenticated" || Boolean(currentUser);
 
   useEffect(() => {
-    if (isCheckingAuth || isAuthenticated || showSignModal || shouldSkipRoute) {
+    const markEngaged = () => {
+      hasUserEngagedRef.current = true;
+    };
+    const handleInput = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (!target) return;
+      const tag = target.tagName;
+      if (tag === "TEXTAREA" || tag === "INPUT") {
+        markEngaged();
+      }
+    };
+    window.addEventListener("input", handleInput, true);
+    window.addEventListener("producerai:user-engaged", markEngaged);
+    return () => {
+      window.removeEventListener("input", handleInput, true);
+      window.removeEventListener("producerai:user-engaged", markEngaged);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (isCheckingAuth || isAuthenticated || showSignModal || showPricingModal || shouldSkipRoute) {
       setOpen(false);
       return;
     }
 
     if (hasStoredDismissal(window.localStorage) || hasStoredDismissal(window.sessionStorage)) {
+      return;
+    }
+
+    const isVisitorActivelyCreating = () => {
+      if (hasUserEngagedRef.current) return true;
+      if ((window as unknown as { __produceraiGenerationActive?: boolean }).__produceraiGenerationActive) {
+        return true;
+      }
+      const textareas = document.querySelectorAll("main textarea");
+      for (const el of textareas) {
+        if ((el as HTMLTextAreaElement).value.trim().length > 0) {
+          return true;
+        }
+      }
+      return false;
+    };
+
+    if (isVisitorActivelyCreating()) {
       return;
     }
 
@@ -149,13 +189,15 @@ export function NewUserGiftModal({ className }: NewUserGiftModalProps) {
     fetch("/api/trial-credits")
       .then((res) => (res.ok ? res.json() : null))
       .then((result) => {
-        if (cancelled) return;
+        if (cancelled || isVisitorActivelyCreating()) return;
         const eligibleCredits = Number(result?.data?.credits ?? 0);
         if (!Number.isFinite(eligibleCredits) || eligibleCredits <= 0) {
           return;
         }
         timer = window.setTimeout(() => {
-          if (!cancelled) setOpen(true);
+          if (!cancelled && !isVisitorActivelyCreating()) {
+            setOpen(true);
+          }
         }, SHOW_DELAY_MS);
       })
       .catch(() => {
@@ -168,7 +210,7 @@ export function NewUserGiftModal({ className }: NewUserGiftModalProps) {
         window.clearTimeout(timer);
       }
     };
-  }, [isAuthenticated, isCheckingAuth, shouldSkipRoute, showSignModal]);
+  }, [isAuthenticated, isCheckingAuth, shouldSkipRoute, showPricingModal, showSignModal]);
 
   useEffect(() => {
     if (!open) return;

@@ -9,6 +9,11 @@ import { Download, Lock, Play, Pause, Music } from "lucide-react";
 import { useState, useRef } from "react";
 import { downloadRemoteMedia } from "@/lib/client-media-download";
 import { canDownloadGeneratedMusic } from "@/lib/music-download-gate";
+import {
+  attemptSameOriginAudioFallback,
+  isPlayRejectionRecoverable,
+  isStalePrimaryAudioError,
+} from "@/lib/music-audio-fallback";
 import { useAppContext } from "@/contexts/app";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
@@ -51,19 +56,41 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
     // 如果点击的是当前播放的轨道，则暂停
     if (playingTrackId === trackId) {
       if (audioRefs.current[trackId]) {
+        audioRefs.current[trackId].dataset.wantPlay = "";
         audioRefs.current[trackId].pause();
       }
       setPlayingTrackId(null);
     } else {
       // 停止当前播放的轨道
       if (playingTrackId && audioRefs.current[playingTrackId]) {
+        audioRefs.current[playingTrackId].dataset.wantPlay = "";
         audioRefs.current[playingTrackId].pause();
       }
 
       // 播放新轨道
-      if (audioRefs.current[trackId]) {
+      const targetAudio = audioRefs.current[trackId];
+      if (targetAudio) {
+        targetAudio.dataset.wantPlay = "1";
         setPlayingTrackId(trackId);
-        void Promise.resolve(audioRefs.current[trackId].play()).catch(() => {
+        void Promise.resolve(targetAudio.play()).catch((err) => {
+          if (targetAudio.dataset.fallbackRecovering === "1") return;
+          const trackUrl =
+            tracks.find((item) => item.id === trackId)?.audio_url ||
+            targetAudio.currentSrc ||
+            targetAudio.src;
+          if (
+            targetAudio.dataset.wantPlay === "1" &&
+            isPlayRejectionRecoverable(err) &&
+            attemptSameOriginAudioFallback(targetAudio, trackUrl, {
+              shouldResume: true,
+              onResumed: () => setPlayingTrackId(trackId),
+              onFailed: () =>
+                setPlayingTrackId((current) => (current === trackId ? null : current)),
+            })
+          ) {
+            return;
+          }
+          targetAudio.dataset.wantPlay = "";
           setPlayingTrackId((current) => (current === trackId ? null : current));
         });
       }
@@ -118,6 +145,9 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
   };
 
   const handleAudioEnded = (trackId: string) => {
+    if (audioRefs.current[trackId]) {
+      audioRefs.current[trackId].dataset.wantPlay = "";
+    }
     if (playingTrackId === trackId) {
       setPlayingTrackId(null);
     }
@@ -212,8 +242,34 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
                     )}
                   </button>
                   <audio
-                    onLoadedData={() => recordTaskPlayback(generation.uuid,true)}
-                    onError={() => recordTaskPlayback(generation.uuid,false)}
+                    onLoadedData={(e) => {
+                      e.currentTarget.dataset.fallbackRecovering = "";
+                      recordTaskPlayback(generation.uuid, true);
+                    }}
+                    onError={(e) => {
+                      const audioEl = e.currentTarget;
+                      if (isStalePrimaryAudioError(audioEl)) {
+                        return;
+                      }
+                      const shouldResume =
+                        audioEl.dataset.wantPlay === "1" || playingTrackId === track.id;
+                      if (
+                        attemptSameOriginAudioFallback(audioEl, track.audio_url, {
+                          shouldResume,
+                          onResumed: () => setPlayingTrackId(track.id),
+                          onFailed: () =>
+                            setPlayingTrackId((current) =>
+                              current === track.id ? null : current
+                            ),
+                        })
+                      ) {
+                        return;
+                      }
+                      audioEl.dataset.fallbackRecovering = "";
+                      audioEl.dataset.wantPlay = "";
+                      setPlayingTrackId((current) => (current === track.id ? null : current));
+                      recordTaskPlayback(generation.uuid, false);
+                    }}
                     ref={(el) => {
                       if (el) {
                         audioRefs.current[track.id] = el;

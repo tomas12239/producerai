@@ -3,6 +3,7 @@ import "server-only";
 import { cookies, headers } from "next/headers";
 import type { NextResponse } from "next/server";
 import { getSupabaseClient, getTableName } from "@/models/db";
+import { normalizeTrustedIsoCountryCode } from "@/lib/music-audio-fallback";
 
 export const GUEST_SESSION_COOKIE = "pa_guest_session";
 export const TRIAL_DEVICE_COOKIE = "pa_trial_device";
@@ -268,7 +269,7 @@ export async function ensureGuestSession(options: {
 
   const reqHeaders = options.reqHeaders || (await headers());
   const clientIp = extractClientIpFromHeaders(reqHeaders);
-  const countryCode = reqHeaders.get("cf-ipcountry")?.trim().toUpperCase() || null;
+  const countryCode = normalizeTrustedIsoCountryCode(reqHeaders.get("cf-ipcountry"));
 
   let deviceId = verifiedDevice?.deviceId;
   let deviceCookieValue: string | undefined;

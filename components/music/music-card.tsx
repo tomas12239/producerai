@@ -10,6 +10,11 @@ import { Download, Lock, Play, Pause } from "lucide-react";
 import { useState, useRef } from "react";
 import { downloadRemoteMedia } from "@/lib/client-media-download";
 import { canDownloadGeneratedMusic } from "@/lib/music-download-gate";
+import {
+  attemptSameOriginAudioFallback,
+  isPlayRejectionRecoverable,
+  isStalePrimaryAudioError,
+} from "@/lib/music-audio-fallback";
 import { useAppContext } from "@/contexts/app";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 
@@ -25,14 +30,30 @@ export default function MusicCard({ generation }: MusicCardProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
 
   const handlePlayPause = () => {
-    if (audioRef.current) {
+    const audioEl = audioRef.current;
+    if (audioEl) {
       if (isPlaying) {
-        audioRef.current.pause();
+        audioEl.dataset.wantPlay = "";
+        audioEl.pause();
         setIsPlaying(false);
       } else {
+        audioEl.dataset.wantPlay = "1";
         setIsPlaying(true);
-        void Promise.resolve(audioRef.current.play()).catch(() => {
-          if (audioRef.current?.paused !== false) {
+        void Promise.resolve(audioEl.play()).catch((err) => {
+          if (audioEl.dataset.fallbackRecovering === "1") return;
+          if (
+            audioEl.dataset.wantPlay === "1" &&
+            isPlayRejectionRecoverable(err) &&
+            attemptSameOriginAudioFallback(audioEl, generation.generated_music_url, {
+              shouldResume: true,
+              onResumed: () => setIsPlaying(true),
+              onFailed: () => setIsPlaying(false),
+            })
+          ) {
+            return;
+          }
+          if (audioEl.paused !== false) {
+            audioEl.dataset.wantPlay = "";
             setIsPlaying(false);
           }
         });
@@ -96,11 +117,36 @@ export default function MusicCard({ generation }: MusicCardProps) {
               )}
             </button>
             <audio
-                    onLoadedData={() => recordTaskPlayback(generation.uuid,true)}
-                    onError={() => recordTaskPlayback(generation.uuid,false)}
+              onLoadedData={(e) => {
+                e.currentTarget.dataset.fallbackRecovering = "";
+                recordTaskPlayback(generation.uuid, true);
+              }}
+              onError={(e) => {
+                const audioEl = e.currentTarget;
+                if (isStalePrimaryAudioError(audioEl)) {
+                  return;
+                }
+                const shouldResume = audioEl.dataset.wantPlay === "1" || isPlaying;
+                if (
+                  attemptSameOriginAudioFallback(audioEl, generation.generated_music_url, {
+                    shouldResume,
+                    onResumed: () => setIsPlaying(true),
+                    onFailed: () => setIsPlaying(false),
+                  })
+                ) {
+                  return;
+                }
+                audioEl.dataset.fallbackRecovering = "";
+                audioEl.dataset.wantPlay = "";
+                setIsPlaying(false);
+                recordTaskPlayback(generation.uuid, false);
+              }}
               ref={audioRef}
               src={generation.generated_music_url}
-              onEnded={() => setIsPlaying(false)}
+              onEnded={() => {
+                if (audioRef.current) audioRef.current.dataset.wantPlay = "";
+                setIsPlaying(false);
+              }}
               className="hidden"
             />
           </>
