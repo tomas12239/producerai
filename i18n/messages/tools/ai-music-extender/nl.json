@@ -1,0 +1,430 @@
+{
+    "common": {
+        "cancel": "Annuleren",
+        "close": "Sluiten",
+        "confirm": "Bevestigen",
+        "delete": "Verwijderen",
+        "download": "Downloaden",
+        "edit": "Bewerken",
+        "error": "Er is iets misgegaan",
+        "filter": "Filter",
+        "loading": "Laden...",
+        "next": "Volgende",
+        "previous": "Vorige",
+        "save": "Opslaan",
+        "search": "Zoeken",
+        "sort": "Sorteren",
+        "success": "Gelukt!",
+        "try_again": "Probeer opnieuw",
+        "upload": "Uploaden",
+        "view": "Bekijken"
+    },
+    "faq": {
+        "cta_button": "Flow Extend Free",
+        "cta_description": "Upload je nummer en laat de AI naadloze vervolgdelen maken. Begin met gratis credits.",
+        "cta_title": "Klaar voor je naadloze verlenging, gratis?",
+        "description": "Veelgestelde vragen over naadloze muziekverlenging met producer ai AI.",
+        "questions": [
+            {
+                "answer": "Upload een nummer en de AI analyseert de toonhoogte, het tempo en de energiecurve. Het genereert nieuw materiaal dat natuurlijk overloopt vanuit je origineel — geen ongemakkelijke overgangen.",
+                "question": "Hoe creëert producer ai naadloze vervolgnummers?"
+            },
+            {
+                "answer": "Ja. Begin nu met naadloos muziek verlengen voor slechts enkele credits — geen abonnement, geen creditcard nodig.",
+                "question": "Is de muziek verlengen met AI van producer ai echt gratis?"
+            },
+            {
+                "answer": "producer ai richt zich op natuurlijke overgangen. Elke extensie is ontworpen om aan te voelen als één continu stuk muziek, geen lus of plaksel.",
+                "question": "Wat maakt producer ai anders?"
+            },
+            {
+                "answer": "De meeste verlengingen zijn klaar binnen 30 tot 90 seconden.",
+                "question": "Hoe lang duurt het?"
+            },
+            {
+                "answer": "Stel de stijl, sfeer, stemvoorkeur in en beschrijf wat je wilt. Schakel Alleen instrumentaal in voor puur instrumentale verleningen.",
+                "question": "Welke bedieningsmogelijkheden heb ik?"
+            },
+            {
+                "answer": "MP3-, WAV- en M4A-bestanden van minder dan 2 minuten.",
+                "question": "Welke bestandsformaten worden ondersteund?"
+            },
+            {
+                "answer": "Gebruiksrechten hangen af van je abonnement. Controleer de huidige voorwaarden voordat je commercieel gebruik maakt.",
+                "question": "Mag ik de verlengde nummers commercieel gebruiken?"
+            }
+        ],
+        "stats": {
+            "cities_served": "Creators die vloeiende nummers maken",
+            "design_time": "seconden per vloeiing",
+            "gardens_designed": "Naadloze extensies"
+        },
+        "title": "Veelgestelde vragen over de gratis muziek verlengen met AI"
+    },
+    "footer": {
+        "blog": "Blog",
+        "brand_description": "Gratis AI-muziekverlenger — verleng nummers en audio met naadloze vloei met producer ai AI.",
+        "copyright": "© 2025 • producer ai Alle rechten voorbehouden.",
+        "privacy_policy": "Privacyverklaring",
+        "terms_of_service": "Algemene voorwaarden"
+    },
+    "garden_styles": {
+        "description": "Kies een verlengingsstijl die past bij je audio.",
+        "styles": [
+            {
+                "image": "/imgs/showcases/1.webp",
+                "name": "Pop Uitbreiding"
+            },
+            {
+                "image": "/imgs/showcases/2.webp",
+                "name": "Rock Uitbreiding"
+            },
+            {
+                "image": "/imgs/showcases/3.webp",
+                "name": "Elektronische Remix"
+            },
+            {
+                "image": "/imgs/showcases/4.webp",
+                "name": "Orkestrale Lift"
+            },
+            {
+                "image": "/imgs/showcases/5.webp",
+                "name": "Jazzfusie"
+            },
+            {
+                "image": "/imgs/showcases/6.webp",
+                "name": "Ambiente Zweving"
+            },
+            {
+                "image": "/imgs/showcases/7.webp",
+                "name": "Hip Hop Groove"
+            },
+            {
+                "image": "/imgs/showcases/8.webp",
+                "name": "Akoestische Warmte"
+            }
+        ],
+        "title": "Stijlen voor muziekverlenging"
+    },
+    "header": {
+        "add_credits": "Voeg credits toe",
+        "claim_now": "Claim nu",
+        "credits_remaining": "{count} tegoeden",
+        "for_free": "Gratis",
+        "free_credits": "Gratis Credits",
+        "free_credits_tooltip_desc": "Log in om {count} gratis credits te claimen en begin met het verlengen van muziek met AI.",
+        "free_credits_tooltip_title": "Ontvang gratis Credits",
+        "get_free_credits": "Krijg {count} tegoeden",
+        "get_more_credits_desc": "Ga naar het tariefoverzicht om verder te gaan met het verlengen van nieuwe tracks",
+        "get_more_credits_title": "Meer Credits krijgen",
+        "home": "Startpagina",
+        "my_creations": "Mijn creaties",
+        "showcase": "Showcase"
+    },
+    "hero": {
+        "description": "Upload elk audiobestand gratis en laat producer ai's AI je nummer verlengen met nieuwe secties die op natuurlijke wijze vloeien vanuit je originele werk — naadloze vervolgen die aanvoelen alsof ze er altijd al waren geweest.",
+        "subtitle": "Upload elk nummer en verleng het op natuurlijke wijze",
+        "title": "Gratis muziek verlengen met AI — Naadloze stroom"
+    },
+    "how_it_works": {
+        "description": "Upload een nummer, stel je gewenste richting in en laat producer ai's AI je creatie op natuurlijke wijze verlengen — begin gratis, zonder gedoe.",
+        "steps": {
+            "generate": {
+                "description": "Laat de AI je nummer verlengen met nieuw materiaal dat perfect overloopt vanuit je origineel. Bekijk, pas aan en download — allemaal gratis.",
+                "title": "Genereer je naadloze verlenging"
+            },
+            "style": {
+                "description": "Kies een stijl, stel de sfeer in, kies je vocale voorkeur en beschrijf hoe je wilt dat de verlenging aanvoelt.",
+                "title": "Kies de volgende richting"
+            },
+            "upload": {
+                "description": "Begin met een MP3-, WAV- of M4A-bestand. De AI van producer ai bestudeert het tempo, de toonsoort en de structuur van je nummer om een vervolg te creëren dat op natuurlijke wijze vloeiend verloopt.",
+                "title": "Upload je Track"
+            }
+        },
+        "subtitle": "Zo werkt het",
+        "title": "Hoe naadloze muziekverlenging met AI werkt"
+    },
+    "metadata": {
+        "description": "Verleng je nummers gratis met de naadloze muziek verlengen met AI van producer ai. Upload elke audio en krijg natuurlijke vervolgen die perfect vloeien. Geen aanmelding nodig.",
+        "title": "Gratis muziek verlengen met AI — Naadloze stroom | producer ai"
+    },
+    "music_gallery": {
+        "description": "Luister naar nummers naadloos verlengd met producer ai AI in pop, rock, elektronische en ambient stijlen.",
+        "title": "Demo-nummers van producer ai AI Extender"
+    },
+    "popular_uses": {
+        "description": "Creatoren gebruiken producer ai AI om nummers te verlengen met naadloze vervolgdelen die natuurlijk aanvoelen.",
+        "title": "Manieren om muziek gratis te verlengen met natuurlijke vloei",
+        "uses": {
+            "avatar": {
+                "description": "Verleng demos van medeschrijvers met AI. Probeer verschillende richtingen die allemaal soepel overgaan.",
+                "title": "Vloeiende samenwerking"
+            },
+            "background": {
+                "description": "Verleng instrumentale loops tot langere stukken zonder ongemakkelijke knipsels — vloeiende overgangen voor video's en podcasts.",
+                "title": "Verleng muziek soepel"
+            },
+            "ecommerce": {
+                "description": "Verleng een hook of riff tot een compleet nummer. De AI bouwt secties die op natuurlijke wijze vloeien vanuit je originele idee.",
+                "title": "Van clips naar volledige nummers"
+            },
+            "restoration": {
+                "description": "Heb je een intro of brug nodig? Laat AI je muziek verlengen met secties die lijken alsof ze altijd deel uitmaakten van het nummer.",
+                "title": "Voeg natuurlijk vloeiende secties toe"
+            },
+            "text_editing": {
+                "description": "Upload ruwe demo's en laat AI ze uitbreiden tot completeere arrangementen die natuurlijk stromen.",
+                "title": "Ontwikkel concepten tot natuurlijke arrangementen"
+            },
+            "tryon": {
+                "description": "Upload een nummer en verleng het in een andere stijl. De AI zorgt voor een naadloze en natuurlijke overgang.",
+                "title": "Remix met Natuurlijke Overgangen"
+            }
+        }
+    },
+    "powerful_features": {
+        "description": "Verleng korte audio tot natuurlijk vloeiende tracks gratis — naadloze voortzettingen zonder ongemakkelijke overgangen.",
+        "features": {
+            "advanced_ai": {
+                "description": "AI analyseert toonhoogte, tempo, akkoordstructuur en energiecurve om extensies te genereren die natuurlijk stromen vanuit je originele stuk.",
+                "title": "Natuurlijke Vloeianalyse"
+            },
+            "audio_export": {
+                "description": "Genereer meerdere gratis verleningen van één upload. Vergelijk hoe elke versie overgaat in je origineel en kies de vloeiendste.",
+                "title": "Meerdere vloeiende versies"
+            },
+            "collaborative": {
+                "description": "Verleng in nieuwe richtingen en ontdek muzikale paden die natuurlijk overlopen vanuit je startpunt.",
+                "title": "Creatieve Flow Verkenning"
+            },
+            "commercial_license": {
+                "description": "Verlengde nummers behouden een professionele audiokwaliteit die geschikt is voor demo's, studio-opnames en vloeiende contentproducties.",
+                "title": "Naadloze uitvoerkwaliteit"
+            },
+            "real_time": {
+                "description": "Verwerk je audio snel en herhaal zonder je creatieve momentum te onderbreken — de meeste verleningen zijn klaar in minder dan 90 seconden.",
+                "title": "Snel, Vloeiende Werkstroom"
+            },
+            "vocal_synthesis": {
+                "description": "Van pop tot ambient behoudt de AI je originele genre en sfeer, zodat de verlenging aanvoelt als één doorlopend muziekstuk.",
+                "title": "Stroomconsistente verlenging"
+            }
+        },
+        "title": "Waarom producer ai gebruiken voor de gratis muziek verlengen met AI?"
+    },
+    "sidebar": {
+        "ai_lyrics_generator": "AI-songtekstgenerator",
+        "ai_music_extender": "AI-muziek verlengen met AI",
+        "credits_card_button": "Meer tegoeden toevoegen",
+        "credits_card_description": "Voeg tegoeden toe om muziek zonder onderbreking te blijven verlengen",
+        "credits_card_title": "Uw tegoeden",
+        "credits_remaining": "{count} Credits over",
+        "email": "E-mail",
+        "flow_music": "producer ai",
+        "home": "Startpagina",
+        "my_creations": "Mijn creaties",
+        "save_discount": "Bespaar 20%",
+        "tools": "Tools",
+        "upgrade_card_button": "Upgrade Nu",
+        "upgrade_card_description": "Ontgrendel meer verlengingen, exporten en geavanceerde muziektools",
+        "upgrade_card_discount": "20% KORTING",
+        "upgrade_card_title": "Ontgrendel Premium",
+        "upgrade_plan": "Plan upgraden"
+    },
+    "testimonials": {
+        "description": "Muzikanten delen hoe ze naadloze vervolgnummers maken met producer ai AI, geheel gratis.",
+        "reviews": [
+            {
+                "location": "Muziekproducent",
+                "name": "David Kim",
+                "quote": "Ik had een gitaarriff van 15 seconden. producer ai heeft het zo soepel tot een volledig nummer verlengd dat je niet kunt zien waar het originele eindigt en de AI begint. Dit heeft me een hele namiddag gered."
+            },
+            {
+                "location": "Videomaker",
+                "name": "Rachel Adams",
+                "quote": "Mijn video had achtergrondmuziek nodig die op natuurlijke wijze vloeiend verliep. Ik heb een loop geüpload en producer ai heeft het naadloos verlengd tot 2 minuten."
+            },
+            {
+                "location": "Podcastproducent",
+                "name": "Marcus Chen",
+                "quote": "Onze intro was te kort. In plaats van opnieuw op te nemen, heb ik producer ai gebruikt om het op natuurlijke wijze te verlengen. Het klinkt alsof het altijd die lengte is geweest."
+            },
+            {
+                "location": "Onafhankelijke Artiest",
+                "name": "Elena Torres",
+                "quote": "Ik heb een demo opgenomen maar kon de brug niet bedenken. producer ai stelde drie naadloze extensies voor, en één werd de definitieve versie op mijn album."
+            },
+            {
+                "location": "Gameontwikkelaar",
+                "name": "James Wilson",
+                "quote": "Gamesoundtrack moet op elke lengte vloeiend stromen. producer ai verlengt mijn lussen elke keer met natuurlijke overgangen."
+            },
+            {
+                "location": "Zelfstandige Componist",
+                "name": "Sofia Martinez",
+                "quote": "Klanten willen langere versies die continu klinken. Ik gebruik producer ai om te verlengen — naadloze resultaten, uren bespaard per project."
+            }
+        ],
+        "title": "Wat makers zeggen over producer ai's muziek verlengen met AI"
+    },
+    "transformations": {
+        "badge": "Gratis Vloeiende Verlenger",
+        "cta_description": "Upload een nummer en laat AI je muziek uitbreiden met een natuurlijke vloeiing.",
+        "cta_title": "Start je naadloze verlenging gratis",
+        "description": "De muziek verlengen met AI van producer ai creëert naadloze vervolgen. Zo verlengen makers nummers op natuurlijke wijze.",
+        "examples": [
+            {
+                "description": "Heb je een sterke riff maar geen arrangement? De AI verlengt je hook tot een compleet nummer dat natuurlijk overloopt.",
+                "style": "Van hook naar volledig nummer",
+                "title": "Van hook naar volledig nummer"
+            },
+            {
+                "description": "Heb je een vloeiende inleiding of een natuurlijke afloop nodig? De AI genereert secties die naadloos overgaan.",
+                "style": "Structurele Expansie",
+                "title": "Voeg vloeiende inleidingen en afsluitingen toe"
+            },
+            {
+                "description": "Upload een nummer en verleng het in een andere stijl met soepele, natuurlijke overgangen.",
+                "style": "Genreaanpassing",
+                "title": "Remix met Natuurlijke Overgangen"
+            },
+            {
+                "description": "Verleng instrumentale lussen tot langere stukken die vloeiend van begin tot eind doorgaan.",
+                "style": "Ambiente Verlenging",
+                "title": "Maak vloeiende ambient stukken"
+            },
+            {
+                "description": "Genereer meerdere gratis versies en vergelijk hoe elke overgaat in je origineel. Kies de vloeiendste.",
+                "style": "Versieverkenning",
+                "title": "Vergelijk stromingsrichtingen"
+            }
+        ],
+        "title": "Muziek gratis verlengen met natuurlijke vloei"
+    },
+    "upload": {
+        "advanced_title": "Geavanceerde instellingen",
+        "api_errors": {
+            "audio_catalog_match": "Deze audio komt overeen met een uitgebracht nummer en kan niet worden verlengd vanwege auteursrechten. Credits zijn teruggestort.",
+            "audio_url_required": "Upload eerst een audiobestand.",
+            "db_record_failed": "De taak is aangemaakt maar kon niet worden opgeslagen. Credits zijn teruggestort. Probeer het opnieuw.",
+            "lyrics_required": "Songteksten zijn vereist voor songtekst naar muziek met AI",
+            "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+            "prompt_too_long": "Prompt is te lang. Houd je binnen {maxLength} tekens.",
+            "provider_auth_error": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+            "provider_bad_response": "De muziekdienst gaf een onverwachte reactie terug. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+            "provider_input_rejected": "De muziekdienst heeft dit verzoek geweigerd. Bewerk je prompt en probeer het opnieuw.",
+            "provider_insufficient_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer. Uw tegoeden zijn terugbetaald.",
+            "provider_missing_task": "De muziekdienst heeft geen taak-ID teruggegeven. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+            "provider_rate_limited": "De muziekdienst is bezet. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+            "provider_unavailable": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+            "sign_in_required": "Meld u aan voordat u muziek genereert",
+            "style_too_long": "Muziekstijl is te lang. Houd je binnen {maxLength} tekens.",
+            "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+            "title_too_long": "Titel is te lang. Houd je binnen {maxLength} tekens."
+        },
+        "continue_at_label": "Extender vanaf (seconden)",
+        "continue_at_placeholder": "Auto",
+        "credits_per_gen": "10 tegoeden",
+        "dropzone_button": "Selecteer Audiobestand",
+        "dropzone_desc": "MP3, WAV of andere audiobestandsindelingen (maximaal 2 minuten)",
+        "dropzone_title": "Sleep je audiobestand hierheen",
+        "extend_button": "Muziek Verlengen",
+        "extend_button_loading": "Bezig met verlengen...",
+        "file_too_large": "Bestand te groot. De maximale duur is 2 minuten.",
+        "file_type_error": "Niet ondersteund bestandsformaat. Gebruik MP3, WAV of M4A.",
+        "generation_errors": {
+            "copyright_block_desc": "Gebruik originele songteksten of herschrijf de tekst voordat u genereert. Er zijn geen credits in rekening gebracht.",
+            "copyright_block_title": "Met auteursrecht beschermde songteksten gedetecteerd",
+            "generation_error_artist_name": "Namen van artiesten kunnen worden geweigerd",
+            "generation_error_artist_name_action": "Beschrijf het genre, de sfeer en het geluid in plaats van een specifieke artiest te noemen.",
+            "generation_error_audio_failed": "Audio-generatie mislukt",
+            "generation_error_audio_failed_action": "Probeer een duidelijkere prompt met een eenvoudigere stijl.",
+            "generation_error_copyright": "Met auteursrecht beschermde songteksten kunnen worden geweigerd",
+            "generation_error_copyright_action": "Gebruik originele songteksten of herschrijf de songteksten voordat u genereert.",
+            "generation_error_generic": "Muziekgeneratie mislukt",
+            "generation_error_lyrics_empty": "Songteksten ontbreken of zijn te kort.",
+            "generation_error_lyrics_empty_action": "Voeg volledige songteksten toe of schakel over naar alleen instrumentaal.",
+            "generation_error_moderation": "Dit verzoek kon niet worden gegenereerd",
+            "generation_error_moderation_action": "Bewerk de prompt en vermijd beperkte of onveilige inhoud.",
+            "generation_error_network": "Netwerkverbinding mislukt",
+            "generation_error_provider_bad_response": "De muziekdienst gaf een onverwachte reactie.",
+            "generation_error_provider_bad_response_action": "Uw tegoeden zijn terugbetaald. Probeer het binnenkort opnieuw.",
+            "generation_error_provider_input": "De muziekdienst heeft dit verzoek geweigerd.",
+            "generation_error_provider_input_action": "Bewerk de prompt, vermijd beperkte namen of auteursrechtelijk beschermde songteksten en probeer het opnieuw.",
+            "generation_error_provider_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer.",
+            "generation_error_provider_quota_action": "Uw tegoeden zijn terugbetaald. Probeer het later opnieuw.",
+            "generation_error_rate_limited": "De muziekdienst is bezet.",
+            "generation_error_rate_limited_action": "Uw tegoeden zijn terugbetaald. Wacht een ogenblik en probeer het opnieuw.",
+            "generation_error_retry_action": "Controleer uw invoer en probeer het opnieuw.",
+            "generation_error_service": "De muziekdienst is tijdelijk niet beschikbaar",
+            "generation_error_service_action": "Probeer het over een moment opnieuw.",
+            "generation_error_timeout": "Generatie is verlopen",
+            "generation_error_title": "Generatie mislukt",
+            "new_generation": "Nieuwe Generatie",
+            "prompt_required": "Prompt is verplicht voor generatie",
+            "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+            "prompt_too_long": "Prompt is te lang. Verkort het en probeer het opnieuw.",
+            "style_too_long": "Muziekstijl is te lang. Verkort het en probeer het opnieuw.",
+            "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+            "title_too_long": "Titel is te lang. Houd je binnen 80 tekens.",
+            "try_again": "Probeer opnieuw"
+        },
+        "generation_progress": {
+            "default_music_title": "Gegenereerde muziek",
+            "download_all": "Alles downloaden ({count} bestanden)",
+            "download_error": "Downloaden mislukt, probeer het opnieuw",
+            "download_success": "Muziek succesvol gedownload!",
+            "download_track": "Download {title}",
+            "music_ready_toast": "Uw muziek is klaar!",
+            "progress_almost_done": "Bijna klaar...",
+            "progress_composing": "Melodie aan het opstellen...",
+            "progress_initializing": "Muziekgeneratie initialiseren...",
+            "progress_instruments": "Instrumenten toevoegen...",
+            "progress_masterpiece": "Je meesterwerk aan het maken...",
+            "progress_preparing": "Uw verzoek wordt voorbereid...",
+            "progress_ready": "Muziek succesvol gegenereerd!",
+            "progress_starting": "Starten...",
+            "title_generating": "Je nummer aan het verlengen",
+            "title_result": "Je Verlengde Track",
+            "track_description": "Met AI gemaakte muziek {number} van {count}",
+            "track_name": "Nummer {number}",
+            "tracks_generated": "{count, plural, one {# muzieknummer gegenereerd} other {# muzieknummers gegenereerd}}"
+        },
+        "instrumental_label": "Alleen instrumentaal",
+        "lyrics_label": "Lyrics / Omschrijving",
+        "lyrics_placeholder": "Beschrijf wat je wilt in het verlengde deel...",
+        "lyrics_random": "Willekeurig",
+        "model_label": "Model",
+        "mood_auto": "Auto",
+        "mood_calm": "Kalmerend",
+        "mood_energetic": "Energetisch",
+        "mood_happy": "Blij",
+        "mood_label": "Sfeer",
+        "mood_sad": "Triest",
+        "music_name_label": "Muzieknaam",
+        "music_name_placeholder": "Bijv. Mijn Verlengde Nummer",
+        "music_style_label": "Muziekstijl",
+        "music_style_placeholder": "bijv. opbeurende pop met elektronische elementen",
+        "music_style_random": "Willekeurig",
+        "prompt_tip": "Houd de prompts origineel. Vermeld geen echte nummers of artiesten en plak geen bestaande songteksten.",
+        "style_weight_label": "Stijlgewicht (0-1)",
+        "tab_record": "Uit mijn muziek",
+        "tab_upload": "Upload Audio",
+        "upload_failed": "Uploaden mislukt, probeer het opnieuw",
+        "upload_success": "Audio succesvol geüpload!",
+        "vocal_female": "Vrouwelijk",
+        "vocal_label": "Stem Geslacht",
+        "vocal_male": "Manlijk",
+        "vocal_random": "Willekeurig"
+    },
+    "user": {
+        "admin_system": "Beheersysteem",
+        "api_keys": "API-sleutels",
+        "credits": "Tegoeden",
+        "my_orders": "Mijn Bestellingen",
+        "sign_in": "Inloggen",
+        "sign_out": "Uitloggen",
+        "user_center": "Gebruikerscentrum"
+    }
+}

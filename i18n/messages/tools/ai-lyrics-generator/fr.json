@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "title": "Générateur de paroles IA gratuit — Restez dans le flow | producer ai",
+    "description": "Générez gratuitement des paroles de chansons IA sans interrompre votre flow. Décrivez votre idée et obtenez des couplets, refrains et ponts originaux en quelques secondes. Sans inscription."
+  },
+  "header": {
+    "home": "Accueil",
+    "tools": "Outils"
+  },
+  "hero": {
+    "title": "Générateur de paroles IA gratuit — Restez dans le flow",
+    "description": "Gardez votre élan créatif. Décrivez l'idée de votre chanson et l'IA de producer ai rédige gratuitement des couplets, refrains et ponts originaux — pour ne jamais perdre une bonne idée à cause du syndrome de la page blanche."
+  },
+  "upload": {
+    "prompt_label": "Décrivez votre idée de chanson",
+    "prompt_placeholder": "Ex. : un morceau de jazz doux sur les balades nocturnes en ville, avec une ambiance détendue et nonchalante...",
+    "title_label": "Titre de la chanson (optionnel)",
+    "title_placeholder": "Entrez un titre pour votre chanson",
+    "generate_btn": "Générer des paroles (3 crédits)",
+    "generating": "Écriture de vos paroles...",
+    "copy_all": "Tout copier",
+    "copy": "Copier",
+    "copied": "Copié !",
+    "lyrics_label": "Paroles",
+    "generate_song_btn": "Générer de la musique avec ces paroles",
+    "error_prompt_required": "Veuillez d'abord décrire votre idée de chanson",
+    "error_insufficient_credits": "Crédits insuffisants",
+    "error_timeout": "Délai d'attente dépassé. Veuillez réessayer.",
+    "error_network": "Erreur réseau. Vérifiez votre connexion.",
+    "result_title": "Paroles générées",
+    "max_chars": "/200",
+    "more_settings": "Plus d'options",
+    "less_settings": "Moins d'options",
+    "mood_label": "Ambiance",
+    "structure_label": "Structure",
+    "style_label": "Style",
+    "language_label": "Langue",
+    "auto_option": "Auto",
+    "example_lyrics": "Exemple de paroles",
+    "mood_happy": "Joyeux",
+    "mood_sad": "Triste",
+    "mood_energetic": "Énergique",
+    "mood_romantic": "Romantique",
+    "mood_melancholic": "Mélancolique",
+    "mood_dark": "Sombre",
+    "mood_inspiring": "Inspirant",
+    "mood_dreamy": "Rêveur",
+    "mood_aggressive": "Agressif",
+    "structure_vc": "Couplet-Refrain",
+    "structure_vcb": "Couplet-Refrain-Pont",
+    "structure_vo": "Couplet uniquement",
+    "structure_co": "Refrain uniquement",
+    "structure_freeform": "Forme libre",
+    "style_pop": "Pop",
+    "style_rock": "Rock",
+    "style_hiphop": "Hip Hop",
+    "style_rnb": "R&B",
+    "style_country": "Country",
+    "style_electronic": "Électronique",
+    "style_jazz": "Jazz",
+    "style_folk": "Folk",
+    "style_classical": "Classique",
+    "style_metal": "Metal",
+    "style_indie": "Indé",
+    "lang_english": "Anglais",
+    "lang_spanish": "Espagnol",
+    "lang_french": "Français",
+    "lang_german": "Allemand",
+    "lang_italian": "Italien",
+    "lang_portuguese": "Portugais",
+    "lang_japanese": "Japonais",
+    "lang_korean": "Coréen",
+    "lang_chinese": "Chinois",
+    "api_errors": {
+      "sign_in_required": "Veuillez vous connecter avant de générer de la musique",
+      "lyrics_required": "Des paroles sont requises pour l'option Paroles en Musique",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la limiter à {maxLength} caractères.",
+      "style_too_long": "Le style musical est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "provider_input_rejected": "Le service musical a refusé cette demande. Modifiez votre prompt puis réessayez.",
+      "provider_insufficient_quota": "Le service musical manque temporairement de capacité. Vos crédits ont été remboursés.",
+      "provider_rate_limited": "Le service musical est occupé. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_unavailable": "Le service musical est temporairement indisponible. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_bad_response": "Le service musical a renvoyé une réponse inattendue. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_auth_error": "Le service musical est temporairement indisponible. Réessayez plus tard. Vos crédits ont été remboursés.",
+      "provider_missing_task": "Le service musical n’a pas renvoyé d’ID de tâche. Réessayez bientôt. Vos crédits ont été remboursés."
+    },
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "La génération a expiré",
+      "generation_error_service_action": "Veuillez réessayer dans un instant.",
+      "generation_error_network": "Échec de la connexion réseau",
+      "generation_error_retry_action": "Vérifiez votre saisie et réessayez.",
+      "generation_error_artist_name": "Les noms d'artistes peuvent être rejetés",
+      "generation_error_artist_name_action": "Décrivez le genre, l'ambiance et le son plutôt que de nommer un artiste spécifique.",
+      "generation_error_copyright": "Les paroles protégées par le droit d'auteur peuvent être rejetées",
+      "generation_error_copyright_action": "Utilisez des paroles originales ou réécrivez les paroles avant de générer.",
+      "generation_error_moderation": "Cette demande n'a pas pu être générée",
+      "generation_error_moderation_action": "Modifiez la description et évitez le contenu restreint ou non sécurisé.",
+      "generation_error_service": "Le service musical est temporairement indisponible",
+      "generation_error_audio_failed": "La génération audio a échoué",
+      "generation_error_audio_failed_action": "Essayez une description plus claire avec un style plus simple.",
+      "generation_error_lyrics_empty": "Les paroles sont manquantes ou trop courtes",
+      "generation_error_lyrics_empty_action": "Ajoutez des paroles complètes ou passez en mode Instrumental uniquement.",
+      "generation_error_generic": "La génération musicale a échoué",
+      "copyright_block_title": "Paroles protegees detectees",
+      "copyright_block_desc": "Utilisez des paroles originales ou réécrivez le texte avant de générer. Aucun crédit n'a été facturé.",
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la raccourcir et réessayer.",
+      "style_too_long": "Le style musical est trop long. Veuillez le raccourcir et réessayer.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à 80 caractères.",
+      "generation_error_provider_input": "Le service musical a refusé cette demande.",
+      "generation_error_provider_input_action": "Modifiez le prompt, évitez les noms restreints ou les paroles protégées, puis réessayez.",
+      "generation_error_provider_quota": "Le service musical manque temporairement de capacité.",
+      "generation_error_provider_quota_action": "Vos crédits ont été remboursés. Réessayez plus tard.",
+      "generation_error_rate_limited": "Le service musical est occupé.",
+      "generation_error_rate_limited_action": "Vos crédits ont été remboursés. Patientez un instant puis réessayez.",
+      "generation_error_provider_bad_response": "Le service musical a renvoyé une réponse inattendue.",
+      "generation_error_provider_bad_response_action": "Vos crédits ont été remboursés. Réessayez bientôt."
+    },
+    "generation_progress": {
+      "progress_initializing": "Initialisation de la génération musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Création de votre chef-d'œuvre...",
+      "progress_ready": "Musique générée avec succès !",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Préparation de votre demande...",
+      "music_ready_toast": "Votre musique est prête !",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "how_it_works": {
+    "title": "Comment les paroles IA gratuites s'enchaînent en 3 étapes",
+    "steps": {
+      "upload": {
+        "title": "Capturez votre idée",
+        "description": "Saisissez le thème de votre chanson — une émotion, une scène, une phrase que vous avez déjà. Choisissez un genre et une ambiance pour donner la direction."
+      },
+      "style": {
+        "title": "L'IA suit votre direction",
+        "description": "L'IA de producer ai génère des couplets, refrains et ponts fluides et naturels qui respectent le style et le ton émotionnel choisis, sans casser votre élan."
+      },
+      "generate": {
+        "title": "Relisez et continuez d'avancer",
+        "description": "Lisez vos paroles gratuites, ajustez une ligne, copiez-les dans votre projet ou envoyez-les au générateur producer ai pour obtenir un morceau complet — sans jamais ralentir."
+      }
+    },
+    "description": "Continuez à écrire sans friction — producer ai transforme instantanément vos idées en paroles. Aucune configuration, aucun délai."
+  },
+  "features": {
+    "title": "Pourquoi utiliser le générateur de paroles IA gratuit de producer ai",
+    "description": "Écrivez des paroles de chansons sans friction — gratuit, rapide et conçu pour entretenir votre flow créatif",
+    "features": {
+      "advanced_ai": {
+        "title": "De l'idée aux paroles en quelques secondes",
+        "description": "Capturez les idées dès qu'elles surgissent. producer ai transforme instantanément la moindre étincelle en couplets, refrains et ponts complets et structurés."
+      },
+      "vocal_synthesis": {
+        "title": "Un flow naturel dans tous les genres",
+        "description": "Pop, rock, hip hop, jazz, électronique, lo-fi, indie — l'IA s'adapte au style choisi avec le vocabulaire et le rythme appropriés."
+      },
+      "audio_export": {
+        "title": "Une sortie propre et structurée",
+        "description": "Chaque texte de paroles est livré avec des repères clairs [Verse], [Chorus], [Bridge] — organisé et prêt à l'emploi, sans reformatage."
+      },
+      "real_time": {
+        "title": "Ne perdez jamais votre élan",
+        "description": "Bloqué sur un refrain ? Générez des versions alternatives en quelques secondes et gardez la chanson en mouvement."
+      },
+      "collaborative": {
+        "title": "Des paroles au morceau complet, en toute fluidité",
+        "description": "Envoyez vos paroles terminées au générateur de chansons IA producer ai en un clic et récupérez une production complète."
+      },
+      "commercial_license": {
+        "title": "Vos paroles, vos droits",
+        "description": "Utilisez vos paroles générées dans des sorties commerciales, du streaming ou des performances. Aucune attribution requise, aucune restriction."
+      }
+    }
+  },
+  "faq": {
+    "title": "FAQ gratuite sur le générateur de paroles AI",
+    "description": "Réponses rapides sur l'écriture de paroles avec le générateur de paroles IA producer ai",
+    "cta_title": "Lancez votre flow",
+    "cta_description": "Gardez votre élan créatif. Commencez avec des crédits gratuits — sans interruption.",
+    "cta_button": "Écrivez en toute liberté",
+    "stats": {
+      "gardens_designed": "idées capturées",
+      "cities_served": "auteurs en flow",
+      "design_time": "secondes par idée",
+      "design_value": "1"
+    },
+    "questions": [
+      {
+        "question": "Comment l'IA de producer ai crée-t-elle des paroles sans casser votre flow ?",
+        "answer": "Décrivez votre idée de chanson — thème, ambiance ou histoire — et l'IA de producer ai génère des paroles originales avec une structure, un rythme et des rimes adaptés. Choisissez le genre, l'ambiance et la langue pour guider la direction."
+      },
+      {
+        "question": "producer ai est-il vraiment gratuit ?",
+        "answer": "Oui. Commencez à générer des paroles IA gratuites avec seulement quelques crédits, sans abonnement, sans carte bancaire et sans inscription obligatoire."
+      },
+      {
+        "question": "En quoi producer ai est-il différent ?",
+        "answer": "producer ai est conçu pour la vitesse et l'élan. L'interface s'efface pour vous laisser capturer vos idées, itérer et produire sans friction."
+      },
+      {
+        "question": "Puis-je utiliser les paroles à des fins commerciales ?",
+        "answer": "Oui, vous détenez tous les droits sur chaque texte de paroles que vous générez. Utilisez-les dans des sorties commerciales, du streaming ou tout autre projet."
+      },
+      {
+        "question": "Quels genres producer ai prend-il en charge ?",
+        "answer": "Pop, rock, hip hop, R&B, électronique, jazz, lo-fi, folk, classique, metal, indie et bien d'autres — avec des contrôles d'ambiance et de structure pour chaque genre."
+      },
+      {
+        "question": "Comment obtenir les meilleures paroles avec producer ai ?",
+        "answer": "Restez naturel. « Une chanson acoustique douce sur la sensation du brouillard qui se lève le matin » passe mieux auprès de l'IA qu'une liste de mots-clés."
+      },
+      {
+        "question": "Puis-je transformer mes paroles IA gratuites en chanson complète ?",
+        "answer": "Oui. Chaque texte généré dispose d'un bouton qui envoie vos paroles au générateur de chansons IA producer ai, créant un morceau complet avec voix."
+      }
+    ]
+  },
+  "sidebar": {
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "tools": "Outils",
+    "flow_music": "producer ai",
+    "email": "E-mail",
+    "ai_lyrics_generator": "Générateur de paroles IA",
+    "ai_music_extender": "Extension de musique IA"
+  },
+  "powerful_features": {
+    "badge": "Fonctionnalités"
+  },
+  "featured_music_hub": {
+    "badge": "Plus d'outils de musique",
+    "title": "Outils de musique AI",
+    "description": "Passez d'une page de modèle musical dédiée à l'autre et comparez différents flux de création sans revenir à la page d'accueil.",
+    "cards": {
+      "lyria-4": {
+        "description": "Génération musicale guidée par prompt pour trouver rapidement une direction mélodique et des brouillons soignés.",
+        "label": "Modèle musical",
+        "cta": "Essayer Lyria 4",
+        "ariaLabel": "Ouvrir Lyria 4"
+      },
+      "suno-v6": {
+        "description": "Passez vite de paroles ou d’une idée brute à des brouillons de chansons complètes avec voix.",
+        "label": "Modèle musical",
+        "cta": "Essayer Suno V6",
+        "ariaLabel": "Ouvrir Suno V6"
+      },
+      "producer-ai-music": {
+        "description": "Explorez l’écriture axée sur les paroles, les idées d’arrangement et les esquisses de chansons modifiables.",
+        "label": "Modèle musical",
+        "cta": "Essayer Producer AI Music",
+        "ariaLabel": "Ouvrir Producer AI Music"
+      },
+      "minimax-music-3-0": {
+        "description": "Créez rapidement des brouillons pop, cinématiques et prêts pour les créateurs à partir de notes de production claires.",
+        "label": "Modèle musical",
+        "cta": "Essayer Minimax Music 3.0",
+        "ariaLabel": "Ouvrir Minimax Music 3.0"
+      },
+      "mureka-v9": {
+        "description": "Testez une idéation plus rapide pour hooks, structures et pistes musicales commerciales.",
+        "label": "Modèle musical",
+        "cta": "Essayer Mureka V9",
+        "ariaLabel": "Ouvrir Mureka V9"
+      },
+      "mubert": {
+        "description": "Générez des musiques de fond et des boucles audio pour créateurs et équipes produit.",
+        "label": "Modèle musical",
+        "cta": "Essayer Mubert",
+        "ariaLabel": "Ouvrir Mubert"
+      },
+      "aiva-music": {
+        "description": "Créez des brouillons de bande-son avec des arcs émotionnels plus forts et une structure composée.",
+        "label": "Modèle musical",
+        "cta": "Essayer AIVA Music",
+        "ariaLabel": "Ouvrir AIVA Music"
+      },
+      "udio": {
+        "description": "Générez des idées de chansons plus complètes avec voix flexibles, sections et grande variété de genres.",
+        "label": "Modèle musical",
+        "cta": "Essayer Udio",
+        "ariaLabel": "Ouvrir Udio"
+      }
+    }
+  }
+}

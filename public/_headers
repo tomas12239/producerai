@@ -1,0 +1,19 @@
+# OpenNext 静态资源缓存，见 https://opennext.js.org/cloudflare/caching#static-assets-caching
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Static images served from Cloudflare Assets CDN
+/imgs/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# OpenGraph & brand assets
+/og-*.jpg
+  Cache-Control: public, max-age=2592000
+
+/logo.svg
+  Cache-Control: public, max-age=2592000
+
+# Bundled audio URLs include a version query. Keep a conservative fallback TTL
+# for direct, unversioned requests while avoiding revalidation on normal visits.
+/audio/*
+  Cache-Control: public, max-age=2592000

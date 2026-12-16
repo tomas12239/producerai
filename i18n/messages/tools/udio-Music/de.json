@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Mit Jahrestarifen sparst du 20%",
+    "claim_now": "Jetzt einlösen",
+    "get_50_off_annual": "Sparen Sie 20% bei jährlichen Plänen",
+    "get_50_off_now": "Jährliche Einsparungen in Anspruch nehmen",
+    "get_more_credits": "Weitere Credits hinzufügen",
+    "limited_offer": "Begrenztes Angebot",
+    "new_user_title": "Neue Nutzer erhalten nach der Registrierung kostenlose Credits.",
+    "spots_left": "{count} Plätze übrig"
+  },
+  "blog": {
+    "categories": "Kategorien",
+    "description": "Lese praktische Anleitungen zu Udio AI, Udio Music, Udio AI Music, einem Arbeitsablauf für den KI-Musikgenerator, einer Einrichtung für den KI-Musikgenerator mit Udio AI und wie Kreatoren die Udio-App nutzen, um schneller Songideen zu entwickeln, schneller zu iterieren und bessere Prompts zu erstellen.",
+    "featured_post": "Vorgestellter Artikel",
+    "latest_posts": "Neueste Beiträge",
+    "read_more_text": "Mehr lesen",
+    "related_posts": "Verwandte Artikel",
+    "share": "Artikel teilen",
+    "tags": "Tags",
+    "title": "Udio AI Blog – Tipps zu Prompts, Songentwurfs-Arbeitsabläufen und Ideen für Ersteller"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "download": "Herunterladen",
+    "edit": "Bearbeiten",
+    "error": "Etwas ist schiefgelaufen",
+    "filter": "Filter",
+    "loading": "Laden...",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "save": "Speichern",
+    "search": "Suchen",
+    "sort": "Sortieren",
+    "success": "Erfolg!",
+    "try_again": "Erneut versuchen",
+    "upload": "Hochladen",
+    "view": "Anzeigen"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Alle akzeptieren",
+      "description": "Wir verwenden Cookies, um deine Erfahrung zu verbessern und den Website-Traffic zu analysieren. Du kannst deine Einstellungen jederzeit verwalten.",
+      "privacy_link": "Datenschutzerklärung",
+      "reject_all": "Optional ablehnen",
+      "saved": "✓ Einstellungen gespeichert",
+      "settings": "Cookies verwalten",
+      "title": "🍪 Cookie-Hinweis"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Erfasste Daten: Seitenaufrufe, Sitzungsdauer, Click-Heatmaps, Geräteinformationen (anonymisiert)",
+        "description": "Helfen Sie uns zu verstehen, wie die Website genutzt wird, um die Nutzererfahrung zu verbessern.",
+        "services": [
+          "Google Analytics: Analyse des Website-Traffics und Nutzerverhaltens",
+          "Microsoft Clarity: Benutzererfahrung und Seiten-Heatmap-Analyse",
+          "Plausible Analytics: Datenschutzfreundliche Traffic-Statistiken"
+        ],
+        "title": "Analyse-Cookies"
+      },
+      "description": "Verwalte deine Cookie-Einstellungen. Du kannst diese Einstellungen jederzeit ändern, um zu steuern, wie wir Cookies verwenden, um dein Erlebnis zu verbessern.",
+      "info": {
+        "points": [
+          "Ihre Cookie-Einstellungen werden 365 Tage lang in Ihrem Browser gespeichert",
+          "Du kannst diese Einstellungen jederzeit ändern oder alle Cookies über deine Browsereinstellungen löschen",
+          "Das Deaktivieren bestimmter Cookies kann einige Website-Funktionen beeinträchtigen",
+          "Wenn Sie Fragen haben, besuchen Sie bitte unseren {privacyLink} oder kontaktieren Sie unser Support-Team."
+        ],
+        "title": "Mehr erfahren"
+      },
+      "marketing": {
+        "description": "Wird verwendet, um relevante Werbung und Marketinginhalte anzuzeigen.",
+        "purposes": [
+          "Google Ads und Facebook-Werbung",
+          "Retargeting-Werbung und personalisierte Empfehlungen",
+          "Messung und Optimierung der Werbewirksamkeit",
+          "Integration von Social-Media-Funktionen"
+        ],
+        "retention": "Datenspeicherung: Maximal 365 Tage, Nutzer können ihre Zustimmung jederzeit widerrufen",
+        "title": "Marketing-Cookies"
+      },
+      "necessary": {
+        "always_enabled": "Immer aktiviert",
+        "description": "Diese Cookies sind essenziell für die grundlegende Funktionsweise der Website und können nicht deaktiviert werden.",
+        "purposes": [
+          "Benutzerauthentifizierung und Sitzungsverwaltung",
+          "Website-Sicherheit und -Schutz",
+          "Grundlegende Funktionalität und Seitennavigation",
+          "Deine Einstellungen werden gespeichert"
+        ],
+        "title": "Notwendige Cookies"
+      },
+      "reset_all": "Alle Cookies zurücksetzen",
+      "save_settings": "Einstellungen speichern",
+      "title": "Cookie-Einstellungen"
+    }
+  },
+  "creations": {
+    "login_button": "Zum Login gehen",
+    "login_required_description": "Melden Sie sich an, um Ihre Musikwerke anzuzeigen",
+    "login_required_title": "Bitte zuerst anmelden"
+  },
+  "faq": {
+    "cta_button": "Jetzt Musik erstellen",
+    "cta_description": "Beginne mit einem Prompt, einer Songtextidee oder einem groben Songkonzept und generiere daraus.",
+    "cta_title": "Bereit, deinen ersten Track zu erstellen?",
+    "description": "Antworten auf die häufigsten Fragen zu Udio, einschließlich Prompts, Lyrics, Geschwindigkeit und wie Sie bessere Ergebnisse von Udio AI, Udio Music, Udio AI Music, einem KI-Musikgenerator, einem KI-Musikgenerator mit Udio AI und der Udio-App erzielen können.",
+    "questions": [
+      {
+        "answer": "Udio wandelt Prompts und Songtexte in vollständige Track-Entwürfe mit Abschnitten, Melodien und Produktionsanweisungen um. Je klarer die Anforderung ist, desto besser können Udio AI und Udio Music ein nutzbares Ergebnis gestalten.",
+        "question": "Wie funktioniert Udio?"
+      },
+      {
+        "answer": "Ja. Neue Nutzer können kostenlose Credits beanspruchen und Udio AI testen, bevor sie upgraden. Bezahlte Pläne sind besser, wenn Sie mehr Generierungen, Downloads oder kommerzielle Nutzung benötigen.",
+        "question": "Kann ich Udio AI kostenlos testen?"
+      },
+      {
+        "answer": "Nein. Udio Music ist auch für Anfänger geeignet, aber ein KI-Musikgenerator mit Udio AI wird viel nützlicher, wenn der Prompt klarere Hinweise zum Kontrast der Abschnitte, zur Stimmung und zum Stimmecharakter enthält.",
+        "question": "Brauche ich Erfahrung mit Musikproduktion?"
+      },
+      {
+        "answer": "Udio Music kann Pop-, Trap-, Indie-, House-, Ambient-, kinematische und hybride Genres erzeugen, wobei es sich immer auf das Gefühl eines vollständigen Songs und den Abschnittwechsel konzentriert.",
+        "question": "Welche Musikarten kann Udio erstellen?"
+      },
+      {
+        "answer": "Die meisten Generierungen dauern etwa 30 bis 60 Sekunden, je nach Warteschlangenbedingungen und Komplexität der Anfrage. Das macht Udio AI Music nützlich für schnellen Vergleich von Versionen und Überprüfung von Entwürfen.",
+        "question": "Wie lange dauert es, einen Track zu generieren?"
+      },
+      {
+        "answer": "Ja. Fügen Sie Ihre Lyrics ein, geben Sie Stilvorgaben und lassen Sie Udio AI daraus einen vollständigeren Songentwurf mit Abschnitten und Melodien um den Text herum erstellen.",
+        "question": "Kann ich meine eigenen Songtexte in ein Lied umwandeln?"
+      },
+      {
+        "answer": "Nutzungsrechte hängen von deinem Tarif und den aktuellen Plattformbedingungen ab. Prüfe diese Bedingungen, bevor du Udio Music, Udio AI Music, Ausgaben des KI-Musikgenerators oder Exporte der Udio-App in Kundenprojekten, Werbung oder monetisierten Inhalten nutzt.",
+        "question": "Kann ich generierte Musik in meinen Projekten nutzen?"
+      },
+      {
+        "answer": "Die Ausgabe ist für Arbeitsabläufe von Kreatoren, Songideen und schnelle Review-Schleifen gedacht. Die Klarheit des Prompts, die strukturelle Komplexität und die Qualität der Überarbeitungen beeinflussen alle das Ergebnis.",
+        "question": "Welche Audioqualität kann ich erwarten?"
+      },
+      {
+        "answer": "Diese Seite konzentriert sich speziell auf Anwendungsfälle von Udio: Testen von Hooks, Entwerfen von Liedern aus Songtexten, Iterieren von vollständigen Tracks, praktische Arbeitsabläufe für den KI-Musikgenerator und den echten Prozess eines KI-Musikgenerators mit Udio AI.",
+        "question": "Was unterscheidet diese Seite von anderen KI-Musikgeneratoren?"
+      },
+      {
+        "answer": "Ja. Udio AI Music funktioniert auch bei Instrumental-Prompts, besonders wenn du den Tempoablauf der Abschnitte, die Atmosphäre und die Rolle beschreibst, die der Track einnehmen soll.",
+        "question": "Kann ich Instrumentalmusik ohne Gesang erstellen?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Aktive Nutzer",
+      "design_time": "Durchschnittliche Generierungszeit",
+      "gardens_designed": "Erstellte Songs"
+    },
+    "title": "FAQ zum Udio KI-Musikgenerator"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "KI-Song erstellen ist eine Plattform für KI-generierte Musik für Lieder, Demos, Hooks und Instrumentalstücke, die auf praktische Arbeitsabläufe für Ersteller abgestimmt ist.",
+    "copyright": "© 2025 • Song Maker AI Alle Rechte vorbehalten.",
+    "privacy_policy": "Datenschutzerklärung",
+    "terms_of_service": "Nutzungsbedingungen"
+  },
+  "garden_styles": {
+    "description": "Udio AI ist besonders nützlich für Prompt-gesteuerte Songs, Gesangsideen und stilisierte vollständige Track-Entwürfe.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Alt-Pop-Refrain"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Trap-Atmosphäre"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Hyperpop-Kante"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Indie Rock-Boost"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "House-Momentum"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "R&B-Stimmung"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Filmische Mischung"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Akustische Wärme"
+      }
+    ],
+    "title": "Udio AI-Stile"
+  },
+  "header": {
+    "add_credits": "Guthaben hinzufügen",
+    "claim_now": "Jetzt einlösen",
+    "credits_remaining": "{count} Credits",
+    "for_free": "Kostenlos",
+    "free_credits": "Kostenlose Credits",
+    "free_credits_tooltip_desc": "Anmelden, um {count} kostenlose Credits einzulösen und mit der Erstellung mit Udio zu beginnen.",
+    "free_credits_tooltip_title": "Kostenlose Credits erhalten",
+    "get_free_credits": "Erhalten Sie {count} Credits",
+    "get_more_credits_desc": "Gehe zu Preise, um weiterhin neue Tracks zu generieren.",
+    "get_more_credits_title": "Mehr Credits erhalten",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "showcase": "Showcase"
+  },
+  "hero": {
+    "ai_badge": "Udio AI",
+    "banner": "Melden Sie sich an, um kostenlose Credits zu beanspruchen und Ihre erste Udio-Generierung zu starten.",
+    "button": "Mit Udio erstellen",
+    "description": "Udio wurde für prompt-gesteuerte Lied-Erstellung, songtextgetriebene Entwürfe und schnellere Ideenfindung zu vollständigen Tracks entwickelt.",
+    "social_users": "verwendet für Song-Entwürfe, Content-Tracks und Ersteller-Ideenfindung",
+    "subtitle": "Ein KI-gestützter Musik-Arbeitsablauf für Songs, Hooks, Songtexte und schnelle Musikentwürfe",
+    "title": "Udio KI-Musikgenerator"
+  },
+  "how_it_works": {
+    "description": "Udio Music liefert die besten Ergebnisse, wenn der Prompt nicht nur das Genre beschreibt, sondern auch die Rolle des Refrains, den emotionalen Verlauf und die Energieebene.",
+    "steps": {
+      "generate": {
+        "description": "Führe die Generierung aus, höre dir die Abschnitte an und behalte die Version mit dem stärksten Refrain, der besten Geschwindigkeit oder passendsten Stimme. Der Arbeitsablauf der Udio-App wird viel nützlicher, wenn du mehrere Entwürfe vergleichst.",
+        "title": "Schritt 3: Versionen erstellen und vergleichen"
+      },
+      "style": {
+        "description": "Nutzen Sie Einstellungen, um Struktur, Ausschlüsse und Klangcharakter zu steuern. Hier fühlen sich Udio AI Music und ein KI-Musikgenerator-Arbeitsablauf kontrollierter und weniger zufällig an.",
+        "title": "Schritt 2: Den Klang gestalten"
+      },
+      "upload": {
+        "description": "Beginnen Sie mit Genre, Hook-Energie, Vokalrichtung und allen Songtext-Ideen, die Sie bereits haben. Udio Music wird genauer, wenn der Prompt wie eine echte Session-Notiz aussieht.",
+        "title": "Schritt 1: Verfassen Sie das Song-Briefing"
+      }
+    },
+    "subtitle": "So funktioniert es",
+    "title": "Wie Udio Music funktioniert"
+  },
+  "metadata": {
+    "description": "Nutze Udio, um aus Prompts und Songtexten schnell vollständige Lieder zu erstellen. Entdecke Udio AI, Udio Music, Udio AI Music, einen Arbeitsablauf für einen Udio-Musikgenerator und eine Einrichtung für einen Udio AI-Musikgenerator, die für die Nutzung in der Udio-App für Ersteller entwickelt wurden.",
+    "title": "Udio AI: KI-Musikgenerator für Songs und Songtexte"
+  },
+  "music_gallery": {
+    "description": "Höre Beispiele, die mit Udio Music für vokale Lieder, hooks-zentrierte Entwürfe und genre-getriebene Arbeitsabläufe für Kreatoren erstellt wurden.",
+    "title": "Udio Music Demo-Tracks"
+  },
+  "my_credits": {
+    "left_tip": "Verbleibende Credits: {left_credits}",
+    "no_credits": "Keine Kreditaufzeichnungen",
+    "recharge": "Aufladen",
+    "table": {
+      "credits": "Credits",
+      "trans_no": "Transaktionsnummer",
+      "trans_type": "Typ",
+      "updated_at": "Aktualisiert am"
+    },
+    "title": "Mein Guthaben"
+  },
+  "my_images": {
+    "copy": "Kopieren",
+    "credits_used": "Verwendetes Guthaben",
+    "download": "Herunterladen",
+    "elements": "Generierungsdetails",
+    "generation_date": "Generiert",
+    "no_images": "Noch keine Songs erstellt",
+    "status": "Status",
+    "theme": "Stil",
+    "title": "Meine generierten Spuren"
+  },
+  "my_orders": {
+    "description": "Bestellverlauf anzeigen",
+    "no_orders": "Keine Bestellungen gefunden",
+    "table": {
+      "amount": "Betrag",
+      "email": "E-Mail",
+      "order_no": "Bestell-Nr.",
+      "paid_at": "Bezahlt am",
+      "product_name": "Produkt"
+    },
+    "title": "Meine Bestellungen"
+  },
+  "popular_uses": {
+    "description": "Udio AI Music eignet sich für Ersteller-Entwürfe, Songwriter-Ideenfindung und schnelle Musikkonzepttests.",
+    "title": "Beliebte Anwendungsfälle für Udio AI Music",
+    "uses": {
+      "avatar": {
+        "description": "Ein Udio-Musikgenerator ist nützlich, wenn mehrere Zusammenarbeitspartner einige Optionen für vollständige Lieder hören müssen, bevor sie sich auf die beste Einigung einigen.",
+        "title": "Schnelle Richtungsfindung für Teams"
+      },
+      "background": {
+        "description": "Die udio-App ist nützlich zum Erstellen von Einleitungen, wiederkehrenden Themen und Stimmungstracks, die spezifisch für einen Kanal, eine Serie oder einen Episodenkonzept sind.",
+        "title": "Themen für YouTube- und Podcast-Projekte"
+      },
+      "ecommerce": {
+        "description": "Verwenden Sie Udio AI Music, wenn Sie Tracks wünschen, die eher wie echte Lieder klingen und weniger wie generische Stock-Audiodateien für Reels, Shorts und Creator-Beiträge.",
+        "title": "Kreatoren-Lieder für Kurzform-Inhalte"
+      },
+      "restoration": {
+        "description": "Ein Udio AI-Musikgenerator ist besonders nützlich, wenn du den Hook-Aufbau, den Kontrast zwischen den Abschnitten und die Stimmenenergie vergleichen möchtest, bevor du dich für eine Richtung entscheidest.",
+        "title": "Hook- und Refrain-Test"
+      },
+      "text_editing": {
+        "description": "Fügen Sie Ihre Wörter ein und lassen Sie Udio AI sie zu einem Entwurf mit Melodie, Abschnitten und instrumentaler Bewegung um den Text herum gestalten.",
+        "title": "Songtexte zu vollständigen Liedern"
+      },
+      "tryon": {
+        "description": "Udio Music kann Teams dabei helfen, Tracks für Launch-Events, Markengeschichten und interne Konzepte zu entwickeln, die mehr Identität als Bibliotheksmusik brauchen.",
+        "title": "Benutzerdefinierte Songs für Kampagnen und Konzepte"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "Ein KI-Musikgenerator ist wertvoll, wenn du einen vollständigen Track-Entwurf und nicht nur ein Fragment benötigst.",
+    "features": {
+      "advanced_ai": {
+        "description": "Udio kann eine kurze Song-Anfrage in einen Track umwandeln, den Sie auf den Aufbau zum Refrain, den Tempoablauf und die gesamte musikalische Identität hin überprüfen können.",
+        "title": "Prompt-zu-Lied-Arbeitsablauf"
+      },
+      "audio_export": {
+        "description": "Ein KI-Musikgenerator mit Udio AI wird viel nützlicher, wenn du mehrere Optionen generierst und nur die Versionen mit der stärksten emotionalen und strukturellen Belohnung behältst – besonders wenn die Udio-App Teil der Review-Schleife ist.",
+        "title": "Optimiert für den Vergleich von Versionen"
+      },
+      "collaborative": {
+        "description": "Udio AI Music deckt Pop-, Trap-, Indie-, Electronic- und Hybridklänge ab, wobei es stets Hooks, Abschnitte und den Gesangsstil in den Mittelpunkt stellt.",
+        "title": "Breite Genre-Palette mit Fokus auf Lieder"
+      },
+      "commercial_license": {
+        "description": "Die udio-App ist sinnvoll, wenn ein Track von einem rohen Konzept zu etwas wird, das Sie tatsächlich in einem laufenden Projekt überprüfen, teilen und verfeinern können – genau da wird ein udio music generator praktisch.",
+        "title": "Nützlich über Prompt-Experimente hinaus"
+      },
+      "real_time": {
+        "description": "Udio Music ist schnell genug, um bei der Konzeptentwicklung, beim Testen von Hooks und bei der Überprüfung von Content-Ersteller-Ideen zu nutzen – nicht nur am Ende eines Projekts.",
+        "title": "Schnell genug für echte kreative Loops"
+      },
+      "vocal_synthesis": {
+        "description": "Udio AI ist nützlich, wenn Sie geschriebene Lyrics in einem vollständigeren Arrangement hören möchten, statt zu erraten, wie der endgültige Song klingen könnte.",
+        "title": "Songtexte, Stimmen und vollständige Abschnitte"
+      }
+    },
+    "title": "Warum Content-Ersteller einen KI-Musikgenerator von Udio nutzen?"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Sparen Sie 20%",
+      "title": "Begrenzte Zeit: Sparen Sie 20% bei jährlicher Abrechnung"
+    },
+    "cancel_anytime": "Jederzeit kündbar",
+    "cancel_support_prefix": "Kündige dein Abonnement, wende dich an den Support per E-Mail:",
+    "countdown": {
+      "black_friday_special": "Nur {count} Plätze übrig",
+      "hours": "Std",
+      "limited_offer": "Begrenztes Angebot",
+      "minutes": "Min",
+      "save_50_annual": "Erhalte 50% Rabatt auf den Jahrestarif",
+      "seconds": "Sek",
+      "subtitle": "Verpassen Sie nicht unser größstes Sonderangebot!",
+      "title": "Begrenztes Angebot endet in:"
+    },
+    "credit_pack": {
+      "credits": "{count} Guthaben",
+      "never_expires": "Läuft nie ab"
+    },
+    "credits_per_month": "GUTHABEN PRO MONAT",
+    "credits_per_week": "GUTHABEN PRO WOCHE",
+    "credits_per_year": "GUTHABEN PRO JAHR",
+    "custom_price_label": "INDIVIDUELLER PREIS",
+    "description": "Wählen Sie den Plan, der zu Ihrer Häufigkeit der Musik-Erstellung, -Tests und -Downloads mit Udio passt.",
+    "groups": [
+      {
+        "description": "Sparen Sie 20%",
+        "label": "Sparen Sie 20%",
+        "name": "yearly",
+        "title": "Jährlich"
+      },
+      {
+        "description": "Zahlen nach Verbrauch",
+        "name": "monthly",
+        "title": "Monatlich"
+      },
+      {
+        "description": "Probier es aus",
+        "name": "weekly",
+        "title": "Wöchentlich"
+      },
+      {
+        "description": "Einmaliger Kauf",
+        "name": "one-time",
+        "title": "Einmalig"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Aktiv",
+      "badge_limited": "Zeitlich begrenztes Angebot",
+      "cta": "Jährlichen Plan erhalten",
+      "cta_aria": "Wechseln Sie zum Jahresabonnement und scrollen Sie zu den Preisen",
+      "discount": "50 %",
+      "live": "LIVE",
+      "pill_cancel": "Jederzeit kündbar",
+      "pill_money_back": "30-Tage Geld-zurück-Garantie",
+      "pill_no_fees": "Keine Einrichtungsgebühren",
+      "rating": "Bewertung von 4,9/5,0",
+      "social_proof": "Treten 10.000+ Nutzer bei, die auf Pro aufgerüstet haben",
+      "subtitle": "Sichern Sie sich den besten Preis mit unserem zeitlich begrenzten Jahresrabatt.",
+      "title": "Sparen Sie bei jährlichen Plänen",
+      "upgraded_today": "{count}+ heute aufgerüstet"
+    },
+    "one_time_description": "Zahlen Sie nur, was Sie nutzen – kaufen Sie Guthaben bei Bedarf, Guthaben laufen nie ab",
+    "payment": {
+      "more": "Mehr",
+      "title_prefix": "Zahlen Sie sicher und geschützt mit"
+    },
+    "paywall_notice": "Nicht genügend Guthaben. Jetzt upgraden, um fortzufahren – Jahresabonnements sparen 20%.",
+    "plans": [
+      {
+        "button_title": "Loslegen",
+        "description": "Probieren Sie Udio ohne Vorabkosten",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Das beste Jahresangebot für häufige Ersteller",
+        "features": [
+          "1800 Guthaben pro Monat",
+          "2400 Songs pro Monat",
+          "Alle Modelle und Tools vereint – Preis mit 3 Credits",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 8 Min pro Spur)",
+          "Stimmenentferner (Standardpreis)",
+          "Stem-Splitter (Standardpreise)",
+          "Private Generierungen",
+          "Dauerhafter Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "Prioritäre E-Mail-Support",
+          "Unbegrenzte gleichzeitige Generierungen",
+          "Weitere Funktionen (in Kürze verfügbar)"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "Bester Wert",
+        "price": "29,99 $",
+        "tip": "Die meisten Funktionen kosten nur 3 Credits bei Annual Pro; Vocal Remover & Stem Splitter verwenden Standardpreise.",
+        "title": "Pro",
+        "unit": "/Monat+"
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Eine kostengünstigere Jahresoption für regelmäßige Nutzung",
+        "features": [
+          "300 Guthaben pro Monat (400 Songs)",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Private Generierungen",
+          "365-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "50 % RABATT",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz",
+          "Stimmenentferner",
+          "Stem-Splitter"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "7,99 €",
+        "tip": "Sparen Sie 20 % bei jährlicher Abrechnung",
+        "title": "Lite",
+        "unit": "/Monat"
+      },
+      {
+        "button_title": "Loslegen",
+        "description": "Erstellen Sie los mit einem kostenlosen Konto",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Für Creator, Autoren und aktive Teams",
+        "features": [
+          "2500 Guthaben pro Monat",
+          "Alle Modelle und Tools vereint: Einheitlicher Preis",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 8 Min pro Spur)",
+          "Stimmenentferner",
+          "Stem-Splitter",
+          "Private Generierungen",
+          "90-Tages-Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "Prioritäre E-Mail-Support",
+          "Unbegrenzte gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "label": "Bester Wert",
+        "price": "29,90 $",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/Monat+"
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Ein ausgewogener Plan für Soloschaffende",
+        "features": [
+          "800 Guthaben pro Monat",
+          "80 Generierungen pro Monat",
+          "160 Songs pro Monat",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Private Generierungen",
+          "30-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "9,90 $",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/Monat"
+      },
+      {
+        "button_title": "Loslegen",
+        "description": "Kostenlos den Arbeitsablauf testen",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt testen",
+        "description": "Wöchentlicher Zugang für aktive Ersteller",
+        "features": [
+          "200 Guthaben pro Woche",
+          "Alle Modelle und Tools vereint: Einheitlicher Preis",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Stimmenentferner",
+          "Stem-Splitter",
+          "Private Generierungen",
+          "14-Tages-Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "label": "Bester Wert",
+        "price": "7,99 €",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/Woche+"
+      },
+      {
+        "button_title": "Jetzt testen",
+        "description": "Eine unkomplizierte Wochenoption",
+        "features": [
+          "75 Guthaben pro Woche",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 2 Min pro Spur)",
+          "Private Generierungen",
+          "7-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "1 gleichzeitige Generierung"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "2,99 $",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/Woche"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Perfekt für gelegentliche Nutzung",
+        "features": [
+          "Start-Guthaben-Paket",
+          "1000 Guthaben",
+          "100 Generierungen",
+          "200 Songs",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf"
+        ],
+        "features_title": "Perfekt zum Einstieg:",
+        "group": "one-time",
+        "price": "20,00 $",
+        "tip": "",
+        "title": "Einsteigerpaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Ideal für professionelle Kreative",
+        "features": [
+          "Wachstums-Credit-Paket",
+          "3000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf"
+        ],
+        "features_title": "Alles aus dem Einsteigerpaket plus:",
+        "group": "one-time",
+        "label": "Am beliebtesten",
+        "price": "50,00 €",
+        "tip": "",
+        "title": "Wachstumspaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Bester Wert für Unternehmen und häufige Nutzer",
+        "features": [
+          "Professionelles Guthaben-Paket",
+          "8000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles aus dem Wachstumspaket plus:",
+        "group": "one-time",
+        "price": "100,00 €",
+        "tip": "",
+        "title": "Professionelles Paket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Bester Wert für Unternehmen und häufige Nutzer",
+        "features": [
+          "Geschäfts-Guthaben-Paket",
+          "20.000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles im Profipaket plus:",
+        "group": "one-time",
+        "price": "200,00 €",
+        "tip": "",
+        "title": "Geschäftspaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Maximaler Wert für Teams",
+        "features": [
+          "Enterprise-Credit-Paket",
+          "100.000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles aus dem Geschäftspaket plus:",
+        "group": "one-time",
+        "price": "800,00 €",
+        "tip": "",
+        "title": "Unternehmenspaket"
+      }
+    ],
+    "save_50": "Sparen Sie 20%",
+    "songs_per_month": "SONGS PRO MONAT",
+    "songs_per_week": "SONGS PRO WOCHE",
+    "songs_per_year": "SONGS PRO JAHR",
+    "title": "Preise für Udio AI",
+    "yearly_credits": "{count} Guthaben/Jahr"
+  },
+  "pricing_faq": {
+    "description": "Erhalte Antworten auf häufige Fragen zu unseren Preismusen und dem Credits-System",
+    "questions": [
+      {
+        "answer": "Guthaben wird verwendet, wenn du Musik generierst oder unterstützte Tools auf der Plattform nutzt. Abonnement-Guthaben wird in deinem Abrechnungszyklus aufgefüllt, während einmalige Guthaben-Pakete nie ablaufen.",
+        "question": "Was sind Credits und wie funktionieren sie?"
+      },
+      {
+        "answer": "Ja, du kannst deinen Tarif jederzeit upgraden oder downgraden. Upgrades werden sofort wirksam, während Downgrades erst im nächsten Abrechnungszyklus wirksam werden. Deine vorhandenen Guthaben bleiben erhalten.",
+        "question": "Kann ich meinen Abonnementplan jederzeit ändern?"
+      },
+      {
+        "answer": "Monatliche Plan-Guthaben werden nicht auf den nächsten Monat übertragen. Jährliche Plan-Guthaben sind für die gesamte Abonnementlaufzeit gültig. Einmalige Guthaben-Pakete laufen nie ab. Wir empfehlen, einen Plan entsprechend Ihren tatsächlichen Nutzungsbedürfnissen zu wählen.",
+        "question": "Werden ungenutzte Credits übertragen?"
+      },
+      {
+        "answer": "Wir unterstützen Kreditkarten, Debitkarten und verschiedene weitere Zahlungsmethoden über Stripe. Alle Zahlungen werden sicher über unsere vertrauenswürdigen Zahlungspartner abgewickelt.",
+        "question": "Welche Zahlungsmethoden werden unterstützt?"
+      },
+      {
+        "answer": "Ja, du kannst dein Abonnement jederzeit kündigen. Du behältst den Zugriff auf die Vorteile deines Tarifs bis zum Ende deines aktuellen Abrechnungszeitraums. Wende dich bei Unterstützung bei der Kündigung an unser Support-Team.",
+        "question": "Kann ich mein Abonnement jederzeit kündigen?"
+      },
+      {
+        "answer": "Jährliche Pläne bieten erhebliche Einsparungen – bis zu 20% Rabatt im Vergleich zur monatlichen Abrechnung. Monatliche Pläne bieten Flexibilität bei monatlicher Bindung, während jährliche Pläne bessere Wertigkeit für langfristige Nutzer bieten.",
+        "question": "Was ist der Unterschied zwischen monatlichen und jährlichen Tarifen?"
+      },
+      {
+        "answer": "Einmalige Guthaben-Pakete sind ideal, wenn du keine regelmäßigen monatlichen Guthaben benötigst. Du zahlst einmal und erhältst Guthaben, die nie ablaufen. Diese eignen sich perfekt für gelegentliche Nutzer oder alle, die unseren Service ohne Abonnement testen möchten.",
+        "question": "Wie funktionieren Einmal-Credit-Pakete?"
+      },
+      {
+        "answer": "Wenn du deine Credits aufgebraucht hast, kannst du entweder auf deinen nächsten Abrechnungszyklus warten (für Abonnementpläne) oder zusätzliche Einmal-Credit-Pakete kaufen. Du kannst auch deinen Plan upgraden, um mehr monatliche Credits zu erhalten.",
+        "question": "Was passiert, wenn ich meine Credits aufgebraucht habe?"
+      },
+      {
+        "answer": "Nein, es gibt keine versteckten Gebühren. Der angezeigte Preis ist genau der Betrag, den Sie zahlen werden. Alle Steuern und Bearbeitungsgebühren werden während des Bestellvorgangs vor Abschluss Ihres Kaufs klar angezeigt.",
+        "question": "Gibt es versteckte Gebühren?"
+      },
+      {
+        "answer": "Bezahlte Pläne umfassen kommerzielle Nutzungsrechte, wie in den Planbedingungen beschrieben. Prüfe die aktuelle Richtlinie, bevor du generierte Songs in Werbung, Kundenprojekten oder monetisierten Veröffentlichungen verwendest.",
+        "question": "Kann ich generierte Lieder kommerziell nutzen?"
+      }
+    ],
+    "support": {
+      "description": "Haben Sie nicht die gesuchte Antwort? Unser Support-Team steht Ihnen gerne zur Verfügung.",
+      "title": "Haben Sie weitere Fragen? Wir helfen gerne weiter"
+    },
+    "title": "Häufig gestellte Fragen"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Jetzt testen"
+    },
+    "description": "Durchsuchen Sie mit Udio erstellte Tracks und analysieren Sie, wie verschiedene Prompts Hooks, Genre-Identität und den Aufbau der Songabschnitte beeinflussen.",
+    "filters": {
+      "all": "Alle",
+      "anime": "Anime",
+      "creative": "Kreativ",
+      "landscape": "Querformat",
+      "portrait": "Hochformat",
+      "product": "Produkt"
+    },
+    "gallery": {
+      "date_label": "Datum",
+      "likes_label": "Gefällt mir",
+      "prompt_label": "Prompt:",
+      "try_this": "Probier das aus"
+    },
+    "gallery_description": "Entdecken Sie community-ergestellte Tracks, die mit Udio erstellt wurden",
+    "gallery_title": "Präsentationsgalerie",
+    "load_more": "Mehr laden",
+    "ready_section": {
+      "button": "Mit der Erstellung beginnen",
+      "description": "Erstelle deinen eigenen Udio-Track und sieh, wie weit ein detaillierter Songwriting-Brief das Ergebnis in der Udio-App verbessern kann – egal, ob du einen Arbeitsablauf für den KI-Musikgenerator oder einen Arbeitsablauf für den KI-Musikgenerator mit Udio AI bevorzugst.",
+      "title": "Bereit, dein Meisterwerk zu erstellen?"
+    },
+    "subtitle": "Community-vorgestellt",
+    "title": "Udio Music Showcase"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "KI-Songtext-Generator",
+    "ai_music_extender": "KI-Musikverlängerer",
+    "credits_card_button": "Mehr Credits hinzufügen",
+    "credits_card_description": "Fügen Sie Guthaben hinzu, um die Musikerstellung ohne Unterbrechung fortzusetzen.",
+    "credits_card_title": "Deine Credits",
+    "credits_remaining": "{count} Credits übrig",
+    "email": "E-Mail",
+    "flow_music": "producer ai",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "save_discount": "Sparen Sie 20%",
+    "tools": "Werkzeuge",
+    "upgrade_card_button": "Jetzt upgraden",
+    "upgrade_card_description": "Schalte weitere Generierungen, Exporte und fortschrittliche Musikwerkzeuge frei",
+    "upgrade_card_discount": "20% RABATT",
+    "upgrade_card_title": "Premium freischalten",
+    "upgrade_plan": "Tarif upgraden"
+  },
+  "sign_modal": {
+    "bonus_banner": "Melden Sie sich jetzt an und erhalten Sie kostenlose Guthaben!",
+    "cancel_title": "Abbrechen",
+    "close_title": "Schließen",
+    "continue": "Weiter",
+    "email_placeholder": "Geben Sie hier Ihre E-Mail-Adresse ein",
+    "email_sign_in": "Mit E-Mail anmelden",
+    "email_title": "E-Mail",
+    "forgot_password": "Passwort vergessen?",
+    "github_sign_in": "Mit GitHub anmelden",
+    "google_sign_in": "Mit Google anmelden",
+    "no_account": "Noch kein Konto?",
+    "or": "Oder",
+    "password_placeholder": "Gib dein Passwort hier ein",
+    "password_title": "Passwort",
+    "sign_in_description": "Melden Sie sich bei Ihrem Konto an",
+    "sign_in_title": "Anmelden",
+    "sign_up_description": "Konto erstellen",
+    "sign_up_title": "Registrieren"
+  },
+  "testimonials": {
+    "description": "Das sind die Arbeitsabläufe, die Content-Ersteller in Udio AI integrieren, wenn sie Geschwindigkeit, Hook-Tests und praktische vollständige Track-Optionen benötigen.",
+    "reviews": [
+      {
+        "location": "Songwriter",
+        "name": "Emma Chen",
+        "quote": "Udio AI hat mir geholfen, mehrere Refrain-Ideen viel schneller zu testen, als ich sie nur in Notizen erklären hätte müssen."
+      },
+      {
+        "location": "Musiklehrer",
+        "name": "Alex Wang",
+        "quote": "Udio Music erleichtert das Unterrichten von Songwriting-Strukturen, weil Schüler hören können, wie Prompt-Details das endgültige Ergebnis verändern."
+      },
+      {
+        "location": "Inhaltsersteller",
+        "name": "Sofia Rodriguez",
+        "quote": "Für Creator-Arbeit liefert mir ein udio music generator bessere erste Songideen als wenn ich von einer leeren Session ausgehe."
+      },
+      {
+        "location": "Spielentwickler",
+        "name": "Marcus Zhang",
+        "quote": "Udio AI Music ist nützlich, wenn ich mehrere tonale Richtungen für dasselbe Konzept brauche, bevor ich entscheide, was ich ausbauen möchte."
+      },
+      {
+        "location": "Podcast-Produzent",
+        "name": "Lily Wu",
+        "quote": "Die Udio-App hat mir geholfen, einen wiederkehrenden Einleitungston zu erstellen, der tatsächlich zu meiner Sendung passt und nicht wie entlehnt klingt."
+      },
+      {
+        "location": "Kreativer Produzent",
+        "name": "David Kim",
+        "quote": "Ein KI-Musikgenerator mit Udio AI ist nützlich, wenn ein Team mehrere Optionen für vollständige Lieder wünscht, bevor es zur endgültigen Produktion übergeht."
+      }
+    ],
+    "title": "Was Ersteller mit Udio AI erstellen"
+  },
+  "transformations": {
+    "badge": "Udio-Workflow",
+    "cta_description": "Schreiben Sie die Songidee, legen Sie den Ton fest und erstellen Sie in wenigen Minuten einen Entwurf.",
+    "cta_title": "Erstellen Sie Ihren ersten Udio-Track",
+    "description": "Ein udio ai music generator funktioniert für schnelle Song-Prompts, lyric-first Entwürfe und detailliertere Hook-Tests.",
+    "examples": [
+      {
+        "description": "Wenn du eine grobe Vorstellung von Refrain, Energie und Genre hast, reicht das oft, um einen nützlichen ersten Entwurf zu erhalten. Udio AI ist besonders hilfreich, wenn du die Idee hören möchtest, bevor du zu sehr in die Details vertiefst.",
+        "style": "Schnellentwurf",
+        "title": "Beginnen Sie mit einer Songidee"
+      },
+      {
+        "description": "Fügen Sie Songtexte ein und lassen Sie Udio Music sie zu einem umfassenderen Arrangement mit Melodie, Phrasierung und Abschnittwechseln um den Text herum gestalten.",
+        "style": "Schreibworkflow",
+        "title": "Aus Songtexten erstellen"
+      },
+      {
+        "description": "Ein KI-Musikgenerator wird nützlicher, wenn der Prompt erklärt, wie groß der Refrain wirken soll, wie die Abschnitte kontrastieren sollen und welche Art von emotionaler Belohnung du wünschst.",
+        "style": "Präzision der Eingabeaufforderung",
+        "title": "Genre und Refrain-Energie steuern"
+      },
+      {
+        "description": "Udio AI Music eignet sich auch für Einführungen, Untertitelungen und Hintergrundanwendungen, wenn das Projekt einen Track mit mehr Persönlichkeit als Standard-Audio benötigt.",
+        "style": "Ersteller-Support",
+        "title": "Instrumentale erstellen"
+      },
+      {
+        "description": "Ein KI-Musikgenerator mit Udio AI wird praktischer, wenn du mehrere Richtungen für vollständige Tracks vergleichst und diejenige behältst, die am besten zum Künstler, der Kampagne oder dem Kreatoren-Brief passt.",
+        "style": "Versionsüberprüfung",
+        "title": "Vergleiche Richtungen für vollständige Lieder"
+      }
+    ],
+    "title": "Verschiedene Möglichkeiten, den udio ai music generator zu nutzen"
+  },
+  "upload": {
+    "add_image_progress": "Datei hinzufügen {count}/5",
+    "additional_details_label": "Zusätzliche Details (Optional)",
+    "additional_details_placeholder": "z. B. lyrische Referenzen, Strukturhinweise, Mix-Gefühl, Tempoänderungen…",
+    "advanced_options": "Erweiterte Optionen",
+    "advanced_options_description": "Feintunen, wie Udio Ihre Prompt interpretiert",
+    "ai_complete": "Udio Complete",
+    "api_errors": {
+      "api_key_missing": "API-Schlüssel ist nicht konfiguriert",
+      "daily_limit_exceeded": "Tägliches Limit überschritten",
+      "download_failed": "Herunterladen der generierten Datei fehlgeschlagen",
+      "fetch_image_failed": "Bild konnte nicht geladen werden",
+      "generation_failed": "Generierung fehlgeschlagen, bitte versuche es erneut",
+      "image_required": "Bild-Upload ist erforderlich",
+      "insufficient_credits": "Nicht genügend Guthaben",
+      "invalid_api_response": "Ungültige Antwort vom Dienst, bitte versuche es erneut",
+      "invalid_data_url": "Ungültiges Bilddatenformat",
+      "invalid_response": "Ungültige Antwortstruktur",
+      "lyrics_required": "Liedtexte sind erforderlich für Text zu Musik mit KI",
+      "missing_generation_id": "Generierungs-ID ist erforderlich",
+      "missing_task_id": "Task-ID ist erforderlich",
+      "no_image_data": "Keine Bilddaten in der Antwort gefunden",
+      "no_image_found": "Kein Bild in der Antwort gefunden",
+      "no_image_generated": "Kein Bild erstellt",
+      "no_task_id": "Abrufen der Aufgaben-ID vom Dienst fehlgeschlagen",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Prompt ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "provider_auth_error": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_input_rejected": "Der Musikdienst hat diese Anfrage abgelehnt. Passen Sie Ihre Prompt an und versuchen Sie es erneut.",
+      "provider_insufficient_quota": "Der Musikdienst ist vorübergehend ausgelastet. Ihre Guthaben wurden erstattet.",
+      "provider_missing_task": "Der Musikdienst hat keine Aufgaben-ID zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_rate_limited": "Der Musikdienst ist derzeit ausgelastet. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_unavailable": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "query_failed": "Status der Generierung konnte nicht abgefragt werden",
+      "r2_upload_failed": "Hochladen in den Speicher fehlgeschlagen",
+      "record_not_found": "Generationsdatensatz nicht gefunden",
+      "replicate_api_error": "Replicate API-Fehler",
+      "sign_in_required": "Bitte melden Sie sich an, bevor Sie Musik generieren",
+      "style_too_long": "Musikstil ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "suno_api_error": "Fehler bei dem Musikgenerierungsdienst",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "unexpected_output_format": "Unerwartetes Ausgabeformat vom KI-Modell",
+      "unknown_error": "Ein unbekannter Fehler ist aufgetreten",
+      "unknown_status": "Unbekannter Aufgabenstatus",
+      "upload_failed": "Upload fehlgeschlagen",
+      "webhook_processing_failed": "Webhook-Callback konnte nicht verarbeitet werden",
+      "webhook_url_missing": "Webhook-URL ist nicht konfiguriert"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Format",
+    "audio_consistency": "Audiokonstanz",
+    "audio_consistency_description": "Höhere Werte zielen auf eine stabilere Mischung und einen konsistenteren Klangcharakter ab",
+    "change": "Klicke, um deinen Prompt zu bearbeiten",
+    "clear_btn": "Klar",
+    "community_guidelines": "Bitte stelle sicher, dass deine Prompts und Songtexte unseren Community-Richtlinien und Nutzungsbedingungen entsprechen.",
+    "creativity": "Kreativität",
+    "creativity_description": "Höhere Werte führen zu mutigeren melodischen und arrangierten Entscheidungen",
+    "credits_per_gen": "10 Credits",
+    "credits_per_generation": "10 Guthaben pro Generierung",
+    "description": "Beschreiben Sie den Song, den Sie möchten, fügen Sie Ihre Lyrics ein, falls Sie welche haben, und lassen Sie Udio eine spielbare erste Version erstellen.",
+    "download": "Musik herunterladen",
+    "download_failed": "Download fehlgeschlagen",
+    "download_success": "Track erfolgreich heruntergeladen!",
+    "elements_label": "Zusätzliche Anweisungen (Optional)",
+    "elements_placeholder": "z. B. BPM, Stimmlage, Arrangement, emotionaler Aufbau, Produktionstextur...",
+    "enter_prompt_error": "Bitte gib einen Prompt ein",
+    "error_selection": "Bitte geben Sie eine Eingabeaufforderung ein und wählen Sie einen Musikstil aus",
+    "exclude_tags": "Tags ausschließen",
+    "exclude_tags_description": "Teilen Sie dem Modell mit, welche Klänge oder Elemente vermieden werden sollen",
+    "exclude_tags_placeholder": "z. B. Chor, verzerrte Gitarren, Lo-Fi-Geräusche...",
+    "female": "Weiblich",
+    "file_size_error": "Die Dateigröße darf 5 MB nicht überschreiten",
+    "file_type_error": "Bitte wähle eine unterstützte Datei aus",
+    "formats": "Erstellen Sie vollständige Lieder, Gesangsentwürfe und instrumentale Ideen",
+    "generate_button": "Musik generieren",
+    "generate_with_ai_editor": "Musik generieren",
+    "generate_with_gempix": "Musik generieren",
+    "generated_image_title": "Generierte Spur",
+    "generating": "Ihr Udio-Track wird erstellt…",
+    "generating_text": "Dein Track wird generiert...",
+    "generation_errors": {
+      "copyright_block_desc": "Verwenden Sie originalen Liedtext oder überarbeiten Sie den Text vor der Generierung. Es wurden keine Guthaben abgebucht.",
+      "copyright_block_title": "Urheberrechtlich geschützte Liedtexte erkannt",
+      "generation_error_artist_name": "Künstlernamen können abgelehnt werden",
+      "generation_error_artist_name_action": "Beschreiben Sie Genre, Stimmung und Sound, anstatt einen bestimmten Künstler zu nennen.",
+      "generation_error_audio_failed": "Audio-Generierung fehlgeschlagen",
+      "generation_error_audio_failed_action": "Versuchen Sie eine klarere Eingabeaufforderung mit einem einfacheren Stil.",
+      "generation_error_copyright": "Urheberrechtlich geschützte Liedtexte können abgelehnt werden",
+      "generation_error_copyright_action": "Nutze die ursprünglichen Songtexte oder überarbeite die Songtexte, bevor du generierst.",
+      "generation_error_generic": "Musik-Generierung fehlgeschlagen",
+      "generation_error_lyrics_empty": "Songtexte fehlen oder sind zu kurz",
+      "generation_error_lyrics_empty_action": "Füge vollständige Songtexte hinzu oder wechsle zum Nur-Instrumental-Modus.",
+      "generation_error_moderation": "Diese Anfrage konnte nicht generiert werden",
+      "generation_error_moderation_action": "Passen Sie Ihre Prompt an und vermeiden Sie eingeschränkte oder unsichere Inhalte.",
+      "generation_error_network": "Netzwerkverbindung fehlgeschlagen",
+      "generation_error_provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben.",
+      "generation_error_provider_bad_response_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es in Kürze erneut.",
+      "generation_error_provider_input": "Der Musikdienst hat diese Anfrage abgelehnt.",
+      "generation_error_provider_input_action": "Passe die Eingabeaufforderung an, vermeide geschützte Namen oder urheberrechtlich geschützte Songtexte und versuche es erneut.",
+      "generation_error_provider_quota": "Der Musikdienst hat vorübergehend keine freien Kapazitäten mehr.",
+      "generation_error_provider_quota_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es später erneut.",
+      "generation_error_rate_limited": "Der Musikdienst ist ausgelastet.",
+      "generation_error_rate_limited_action": "Ihre Guthaben wurden erstattet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+      "generation_error_retry_action": "Überprüfe deine Eingabe und versuche es erneut.",
+      "generation_error_service": "Der Musikdienst ist vorübergehend nicht verfügbar",
+      "generation_error_service_action": "Bitte versuchen Sie es gleich nochmal.",
+      "generation_error_timeout": "Generierung abgelaufen",
+      "generation_error_title": "Generierung fehlgeschlagen",
+      "new_generation": "Neue Generation",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Die Eingabeaufforderung ist zu lang. Bitte kürzen Sie sie und versuchen Sie es erneut.",
+      "style_too_long": "Der Musikstil ist zu lang. Bitte kürzen Sie ihn und versuchen Sie es erneut.",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von 80 Zeichen.",
+      "try_again": "Erneut versuchen"
+    },
+    "generation_failed": "Musik-Generierung fehlgeschlagen",
+    "generation_failed_retry": "Musikgenerierung fehlgeschlagen, bitte versuche es erneut",
+    "generation_progress": {
+      "default_music_title": "Generierte Musik",
+      "music_ready_toast": "Deine Musik ist fertig!",
+      "progress_almost_done": "Fast erledigt...",
+      "progress_composing": "Melodie wird komponiert...",
+      "progress_initializing": "Musikgenerierung wird initialisiert...",
+      "progress_instruments": "Instrumente werden hinzugefügt...",
+      "progress_masterpiece": "Ihr Meisterwerk wird erstellt...",
+      "progress_preparing": "Ihre Anfrage wird vorbereitet...",
+      "progress_ready": "Musik wurde erfolgreich generiert!",
+      "progress_starting": "Startet..."
+    },
+    "generation_success": "Track erfolgreich generiert!",
+    "image_style_label": "Musikstil",
+    "image_style_placeholder": "Stil auswählen...",
+    "image_uploaded": "Hochgeladen: {filename}",
+    "instrumental_only": "Nur Instrumental",
+    "login_required": "Bitte melden Sie sich an, um Musik zu erstellen",
+    "lyrics_btn": "Liedtexte",
+    "lyrics_label": "Liedtexte",
+    "male": "Männlich",
+    "max_images": "Du kannst bis zu 5 Dateien hochladen",
+    "music_style_label": "Musikstil",
+    "music_styles": "Musikstile",
+    "music_styles_placeholder": "z. B. Alt-Pop, Hyperpop, Trap, House, Cinematic...",
+    "number_of_images_label": "Anzahl der Variationen",
+    "paywall_redirecting": "Weiterleitung zur Preise-Seite...",
+    "paywall_title": "Sie haben nicht genügend Guthaben, um fortzufahren. Jetzt upgraden und sparen Sie 20 % bei jährlicher Abrechnung.",
+    "placeholder_text": "Geben Sie einen Prompt ein, wählen Sie einen Stil und zeigen Sie Ihr Udio-Ergebnis hier als Vorschau an.",
+    "placeholder_title": "Ihr generierter Track wird hier angezeigt",
+    "preview_processing_desc": "Bitte warten, während die Arrangement und Mischung vorbereitet werden...",
+    "preview_processing_tip": "Schnelle Generierung läuft",
+    "preview_processing_title": "KI verfeinert deinen Song...",
+    "progress_15s": "Noch 15 Sekunden zum Abschließen...",
+    "progress_40s": "Noch 40 Sekunden zum Abschließen...",
+    "progress_almost": "Fast fertig, bitte warten...",
+    "progress_creating": "KI erstellt gerade deinen Track...",
+    "progress_start": "KI interpretiert deine Eingabe...",
+    "prompt": "Beschreiben Sie hier Ihre Musikidee",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "z. B. „feierliche Indie-Pop mit männlichen Vocals, nachdenkliche Verse, explosiver Refrain, moderner polierter Mix“",
+    "random": "Zufällig",
+    "random_btn": "Zufällig",
+    "remove_image": "Datei entfernen",
+    "result_title": "Dein Udio-Track",
+    "sample_desc": "Ihre generierte Audiovorschau wird hier angezeigt",
+    "sample_tip": "Spielen Sie die Probe ab, um Melodie, Abschnittfluss und Vokalrichtung zu überprüfen",
+    "sample_title": "Muster-Track",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Intelligente Erweiterung",
+    "song_title": "Titel",
+    "song_title_placeholder": "Optional: Benennen Sie Ihre Spur",
+    "style_label": "Musikstil",
+    "style_placeholder": "Wählen Sie ein Genre oder eine Stimmung...",
+    "style_weight": "Stilgewicht",
+    "style_weight_description": "Höhere Werte machen Genre- und Produktionshinweise deutlicher",
+    "t2i_coming": "Weitere Udio-Erstellungsmodi folgen bald.",
+    "tab_edit": "Mit Chat bearbeiten",
+    "tab_lyrics_to_music": "Songtext zu Musik",
+    "tab_t2i": "Text-zu-Musik-Modus",
+    "tab_text_to_music": "Text zu Musik mit KI",
+    "tips_art_styles": "Verwende Sätze wie „Udio AI Music Generator für Alt-Pop“ oder „Udio AI Music für kinematischen Trap“, wenn du ein spezifischeres Ergebnis erzielen möchtest.",
+    "tips_composition": "Beschreiben Sie Abschnitte wie Intro, Verse, Pre-Refrain, Drop, Bridge oder Outro.",
+    "tips_quality": "Füge Stimmungsbegriffe wie „radio-fähig“, „dunkel“, „träumerisch“ oder „hymnenhaft“ hinzu.",
+    "tips_specific": "Erwähne Genre, Stimmecharakter, Tempoablauf und Hook-Energie",
+    "tips_title": "Tipps für bessere Ergebnisse:",
+    "title": "Musik mit Udio erstellen",
+    "unknown_filename": "Unbekannt",
+    "upload_image_alt": "Vorschau der hochgeladenen Datei",
+    "upload_image_click_text": "Klicke zum Hochladen oder ziehe eine Datei hierher",
+    "upload_image_formats": "Unterstützte Formate hängen vom ausgewählten Tool ab, maximal 5 MB",
+    "upload_image_label": "Datei hochladen",
+    "upload_image_required": "Bitte laden Sie eine Referenzdatei hoch.",
+    "upload_success": "Datei erfolgreich hochgeladen!",
+    "vocal_female": "Weiblich",
+    "vocal_gender": "Gesangsgender",
+    "vocal_label": "Gesang",
+    "vocal_male": "Männlich",
+    "vocal_random": "Zufällig"
+  },
+  "user": {
+    "admin_system": "Admin-System",
+    "api_keys": "API Keys",
+    "credits": "Credits",
+    "my_orders": "Meine Bestellungen",
+    "sign_in": "Anmelden",
+    "sign_out": "Abmelden",
+    "user_center": "Benutzerzentrum"
+  },
+  "x_highlights": {
+    "subtitle": "Erfahren Sie, wie Content-Ersteller über Prompts, vollständige Song-Entwürfe und KI-Musikgenerator-Arbeitsabläufe auf X diskutieren.",
+    "title": "Udio App auf X"
+  }
+}

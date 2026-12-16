@@ -1,0 +1,139 @@
+{
+  "catalogVersion": 1,
+  "paypalProductName": "Producer AI Subscriptions v1",
+  "paypalProductDescription": "Producer AI fixed-price subscription plans",
+  "plans": [
+    {
+      "planKey": "lite_monthly_990_v3",
+      "productId": "lite_monthly",
+      "priceTier": null,
+      "name": "Producer AI | Lite Monthly $9.90 | v3",
+      "amount": 990,
+      "credits": 800,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_monthly_2990_v1",
+      "productId": "pro_monthly",
+      "priceTier": 2990,
+      "name": "Producer AI | Pro Monthly $29.90 | v1",
+      "amount": 2990,
+      "credits": 3000,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_monthly_3990_v1",
+      "productId": "pro_monthly",
+      "priceTier": 3990,
+      "name": "Producer AI | Pro Monthly $39.90 | v1",
+      "amount": 3990,
+      "credits": 4500,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_monthly_4990_v1",
+      "productId": "pro_monthly",
+      "priceTier": 4990,
+      "name": "Producer AI | Pro Monthly $49.90 | v1",
+      "amount": 4990,
+      "credits": 6000,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_monthly_5990_v1",
+      "productId": "pro_monthly",
+      "priceTier": 5990,
+      "name": "Producer AI | Pro Monthly $59.90 | v1",
+      "amount": 5990,
+      "credits": 8000,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_monthly_6990_v1",
+      "productId": "pro_monthly",
+      "priceTier": 6990,
+      "name": "Producer AI | Pro Monthly $69.90 | v1",
+      "amount": 6990,
+      "credits": 10000,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "lite_yearly_14280_v1",
+      "productId": "lite_yearly",
+      "priceTier": null,
+      "name": "Producer AI | Lite Yearly $142.80 | v1",
+      "amount": 14280,
+      "credits": 12000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_yearly_28680_v1",
+      "productId": "pro_yearly",
+      "priceTier": 2390,
+      "name": "Producer AI | Pro Yearly $286.80 | v1",
+      "amount": 28680,
+      "credits": 36000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_yearly_38280_v1",
+      "productId": "pro_yearly",
+      "priceTier": 3190,
+      "name": "Producer AI | Pro Yearly $382.80 | v1",
+      "amount": 38280,
+      "credits": 54000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_yearly_47880_v1",
+      "productId": "pro_yearly",
+      "priceTier": 3990,
+      "name": "Producer AI | Pro Yearly $478.80 | v1",
+      "amount": 47880,
+      "credits": 72000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_yearly_57480_v1",
+      "productId": "pro_yearly",
+      "priceTier": 4790,
+      "name": "Producer AI | Pro Yearly $574.80 | v1",
+      "amount": 57480,
+      "credits": 96000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_yearly_67080_v1",
+      "productId": "pro_yearly",
+      "priceTier": 5590,
+      "name": "Producer AI | Pro Yearly $670.80 | v1",
+      "amount": 67080,
+      "credits": 120000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    }
+  ]
+}

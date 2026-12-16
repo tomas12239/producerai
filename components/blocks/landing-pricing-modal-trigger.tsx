@@ -1,0 +1,58 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import LoginUpgradeOfferModal from "@/components/pricing/login-upgrade-offer-modal";
+import { useAppContext } from "@/contexts/app";
+
+export default function LandingPricingModalTrigger() {
+  const { user, openPricingModal } = useAppContext();
+  const [showUpgradeOffer, setShowUpgradeOffer] = useState(false);
+  const STORAGE_KEY = "producer_ai_login_upgrade_offer_last_shown";
+  const COOL_DOWN_MS = 2 * 60 * 60 * 1000; // 2 hours
+
+  useEffect(() => {
+    if (!user) return;
+
+    // Paid gating must use is_recharged. Free trial credits can make is_pro true.
+    const isPaidUser = Boolean(user.credits?.is_recharged);
+    if (isPaidUser) return;
+
+    // Do not interrupt newly signed-in users who still have enough free credits
+    // to create their first song before they experience the product.
+    const remainingCredits = Number(user.credits?.left_credits ?? 0);
+    if (remainingCredits >= 10) return;
+
+    const now = Date.now();
+    try {
+      const lastShown = localStorage.getItem(STORAGE_KEY);
+      const lastShownTs = lastShown ? Number(lastShown) : 0;
+      if (Number.isFinite(lastShownTs) && now - lastShownTs < COOL_DOWN_MS) {
+        return;
+      }
+    } catch {
+      // Ignore storage failures and continue with the offer.
+    }
+
+    setShowUpgradeOffer(true);
+    try {
+      localStorage.setItem(STORAGE_KEY, String(now));
+    } catch {
+      // Ignore storage failures.
+    }
+  }, [user]);
+
+  return (
+    <LoginUpgradeOfferModal
+      open={showUpgradeOffer}
+      user={user}
+      onOpenChange={setShowUpgradeOffer}
+      onUpgrade={() => {
+        setShowUpgradeOffer(false);
+        openPricingModal("login_upgrade_offer", {
+          reason: "post_login_offer",
+          tool: "music_generator",
+        });
+      }}
+    />
+  );
+}

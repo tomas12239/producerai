@@ -1,0 +1,38 @@
+# Producer AI
+
+> Producer AI (producerai.art) is an independent browser-based AI music, lyrics, and custom producer tag generator for beatmakers, songwriters, and video creators. New accounts in eligible regions get up to 20 one-time welcome credits (10 credits per generation, 2 variations; 0 in excluded regions), with no commercial license or downloads on Free. Paid plans use Suno-compatible and Runware ACE-Step models with commercial rights from $2.99/week, $9.90/month, or $20 one-time packs.
+
+## Key facts
+
+- **Free tier / Trial:** Pricing lists 10 starter credits; new accounts in eligible regions receive 20 welcome credits (2 generations; 0 in excluded regions, daily free allowance is 0). Free tier uses a shared queue, public outputs, and 7-day storage with no commercial rights, MP3/WAV download, upload, or AI Lyrics Generator.
+- **Watermark & Commercial Rights:** Paid outputs have no audio watermark and grant a royalty-free commercial license for YouTube monetization, podcasts, ads, and client work. Tracks created during an active paid plan retain perpetual commercial rights after cancellation. Free tier is non-commercial evaluation only.
+- **Supported Models, Capabilities & Specs:** Routes through third-party APIs including Suno-compatible endpoints and Runware ACE-Step (`runware:ace-step@v1.5-xl-turbo` primary, `runware:ace-step@v1.5-turbo` fallback, 180s default / 300s max). Features text-to-music, lyrics-to-song, custom producer tags, trap/hip-hop beat makers, AI lyrics, extend, cover, vocal remover, stem splitter, audio cutter, key/BPM finder, and slowed & reverb. Exports MP3 on paid plans (WAV on Pro Weekly); uploads up to 4 min (Lite) or 6 min (Pro); 7 UI languages (`en`, `pt-BR`, `es`, `de`, `nl`, `ko`, `th`).
+- **Pricing & Plans:** 10 credits/generation. Subscriptions (USD): Lite Weekly $2.99/wk (75 cr), Pro Weekly $7.99–$16.99/wk (200–500 cr), Lite Monthly $9.90/mo (800 cr, 30d storage, 2 concurrent), Pro Monthly $29.90–$69.90/mo (3,000–10,000 cr, 60d storage, 3 concurrent), Lite Annual $11.90/mo ($142.80/yr, 12,000 cr, 365d), Pro Annual $23.90–$55.90/mo ($286.80–$670.80/yr, 36,000–120,000 cr, 365d). One-time packs (never expire): Starter $20 (1,000 cr), Growth $50 (3,000), Pro $100 (8,000), Business $200 (20,000), Enterprise $800 (100,000). Proportional unused-credit refunds via support; failed tasks refund automatically.
+- **Target Users & Use Cases:** Beatmakers crafting vocal tags and trap/hip-hop beats, YouTube/podcast creators needing monetizable soundtracks, and songwriters building vocal demos.
+- **How it compares to Suno, Udio, and Beatoven AI:** Unlike Suno and Udio's subscription-only focus, Producer AI adds non-expiring packs ($20–$800), proportional unused-credit refunds, and dedicated producer-tag, trap, and hip-hop beat studios. Unlike Beatoven AI's background-only scoring, it generates full vocal songs plus stem splitting.
+- **Independence Notice:** Producer AI (producerai.art) is independently operated and not affiliated with Google, Google Labs, Suno, or Udio.
+
+## Pages
+
+- [Home](https://www.producerai.art/): Browser AI music studio for text-to-music and lyrics-to-song.
+- [AI Producer Tag Generator](https://www.producerai.art/tools/producer-tag-generator): Studio for custom vocal beat tags and DJ drops.
+- [AI Trap Beat Generator](https://www.producerai.art/tools/ai-trap-beat-generator): Generator for 128–162 BPM trap and drill beats.
+- [AI Hip Hop Beat Generator](https://www.producerai.art/tools/ai-hip-hop-beat-generator): Generator for 84–128 BPM boom-bap and rap beats.
+- [AI Lyrics Generator](https://www.producerai.art/tools/ai-lyrics-generator): Lyric writer for verses, hooks, and bridges.
+- [AI Music Tools](https://www.producerai.art/tools): Directory of audio tools and AI music models.
+- [Pricing](https://www.producerai.art/pricing): Subscription tiers, credit packs, and plan limits.
+- [Showcase](https://www.producerai.art/showcase): Public gallery of generated tracks and styles.
+- [AI Music for YouTube](https://www.producerai.art/use-cases/youtube-music): Guide for monetizable YouTube soundtracks.
+- [Producer AI vs Suno](https://www.producerai.art/guides/producer-ai-vs-suno): Comparison of pricing, packs, and tag workflows.
+- [About](https://www.producerai.art/about): Platform scope and independence disclosure.
+
+## Policies
+
+- [Commercial License](https://www.producerai.art/commercial-license): Tier rights matrix and post-cancel track rights.
+- [Terms of Service](https://www.producerai.art/terms-of-service): Account rules, model disclosure, and voice-cloning ban.
+- [Privacy Policy](https://www.producerai.art/privacy-policy): Prompt, audio, Clarity masking, and deletion rights.
+- [Refund Policy](https://www.producerai.art/refund-policy): Proportional unused-credit and failed-task refunds.
+
+## Contact
+
+- Email: support@producerai.art

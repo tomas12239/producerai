@@ -1,0 +1,1197 @@
+{
+  "metadata": {
+    "title": "Tad AI：無料AI作曲ツール｜歌詞から楽曲を生成・ログイン不要",
+    "description": "Producer AIのTad AIを使えば、ジャンル別テンプレートから手軽に曲のデモを素早く制作できます。オリジナルの歌詞を追加したりAIに歌詞生成を任せたりして、アレンジを仕上げましょう。"
+  },
+  "user": {
+    "sign_in": "ログイン",
+    "sign_out": "ログアウト",
+    "credits": "クレジット",
+    "api_keys": "APIキー",
+    "my_orders": "マイオーダー",
+    "user_center": "ユーザーセンター",
+    "admin_system": "管理システム"
+  },
+  "header": {
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "credits_remaining": "{count} クレジット",
+    "add_credits": "クレジットを追加",
+    "showcase": "ショーケース",
+    "free_credits": "無料クレジット",
+    "free_credits_tooltip_title": "無料クレジットを入手",
+    "free_credits_tooltip_desc": "サインインして{count}の無料クレジットを獲得し、Tad AIで作成を始めましょう。",
+    "get_more_credits_title": "さらにクレジットを入手",
+    "get_more_credits_desc": "料金プランへ移動してクレジットを追加し、新しい生成を行いましょう",
+    "claim_now": "今すぐ獲得",
+    "get_free_credits": "{count} クレジットを入手",
+    "for_free": "無料"
+  },
+  "creations": {
+    "login_required_title": "最初にログインしてください",
+    "login_required_description": "ログインして自分の楽曲を表示",
+    "login_button": "ログインページへ"
+  },
+  "sidebar": {
+    "upgrade_plan": "プランをアップグレード",
+    "save_discount": "20%オフ",
+    "upgrade_card_title": "プレミアムを利用可能に",
+    "upgrade_card_description": "より多くの生成、エクスポート、高度な音楽ツールを解放",
+    "upgrade_card_discount": "20%オフ",
+    "upgrade_card_button": "今すぐアップグレード",
+    "credits_card_title": "自分のクレジット",
+    "credits_remaining": "残り {count} クレジット",
+    "credits_card_description": "クレジットを追加して新しい音楽アイデアを探求し続けましょう",
+    "credits_card_button": "クレジットをさらに追加",
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "tools": "ツール",
+    "flow_music": "producer ai",
+    "email": "メール",
+    "ai_lyrics_generator": "AI歌詞ジェネレーター",
+    "ai_music_extender": "AI音楽延長ツール"
+  },
+  "banner": {
+    "new_user_title": "新規ユーザーは登録後に無料クレジットを受け取れます",
+    "annual_sale_50": "年間プランは20%お得",
+    "claim_now": "今すぐ獲得",
+    "get_more_credits": "クレジットを追加",
+    "limited_offer": "限定オファー",
+    "spots_left": "残り {count} 枠",
+    "get_50_off_annual": "年間プランで20%節約",
+    "get_50_off_now": "年間割引を獲得"
+  },
+  "sign_modal": {
+    "sign_in_title": "ログイン",
+    "sign_in_description": "アカウントにログイン",
+    "bonus_banner": "今すぐログインして無料クレジットを獲得！",
+    "sign_up_title": "新規登録",
+    "sign_up_description": "アカウントを作成",
+    "email_title": "メール",
+    "email_placeholder": "ここにメールアドレスを入力",
+    "password_title": "パスワード",
+    "password_placeholder": "ここにパスワードを入力",
+    "forgot_password": "パスワードをお忘れですか？",
+    "or": "または",
+    "continue": "続ける",
+    "no_account": "アカウントをお持ちでないですか？",
+    "email_sign_in": "メールアドレスでログイン",
+    "google_sign_in": "Googleでログイン",
+    "github_sign_in": "GitHubでログイン",
+    "close_title": "閉じる",
+    "cancel_title": "キャンセル"
+  },
+  "hero": {
+    "title": "Tad AI：無料AI作曲ツール｜オンラインでデモ制作",
+    "subtitle": "テンプレートからデモ品質の楽曲を",
+    "description": "Tad AIなら、ジャンル別テンプレートから構成の整った曲のデモを生成し、本制作に向けて仕上げていけます。",
+    "button": "Tad AIで作成",
+    "ai_badge": "タッドAI",
+    "social_users": "ソングライター、動画制作者、プロデューサー、AI音楽ワークフローを比較するチームが利用",
+    "banner": "ログインして無料クレジットを取得し、Producer AIでTad AIをテスト。"
+  },
+  "upload": {
+    "title": "Tad AIで音楽アイデアを作成",
+    "description": "曲、ターゲット、ムード、構造、希望するリファレンスエネルギーを記述し、Tad AIをAI音楽制作の集中した出発点として使用。",
+    "change": "クリックしてプロンプトを修正",
+    "prompt": "ここに音楽プロンプトを入力",
+    "formats": "ムードに沿ったインストゥルメンタルと曲のアイデアを数秒で生成",
+    "style_label": "音楽の方向性",
+    "style_placeholder": "ジャンル、テクスチャ、雰囲気を選択...",
+    "elements_label": "追加のガイダンス（任意）",
+    "elements_placeholder": "例：雰囲気、テンポ、音の質感、楽器、シーン...",
+    "generating": "Tad AIがあなたの音楽アイデアを形成中...",
+    "generate_button": "Tad AIで生成",
+    "result_title": "あなたのTad AI音楽下書き",
+    "ai_complete": "Tad AI完了",
+    "download": "楽曲をダウンロード",
+    "placeholder_title": "あなたのTad AIの結果がここに表示されます",
+    "placeholder_text": "プロンプトを入力して、Tad AIが次のトラックアイデアをどのように形作るかプレビュー。",
+    "sample_title": "Sample Track",
+    "sample_desc": "あなたのTad AIオーディオプレビューがここに表示されます",
+    "sample_tip": "プレビューを再生してエネルギー、動き、質感を確認",
+    "error_selection": "プロンプトを入力し、音楽の方向性を選択してください",
+    "prompt_label": "プロンプト",
+    "prompt_placeholder": "例：「幻想的なアンビエント・エレクトロニカ。エアリーなパッド、繊細なパルス、ゆっくりとした感情の高まり」",
+    "smart_expansion": "スマート拡張",
+    "number_of_images_label": "バリエーション数",
+    "seed_label": "シード値",
+    "seed_placeholder": "-1",
+    "image_style_label": "音楽の方向性",
+    "image_style_placeholder": "スタイルを選択...",
+    "additional_details_label": "詳細オプション（任意）",
+    "additional_details_placeholder": "例：シーン、展開の速さ、音の深み、リズム、楽器の焦点...",
+    "generate_with_gempix": "音楽を生成",
+    "generate_with_ai_editor": "音楽を生成",
+    "generating_text": "トラックを生成中...",
+    "credits_per_gen": "10クレジット",
+    "tab_edit": "チャットで編集",
+    "tab_t2i": "テキストtoミュージックモード",
+    "t2i_coming": "さらに多くのTad AI作成モードが近日登場予定です。",
+    "tips_title": "より良い結果を得るためのヒント：",
+    "tips_specific": "質感、リズム、感情の展開を描写",
+    "tips_composition": "ループ、ビルドアップ、ドロップ、展開する進行のどれが必要か記載",
+    "tips_art_styles": "「アンビエント」「シネマティック」「グリッチー」「オーガニック・エレクトロニック」などの音楽用語を使用",
+    "tips_quality": "「ナイトドライブ」「瞑想的」「科学ドキュメンタリー」などのシーン表現を追加",
+    "generated_image_title": "生成されたトラック",
+    "enter_prompt_error": "プロンプトを入力してください",
+    "upload_image_required": "参照ファイルをアップロードしてください",
+    "login_required": "楽曲を作成するにはログインしてください",
+    "progress_start": "AIが音楽アイデアを解釈しています...",
+    "progress_15s": "完了まで残り15秒…",
+    "progress_40s": "完了まで残り40秒…",
+    "progress_creating": "AIがトラックを形作っています...",
+    "progress_almost": "まもなく完了です。しばらくお待ちください…",
+    "preview_processing_title": "AIが音楽を調整しています...",
+    "preview_processing_desc": "アレンジとサウンドレイヤーを準備しています。しばらくお待ちください...",
+    "preview_processing_tip": "高速生成を実行中",
+    "upload_image_label": "ファイルをアップロード",
+    "upload_image_click_text": "クリックしてアップロード、またはここにファイルをドラッグ",
+    "upload_image_formats": "対応形式は選択したツールにより異なります。最大5MB",
+    "upload_image_alt": "アップロードファイルのプレビュー",
+    "remove_image": "ファイルを削除",
+    "image_uploaded": "アップロード済み：{filename}",
+    "aspect_ratio_label": "形式",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "トラックのダウンロードに成功しました！",
+    "download_failed": "ダウンロードに失敗しました",
+    "max_images": "最大5ファイルまでアップロードできます",
+    "add_image_progress": "ファイルを追加 {count}/5",
+    "generation_success": "トラックの生成に成功しました！",
+    "generation_failed": "音楽の生成に失敗しました",
+    "generation_failed_retry": "音楽の生成に失敗しました。もう一度お試しください",
+    "file_type_error": "対応ファイルを選択してください",
+    "file_size_error": "ファイルサイズは5MBを超えられません",
+    "upload_success": "ファイルのアップロードが完了しました！",
+    "unknown_filename": "不明",
+    "api_errors": {
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "image_required": "画像のアップロードが必要です",
+      "invalid_data_url": "画像データの形式が無効です",
+      "fetch_image_failed": "画像の取得に失敗しました",
+      "no_image_generated": "画像が生成されませんでした",
+      "invalid_response": "レスポンスの構造が不正です",
+      "no_image_found": "応答に画像が見つかりません",
+      "no_image_data": "応答に画像データがありません",
+      "upload_failed": "アップロードに失敗しました",
+      "insufficient_credits": "クレジットが不足しています",
+      "daily_limit_exceeded": "1日の利用上限に達しました",
+      "generation_failed": "作成に失敗しました。もう一度お試しください",
+      "api_key_missing": "APIキーが設定されていません",
+      "webhook_url_missing": "Webhook URLが設定されていません",
+      "no_task_id": "サービスからタスクIDを取得できませんでした",
+      "suno_api_error": "楽曲作成サービスのエラー",
+      "invalid_api_response": "サービスからのレスポンスが不正です。もう一度お試しください",
+      "download_failed": "作成済みファイルのダウンロードに失敗しました",
+      "r2_upload_failed": "ストレージへのアップロードに失敗しました",
+      "missing_generation_id": "作成IDが必要です",
+      "record_not_found": "作成履歴が見つかりません",
+      "query_failed": "作成ステータスの照会に失敗しました",
+      "missing_task_id": "タスクIDが必要です",
+      "unknown_status": "不明なタスクステータス",
+      "webhook_processing_failed": "Webhookコールバックの処理に失敗しました",
+      "unexpected_output_format": "AIモデルからの出力形式が不正です",
+      "replicate_api_error": "Replicate APIのエラー",
+      "unknown_error": "不明なエラーが発生しました",
+      "sign_in_required": "音楽を生成する前にログインしてください",
+      "lyrics_required": "歌詞から音楽には歌詞が必要です",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。{maxLength}文字以内にしてください。",
+      "style_too_long": "音楽スタイルが長すぎます。{maxLength}文字以内にしてください。",
+      "title_too_long": "タイトルが長すぎます。{maxLength}文字以内にしてください。",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "provider_input_rejected": "音楽サービスがこのリクエストを拒否しました。プロンプトを編集してもう一度お試しください。",
+      "provider_insufficient_quota": "音楽サービスの容量が一時的に不足しています。クレジットは返還されました。",
+      "provider_rate_limited": "音楽サービスが混み合っています。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_unavailable": "音楽サービスは一時的に利用できません。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_bad_response": "音楽サービスから予期しない応答が返されました。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_auth_error": "音楽サービスは一時的に利用できません。後ほどお試しください。クレジットは返還されました。",
+      "provider_missing_task": "音楽サービスからタスク ID が返されませんでした。しばらくしてからお試しください。クレジットは返還されました。"
+    },
+    "credits_per_generation": "1回の作成につき10クレジット",
+    "community_guidelines": "プロンプトと歌詞がコミュニティガイドラインおよび利用規約に準拠していることをご確認ください",
+    "paywall_title": "続行するのに十分なクレジットがありません。今すぐアップグレードすると、年間請求で20%お得です。",
+    "paywall_redirecting": "料金ページへ移動しています…",
+    "advanced_options": "詳細オプション",
+    "advanced_options_description": "詳細設定でTad AIがプロンプトを解釈する方法を微調整。",
+    "song_title": "タイトル",
+    "song_title_placeholder": "任意：トラックに名前を付ける",
+    "music_styles": "ミュージックスタイル",
+    "music_styles_placeholder": "例：アンビエント、シネマティック、シンセウェーブ、ネオクラシカル...",
+    "vocal_gender": "ボーカル性別",
+    "random": "ランダム",
+    "male": "男性",
+    "female": "女性",
+    "vocal_random": "ランダム",
+    "vocal_male": "男性",
+    "vocal_female": "女性",
+    "exclude_tags": "除外タグ",
+    "exclude_tags_placeholder": "例：アグレッシブなドラム、歪んだベース、合唱...",
+    "exclude_tags_description": "モデルに避けてほしいサウンドやモチーフを指定します",
+    "style_weight": "スタイルの強さ",
+    "style_weight_description": "値を大きくするほど、選択した方向性が結果にはっきりと反映されます",
+    "creativity": "創造性",
+    "creativity_description": "値を大きくするほど、モデルはより冒険的な音楽的選択をします",
+    "audio_consistency": "音声の一貫性",
+    "audio_consistency_description": "値を大きくするほど、トーン、テクスチャ、ミックスの一貫性が高まります",
+    "tab_text_to_music": "テキストから音楽",
+    "tab_lyrics_to_music": "歌詞から音楽",
+    "random_btn": "ランダム",
+    "instrumental_only": "インストゥルメンタルのみ",
+    "lyrics_btn": "歌詞",
+    "clear_btn": "Clear",
+    "music_style_label": "ミュージックスタイル",
+    "vocal_label": "Vocal",
+    "lyrics_label": "歌詞",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "生成がタイムアウトしました",
+      "generation_error_service_action": "しばらくしてからもう一度お試しください。",
+      "generation_error_network": "ネットワーク接続に失敗しました",
+      "generation_error_retry_action": "入力を確認してもう一度お試しください。",
+      "generation_error_artist_name": "アーティスト名は拒否される可能性があります",
+      "generation_error_artist_name_action": "特定のアーティスト名ではなく、ジャンル、ムード、サウンドを説明してください。",
+      "generation_error_copyright": "著作権のある歌詞は拒否される可能性があります",
+      "generation_error_copyright_action": "オリジナルの歌詞を使用するか、生成前に歌詞を書き換えてください。",
+      "generation_error_moderation": "このリクエストは生成できませんでした",
+      "generation_error_moderation_action": "プロンプトを編集し、制限されたコンテンツや安全でないコンテンツを避けてください。",
+      "generation_error_service": "音楽サービスは一時的に利用できません",
+      "generation_error_audio_failed": "オーディオ生成に失敗しました",
+      "generation_error_audio_failed_action": "よりシンプルなスタイルで明確なプロンプトをお試しください。",
+      "generation_error_lyrics_empty": "歌詞がないか短すぎます",
+      "generation_error_lyrics_empty_action": "完全な歌詞を追加するか、インストゥルメンタルのみに切り替えてください。",
+      "generation_error_generic": "音楽の生成に失敗しました",
+      "copyright_block_title": "著作権のある歌詞を検出しました",
+      "copyright_block_desc": "生成前にオリジナルの歌詞を使用するか、テキストを書き換えてください。クレジットは消費されません。",
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。短くしてからもう一度お試しください。",
+      "style_too_long": "音楽スタイルが長すぎます。短くしてからもう一度お試しください。",
+      "title_too_long": "タイトルが長すぎます。80文字以内にしてください。",
+      "generation_error_provider_input": "音楽サービスがこのリクエストを拒否しました。",
+      "generation_error_provider_input_action": "プロンプトを編集し、制限された名前や著作権のある歌詞を避けてもう一度お試しください。",
+      "generation_error_provider_quota": "音楽サービスの容量が一時的に不足しています。",
+      "generation_error_provider_quota_action": "クレジットは返還されました。後ほどお試しください。",
+      "generation_error_rate_limited": "音楽サービスが混み合っています。",
+      "generation_error_rate_limited_action": "クレジットは返還されました。少し待ってからもう一度お試しください。",
+      "generation_error_provider_bad_response": "音楽サービスから予期しない応答が返されました。",
+      "generation_error_provider_bad_response_action": "クレジットは返還されました。しばらくしてからお試しください。"
+    },
+    "generation_progress": {
+      "progress_initializing": "音楽生成を初期化中...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "あなたの傑作を作成中...",
+      "progress_ready": "音楽の生成に成功しました！",
+      "progress_starting": "Starting...",
+      "progress_preparing": "リクエストを準備中...",
+      "music_ready_toast": "音楽の準備ができました！",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Tad AIプロンプトスタイル",
+    "description": "Tad AIはジャンル、ムード、制作方向性にわたる説明的なプロンプトを処理。",
+    "styles": [
+      {
+        "name": "ポップフック下書き",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "ローファイシーンムード",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "ロックデモスケッチ",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "EDMビルドアイデア",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Cinematic Underscore",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "アコースティックストーリーバース",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "アンビエントテクスチャーベッド",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "R&Bグルーブコンセプト",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "曲のデモを素早く制作する方法",
+    "subtitle": "使い方",
+    "description": "曲のアイデアを書き、スタイルを選んでドラフトを生成。比較や修正、制作ブリーフとしての活用ができます。",
+    "steps": {
+      "upload": {
+        "title": "曲のアイデアを入力",
+        "description": "ジャンル、ムード、歌詞、フックなどから始めると、Tad AIが曲の方向性を理解します。"
+      },
+      "style": {
+        "title": "楽曲の構成を選択",
+        "description": "ポップスのデモ、クリエイターのイントロ、BGMなどに合わせて、スタイル、ボーカルの雰囲気、アレンジの目標を設定します。"
+      },
+      "generate": {
+        "title": "ドラフトを確認して仕上げる",
+        "description": "曲のドラフトを生成し、複数のバージョンを比較して、プロジェクトの方向性が最も明確になるものを選びましょう。"
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "作成できる曲の下書き",
+    "description": "Tad AIは歌詞、ジャンル指定、ムードノートから完全な曲の下書きを生成。",
+    "uses": {
+      "ecommerce": {
+        "title": "歌詞フックから完全な曲へ",
+        "description": "コーラスのアイデアやフックラインから始めて、Tad AIにバース、アレンジ、ダイナミクスを構築させる。"
+      },
+      "restoration": {
+        "title": "ジャンル比較下書き",
+        "description": "同じ歌詞アイデアをポップ、ロック、ローファイ、EDMで試し、最も合うジャンルを見つける。"
+      },
+      "tryon": {
+        "title": "ムードノートからトラック方向へ",
+        "description": "「希望に満ちた夜のドライブ」のようなフレーズを、テンポ、感触、楽器編成を備えた構造化された方向性に変換。"
+      },
+      "background": {
+        "title": "ソングライター向けクイックデモ",
+        "description": "大まかなアイデアから完全なデモを生成し、スタジオセッションやコラボレーターに持ち込む前に。"
+      },
+      "text_editing": {
+        "title": "制作ブリーフ計画",
+        "description": "最終制作前に、動画、広告、ポッドキャスト用の音楽ブリーフをTad AIで形作る。"
+      },
+      "avatar": {
+        "title": "クリエイティブブロック解消",
+        "description": "空白のページに直面したら、任意の歌詞断片を入れてTad AIに方向性を提案させる。"
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Tad AI曲デモ",
+    "description": "さまざまなジャンルとプロンプトスタイルでTad AIを使って作成された曲の下書きを聴く。"
+  },
+  "powerful_features": {
+    "title": "スピーディな曲デモ制作の機能",
+    "description": "Tad AIは、ライターやクリエイターが漠然とした音楽のアイデアから使える楽曲構成へと進めるお手伝いをします。",
+    "features": {
+      "advanced_ai": {
+        "title": "プロンプトから曲のドラフトへ",
+        "description": "短いブリーフ、歌詞のアイデア、ジャンルの方向性から、構成の整ったAI楽曲デモを制作します。"
+      },
+      "vocal_synthesis": {
+        "title": "歌詞とフックのサポート",
+        "description": "サビ、バース、トップラインのアイデアが必要なときは、自分の言葉を使うか歌詞の方向性をAIに相談できます。"
+      },
+      "audio_export": {
+        "title": "デモにそのまま使える出力",
+        "description": "共同制作者、エディター、制作チームと共有できるドラフトをエクスポートできます。"
+      },
+      "real_time": {
+        "title": "素早いバージョン比較",
+        "description": "本格的なアレンジに時間をかける前に、いくつかのムードやジャンルを試せます。"
+      },
+      "collaborative": {
+        "title": "チーム向けブリーフ",
+        "description": "大まかなクリエイティブメモを、動画、広告、作曲セッション向けの明確な音楽の方向性に変えます。"
+      },
+      "commercial_license": {
+        "title": "プランに応じた利用条件",
+        "description": "生成した音楽を商用利用する前に、Tad AIのプランとライセンス条件をご確認ください。"
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Tad AIのデモ制作ワークフロー",
+    "title": "曲デモツールで作れるもの",
+    "description": "ジャンル、歌詞のフック、ムードから、作曲セッションや動画の企画に使える明確なAI楽曲ドラフトを作り出します。",
+    "cta_title": "Tad AI下書きを開始",
+    "cta_description": "必要なトラックを記述し、結果を実用的な音楽ブリーフに洗練。",
+    "examples": [
+      {
+        "title": "ジャンルテンプレート → デモドラフト",
+        "style": "テンプレート制作",
+        "description": "ジャンルテンプレートを選ぶだけで、構成・ボーカル・ダイナミクスを備えた完成度の高い曲のデモが手に入り、すぐにブラッシュアップできます。"
+      },
+      {
+        "title": "参考スタイル → 新規制作",
+        "style": "スタイル適応",
+        "description": "希望する制作スタイルを説明すると、Tad AIがそのサウンドの方向性に沿ったデモを作成します。"
+      },
+      {
+        "title": "歌詞ブリーフ → アレンジプラン",
+        "style": "制作プランニング",
+        "description": "Tad AIを使って歌詞のメモを完全なアレンジプランにまとめ、スタジオ作業へ進みましょう。"
+      },
+      {
+        "title": "ムードブリーフ → 制作スケッチ",
+        "style": "クイックスケッチ",
+        "description": "シーンや感情を描写すると、テンポ・楽器編成・エネルギー感を示す制作スケッチが得られます。"
+      },
+      {
+        "title": "デモ出力 → 修正ループ",
+        "style": "反復的なブラッシュアップ",
+        "description": "デモを生成し、変更点を見極め、ブリーフを修正して、数分で更新版を生成できます。"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "OpenMusic AIのシンプルな価格設定",
+    "description": "楽曲ドラフトを作成、テスト、洗練する頻度に合ったプランを選びましょう。",
+    "countdown": {
+      "title": "期間限定オファー 残り時間：",
+      "subtitle": "最大級のセールをお見逃しなく！",
+      "hours": "時",
+      "minutes": "分",
+      "seconds": "秒",
+      "limited_offer": "限定オファー",
+      "black_friday_special": "残りあと{count}枠",
+      "save_50_annual": "年間プラン50%OFF"
+    },
+    "offer_banner": {
+      "badge_limited": "期間限定オファー",
+      "badge_active": "有効",
+      "title": "年額プランでお得",
+      "discount": "50%",
+      "subtitle": "期間限定の年間割引でベストプライスを確保。",
+      "social_proof": "10,000人以上のユーザーがProにアップグレード",
+      "rating": "評価4.9/5.0",
+      "live": "配信中",
+      "upgraded_today": "本日{count}人以上がアップグレード",
+      "pill_no_fees": "セットアップ料金不要",
+      "pill_cancel": "いつでも解約可能",
+      "pill_money_back": "30日間返金保証",
+      "cta": "年額プランを取得",
+      "cta_aria": "年額プランに切り替えて価格をスクロール"
+    },
+    "payment": {
+      "title_prefix": "以下で安全にお支払い",
+      "more": "もっと見る"
+    },
+    "annual_badge": {
+      "title": "期間限定：年額請求で20%オフ",
+      "save_tag": "20%オフ"
+    },
+    "yearly_credits": "年間{count}クレジット",
+    "credit_pack": {
+      "credits": "{count}クレジット",
+      "never_expires": "有効期限なし"
+    },
+    "cancel_anytime": "いつでも解約可能",
+    "one_time_description": "都度払い——必要なときにクレジットを購入、クレジットは有効期限なし",
+    "cancel_support_prefix": "サブスクリプションを解約するには、サポートメールにお問い合わせください：",
+    "custom_price_label": "カスタム価格",
+    "credits_per_month": "月別クレジット数",
+    "credits_per_year": "年別クレジット数",
+    "credits_per_week": "週別クレジット数",
+    "songs_per_month": "月別生成曲数",
+    "songs_per_year": "年別生成曲数",
+    "songs_per_week": "週別生成曲数",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "年額",
+        "description": "20%オフ",
+        "label": "20%オフ"
+      },
+      {
+        "name": "monthly",
+        "title": "月額",
+        "description": "都度払い"
+      },
+      {
+        "name": "weekly",
+        "title": "週額",
+        "description": "お試し"
+      },
+      {
+        "name": "one-time",
+        "title": "一回限り",
+        "description": "一回限りの購入"
+      }
+    ],
+    "paywall_notice": "クレジットが不足しています。続行するにはアップグレードしてください——年額プランで20%オフになります。",
+    "save_50": "20%オフ",
+    "plans": [
+      {
+        "title": "フリー",
+        "description": "AI音楽生成の魔法を体験",
+        "price": "フリー",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "フルアクセス付き年間プロプラン",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額1800クレジット",
+          "月額2400曲",
+          "全モデル・ツール統一3クレジット価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "音声アップロード（1トラック最大8分）",
+          "ボーカルリムーバー（標準価格）",
+          "ステムスプリッター（標準価格）",
+          "プライベート生成",
+          "永久クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "優先メールサポート",
+          "無制限同時生成",
+          "その他機能（近日公開）"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": "年間Proではほとんどの機能がわずか3クレジット。ボーカルリムーバーとステムスプリッターは標準価格。"
+      },
+      {
+        "title": "ライト",
+        "description": "お得な特典付き年額課金",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50%OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額300クレジット（400曲）",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "プライベート生成",
+          "365日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時2件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス",
+          "ボーカル除去",
+          "ステム分割"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": "年払いで20%お得"
+      },
+      {
+        "title": "フリー",
+        "description": "AI音楽生成の魔法を体験",
+        "price": "フリー",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "クリエイターとプロフェッショナル向け",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額2500クレジット",
+          "全モデル・ツール統一価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "音声アップロード（1トラック最大8分）",
+          "ボーカル除去",
+          "ステム分割",
+          "プライベート生成",
+          "90日クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "優先メールサポート",
+          "無制限同時生成"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "ライト",
+        "description": "個人クリエイター向け",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月800クレジット",
+          "月80回生成",
+          "月160曲",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "プライベート生成",
+          "30日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時2件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "フリー",
+        "description": "AI音楽生成の魔法を体験",
+        "price": "フリー",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "クリエイターとプロフェッショナル向け",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "週間200クレジット",
+          "全モデル・ツール統一価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "ボーカル除去",
+          "ステム分割",
+          "プライベート生成",
+          "14日間クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "同時2件生成"
+        ],
+        "button_title": "今すぐお試し",
+        "tip": ""
+      },
+      {
+        "title": "ライト",
+        "description": "週単位でのお試しに最適",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "含まれる機能：",
+        "features": [
+          "週間75クレジット",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大2分）",
+          "プライベート生成",
+          "7日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時1件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス"
+        ],
+        "button_title": "今すぐお試し",
+        "tip": ""
+      },
+      {
+        "title": "スターターパッケージ",
+        "description": "偶発的な利用に最適",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "始めるのに最適：",
+        "features": [
+          "AI音楽生成ツール スターターパッケージ",
+          "1,000クレジット",
+          "100回生成",
+          "200曲",
+          "AI音楽生成ツール 音楽生成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "グロースパッケージ",
+        "description": "プロクリエイターに最適",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "最も人気",
+        "features_title": "スタータープランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール グロースパッケージ",
+          "3000クレジット",
+          "AI音楽生成ツール 音楽生成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "プロフェッショナルパッケージ",
+        "description": "企業や大量利用者に最もお得なプラン",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "グロースプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール プロフェッショナルパッケージ",
+          "8000クレジット",
+          "AI音楽生成ツール 音楽生成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "ビジネスパッケージ",
+        "description": "企業や大量利用者に最もお得なプラン",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "プロフェッショナルプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール ビジネスパッケージ",
+          "20000クレジット",
+          "AI音楽生成ツール 音楽生成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "エンタープライズパッケージ",
+        "description": "チームに最大限の価値を提供",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "ビジネスプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール エンタープライズパッケージ",
+          "100000クレジット",
+          "AI音楽生成ツール 音楽生成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "クリエイターがTad AIをどのように活用するか",
+    "description": "クリエイターは本格的な制作に時間を投資する前に、Tad AIを使って音楽の意思決定を迅速に行います。",
+    "reviews": [
+      {
+        "name": "ノラ・エリス",
+        "location": "ビデオ編集者",
+        "quote": "Tad AIは、漠然としたムードを、実際にタイムラインでテストできる音楽の方向性に変えるのに役立ちます。"
+      },
+      {
+        "name": "セオ・グラント",
+        "location": "インディーズプロデューサー",
+        "quote": "プロダクションセッションの前に、丸一日を無駄にせずにフックやアレンジのアイデアを比較するために使用しています。"
+      },
+      {
+        "name": "マヤ・ブルックス",
+        "location": "ポッドキャストプロデューサー",
+        "quote": "エピソードのベッドとして、Tad AIは最終オーディオを検索または生成する前にトーンを選ぶのに十分な方向性を与えてくれます。"
+      },
+      {
+        "name": "カレブ・ストーン",
+        "location": "ゲームデザイナー",
+        "quote": "レベルコンセプトに役立ちます。シーンを説明すると、音楽が目指すべきものを聴くことができるからです。"
+      },
+      {
+        "name": "アイリス・レーン",
+        "location": "ソングライター",
+        "quote": "コーラスのアイデアしかないとき、Tad AIはその周りの楽曲概要を形作るのに役立ちます。"
+      },
+      {
+        "name": "オーウェン・リード",
+        "location": "ブランドストラテジスト",
+        "quote": "Producer AIを使えば、同じサイト上でTad AIと他のAI音楽ワークフローを簡単に比較できます。"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Tad AI 楽曲デモ FAQ",
+    "description": "プロンプト、歌詞、曲のドラフト、そして初期の音楽アイデアにTad AIを使う方法についての回答です。",
+    "cta_title": "Producer AIでTad AIを試す",
+    "cta_description": "シンプルなプロンプトから始めて、より焦点を絞った音楽の方向性に形作ります。",
+    "cta_button": "Tad AIで作成",
+    "stats": {
+      "gardens_designed": "作成された曲数",
+      "cities_served": "アクティブユーザー",
+      "design_time": "平均生成時間"
+    },
+    "questions": [
+      {
+        "question": "Tad AIとは？",
+        "answer": "Tad AIは、ジャンルの選択や歌詞のアイデアを、ボーカルとアレンジを備えた構成的なデモに変える楽曲ドラフトツールです。"
+      },
+      {
+        "question": "Tad AIはデモ制作に役立ちますか？",
+        "answer": "はい。Tad AIは、スタジオ時間を確保する前に明確な制作方向性を得られる、素早い楽曲デモの作成に役立ちます。"
+      },
+      {
+        "question": "デモ用のTad AIプロンプトには何を含めるべきですか？",
+        "answer": "ジャンル、ムード、テンポ感、そして歌詞やフックのアイデアを含めましょう。コンテキストを与えるほど、デモの方向性がより有用になります。"
+      },
+      {
+        "question": "生成後にTad AIのドラフトを改良できますか？",
+        "answer": "入力を修正して再生成します。各イテレーションで、変更が反映された新しいドラフトが得られます。"
+      },
+      {
+        "question": "Tad AIは制作ワークフローにどう組み込めますか？",
+        "answer": "本格的な制作に移る前に、Tad AIでデモの方向性を生成しましょう。ドラフトはアレンジの設計図として機能します。"
+      },
+      {
+        "question": "Producer AIのTad AIからどの形式でエクスポートできますか？",
+        "answer": "エクスポートの選択肢はプラットフォームの連携によって異なります。生成された音声はプラットフォームのインターフェースからダウンロードできます。"
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Nano Bananaで画像編集を探検",
+    "subtitle": "Xで素晴らしいAI生成画像とクリエイターの投稿を発見。カードをクリックして元のツイートを表示。"
+  },
+  "footer": {
+    "brand_description": "Producer AIは、プリプロダクションのアイデア出し、音楽のスケッチ、コンセプト開発のためのAI音楽生成ツールです。",
+    "copyright": "© 2025 • Producer AI 無断転載を禁じます。",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "blog": "ブログ"
+  },
+  "my_credits": {
+    "title": "マイクレジット",
+    "left_tip": "残りクレジット: {left_credits}",
+    "no_credits": "クレジットの記録がありません",
+    "recharge": "チャージ",
+    "table": {
+      "trans_no": "取引番号",
+      "trans_type": "種別",
+      "credits": "クレジット",
+      "updated_at": "更新日時"
+    }
+  },
+  "my_orders": {
+    "title": "マイオーダー",
+    "description": "注文履歴を表示",
+    "no_orders": "注文が見つかりません",
+    "table": {
+      "order_no": "注文番号",
+      "email": "メール",
+      "product_name": "プロダクト",
+      "amount": "金額",
+      "paid_at": "決済日時"
+    }
+  },
+  "my_images": {
+    "title": "生成したトラック",
+    "no_images": "まだ楽曲が作成されていません",
+    "download": "ダウンロード",
+    "copy": "コピー",
+    "generation_date": "生成日時",
+    "theme": "スタイル",
+    "elements": "生成詳細",
+    "credits_used": "使用クレジット",
+    "status": "ステータス"
+  },
+  "blog": {
+    "title": "Tad AIブログ — プロンプトのコツと楽曲ドラフトガイド",
+    "description": "Tad AIの楽曲ドラフト、プロンプト作成、音楽制作ワークフローの実践ガイドをお読みください。",
+    "read_more_text": "続きを読む",
+    "featured_post": "注目の記事",
+    "latest_posts": "最新の投稿",
+    "categories": "カテゴリー",
+    "tags": "タグ",
+    "share": "記事を共有",
+    "related_posts": "関連記事"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "try_again": "Try Again",
+    "success": "成功！",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "download": "ダウンロード",
+    "upload": "アップロード",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Cookieのお知らせ",
+      "description": "私たちはお客様の体験を向上させ、ウェブサイトのトラフィックを分析するためにクッキーを使用しています。いつでも設定を管理できます。",
+      "privacy_link": "プライバシーポリシー",
+      "accept_all": "すべて許可",
+      "reject_all": "オプションを拒否",
+      "settings": "クッキーを管理",
+      "saved": "✓ 設定を保存しました"
+    },
+    "settings": {
+      "title": "クッキー設定",
+      "description": "クッキーの設定を管理しましょう。私たちがクッキーを使用して体験を向上させる方法を制御するために、いつでもこれらの設定を変更できます。",
+      "necessary": {
+        "title": "必須クッキー",
+        "description": "これらのクッキーはウェブサイトの基本機能に不可欠であり、無効にすることはできません。",
+        "always_enabled": "常に有効",
+        "purposes": [
+          "ユーザー認証とセッション管理",
+          "ウェブサイトのセキュリティと保護",
+          "基本機能とページナビゲーション",
+          "設定の記憶"
+        ]
+      },
+      "analytics": {
+        "title": "分析用クッキー",
+        "description": "ウェブサイトの使用状況を把握し、ユーザー体験を向上させるためにご協力ください。",
+        "services": [
+          "Google Analytics: ウェブサイトのトラフィックとユーザー行動の分析",
+          "Microsoft Clarity: ユーザー体験とページヒートマップの分析",
+          "Plausible Analytics: プライバシーに配慮したトラフィック統計"
+        ],
+        "data_collected": "収集されるデータ: ページビュー、セッション時間、クリックヒートマップ、デバイス情報（匿名化済み）"
+      },
+      "marketing": {
+        "title": "マーケティング用クッキー",
+        "description": "関連する広告やマーケティングコンテンツを表示するために使用されます。",
+        "purposes": [
+          "Google Ads および Facebook 広告",
+          "リターゲティング広告とパーソナライズされた推奨事項",
+          "広告効果の測定と最適化",
+          "ソーシャルメディア連携機能"
+        ],
+        "retention": "データ保持期間: 最大365日、ユーザーはいつでも同意を撤回できます"
+      },
+      "save_settings": "設定を保存",
+      "reset_all": "すべてのクッキーをリセット",
+      "info": {
+        "title": "詳細を見る",
+        "points": [
+          "クッキーの設定はブラウザに365日間保存されます",
+          "いつでもこれらの設定を変更したり、ブラウザの設定からすべてのクッキーを削除したりできます",
+          "特定のクッキーを無効にすると、ウェブサイトの一部機能に影響が出る場合があります",
+          "ご質問がある場合は、{privacyLink}をご確認いただくか、サポートチームにご連絡ください"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Tad AIクリエイターショーケース",
+    "description": "Tad AIコミュニティによって作成された楽曲ドラフトを閲覧する。",
+    "subtitle": "コミュニティ注目",
+    "gallery_title": "ギャラリー",
+    "gallery_description": "Tad AIプロンプトで作成されたコミュニティトラックを探索する。",
+    "cta": {
+      "try_now": "今すぐお試し"
+    },
+    "filters": {
+      "all": "すべて",
+      "portrait": "ポートレート",
+      "landscape": "風景",
+      "product": "プロダクト",
+      "creative": "クリエイティブ",
+      "anime": "アニメ"
+    },
+    "gallery": {
+      "try_this": "これを試す",
+      "prompt_label": "プロンプト:",
+      "likes_label": "いいね",
+      "date_label": "日付"
+    },
+    "load_more": "さらに読み込む",
+    "ready_section": {
+      "title": "あなたの傑作を作る準備はできましたか？",
+      "description": "短いプロンプトから始めて、Tad AIがそれを完全な楽曲の方向性に形作る様子を見てみましょう。",
+      "button": "作成を始める"
+    }
+  },
+  "pricing_faq": {
+    "title": "よくある質問",
+    "description": "料金プランとクレジットシステムに関するよくある質問の回答をご覧いただけます",
+    "support": {
+      "title": "他にご質問がありますか？お気軽にお問い合わせください",
+      "description": "お探しの回答が見つかりませんか？サポートチームが喜んでお手伝いします。"
+    },
+    "questions": [
+      {
+        "question": "クレジットとは何で、どのように機能しますか？",
+        "answer": "クレジットは、音楽の生成やプラットフォーム上の対応ツールの実行に使用されます。サブスクリプションのクレジットは請求サイクルごとに補充され、都度購入パックは有効期限がありません。"
+      },
+      {
+        "question": "プランはいつでも変更できますか？",
+        "answer": "はい、いつでもプランのアップグレードまたはダウングレードが可能です。アップグレードは即時に適用されますが、ダウングレードは次の請求サイクルから有効になります。現在保有しているクレジットは引き続き利用可能です。"
+      },
+      {
+        "question": "未使用のクレジットは翌月に繰り越されますか？",
+        "answer": "月額プランのクレジットは翌月に繰り越されません。年額プランのクレジットはサブスクリプション期間全体で有効です。一度購入するクレジットパックは期限切れになりません。実際の利用ニーズに基づいてプランを選択することをお勧めします。"
+      },
+      {
+        "question": "対応している支払い方法は何ですか？",
+        "answer": "Stripeを通じてクレジットカード、デビットカード、その他各種のお支払い方法に対応しています。すべてのお支払いは信頼できる決済パートナーを通じて安全に処理されます。"
+      },
+      {
+        "question": "サブスクリプションはいつでも解約できますか？",
+        "answer": "はい、いつでもサブスクリプションを解約できます。現在の請求期間の終了までプランの特典にアクセスし続けることができます。解約に関するサポートが必要な場合は、サポートチームにお問い合わせください。"
+      },
+      {
+        "question": "月額プランと年額プランの違いは何ですか？",
+        "answer": "年間プランは大幅にお得で、月額請求と比べて最大20%割引です。月額プランは毎月の契約で柔軟性を重視し、年間プランは長期的にご利用いただく方により高い価値を提供します。"
+      },
+      {
+        "question": "一度購入するクレジットパックはどのように機能しますか？",
+        "answer": "定期的な月額クレジットが不要な場合、一度購入するクレジットパックは最適です。一度支払うだけで、期限切れしないクレジットを入手できます。これは不定期に利用する方や、サブスクリプションなしでサービスを試したい方に最適です。"
+      },
+      {
+        "question": "クレジットを使い切った場合はどうなりますか？",
+        "answer": "クレジットを使い切った場合、サブスクリプションプランの場合は次の請求サイクルを待つか、追加の一度購入するクレジットパックを購入できます。プランをアップグレードしてより多くの月額クレジットを取得することも可能です。"
+      },
+      {
+        "question": "隠し料金はありますか？",
+        "answer": "いいえ、隠し料金はありません。表示されている価格がそのままお支払いいただく金額です。すべての税額と処理手数料は、購入を完了する前のチェックアウト時に明確に表示されます。"
+      },
+      {
+        "question": "生成した楽曲は商用利用できますか？",
+        "answer": "有料プランには、プラン規約に記載のとおり商用利用権が含まれます。生成した楽曲を広告、クライアントワーク、収益化リリースで使用する前に、最新のポリシーをご確認ください。"
+      }
+    ]
+  }
+}

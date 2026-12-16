@@ -1,0 +1,1262 @@
+{
+    "banner": {
+        "annual_sale_50": "¡Venta Anual! Obtén un 20% de descuento",
+        "claim_now": "Reclamar ahora",
+        "get_50_off_annual": "Obtén un 50% de descuento en los planes anuales",
+        "get_50_off_now": "Obtén un 50% de descuento ahora",
+        "get_more_credits": "Obtener más créditos",
+        "limited_offer": "Oferta limitada",
+        "new_user_title": "Los nuevos usuarios obtienen créditos gratuitos al registrarse",
+        "spots_left": "{count} plazas restantes"
+    },
+    "blog": {
+        "categories": "Categorías",
+        "description": "Consejos expertos sobre la generación de música con el generador de música con IA, trucos para indicaciones, técnicas creativas y las últimas tendencias en la creación de música con IA.",
+        "featured_post": "Artículo destacado",
+        "latest_posts": "Publicaciones recientes",
+        "read_more_text": "Leer más",
+        "related_posts": "Artículos relacionados",
+        "share": "Compartilhar Artigo",
+        "tags": "Etiquetas",
+        "title": "Blog del Generador de Música con IA - Consejos, Guías e Inspiración Creativa"
+    },
+    "common": {
+        "cancel": "Cancelar",
+        "close": "Cerrar",
+        "confirm": "Confirmar",
+        "delete": "Eliminar",
+        "download": "Descargar",
+        "edit": "Editar",
+        "error": "Algo salió mal",
+        "filter": "Filtro",
+        "loading": "Cargando...",
+        "next": "Siguiente",
+        "previous": "Anterior",
+        "save": "Guardar",
+        "search": "Buscar",
+        "sort": "Ordenar",
+        "success": "¡Éxito!",
+        "try_again": "Intentar de nuevo",
+        "upload": "Subir",
+        "view": "Ver"
+    },
+    "cookie": {
+        "banner": {
+            "accept_all": "Aceptar Todas",
+            "description": "Utilizamos cookies para mejorar tu experiencia y analizar el tráfico del sitio web. Puedes gestionar tus preferencias en cualquier momento.",
+            "privacy_link": "Política de Privacidad",
+            "reject_all": "Rechazar (opcional)",
+            "saved": "Configuración guardada",
+            "settings": "Gestionar cookies",
+            "title": "Aviso de cookies"
+        },
+        "settings": {
+            "analytics": {
+                "data_collected": "Datos recopilados: Vistas de página, duración de la sesión, mapas de calor de clics, información del dispositivo (anonimizada)",
+                "description": "Ayúdanos a entender cómo se usa el sitio web para mejorar la experiencia del usuario.",
+                "services": [
+                    "Google Analytics: Análisis del tráfico web y el comportamiento del usuario",
+                    "Microsoft Clarity: Análisis de experiencia de usuario y mapas de calor de la página",
+                    "Plausible Analytics: Estadísticas de tráfico amigables con la privacidad"
+                ],
+                "title": "Cookies de análisis"
+            },
+            "description": "Gestiona tus preferencias de galletas. Puedes cambiar esta configuración en cualquier momento para controlar cómo usamos las galletas para mejorar tu experiencia.",
+            "info": {
+                "points": [
+                    "Tus preferencias de cookies se guardan en tu navegador durante 365 días",
+                    "Puedes cambiar esta configuración en cualquier momento o borrar todas las cookies a través de la configuración de tu navegador",
+                    "Desactivar ciertas galletas puede afectar la funcionalidad del sitio web",
+                    "Si tienes alguna pregunta, consulta nuestro {privacyLink} o contacta a nuestro equipo de soporte"
+                ],
+                "title": "Saber Más"
+            },
+            "marketing": {
+                "description": "Se usa para mostrar anuncios relevantes y contenido de marketing.",
+                "purposes": [
+                    "Publicidad de Google Ads y Facebook",
+                    "Anuncios de retargeting y recomendaciones personalizadas",
+                    "Medición y optimización de la efectividad de la publicidad",
+                    "Características de integración con redes sociales"
+                ],
+                "retention": "Retención de datos: Máximo 365 días, los usuarios pueden retirar su consentimiento en cualquier momento",
+                "title": "Cookies de marketing"
+            },
+            "necessary": {
+                "always_enabled": "Siempre habilitado",
+                "description": "Estas galletas son esenciales para la funcionalidad básica del sitio web y no se pueden desactivar.",
+                "purposes": [
+                    "Autenticación de usuario y gestión de sesiones",
+                    "Seguridad y protección del sitio web",
+                    "Funcionalidad básica y navegación por la página",
+                    "Recordando tus configuraciones de preferencia"
+                ],
+                "title": "Galletas Necesarias"
+            },
+            "reset_all": "Restablecer Todas las Galletas",
+            "save_settings": "Guardar configuración",
+            "title": "Configuración de cookies"
+        }
+    },
+    "creations": {
+        "login_button": "Ir a Iniciar sesión",
+        "login_required_description": "Inicia sesión para ver tus obras musicales",
+        "login_required_title": "Por favor, inicia sesión primero"
+    },
+    "faq": {
+        "cta_button": "Crea con producer ai AI",
+        "cta_description": "Empieza con créditos gratuitos — no se necesita tarjeta de crédito.",
+        "cta_title": "Prueba producer ai AI Ahora",
+        "description": "Preguntas comunes sobre producer ai AI, cómo funciona el generador de música con IA, precios y uso comercial.",
+        "questions": [
+            {
+                "answer": "producer ai AI es un generador de música con IA que convierte texto o letras en canciones completas. Describe el género, el estado de ánimo y los instrumentos que quieras — la IA creará una pista profesional con voces en segundos.",
+                "question": "¿Qué es producer ai AI y cómo funciona?"
+            },
+            {
+                "answer": "No — producer ai AI está diseñado para todos. Solo describe la música que quieras en inglés sencillo, y la IA creará la pista. No se necesitan instrumentos, software ni conocimientos previos.",
+                "question": "¿Necesito experiencia musical para usar producer ai?"
+            },
+            {
+                "answer": "Sí — cada canción creada con producer ai es sin derechos de autor y autorizada para uso comercial en YouTube, podcasts, anuncios, juegos y plataformas de transmisión.",
+                "question": "¿Puedo usar la música generada por IA con fines comerciales?"
+            },
+            {
+                "answer": "Descarga tus canciones en formato MP3 o WAV. Todas las pistas son de alta calidad y listas para usar en cualquier proyecto o plataforma.",
+                "question": "¿Qué formatos de audio puedo descargar?"
+            },
+            {
+                "answer": "producer ai generalmente entrega una canción completa en 30–60 segundos. El tiempo de generación puede variar ligeramente según la complejidad y la demanda.",
+                "question": "¿Cuánto tarda en generarse una canción?"
+            },
+            {
+                "answer": "Sí — la versión gratuita de producer ai te otorga créditos para comenzar a crear de inmediato sin necesidad de tarjeta de crédito. Actualiza en cualquier momento para desbloquear más funcionalidades.",
+                "question": "¿Hay una versión gratuita de producer ai?"
+            },
+            {
+                "answer": "producer ai AI admite pop, rock, jazz, electrónico, lo-fi, hip hop, clásica, R&B y más. También puedes personalizar los instrumentos, el tempo y el estado de ánimo.",
+                "question": "¿Qué estilos musicales puedo crear con producer ai AI?"
+            },
+            {
+                "answer": "Sí — pega tus letras o poemas y producer ai genera una canción completa con voces que canten tus palabras. Elige el género y estilo que se adapten.",
+                "question": "¿Puedo subir mis propias letras para crear una canción?"
+            },
+            {
+                "answer": "Cada generación usa créditos. Los usuarios gratuitos obtienen créditos para comenzar, mientras que los planes pagos ofrecen asignaciones mensuales o anuales. Los paquetes de créditos únicos nunca caducan.",
+                "question": "¿Cuántas canciones puedo crear con mi plan?"
+            },
+            {
+                "answer": "producer ai combina velocidad, calidad y derechos comerciales. Las canciones se generan en menos de un minuto, la salida es de calidad de estudio y cada pista incluye una licencia comercial completa — todo desde una simple indicación de texto.",
+                "question": "¿Qué hace que producer ai sea diferente de otras herramientas de música con IA?"
+            }
+        ],
+        "stats": {
+            "cities_served": "Músicos Felices",
+            "design_time": "Tiempo de generación en segundos",
+            "gardens_designed": "Canciones de IA Generadas"
+        },
+        "title": "Preguntas frecuentes sobre producer ai AI"
+    },
+    "featured_tools": {
+        "badge": "Más herramientas musicales",
+        "description": "Navega entre las páginas dedicadas de los modelos de música y compara diferentes flujos de creación sin volver a la página de inicio.",
+        "title": "Explora más herramientas de música con IA"
+    },
+    "footer": {
+        "blog": "Blog",
+        "brand_description": "producer ai es la plataforma de generador de música con IA que convierte tus ideas en canciones profesionales. Crea, descarga y comparte música sin derechos de autor con producer ai AI.",
+        "copyright": "2025 producer ai. Todos los derechos reservados.",
+        "privacy_policy": "Política de Privacidad",
+        "terms_of_service": "Términos del Servicio"
+    },
+    "garden_styles": {
+        "description": "El generador de música con IA ofrece diversos estilos musicales para crear impresionantes canciones de IA desde solicitudes de texto. Descubre el poder del generador de música con IA para todas tus necesidades de generación de música con IA y composición creativa.",
+        "styles": [
+            {
+                "image": "/imgs/showcases/1.webp",
+                "name": "Fotorrealista"
+            },
+            {
+                "image": "/imgs/showcases/2.webp",
+                "name": "Arte digital"
+            },
+            {
+                "image": "/imgs/showcases/3.webp",
+                "name": "Pintura al óleo"
+            },
+            {
+                "image": "/imgs/showcases/4.webp",
+                "name": "Estilo Anime"
+            },
+            {
+                "image": "/imgs/showcases/5.webp",
+                "name": "Arte de fantasía"
+            },
+            {
+                "image": "/imgs/showcases/6.webp",
+                "name": "Cyberpunk"
+            },
+            {
+                "image": "/imgs/showcases/7.webp",
+                "name": "Acuarela"
+            },
+            {
+                "image": "/imgs/showcases/8.webp",
+                "name": "Arte Abstracto"
+            }
+        ],
+        "title": "Estilos del Generador de Música con IA"
+    },
+    "header": {
+        "add_credits": "Agregar Créditos",
+        "claim_now": "Reclamar ahora",
+        "credits_remaining": "{count} Créditos",
+        "for_free": "De forma gratuita",
+        "free_credits": "Créditos gratuitos",
+        "free_credits_tooltip_desc": "Inicia sesión para reclamar {count} Créditos gratuitos y prueba el generador de música con IA ahora.",
+        "free_credits_tooltip_title": "Obtener Créditos gratuitos",
+        "get_free_credits": "Obtén {count} créditos",
+        "get_more_credits_desc": "Ir a Precios para agregar más créditos",
+        "get_more_credits_title": "Obtener más créditos",
+        "home": "Inicio",
+        "my_creations": "Mis creaciones",
+        "showcase": "Vitrina"
+    },
+    "hero": {
+        "ai_badge": "Generador de Música con IA",
+        "banner": "¡Inicia sesión para obtener créditos gratuitos! & Prueba el generador de música con IA, una nueva herramienta de creación de música con IA!",
+        "button": "Comienza a crear música con IA",
+        "description": "Verás cómo tu imaginación cobra vida mientras el generador de música con IA convierte tus descripciones de texto en canciones impresionantes. Crea música única a partir de indicaciones simples en segundos con nuestra plataforma de generación avanzada.",
+        "social_users": "de más de 99 usuarios felices • más de 30 reseñas verificadas",
+        "subtitle": "Generación de música con IA • Plataforma musical creativa",
+        "title": "Generador de Música con IA Gratuito en Línea"
+    },
+    "how_it_works": {
+        "description": "Nuestra herramienta gratuita en línea para crear música con IA transforma tus ideas en canciones completas al instante. No se necesitan conocimientos musicales — solo describe tu visión y descarga pistas de calidad de estudio.",
+        "steps": {
+            "generate": {
+                "description": "Haz clic en \"Generar\" y observa cómo el crear música con IA crea tu canción en 30-60 segundos. Previsualiza tu pista, realiza ajustes si es necesario, luego descarga en formato MP3 de alta calidad — empieza de forma completamente gratuita.",
+                "title": "Paso 3: Genera y descarga al instante"
+            },
+            "style": {
+                "description": "Elige tu género, estilo vocal y estado de ánimo preferidos. El creador de música con IA gratuito en línea te permite ajustar cada aspecto — desde el tempo hasta los instrumentos — dándote control creativo total sobre la generación de tu música.",
+                "title": "Paso 2: Personaliza la configuración de tu música"
+            },
+            "upload": {
+                "description": "Escribe tus letras, la descripción de la canción o el estilo musical en el crear música con IA. Ya sea que tengas letras completas o solo una indicación simple como \"canción pop alegre\", nuestra herramienta gratuita en línea entiende tu visión creativa.",
+                "title": "Paso 1: Ingresa tus letras o idea musical"
+            }
+        },
+        "subtitle": "Cómo funciona",
+        "title": "3 pasos sencillos para crear música con IA en línea"
+    },
+    "metadata": {
+        "description": "Genera música de IA profesional al instante con nuestra herramienta gratuita en línea. Crea canciones personalizadas desde solicitudes de texto y letras. Generación de música impulsada por IA con descargas sin derechos de autor. Comienza a crear música en segundos.",
+        "title": "Herramienta gratuita en línea para crear canciones y música con el generador de música con IA"
+    },
+    "music_gallery": {
+        "description": "Escucha lo que los usuarios gratuitos de producer ai están creando. Estas pistas generadas por IA muestran la gama y la calidad que puedes esperar — desde beats lo-fi hasta producciones pop completas.",
+        "title": "Escucha las demos de producer ai"
+    },
+    "my_credits": {
+        "left_tip": "Créditos Restantes: {left_credits}",
+        "no_credits": "Sin registros de créditos",
+        "recharge": "Recargar",
+        "table": {
+            "credits": "Créditos",
+            "trans_no": "Número de transacción",
+            "trans_type": "Tipo",
+            "updated_at": "Actualizado el"
+        },
+        "title": "Mis Créditos"
+    },
+    "my_images": {
+        "copy": "Copiar",
+        "credits_used": "Créditos utilizados",
+        "download": "Descargar",
+        "elements": "Detalles de la generación",
+        "generation_date": "Generado",
+        "no_images": "Aún no se han creado canciones con el generador de música con IA",
+        "status": "Estado",
+        "theme": "Estilo",
+        "title": "Mis Imágenes Generadas por IA"
+    },
+    "my_orders": {
+        "description": "Ver tu historial de pedidos",
+        "no_orders": "No se encontraron pedidos",
+        "table": {
+            "amount": "Monto",
+            "email": "Correo electrónico",
+            "order_no": "Número de pedido",
+            "paid_at": "Pagado en",
+            "product_name": "Producto"
+        },
+        "title": "Mis pedidos"
+    },
+    "popular_uses": {
+        "description": "Explora las formas más comunes en que los creadores usan el generador de música con IA, desde la generación de música de fondo hasta la creación de canciones originales y la producción de pistas de calidad en línea.",
+        "title": "Usos populares del generador de música con IA",
+        "uses": {
+            "avatar": {
+                "description": "Diseña canciones únicas para cualquier propósito. El generador de música con IA crea pistas musicales personalizadas a partir de descripciones de texto simples y preferencias de estilo.",
+                "title": "Creación de canciones originales usando el generador de música con IA"
+            },
+            "background": {
+                "description": "Crea música de fondo al instante con el generador de música con IA. Ideal para vídeos de YouTube, podcasts o proyectos creativos que necesiten bandas sonoras originales.",
+                "title": "Música Sin Derechos de Autor con el Generador de Música con IA Gratuito en Línea"
+            },
+            "ecommerce": {
+                "description": "Crea música de fondo profesional en segundos. El generador de música con IA ayuda a los creadores de contenido a diseñar pistas limpias y sin derechos de autor para vídeos y anuncios.",
+                "title": "Música de fondo para vídeos con el generador de música con IA."
+            },
+            "restoration": {
+                "description": "Mejora las pistas existentes con herramientas impulsadas por IA. El generador de música con IA ayuda a mejorar la calidad de audio, agregar instrumentos y refinar arreglos musicales con facilidad.",
+                "title": "Mejora de la música usando el generador de música con IA."
+            },
+            "text_editing": {
+                "description": "Transforma tus letras en canciones completas sin problemas. El generador de música con IA convierte texto en pistas musicales profesionales con voces e instrumentación.",
+                "title": "Conversión de letras a música con generador de música con IA"
+            },
+            "tryon": {
+                "description": "Genera pistas musicales personalizadas para cualquier proyecto. El generador de música con IA crea composiciones personalizadas que se adaptan a tu visión creativa y preferencias de estilo.",
+                "title": "Creación de música personalizada impulsada por el generador de música con IA"
+            }
+        }
+    },
+    "powerful_features": {
+        "description": "Generación de pistas múltiples con IA, síntesis de voces, separar voz e instrumentos y licencia comercial completa — todo lo que necesitan los creadores serios en una sola plataforma.",
+        "features": {
+            "advanced_ai": {
+                "description": "producer ai combina texto a música con IA, conversión de letras a canción, extensión de pistas, covers con IA y separar voz e instrumentos en una sola herramienta. Genera, edita y exporta canciones con IA profesionales desde un único espacio de trabajo.",
+                "title": "Plataforma de generador de música con IA todo en uno"
+            },
+            "audio_export": {
+                "description": "Descarga pistas de IA en WAV o MP3 de alta resolución con las pistas individuales de los instrumentos. Audio profesional de 44.1kHz listo para Spotify, YouTube y transmisiones.",
+                "title": "Exportación de Calidad de Estudio con Todas las Pistas Individuales"
+            },
+            "collaborative": {
+                "description": "Comparte tus creaciones de producer ai, descubre pistas de IA tendencia y conecta con una comunidad global de productores de música con IA.",
+                "title": "Comunidad de Música con IA y Descubrimiento de Pistas"
+            },
+            "commercial_license": {
+                "description": "Cada pista de producer ai incluye derechos comerciales completos. Úsala en YouTube, podcasts, anuncios y películas — 100% seguro por derechos de autor sin costos adicionales.",
+                "title": "Música sin derechos de autor con licencia comercial completa"
+            },
+            "real_time": {
+                "description": "Crea canciones completas en menos de un minuto. Extiende pistas, crea portadas y separa voz e instrumentos instantáneamente con uno de los creadores de música con IA más rápidos en línea.",
+                "title": "Genera canciones con IA en 30 segundos"
+            },
+            "vocal_synthesis": {
+                "description": "Voces de IA naturales y expresivas en múltiples idiomas y estilos. Elige tonos vocales masculinos, femeninos o personalizados con entrega emocional — no necesitas un cantante de estudio.",
+                "title": "Síntesis de voces con IA y Estudio de voz"
+            }
+        },
+        "title": "Características Premium de producer ai – Plataforma de Música con IA"
+    },
+    "pricing": {
+        "annual_badge": {
+            "save_tag": "Ahorra un 20%",
+            "title": "Tiempo limitado: Ahorra un 20% con la facturación anual"
+        },
+        "cancel_anytime": "Cancelar en cualquier momento",
+        "cancel_support_prefix": "Cancelar la suscripción, por favor contacta al correo de soporte:",
+        "countdown": {
+            "black_friday_special": "Solo quedan {count} plazas",
+            "hours": "horas",
+            "limited_offer": "Oferta limitada",
+            "minutes": "min",
+            "save_50_annual": "Obtén un 50% de descuento en la suscripción anual",
+            "seconds": "segundos",
+            "subtitle": "No te pierdas nuestra venta más grande!",
+            "title": "Oferta por tiempo limitado finaliza en:"
+        },
+        "credit_pack": {
+            "credits": "{count} créditos",
+            "never_expires": "Nunca expira"
+        },
+        "credits_per_month": "CRÉDITOS POR MES",
+        "credits_per_week": "CRÉDITOS POR SEMANA",
+        "credits_per_year": "CRÉDITOS POR AÑO",
+        "custom_price_label": "PRECIO PERSONALIZADO",
+        "description": "Elige el plan ideal para crear música con IA impresionante con el generador de música con IA.",
+        "groups": [
+            {
+                "description": "Ahorra un 20%",
+                "label": "Ahorra un 20%",
+                "name": "yearly",
+                "title": "Anualmente"
+            },
+            {
+                "description": "Pago por uso",
+                "name": "monthly",
+                "title": "Mensual"
+            },
+            {
+                "description": "Pruébalo",
+                "name": "weekly",
+                "title": "Semanal"
+            },
+            {
+                "description": "Compra única",
+                "name": "one-time",
+                "title": "Una Vez"
+            }
+        ],
+        "offer_banner": {
+            "badge_active": "Activo",
+            "badge_limited": "Oferta por tiempo limitado",
+            "cta": "Obtener Plan Anual",
+            "cta_aria": "Cambia al plan anual y desplázate hasta la sección de precios",
+            "discount": "50%",
+            "live": "EN VIVO",
+            "pill_cancel": "Cancelar en cualquier momento",
+            "pill_money_back": "Devolución de dinero en 30 días",
+            "pill_no_fees": "Sin tarifas de configuración",
+            "rating": "Calificación de 4.9/5.0",
+            "social_proof": "Únete a los más de 10.000 usuarios que se actualizaron a Pro",
+            "subtitle": "Asegura el mejor precio con nuestro descuento anual por tiempo limitado.",
+            "title": "Ahorra en Planes Anuales",
+            "upgraded_today": "{count}+ se han actualizado hoy"
+        },
+        "one_time_description": "Paga a medida que usas: compra créditos cuando lo necesites, los créditos nunca expiran",
+        "payment": {
+            "more": "Más",
+            "title_prefix": "Paga de forma segura con"
+        },
+        "paywall_notice": "Créditos insuficientes. Actualiza ahora para continuar — los planes anuales ahorran un 20%.",
+        "plans": [
+            {
+                "button_title": "Comenzar",
+                "description": "Experimenta la magia de la generación de música con IA",
+                "features": [
+                    "10 créditos",
+                    "Texto y letras a música con IA",
+                    "Extender Música",
+                    "Cola de generación compartida",
+                    "Generaciones públicas",
+                    "Desplazamiento de letras",
+                    "Compartir música",
+                    "Almacenamiento en nube de 7 días"
+                ],
+                "features_title": "Incluye:",
+                "group": "yearly",
+                "label": "GRATIS",
+                "not_included": [
+                    "Licencia comercial",
+                    "Acceso al último modelo",
+                    "Sube música para extenderla",
+                    "Canción cover",
+                    "Generador de letras de canciones con IA",
+                    "Agregar pistas de música",
+                    "Carga de audio (no disponible)",
+                    "Descargar MP3/WAV",
+                    "Soporte prioritario por correo electrónico"
+                ],
+                "not_included_title": "No incluye:",
+                "price": "Gratuito",
+                "tip": "",
+                "title": "Gratuito",
+                "unit": ""
+            },
+            {
+                "button_title": "Suscríbete ahora",
+                "description": "Plan Pro Anual con valor máximo",
+                "features": [
+                    "1800 créditos por mes",
+                    "2400 canciones por mes",
+                    "Todos los modelos y herramientas con un precio unificado de 3 créditos",
+                    "Acceso al último modelo",
+                    "Texto y letras a música con IA",
+                    "Generador de letras de canciones con IA",
+                    "Extender y cover de canción",
+                    "Sube música para extenderla",
+                    "Agregar pistas de música",
+                    "Carga de audio (hasta 8 minutos por pista)",
+                    "Eliminador de voces (precio estándar)",
+                    "Separador de pistas (precio estándar)",
+                    "Generaciones privadas",
+                    "Almacenamiento en nube permanente",
+                    "Descargar MP3 y WAV",
+                    "Licencia comercial",
+                    "Soporte prioritario por correo electrónico",
+                    "Gerações simultâneas ilimitadas",
+                    "Más funciones (próximamente)"
+                ],
+                "features_title": "Incluye:",
+                "group": "yearly",
+                "label": "Mejor valor",
+                "price": "$29.99",
+                "tip": "La mayoría de las funciones solo cuestan 3 créditos con el Plan Pro Anual; El Eliminador de Voces y el Stem Splitter usan precios estándar.",
+                "title": "Pro",
+                "unit": "/mes+"
+            },
+            {
+                "button_title": "Suscríbete ahora",
+                "description": "Facturación anual con más beneficios",
+                "features": [
+                    "300 créditos por mes (400 canciones)",
+                    "Acceso al último modelo",
+                    "Texto y letras a música con IA",
+                    "Generador de letras de canciones con IA",
+                    "Extender y cover de canción",
+                    "Sube música para extenderla",
+                    "Agregar pistas de música",
+                    "Carga de audio (hasta 4 minutos por pista)",
+                    "Generaciones privadas",
+                    "Almacenamiento en nube de 365 días",
+                    "Descargar MP3",
+                    "2 gerações simultâneas"
+                ],
+                "features_title": "Incluye:",
+                "group": "yearly",
+                "label": "50% DESCUENTO",
+                "not_included": [
+                    "Descargar WAV",
+                    "Soporte prioritario por correo electrónico",
+                    "Licencia comercial",
+                    "Eliminador de voces",
+                    "Separador de pistas"
+                ],
+                "not_included_title": "No incluye:",
+                "price": "$7.99",
+                "tip": "Ahorra un 20% con la facturación anual",
+                "title": "Lite",
+                "unit": "/mes"
+            },
+            {
+                "button_title": "Comenzar",
+                "description": "Experimenta la magia de la generación de música con IA",
+                "features": [
+                    "10 créditos",
+                    "Texto y letras a música con IA",
+                    "Extender Música",
+                    "Cola de generación compartida",
+                    "Generaciones públicas",
+                    "Desplazamiento de letras",
+                    "Compartir música",
+                    "Almacenamiento en nube de 7 días"
+                ],
+                "features_title": "Incluye:",
+                "group": "monthly",
+                "label": "GRATIS",
+                "not_included": [
+                    "Licencia comercial",
+                    "Acceso al último modelo",
+                    "Sube música para extenderla",
+                    "Canción cover",
+                    "Generador de letras de canciones con IA",
+                    "Agregar pistas de música",
+                    "Carga de audio (no disponible)",
+                    "Descargar MP3/WAV",
+                    "Soporte prioritario por correo electrónico"
+                ],
+                "not_included_title": "No incluye:",
+                "price": "Gratuito",
+                "tip": "",
+                "title": "Gratuito",
+                "unit": ""
+            },
+            {
+                "button_title": "Suscríbete ahora",
+                "description": "Para creadores y profesionales",
+                "features": [
+                    "2500 créditos por mes",
+                    "Todos los modelos y herramientas con precio unificado",
+                    "Acceso al último modelo",
+                    "Texto y letras a música con IA",
+                    "Generador de letras de canciones con IA",
+                    "Extender y cover de canción",
+                    "Sube música para extenderla",
+                    "Agregar pistas de música",
+                    "Carga de audio (hasta 8 minutos por pista)",
+                    "Eliminador de voces",
+                    "Separador de pistas",
+                    "Generaciones privadas",
+                    "Almacenamiento en nube de 90 días",
+                    "Descargar MP3 y WAV",
+                    "Licencia comercial",
+                    "Soporte prioritario por correo electrónico",
+                    "Gerações simultâneas ilimitadas"
+                ],
+                "features_title": "Incluye:",
+                "group": "monthly",
+                "label": "Mejor valor",
+                "price": "$29.90",
+                "tip": "",
+                "title": "Pro",
+                "unit": "/mes+"
+            },
+            {
+                "button_title": "Suscríbete ahora",
+                "description": "Perfecto para creadores individuales",
+                "features": [
+                    "800 créditos por mes",
+                    "80 generaciones por mes",
+                    "160 canciones por mes",
+                    "Acceso al último modelo",
+                    "Texto y letras a música con IA",
+                    "Generador de letras de canciones con IA",
+                    "Extender y cover de canción",
+                    "Sube música para extenderla",
+                    "Agregar pistas de música",
+                    "Carga de audio (hasta 4 minutos por pista)",
+                    "Generaciones privadas",
+                    "Almacenamiento en nube de 30 días",
+                    "Descargar MP3",
+                    "2 gerações simultâneas"
+                ],
+                "features_title": "Incluye:",
+                "group": "monthly",
+                "not_included": [
+                    "Descargar WAV",
+                    "Soporte prioritario por correo electrónico",
+                    "Licencia comercial"
+                ],
+                "not_included_title": "No incluye:",
+                "price": "$9.90",
+                "tip": "",
+                "title": "Lite",
+                "unit": "/mes"
+            },
+            {
+                "button_title": "Comenzar",
+                "description": "Experimenta la magia de la generación de música con IA",
+                "features": [
+                    "10 créditos",
+                    "Texto y letras a música con IA",
+                    "Extender Música",
+                    "Cola de generación compartida",
+                    "Generaciones públicas",
+                    "Desplazamiento de letras",
+                    "Compartir música",
+                    "Almacenamiento en nube de 7 días"
+                ],
+                "features_title": "Incluye:",
+                "group": "weekly",
+                "label": "GRATIS",
+                "not_included": [
+                    "Licencia comercial",
+                    "Acceso al último modelo",
+                    "Sube música para extenderla",
+                    "Canción cover",
+                    "Generador de letras de canciones con IA",
+                    "Agregar pistas de música",
+                    "Carga de audio (no disponible)",
+                    "Descargar MP3/WAV",
+                    "Soporte prioritario por correo electrónico"
+                ],
+                "not_included_title": "No incluye:",
+                "price": "Gratuito",
+                "tip": "",
+                "title": "Gratuito",
+                "unit": ""
+            },
+            {
+                "button_title": "Prueba ahora",
+                "description": "Para creadores y profesionales",
+                "features": [
+                    "200 créditos por semana",
+                    "Todos los modelos y herramientas con precio unificado",
+                    "Acceso al último modelo",
+                    "Texto y letras a música con IA",
+                    "Generador de letras de canciones con IA",
+                    "Extender y cover de canción",
+                    "Sube música para extenderla",
+                    "Agregar pistas de música",
+                    "Carga de audio (hasta 4 minutos por pista)",
+                    "Eliminador de voces",
+                    "Separador de pistas",
+                    "Generaciones privadas",
+                    "Almacenamiento en nube de 14 días",
+                    "Descargar MP3 y WAV",
+                    "Licencia comercial",
+                    "2 gerações simultâneas"
+                ],
+                "features_title": "Incluye:",
+                "group": "weekly",
+                "label": "Mejor valor",
+                "price": "$7.99",
+                "tip": "",
+                "title": "Pro",
+                "unit": "/semana+"
+            },
+            {
+                "button_title": "Prueba ahora",
+                "description": "Perfecto para probar semanalmente",
+                "features": [
+                    "75 créditos por semana",
+                    "Acceso al último modelo",
+                    "Texto y letras a música con IA",
+                    "Generador de letras de canciones con IA",
+                    "Extender y cover de canción",
+                    "Sube música para extenderla",
+                    "Agregar pistas de música",
+                    "Carga de audio (hasta 2 minutos por pista)",
+                    "Generaciones privadas",
+                    "Almacenamiento en nube de 7 días",
+                    "Descargar MP3",
+                    "1 geração simultânea"
+                ],
+                "features_title": "Incluye:",
+                "group": "weekly",
+                "not_included": [
+                    "Descargar WAV",
+                    "Soporte prioritario por correo electrónico",
+                    "Licencia comercial"
+                ],
+                "not_included_title": "No incluye:",
+                "price": "$2.99",
+                "tip": "",
+                "title": "Lite",
+                "unit": "/semana"
+            },
+            {
+                "button_title": "Compra ahora",
+                "description": "Ideal para uso ocasional",
+                "features": [
+                    "Paquete Inicial del Generador de Música con IA",
+                    "1000 créditos",
+                    "100 generaciones",
+                    "200 canciones",
+                    "Generación de música con el generador de música con IA",
+                    "Descargas ilimitadas de música con el generador de música con IA",
+                    "Historial permanente de música del generador de música con IA"
+                ],
+                "features_title": "Perfecto para empezar:",
+                "group": "one-time",
+                "price": "$20.00",
+                "tip": "",
+                "title": "Paquete Inicial"
+            },
+            {
+                "button_title": "Compra ahora",
+                "description": "Ideal para creadores profesionales",
+                "features": [
+                    "Paquete de Crecimiento del Generador de Música con IA",
+                    "3000 créditos",
+                    "Generación de música con el generador de música con IA",
+                    "Descargas ilimitadas de música con el generador de música con IA",
+                    "Historial permanente de música del generador de música con IA"
+                ],
+                "features_title": "Todo lo incluido en el paquete Inicial, además:",
+                "group": "one-time",
+                "label": "Más populares",
+                "price": "$50.00",
+                "tip": "",
+                "title": "Paquete de Crecimiento"
+            },
+            {
+                "button_title": "Compra ahora",
+                "description": "Mejor relación calidad-precio para empresas y usuarios frecuentes",
+                "features": [
+                    "Paquete Profesional del Generador de Música con IA",
+                    "8000 créditos",
+                    "Generación de música con el generador de música con IA",
+                    "Descargas ilimitadas de música con el generador de música con IA",
+                    "Historial permanente de música del generador de música con IA",
+                    "Licencia de uso comercial"
+                ],
+                "features_title": "Todo lo incluido en el paquete de Crecimiento, además:",
+                "group": "one-time",
+                "price": "$100.00",
+                "tip": "",
+                "title": "Paquete Profesional"
+            },
+            {
+                "button_title": "Compra ahora",
+                "description": "Mejor relación calidad-precio para empresas y usuarios frecuentes",
+                "features": [
+                    "Paquete Empresarial del Generador de Música con IA",
+                    "20000 créditos",
+                    "Generación de música con el generador de música con IA",
+                    "Descargas ilimitadas de música con el generador de música con IA",
+                    "Historial permanente de música del generador de música con IA",
+                    "Licencia de uso comercial"
+                ],
+                "features_title": "Todo lo incluido en el plan Profesional, además:",
+                "group": "one-time",
+                "price": "$200.00",
+                "tip": "",
+                "title": "Paquete Empresarial"
+            },
+            {
+                "button_title": "Compra ahora",
+                "description": "Valor máximo para equipos",
+                "features": [
+                    "Paquete Empresarial del Generador de Música con IA",
+                    "100000 créditos",
+                    "Generación de música con el generador de música con IA",
+                    "Descargas ilimitadas de música con el generador de música con IA",
+                    "Historial permanente de música del generador de música con IA",
+                    "Licencia de uso comercial"
+                ],
+                "features_title": "Todo lo incluido en el paquete Empresarial, además:",
+                "group": "one-time",
+                "price": "$800.00",
+                "tip": "",
+                "title": "Paquete Empresarial"
+            }
+        ],
+        "save_50": "Ahorra un 20%",
+        "songs_per_month": "CANCIONES POR MES",
+        "songs_per_week": "CANCIONES POR SEMANA",
+        "songs_per_year": "CANCIONES POR AÑO",
+        "title": "Precios sencillos y transparentes",
+        "yearly_credits": "{count} créditos/año"
+    },
+    "pricing_faq": {
+        "description": "Obtén respuestas a las preguntas frecuentes sobre nuestros planes de precios y el sistema de créditos",
+        "questions": [
+            {
+                "answer": "10 créditos generan 1 imagen de alta calidad. Los créditos se rellenan automáticamente al inicio de cada ciclo de facturación: mensuales para planes mensuales, de una vez para planes anuales. Los paquetes de créditos únicos nunca caducan.",
+                "question": "¿Qué son los créditos y cómo funcionan?"
+            },
+            {
+                "answer": "Sí, puedes actualizar o degradar tu plan en cualquier momento. Las actualizaciones entran en vigor de inmediato, mientras que las degradaciones lo harán en el próximo ciclo de facturación. Tus créditos actuales seguirán disponibles.",
+                "question": "Posso alterar meu plano a qualquer momento?"
+            },
+            {
+                "answer": "Los créditos de los planes mensuales no se acumulan para el mes siguiente. Los créditos de los planes anuales son válidos durante todo el período de suscripción. Los paquetes de créditos únicos nunca caducan. Recomendamos elegir un plan según tus necesidades de uso reales.",
+                "question": "¿Se acumulan los créditos no utilizados?"
+            },
+            {
+                "answer": "Aceptamos tarjetas de crédito, tarjetas de débito y varios métodos de pago adicionales a través de Stripe. Todos los pagos se procesan de forma segura mediante nuestros partners de pago de confianza.",
+                "question": "¿Qué métodos de pago son compatibles?"
+            },
+            {
+                "answer": "Sí, puedes cancelar tu suscripción en cualquier momento. Seguirás teniendo acceso a los beneficios de tu plan hasta el final de tu período de facturación actual. Para obtener ayuda con la cancelación, contacta a nuestro equipo de soporte.",
+                "question": "¿Puedo cancelar mi suscripción en cualquier momento?"
+            },
+            {
+                "answer": "Los planes anuales ofrecen un ahorro significativo: hasta un 20% menos en comparación con la facturación mensual. Los planes mensuales te dan flexibilidad con un compromiso mes a mes, mientras que los planes anuales ofrecen un mejor valor para los usuarios a largo plazo.",
+                "question": "¿Cuál es la diferencia entre los planes mensuales y anuales?"
+            },
+            {
+                "answer": "Los paquetes de créditos de pago único son perfectos si no necesitas créditos mensuales regulares. Pagas una sola vez y obtienes créditos que nunca expiran. Son ideales para usuarios ocasionales o quienes quieren probar nuestro servicio sin suscripción.",
+                "question": "¿Cómo funcionan los paquetes de créditos únicos?"
+            },
+            {
+                "answer": "Si te quedas sin créditos, puedes esperar tu próximo ciclo de facturación (para planes de suscripción) o comprar paquetes de créditos únicos adicionales. También puedes actualizar tu plan para obtener más créditos mensuales.",
+                "question": "¿Qué pasa si me quedo sin créditos?"
+            },
+            {
+                "answer": "No, no hay tarifas ocultas. El precio que ves es exactamente lo que pagarás. Todos los impuestos y tarifas de procesamiento se muestran claramente durante el pago antes de completar tu compra.",
+                "question": "¿Hay tarifas ocultas?"
+            },
+            {
+                "answer": "Sí, todos nuestros planes pagos incluyen derechos de uso comercial. Puedes usar las imágenes generadas por IA para fines empresariales, marketing, redes sociales y otras aplicaciones comerciales. Las imágenes de prueba gratuitas pueden tener restricciones de uso.",
+                "question": "¿Puedo usar las imágenes generadas con fines comerciales?"
+            }
+        ],
+        "support": {
+            "description": "¿No encuentras la respuesta que buscas? Nuestro equipo de soporte está listo para ayudarte.",
+            "title": "¿Tienes más preguntas? Estamos aquí para ayudarte"
+        },
+        "title": "Perguntas Frequentes"
+    },
+    "showcase": {
+        "cta": {
+            "try_now": "Prueba ahora"
+        },
+        "description": "Explora las canciones creadas por nuestra comunidad usando producer ai AI. Inspírate con pistas originales, covers y composiciones hechas desde simples solicitudes de texto.",
+        "filters": {
+            "all": "Todas",
+            "anime": "Jazz",
+            "creative": "Hip Hop",
+            "landscape": "Electrónico",
+            "portrait": "Pop",
+            "product": "Lo-Fi"
+        },
+        "gallery": {
+            "date_label": "Data",
+            "likes_label": "Me gusta",
+            "prompt_label": "Prompt:",
+            "try_this": "Prueba esto"
+        },
+        "gallery_description": "Canciones originales creadas por nuestra comunidad usando producer ai AI y producer ai Generator",
+        "gallery_title": "Galería de Muestras",
+        "load_more": "Cargar más",
+        "ready_section": {
+            "button": "Comenzar a crear",
+            "description": "Únete a miles de creadores que usan producer ai para convertir su imaginación en realidad",
+            "title": "¿Listo para crear tu obra maestra?"
+        },
+        "subtitle": "Destacado en la comunidad",
+        "title": "Muestra de la comunidad - Galería de producer ai AI"
+    },
+    "sidebar": {
+        "ai_lyrics_generator": "Generador de letras de canciones con IA",
+        "ai_music_extender": "Extensor de música con IA",
+        "credits_card_button": "Agregar más créditos",
+        "credits_card_description": "Obtén más créditos para seguir creando",
+        "credits_card_title": "Tus créditos",
+        "credits_remaining": "{count} créditos restantes",
+        "email": "Correo electrónico",
+        "flow_music": "producer ai",
+        "home": "Inicio",
+        "my_creations": "Mis creaciones",
+        "save_discount": "Ahorra un 20%",
+        "tools": "Herramientas",
+        "upgrade_card_button": "Actualizar ahora",
+        "upgrade_card_description": "Obtén acceso ilimitado a todas las funcionalidades",
+        "upgrade_card_discount": "20% DESCUENTO",
+        "upgrade_card_title": "Desbloquear Premium",
+        "upgrade_plan": "Actualizar Plan"
+    },
+    "sign_modal": {
+        "bonus_banner": "Inicia sesión ahora y obtén créditos gratuitos!",
+        "cancel_title": "Cancelar",
+        "close_title": "Cerrar",
+        "continue": "Continuar",
+        "email_placeholder": "Ingresa tu correo electrónico aquí",
+        "email_sign_in": "Iniciar sesión con correo electrónico",
+        "email_title": "Correo electrónico",
+        "forgot_password": "¿Olvidaste tu contraseña?",
+        "github_sign_in": "Iniciar sesión con GitHub",
+        "google_sign_in": "Iniciar sesión con Google",
+        "no_account": "¿No tienes una cuenta?",
+        "or": "O",
+        "password_placeholder": "Ingresa tu contraseña aquí",
+        "password_title": "Contraseña",
+        "sign_in_description": "Inicia sesión en tu cuenta",
+        "sign_in_title": "Iniciar Sesión",
+        "sign_up_description": "Crear una cuenta",
+        "sign_up_title": "Regístrate"
+    },
+    "testimonials": {
+        "description": "Únete a miles de creadores que usan producer ai APP para producir canciones originales. Esto es lo que dicen sobre la calidad, la velocidad y la facilidad de la generación de música con IA.",
+        "reviews": [
+            {
+                "location": "Creador de Videos",
+                "name": "Sarah Mitchell",
+                "quote": "Estaba escéptico sobre la música con IA, pero producer ai me convenció. La calidad es profesional y tarda solo segundos. Ahora la uso para todos mis proyectos de video."
+            },
+            {
+                "location": "Productor de Contenido",
+                "name": "Michael R.",
+                "quote": "Solo la licencia de música sin derechos de autor me ahorra horas de búsqueda de pistas de fondo. La app producer ai es ahora mi opción preferida para música segura por derechos de autor."
+            },
+            {
+                "location": "Creador de podcasts",
+                "name": "Lisa Kim",
+                "quote": "La introducción generada por IA para mi podcast fue perfecta desde el primer momento. Mi audiencia elogió la nueva música en pocos días."
+            },
+            {
+                "location": "Creador de YouTube",
+                "name": "David L.",
+                "quote": "producer ai AI define el ambiente perfecto para cada vídeo, siempre. Ya no me estreso por la música de fondo — simplemente funciona."
+            },
+            {
+                "location": "Músico principiante",
+                "name": "Emma J.",
+                "quote": "No tengo ningún conocimiento musical, pero he creado canciones de las que estoy realmente orgulloso. producer ai Generator lo hace posible para cualquiera."
+            },
+            {
+                "location": "Productor independiente",
+                "name": "James Thompson",
+                "quote": "Mis clientes no se creen que estas pistas se hayan hecho a partir de una descripción de texto. La calidad de los resultados iguala a los estudios profesionales, pero cuesta una fracción del precio."
+            }
+        ],
+        "title": "Lo que los usuarios dicen de producer ai APP"
+    },
+    "transformations": {
+        "badge": "Plataforma producer ai AI",
+        "cta_description": "Comienza con producer ai free — no se necesita tarjeta de crédito. Explora las funciones de producer ai AI y actualiza en cualquier momento.",
+        "cta_title": "¿Listo para crear tu primera canción con IA?",
+        "description": "Ver lo que se puede crear con el plan gratuito de producer ai — desde la generación de texto a música hasta las portadas de canciones con IA y la producción de pistas múltiples. Cada herramienta es gratuita para empezar, impulsada por producer ai AI.",
+        "examples": [
+            {
+                "cta": "Crear canción con IA de forma gratuita",
+                "description": "Describe cualquier idea musical en palabras sencillas y producer ai AI creará una canción completa con voces e instrumentos. Escribe «pop enérgico» o «orquestal cinematográfico» — nuestro generador de música con IA crea pistas de calidad de estudio en segundos.",
+                "style": "Generador producer ai AI",
+                "title": "Generador de Música con IA - Creador de Canciones desde Texto"
+            },
+            {
+                "cta": "Convierte letras en canciones",
+                "description": "Pega tus letras, elige un género y escucha tus palabras cantadas con voces de IA naturales e instrumentación profesional. Diseñado para compositores y poetas que quieren ver su trabajo cobrar vida en forma de música.",
+                "style": "Vocalista de producer ai AI",
+                "title": "Convertidor de Letra a Música - Vocalista de IA"
+            },
+            {
+                "cta": "Extiende la pista de forma gratuita",
+                "description": "producer ai AI extiende inteligentemente cualquier pista mientras conserva la melodía original y la calidad de producción. Extiende sin problemas las canciones generadas por IA o los archivos de audio subidos para vídeos, listas de reproducción y más.",
+                "style": "Extensor producer ai AI",
+                "title": "Extensor de música con IA - Alarga pistas en línea"
+            },
+            {
+                "cta": "Crear versión de canción con IA de forma gratuita",
+                "description": "Transforma cualquier canción a un nuevo estilo — de pop a jazz, de rap a rock — o cambia la forma de cantar mientras mantienes la melodía original. Crea portadas únicas para redes sociales en segundos.",
+                "style": "Portada producer ai AI",
+                "title": "Generador de Portadas con IA - Remezclar Cualquier Canción"
+            },
+            {
+                "cta": "Superponer instrumentos de forma gratuita",
+                "description": "Agrega batería, bajo, armonías o capas orquestales a tus pistas con producer ai AI. El motor de mezcla inteligente fusiona los nuevos instrumentos de forma natural en las canciones existentes sin necesidad de software complejo.",
+                "style": "Estudio producer ai AI",
+                "title": "Agregar Instrumentos a la Música - Herramienta de Capas de IA"
+            }
+        ],
+        "title": "Explora todas las funcionalidades para crear música con IA con producer ai."
+    },
+    "upload": {
+        "add_image_progress": "Agregar archivo {count}/5",
+        "additional_details_label": "Detalles Adicionales (Opcional)",
+        "additional_details_placeholder": "p. ej., estado de ánimo, tempo, instrumentos, estilo vocal...",
+        "advanced_options": "Opciones avanzadas",
+        "advanced_options_description": "Ajusta la generación de tu música",
+        "ai_complete": "producer ai AI",
+        "ai_model": "Modelo de IA",
+        "api_errors": {
+            "api_key_missing": "La clave API no está configurada",
+            "daily_limit_exceeded": "Límite diario superado",
+            "download_failed": "No se pudo descargar el archivo generado",
+            "fetch_image_failed": "No se pudo obtener el audio",
+            "generation_failed": "La generación falló, inténtalo de nuevo",
+            "image_required": "Se requiere un archivo de audio",
+            "insufficient_credits": "Créditos insuficientes",
+            "invalid_api_response": "Respuesta inválida del servicio, por favor intenta nuevamente",
+            "invalid_data_url": "Formato de datos de audio no válido",
+            "invalid_response": "Estructura de respuesta inválida",
+            "lyrics_required": "Se necesitan letras para la función Letra a Canción con IA",
+            "missing_generation_id": "Se requiere el ID de generación",
+            "missing_task_id": "Se requiere el ID de la tarea",
+            "no_image_data": "No hay datos de canción en la respuesta",
+            "no_image_found": "No se encontró ninguna canción en la respuesta",
+            "no_image_generated": "No se ha generado ninguna canción",
+            "no_task_id": "No se pudo obtener el ID de tarea del servicio",
+            "prompt_required": "Es necesario un prompt para generar",
+            "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+            "prompt_too_long": "El prompt es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+            "provider_auth_error": "El servicio de música no está disponible temporalmente. Por favor, inténtalo más tarde. Tus créditos han sido reembolsados.",
+            "provider_bad_response": "El servicio de música devolvió una respuesta inesperada. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+            "provider_input_rejected": "El servicio de música ha rechazado esta solicitud. Edita tu prompt e inténtalo de nuevo.",
+            "provider_insufficient_quota": "El servicio de música está temporalmente saturado. Tus créditos han sido reembolsados.",
+            "provider_missing_task": "El servicio de música no devolvió un ID de tarea. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+            "provider_rate_limited": "El servicio de música está saturado. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+            "provider_unavailable": "El servicio de música no está disponible temporalmente. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+            "query_failed": "No se pudo consultar el estado de la generación",
+            "r2_upload_failed": "No se pudo subir al almacenamiento",
+            "record_not_found": "No se encontró el registro de generación",
+            "replicate_api_error": "Error de la API de Replicate",
+            "sign_in_required": "Por favor, inicia sesión antes de generar música",
+            "style_too_long": "El estilo musical es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+            "suno_api_error": "Error en el servicio de generación de música",
+            "title_required": "Se necesita un título para la función Letra a Canción con IA",
+            "title_too_long": "El título es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+            "unexpected_output_format": "Formato de salida inesperado del modelo de IA",
+            "unknown_error": "Ocurrió un error desconocido",
+            "unknown_status": "Estado de tarea desconocido",
+            "upload_failed": "La subida falló",
+            "webhook_processing_failed": "No se pudo procesar la devolución de llamada del webhook",
+            "webhook_url_missing": "La URL del webhook no está configurada"
+        },
+        "artist_name_warning_desc": "Evita usar nombres de artistas específicos — la IA puede rechazarlos. En su lugar, describe el estilo (por ejemplo, «pop animado» en lugar de «como Taylor Swift»).",
+        "artist_name_warning_title": "🎤 Consejo: Se detectó el nombre de un artista",
+        "aspect_ratio": {
+            "16_9": "Mediano (60s)",
+            "1_1": "Estándar (90s)",
+            "3_4": "Extendida (2min)",
+            "4_3": "Completo (3min+)",
+            "9_16": "Corto (30s)"
+        },
+        "aspect_ratio_label": "Duración de la Canción",
+        "audio_consistency": "Consistencia de Audio",
+        "audio_consistency_description": "Valores más altos garantizan una mejor calidad de audio y coherencia",
+        "change": "Haz clic para modificar la indicación",
+        "clear_btn": "Limpiar",
+        "community_guidelines": "Por favor, asegúrate de que tu contenido cumpla con nuestras directrices de la comunidad y los términos de servicio",
+        "copyright_warning_desc": "Usar letras originales da los mejores resultados. Si usas letras de canciones existentes, la IA podría rechazarlas.",
+        "copyright_warning_title": "📝 Consejo: Se recomiendan letras originales",
+        "creativity": "Creatividad",
+        "creativity_description": "Los valores más altos crean música más experimental y única",
+        "credits_per_gen": "10 créditos",
+        "credits_per_generation": "10 créditos por generación",
+        "description": "Crea canciones originales desde cualquier dispositivo con la app producer ai. Escribe una indicación, elige un estilo y deja que producer ai AI se encargue del resto — resultados profesionales en segundos, dondequiera que estés.",
+        "download": "Descargar Música",
+        "download_failed": "Error en la descarga",
+        "download_success": "¡Canción descargada exitosamente!",
+        "elements_label": "Detalles Adicionales (Opcional)",
+        "elements_placeholder": "p. ej., estado de ánimo, tempo, instrumentos, voces...",
+        "enter_prompt_error": "Por favor, ingresa una indicación",
+        "error_selection": "Por favor ingresa una solicitud de texto y selecciona un estilo musical",
+        "exclude_tags": "Excluir etiquetas",
+        "exclude_tags_description": "Especifica los elementos musicales que quieres evitar en tu generación",
+        "exclude_tags_placeholder": "p. ej., batería, guitarra, piano...",
+        "file_size_error": "El tamaño del archivo de audio no puede superar los 10 MB",
+        "file_type_error": "Por favor, selecciona un archivo de audio",
+        "formats": "Descarga como MP3 o WAV — hasta calidad de estudio",
+        "generate_button": "Generar música",
+        "generate_with_ai_editor": "Crea con producer ai AI",
+        "generate_with_gempix": "Crea con producer ai Generator",
+        "generated_image_title": "Canción Generada",
+        "generating": "producer ai AI está creando tu canción...",
+        "generating_text": "Generando...",
+        "generation_errors": {
+            "copyright_block_desc": "Usa letras originales o reescribe el texto antes de generar. No se han debitado créditos.",
+            "copyright_block_title": "Detectadas letras con derechos de autor",
+            "generation_error_artist_name": "Los nombres de artistas pueden ser rechazados",
+            "generation_error_artist_name_action": "Describe el género, el estado de ánimo y el sonido en lugar de nombrar a un artista específico.",
+            "generation_error_audio_failed": "La generación de audio falló",
+            "generation_error_audio_failed_action": "Prueba un prompt más claro con un estilo más simple.",
+            "generation_error_copyright": "Las letras con derechos de autor pueden ser rechazadas",
+            "generation_error_copyright_action": "Usa letras originales o reescribe las letras antes de generar la pista.",
+            "generation_error_generic": "La generación de música falló",
+            "generation_error_lyrics_empty": "Las letras faltan o son demasiado cortas",
+            "generation_error_lyrics_empty_action": "Agrega letras completas o cambia al modo solo instrumental.",
+            "generation_error_moderation": "No se pudo generar esta solicitud",
+            "generation_error_moderation_action": "Edita el prompt y evita contenido restringido o inseguro.",
+            "generation_error_network": "Fallo en la conexión de red",
+            "generation_error_provider_bad_response": "El servicio de música devolvió una respuesta inesperada.",
+            "generation_error_provider_bad_response_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo en breve.",
+            "generation_error_provider_input": "El servicio de música rechazó esta solicitud.",
+            "generation_error_provider_input_action": "Edita tu prompt, evita nombres restringidos o letras con derechos de autor, e inténtalo de nuevo.",
+            "generation_error_provider_quota": "El servicio de música está temporalmente saturado.",
+            "generation_error_provider_quota_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo más tarde.",
+            "generation_error_rate_limited": "El servicio de música está ocupado.",
+            "generation_error_rate_limited_action": "Tus créditos han sido reembolsados. Espera un momento e inténtalo de nuevo.",
+            "generation_error_retry_action": "Revisa tu entrada e inténtalo de nuevo.",
+            "generation_error_service": "El servicio de música está temporalmente no disponible",
+            "generation_error_service_action": "Por favor, inténtalo de nuevo en un momento.",
+            "generation_error_timeout": "Tiempo de generación agotado",
+            "generation_error_title": "Generación fallida",
+            "new_generation": "Nueva generación",
+            "not_charged_description": "Esta solicitud se detuvo antes de la generación, por lo que tus créditos no se usaron.",
+            "not_charged_title": "No se cobran créditos",
+            "prompt_required": "Es necesario un prompt para generar",
+            "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+            "prompt_too_long": "El prompt es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+            "refunded_description": "Los créditos utilizados para esta generación fallida han sido devueltos a tu saldo.",
+            "refunded_title": "Créditos devueltos",
+            "style_too_long": "El estilo musical es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+            "title_required": "Se necesita un título para la función Letra a Canción con IA",
+            "title_too_long": "El título es muy largo. Por favor, manténlo dentro de 80 caracteres.",
+            "try_again": "Intentar de nuevo",
+            "upgrade_cta": "Ver planes",
+            "upgrade_description": "Ver los planes para límites más altos y más generaciones cuando estés listo.",
+            "upgrade_title": "¿Necesitas más espacio para crear?"
+        },
+        "generation_failed": "Falló la generación de la canción",
+        "generation_failed_retry": "La generación de la canción falló, por favor intenta de nuevo",
+        "generation_progress": {
+            "ai_creating": "La IA está creando tu música única...",
+            "ai_generated_hq": "Generado por IA • Alta Calidad",
+            "commercial_use": "Soporta el formato MP3, disponible para uso comercial.",
+            "default_music_title": "Música generada",
+            "download_all": "Descargar Todo ({count} archivos)",
+            "download_error": "Error al descargar, inténtalo de nuevo",
+            "download_music": "Descargar Música",
+            "download_success": "¡Música descargada exitosamente!",
+            "download_track": "Descargar {title}",
+            "estimated_time": "Tiempo restante estimado: {seconds} segundos",
+            "generate_another": "Generar otra",
+            "music_ready_toast": "¡Tu música está lista!",
+            "music_saved": "Tu música ha sido guardada y se puede descargar en cualquier momento",
+            "progress_almost_done": "Casi terminado...",
+            "progress_composing": "Componiendo melodía...",
+            "progress_initializing": "Inicializando la generación de música...",
+            "progress_instruments": "Agregando instrumentos...",
+            "progress_masterpiece": "Creando tu obra maestra...",
+            "progress_preparing": "Preparando tu solicitud...",
+            "progress_ready": "¡Música generada con éxito!",
+            "progress_starting": "Iniciando...",
+            "success_title": "¡Canción generada exitosamente!",
+            "title_generating": "Generando...",
+            "title_result": "Resultado de la generación",
+            "track_description": "Música generada por IA {number} de {count}",
+            "track_name": "Pista {number}",
+            "tracks_generated": "{count, plural, one {# pista de música generada} other {# pistas de música generadas}}",
+            "upgrade_cta": "Obtener más créditos",
+            "upgrade_description": "Actualiza para obtener más de 800 créditos y seguir creando mientras tu idea está fresca.",
+            "upgrade_title": "¿Quieres más canciones hoy?",
+            "view_progress_right": "Revisa el progreso de la generación a la derecha",
+            "your_music": "Tu música"
+        },
+        "generation_success": "¡Canción generada exitosamente!",
+        "image_style_label": "Estilo Musical",
+        "image_style_placeholder": "Elige estilo...",
+        "image_uploaded": "Cargado: {filename}",
+        "instrumental": "Instrumental",
+        "instrumental_only": "Solo instrumental",
+        "login_required": "Por favor, inicia sesión para generar música",
+        "lyrics_btn": "Letras",
+        "lyrics_label": "Letras",
+        "lyrics_placeholder": "Ingresa las letras de tu canción aquí...",
+        "max_images": "Puedes subir hasta 5 archivos de audio",
+        "model_chirp_auk": "Chirp Auk (5000 chars)",
+        "model_chirp_bluejay": "Chirp Bluejay (Última versión)",
+        "model_chirp_crow": "Chirp Crow (V5)",
+        "model_chirp_v4": "Chirp V4 (Recomendado)",
+        "music_style_label": "Estilo Musical",
+        "music_styles": "Estilos musicales",
+        "music_styles_placeholder": "p. ej., pop, rock, jazz, electrónico...",
+        "number_of_images_label": "Número de Variaciones",
+        "paywall_redirecting": "Redirigiendo a precios...",
+        "paywall_title": "Créditos insuficientes. Actualiza ahora para continuar — los planes anuales ahorran un 20%.",
+        "placeholder_text": "Ingresa tu descripción de texto y elige un estilo para ver tu canción generada con IA aquí.",
+        "placeholder_title": "Tu canción de producer ai Generator aparecerá aquí",
+        "preview_processing_desc": "Por favor, espera con paciencia, se está componiendo la música...",
+        "preview_processing_tip": "Generación extremadamente rápida en curso",
+        "preview_processing_title": "La IA está componiendo tu música...",
+        "progress_15s": "Quedan 15 segundos para completar...",
+        "progress_40s": "Quedan 40 segundos para completar...",
+        "progress_almost": "Casi terminado, por favor espera...",
+        "progress_creating": "La IA está creando tu canción...",
+        "progress_start": "La IA está analizando tu solicitud...",
+        "prompt": "Ingresa tu indicación de texto aquí",
+        "prompt_label": "Prompt",
+        "prompt_placeholder": "Describe la canción que quieres crear... por ejemplo, \"Pista electrónica alegre con voces femeninas\"",
+        "prompt_placeholder_music": "Una melodía acústica de guitarra tranquila con percusión suave, ideal para estudiar o relajarse",
+        "random": "Aleatorio",
+        "random_btn": "Aleatorio",
+        "remove_image": "Eliminar archivo",
+        "result_title": "Tu canción generada con producer ai AI",
+        "sample_desc": "Tu canción generada aparecerá aquí",
+        "sample_tip": "Haz clic para reproducir la vista previa completa • Desliza para explorar más pistas",
+        "sample_title": "Canción de muestra",
+        "seed_label": "Semilla",
+        "seed_placeholder": "-1",
+        "smart_expansion": "Expansión Inteligente",
+        "song_title": "Título",
+        "song_title_placeholder": "Opcional: Ingresa el título de la canción",
+        "style_label": "Estilo Musical",
+        "style_placeholder": "Elige estilo...",
+        "style_weight": "Peso del estilo",
+        "style_weight_description": "Los valores más altos hacen que el estilo sea más pronunciado",
+        "t2i_coming": "Texto a música con IA llegará pronto. ¡Estén atentos!",
+        "tab_edit": "Editar con Chat",
+        "tab_lyrics_to_music": "Letra a música con IA",
+        "tab_t2i": "Modo Texto a Música con IA",
+        "tab_text_to_music": "Texto a música con IA",
+        "tips_art_styles": "Prueba estilos como \"pop\", \"jazz\", \"electrónico\", \"lo-fi\"",
+        "tips_composition": "Menciona instrumentos específicos o estilos vocales",
+        "tips_quality": "Agrega detalles como \"enérgico\", \"cinematográfico\", \"acústico\" para obtener mejores resultados.",
+        "tips_specific": "Describe el estado de ánimo, el tempo y el género que deseas",
+        "tips_title": "Consejos para obtener mejores resultados:",
+        "title": "producer ai APP - Crea música en cualquier lugar",
+        "unknown_filename": "Desconocido",
+        "upload_image_alt": "Vista previa de audio cargado",
+        "upload_image_click_text": "Haz clic para subir un archivo de audio o arrástralo aquí",
+        "upload_image_formats": "Soporta formatos MP3, WAV, máximo 10MB",
+        "upload_image_label": "Subir referencia de audio",
+        "upload_image_required": "Por favor, sube una referencia de audio",
+        "upload_success": "¡Archivo subido correctamente!",
+        "vocal_female": "Femenino",
+        "vocal_gender": "Género Vocal",
+        "vocal_label": "Voz",
+        "vocal_male": "Masculino",
+        "vocal_random": "Aleatorio"
+    },
+    "user": {
+        "admin_system": "Sistema de Administración",
+        "api_keys": "Claves de API",
+        "credits": "Créditos",
+        "my_orders": "Mis pedidos",
+        "sign_in": "Iniciar Sesión",
+        "sign_out": "Cerrar sesión",
+        "user_center": "Centro de usuario"
+    },
+    "x_highlights": {
+        "subtitle": "Descubre imágenes generadas con IA impresionantes y publicaciones de creadores en X. Haz clic en una tarjeta para ver el tweet original.",
+        "title": "Explora la edición de imágenes con Nano Banana"
+    }
+}

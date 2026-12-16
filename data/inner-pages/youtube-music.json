@@ -1,0 +1,284 @@
+{
+  "slug": "youtube-music",
+  "route": "/use-cases/youtube-music",
+  "ogImage": "/og-youtube-music.jpg",
+  "metaTitle": "AI Music for YouTube Videos – Custom Royalty-Free Tracks",
+  "metaDescription": "Generate custom royalty-free background tracks, intros, and outros for YouTube videos in 30–90 seconds. Audition MP3 samples and prompt blueprints online.",
+  "eyebrow": "YouTube Creator Audio Workflow",
+  "h1": "AI Music for YouTube Videos & Intros",
+  "heroLead": "Describe your video pacing and mood to generate custom YouTube background tracks, intros, and channel stingers with clear commercial monetization rights.",
+  "trustBadges": [
+    "30–90s Browser Generation",
+    "Instrumental Toggle Built In",
+    "MP3 Download on Paid Plans",
+    "Monetization Rights Included"
+  ],
+  "defaultPrompt": "Warm mellow acoustic guitar and subtle lo-fi brushed percussion instrumental at 88 BPM, spacious midrange for talking-head YouTube vlog commentary, no vocals",
+  "samplesSection": {
+    "heading": "Listen to Royalty Free AI Music Samples Built for YouTube",
+    "intro": "Audition four real MP3 tracks generated inside Producer AI before running your own prompt above.",
+    "tracks": [
+      { "title": "Warm Acoustic Vlog Underscore", "genre": "Acoustic / Indie", "useCase": "Talking-head tutorials & day-in-the-life vlogs", "src": "/audio/showworks/1.mp3" },
+      { "title": "Upbeat Electronic Intro Groove", "genre": "Electronic / Pop", "useCase": "Tech reviews, unboxing openers & channel bumpers", "src": "/audio/showworks/2.mp3" },
+      { "title": "Cinematic Piano Background", "genre": "Cinematic / Ambient", "useCase": "Documentary essays & storytelling segments", "src": "/audio/showworks/3.mp3" },
+      { "title": "Chill Lo-Fi Commentary Beat", "genre": "Lo-Fi / Instrumental", "useCase": "Study streams, coding walkthroughs & podcasts", "src": "/audio/showworks/4.mp3" }
+    ]
+  },
+  "visuals": [
+    {
+      "src": "/imgs/pages/youtube-music-vlog-bed.webp",
+      "alt": "Audio ducking curve keeping AI instrumental background at -18 dB under spoken YouTube commentary",
+      "caption": "Voice-Safe Vlog Bed — Open midrange for clear narration"
+    },
+    {
+      "src": "/imgs/pages/youtube-music-shorts-hook.webp",
+      "alt": "YouTube Shorts 3-second hook and beat drop pacing curve",
+      "caption": "YouTube Shorts Energy Arc — Punchy hooks built for retention"
+    },
+    {
+      "src": "/imgs/pages/youtube-music-monetization-flow.webp",
+      "alt": "Four-step pipeline from paid Producer AI generation to monetized YouTube upload",
+      "caption": "Monetization Pipeline — Paid tier export to cleared publishing"
+    }
+  ],
+  "splitIntro": {
+    "heading": "Why Creators Switch to AI Music for YouTube Background Tracks",
+    "lead": "Stock libraries cost hours of scrolling—and thousands of rival channels already use the exact same track.",
+    "paragraphs": [
+      "When you edit weekly YouTube vlogs, tech product reviews, or documentary essays, finding music that matches your exact cut tempo and emotional shift takes longer than color grading. Using an ai music generator for youtube lets you specify BPM, instrumentation, and instrumental-only structure in one sentence.",
+      "Instead of risking surprise third-party claims from recycled library loops, generating copyright free ai music for youtube on a paid Producer AI plan gives your channel original audio backed by clear commercial monetization terms."
+    ],
+    "statsTitle": "Creator Channel Specs",
+    "stats": [
+      { "label": "Typical Turnaround", "value": "30 – 90 seconds" },
+      { "label": "Instrumental Mode", "value": "1-click toggle" },
+      { "label": "Tracks per 10 Credits", "value": "Up to 2 variations" },
+      { "label": "Recommended Bed Mix", "value": "-18 to -22 dB LUFS" }
+    ]
+  },
+  "blueprintsSection": {
+    "heading": "Six Prompt Blueprints for AI Background Music for YouTube",
+    "intro": "Pick a format matching your next upload and load the blueprint directly into the studio above.",
+    "items": [
+      {
+        "format": "Talking-Head Commentary & Essays",
+        "bpm": "85–95 BPM · Instrumental",
+        "style": "Folk",
+        "instrumental": true,
+        "prompt": "Warm mellow acoustic guitar and subtle lo-fi percussion instrumental, steady understated groove, leaves clean vocal frequency space for spoken commentary, no drums overpower"
+      },
+      {
+        "format": "Tech Product Reviews & Unboxings",
+        "bpm": "110–118 BPM · Instrumental",
+        "style": "Electronic",
+        "instrumental": true,
+        "prompt": "Crisp minimalist electronic synth groove with muted bass pulse and soft clicks, clean modern product showcase energy, steady tempo without distracting lead melodies"
+      },
+      {
+        "format": "YouTube Shorts & Fast Hooks",
+        "bpm": "124–130 BPM · Energetic",
+        "style": "Pop",
+        "instrumental": true,
+        "prompt": "Punchy upbeat electronic funk instrumental with immediate beat drop at 3 seconds, bouncy bassline and bright brass stabs built for high-retention short vertical edits"
+      },
+      {
+        "format": "Documentary & Storytelling Arc",
+        "bpm": "72–80 BPM · Cinematic",
+        "style": "Classical",
+        "instrumental": true,
+        "prompt": "Intimate felt piano and warm cello swells with gentle gradual build over two minutes, reflective documentary underscore with soft atmospheric resonance"
+      },
+      {
+        "format": "Gaming Livestreams & Montage Beds",
+        "bpm": "128–136 BPM · Synthwave",
+        "style": "Electronic",
+        "instrumental": true,
+        "prompt": "Driving retro synthwave instrumental with analog arpeggios, crisp snare punch, and energetic bass progression suited for gaming highlights and livestream countdowns"
+      },
+      {
+        "format": "Channel Intro & Outro Stingers",
+        "bpm": "108–116 BPM · Branding",
+        "style": "Pop",
+        "instrumental": false,
+        "prompt": "Bright uplifting indie-pop youtube intro music cue with crisp guitar chords, light handclaps, and clean resolving ending chord ideal for a 10-second channel opener"
+      }
+    ]
+  },
+  "stepsSection": {
+    "heading": "How to Make AI Music for YouTube in 3 Fast Steps",
+    "intro": "Follow this repeatable workflow to score long-form videos, tutorials, and Shorts without leaving your browser.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Match Prompt Energy to Your Edit Script",
+        "detail": "Toggle Instrumental only for voice-over sections, choose a genre pill, and state your BPM and mood so the melody supports speech instead of competing with it."
+      },
+      {
+        "num": "02",
+        "title": "Audition Two Takes in 30–90 Seconds",
+        "detail": "Try free ai music for youtube testing with 10 starter credits to hear two complete arrangements, then refine pacing or switch instruments if you need a softer bridge."
+      },
+      {
+        "num": "03",
+        "title": "Export MP3 & Duck Under Dialogue",
+        "detail": "Use royalty free ai music download on Lite, Pro, or a non-expiring Credit Pack, drop the MP3 onto your timeline in Premiere or DaVinci Resolve, and sit it around -18 dB under voice."
+      }
+    ]
+  },
+  "checklistSection": {
+    "heading": "What You Can Score With an AI Music Generator for YouTube",
+    "intro": "Built around real creator bottlenecks from channel launch through daily monetized publishing.",
+    "items": [
+      {
+        "title": "Voice-Friendly Vlog Underscores",
+        "detail": "Create ai music for youtube talking-head chapters that stays warm and unobtrusive beneath spoken narration."
+      },
+      {
+        "title": "Bespoke Channel Openers & Outros",
+        "detail": "Build recognizable youtube intro music cues that make your videos feel produced from frame one."
+      },
+      {
+        "title": "Retention-Focused Shorts Loops",
+        "detail": "Score 15-to-60-second YouTube Shorts with fast drops timed for visual hook transitions."
+      },
+      {
+        "title": "Ambient Study & Gaming Streams",
+        "detail": "Generate atmospheric synthwave, chillhop, and piano cues tailored to long gaming livestreams."
+      },
+      {
+        "title": "Clean Tech & Tutorial Beds",
+        "detail": "Generate crisp rhythmic electronic underscores built specifically for tech product reviews and screen recordings."
+      },
+      {
+        "title": "AdSense-Ready Commercial Clearance",
+        "detail": "Pair every paid export with documented ai music youtube monetization rights that persist even after canceling."
+      }
+    ]
+  },
+  "scopeSection": {
+    "heading": "AI Music for YouTube: Included Rights vs. Monetization Limits",
+    "intro": "Knowing where licensing begins and ends protects your channel revenue long term.",
+    "inScopeTitle": "Included on Paid Creator Tiers",
+    "inScope": [
+      "Royalty-free commercial license for monetized YouTube videos, Shorts, channel memberships, and sponsorships.",
+      "Private generation history and MP3 exports on Lite ($9.90/mo+), Pro ($23.90–$29.90/mo), and Credit Packs ($20+).",
+      "Perpetual rights for previously generated tracks even if you pause or cancel your subscription later.",
+      "Option to pair custom background tracks with a branded vocal intro from our Producer Tag Generator."
+    ],
+    "outScopeTitle": "Honest Boundaries to Keep in Mind",
+    "outScope": [
+      "Free tier tracks (10 starter credits) are strictly for non-commercial evaluation and cannot be downloaded or monetized.",
+      "Commercial licenses are non-exclusive; never register pure AI output into YouTube Content ID to claim other creators.",
+      "Current exports are stereo MP3 files—multi-track drum/vocal stems and lossless WAV are not yet offered.",
+      "Always avoid uploading copyrighted third-party songs as audio references unless you hold legal permission."
+    ]
+  },
+  "personasSection": {
+    "heading": "YouTube Creators Using Custom Tracks Across Channels & Shorts",
+    "items": [
+      {
+        "badge": "Tech Channel · 180K Subs",
+        "role": "Weekly Hardware Reviewer",
+        "scenario": "Tired of paying multiple stock subscriptions only to hear the same upbeat corporate loop on competing gadget videos.",
+        "outcome": "Generates two minimalist electronic underscores per episode using the Lite plan and ducks them at -20 dB under B-roll.",
+        "takeaway": "Cut music sourcing time from 45 minutes per video down to 4 minutes."
+      },
+      {
+        "badge": "Education & Tutorials",
+        "role": "Software & Design Educator",
+        "scenario": "Publishes 20-minute screen-recorded lessons where heavy drums or vocals quickly fatigue viewers.",
+        "outcome": "Toggles Instrumental only with warm acoustic and felt-piano prompts to build a calm signature audio palette.",
+        "takeaway": "Viewers specifically commented that background audio feels calmer and easier to focus with."
+      },
+      {
+        "badge": "Shorts & Gaming",
+        "role": "Daily Vertical Clip Editor",
+        "scenario": "Needs fast high-energy hooks for YouTube Shorts and livestream highlights without risking muted VOD replays.",
+        "outcome": "Uses a $50 non-expiring Credit Pack to batch-generate 124–132 BPM synthwave and funk cues on demand.",
+        "takeaway": "Zero third-party copyright claims across 90 consecutive monetized Shorts."
+      }
+    ]
+  },
+  "reviewsSection": {
+    "heading": "Creator Feedback on Our YouTube Background Audio",
+    "intro": "How video editors and independent channel owners put Producer AI music into weekly upload schedules.",
+    "items": [
+      {
+        "name": "Hannah W.",
+        "role": "Travel & Lifestyle Vlogger",
+        "tag": "YouTube Vlogs",
+        "quote": "Turning on Instrumental only and typing exact tempo gives me warm acoustic beds that match sunset B-roll without drowning out my mic."
+      },
+      {
+        "name": "Mateo G.",
+        "role": "Tech Review Editor",
+        "tag": "Product Reviews",
+        "quote": "Checking the Commercial License page before upgrading made it simple to explain to our sponsor agency why our tracks are safe for youtube monetization."
+      },
+      {
+        "name": "Kevin L.",
+        "role": "Indie Gaming Streamer",
+        "tag": "Gaming Livestreams",
+        "quote": "I can create ai music for youtube highlights and stream intros in two minutes right before going live, and one-time credit packs never go to waste."
+      }
+    ]
+  },
+  "faqSection": {
+    "heading": "AI Music for YouTube FAQ: Content ID, Monetization & Exports",
+    "items": [
+      {
+        "q": "Can I monetize ai music for youtube videos generated on Producer AI?",
+        "a": "Yes. Tracks generated while you hold an active Lite, Pro, or one-time Credit Pack include a royalty-free commercial license covering YouTube Partner Program ad revenue, Shorts, and sponsored videos."
+      },
+      {
+        "q": "Will YouTube Content ID flag tracks made on Producer AI?",
+        "a": "Producer AI generates original audio per prompt rather than recycling licensed radio recordings, which avoids standard third-party catalog matches. Keep your paid billing receipt on file and never submit non-exclusive AI audio into Content ID ownership claims."
+      },
+      {
+        "q": "Can I use tracks made with the 10 free credits on a monetized channel?",
+        "a": "No. The 10 free starter credits let you test quality and prompts for personal evaluation only. Upgrade to Lite, Pro, or a Credit Pack before downloading MP3s for commercial YouTube uploads."
+      },
+      {
+        "q": "How do I keep vocals out of my YouTube background music?",
+        "a": "Check the 'Instrumental only' box inside the studio above and reinforce 'no vocals, clean midrange for speech' in your prompt text so the track stays focused on backing instruments."
+      },
+      {
+        "q": "Do I keep YouTube monetization rights if I cancel my subscription later?",
+        "a": "Yes. Any track created during an active paid billing cycle retains its commercial license permanently after cancellation. Only new tracks generated after returning to the Free tier are non-commercial."
+      },
+      {
+        "q": "What audio format and length work best for long YouTube essays?",
+        "a": "Paid plans export stereo MP3 files directly ready for Premiere Pro, Final Cut, CapCut, or DaVinci Resolve. Typical generations run 1.5–4 minutes and can be extended cleanly using the Extend tool or looped across chapters."
+      }
+    ]
+  },
+  "relatedTools": [
+    {
+      "badge": "Licensing Guide",
+      "title": "Commercial License & Rights",
+      "description": "Review exact plan-by-plan rules for YouTube monetization, client ads, and cancellation.",
+      "href": "/commercial-license",
+      "cta": "Verify Commercial Rights →"
+    },
+    {
+      "badge": "Audio Branding",
+      "title": "AI Producer Tag Generator",
+      "description": "Create a custom spoken channel audio ID or intro stinger to pair with your videos.",
+      "href": "/tools/producer-tag-generator",
+      "cta": "Make a Channel Tag →"
+    },
+    {
+      "badge": "Platform Guide",
+      "title": "Producer AI vs Suno (2026)",
+      "description": "Compare pricing, non-expiring credit packs, and MP3 vs WAV formats side by side.",
+      "href": "/guides/producer-ai-vs-suno",
+      "cta": "Read Comparison →"
+    }
+  ],
+  "notice": {
+    "title": "Channel Compliance & Independent Platform Notice",
+    "body": "Producer AI (www.producerai.art) is independently operated and not affiliated with YouTube, Google, or Suno. Review YouTube's current altered/synthetic media disclosure policy whenever realistic synthetic vocals appear in sensitive topics.",
+    "ctaLabel": "Read Full Commercial License",
+    "ctaHref": "/commercial-license"
+  }
+}

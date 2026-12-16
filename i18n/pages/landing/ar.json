@@ -1,0 +1,629 @@
+{
+  "template": "shipany-template-one",
+  "theme": "فاتح",
+  "header": {
+    "brand": {
+      "title": "Producer AI",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI - مولّد موسيقى AI ووسم منتج مجانًا عبر الإنترنت"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "المزايا",
+          "url": "/#feature",
+          "icon": "HiOutlineSparkles"
+        },
+        {
+          "title": "المعرض",
+          "url": "/showcase",
+          "icon": "RiGalleryLine"
+        },
+        {
+          "title": "الأسعار",
+          "url": "/pricing",
+          "icon": "MdPayment"
+        },
+        {
+          "title": "الأدوات",
+          "url": "/",
+          "icon": "RiSparklingLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Producer AI Free — منصة الموسيقى بالذكاء الاصطناعي وتاغات المنتج",
+    "highlight_text": "موسيقى وتاغات بالذكاء الاصطناعي",
+    "description": "حوّل كلماتك إلى أغانٍ أصلية أو تاغات منتج مخصّصة مع الخطة المجانية من Producer AI. اكتب جملة، واختر نوعًا موسيقيًا، ودع الذكاء الاصطناعي يتولى الباقي — بلا مهارات، بلا برامج، فقط خيالك.<br/>جودة احترافية للموسيقى في ثوانٍ.",
+    "announcement": {
+      "label": "مجانًا",
+      "title": "أنشئ موسيقى وتاغات بالذكاء الاصطناعي مجانًا الآن",
+      "url": "/pricing"
+    },
+    "tip": "لا حاجة إلى مهارات — ينشئ Producer AI أغانٍ وتاغات منتج مذهلة من النص",
+    "buttons": [
+      {
+        "title": "ابدأ إنشاء الموسيقى والتاغات بالذكاء الاصطناعي",
+        "icon": "RiSparklingFill",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "شاهد أمثلة Producer AI",
+        "icon": "RiEyeLine",
+        "url": "/#showcase",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "مدعوم بتقنية متقدمة للموسيقى والوسوم بالذكاء الاصطناعي",
+    "items": [
+      {
+        "title": "الشبكات العصبية",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "الشبكات العصبية"
+        }
+      },
+      {
+        "title": "التعلّم العميق",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "التعلّم العميق"
+        }
+      },
+      {
+        "title": "تركيب الصوت",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "تركيب الصوت"
+        }
+      },
+      {
+        "title": "نقل النمط",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "نقل النمط"
+        }
+      },
+      {
+        "title": "المعالجة بالذكاء الاصطناعي",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "المعالجة بالذكاء الاصطناعي"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Google Producer AI - مولّد الموسيقى ووسوم المنتج بالذكاء الاصطناعي عبر الإنترنت",
+    "label": "لماذا Producer AI",
+    "description": "تخطَّ الاستوديو. يستخدم Producer AI Generator تقنيات ذكاء اصطناعي متقدمة لإنتاج موسيقى أصلية ووسوم منتج مخصّصة من نص أو كلمات أغنية في ثوانٍ. سواء كنت بحاجة إلى موسيقى خلفية أو مقطع تجريبي أو أغنية كاملة بالغناء أو وسم منتج مخصّص — كل ذلك من طلب نصي واحد ودون أي خبرة.",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "items": [
+      {
+        "title": "نتائج فورية بالذكاء الاصطناعي",
+        "description": "أدخل طلبك النصي وشاهد Producer AI Generator ينشئ أغنية احترافية أو وسم منتج بالغناء والآلات في ثوانٍ.",
+        "icon": "RiTimeLine"
+      },
+      {
+        "title": "توليد متقدم بالذكاء الاصطناعي",
+        "description": "تأليف موسيقي وتوليد وسوم منتج مدعوم بالذكاء الاصطناعي، ببنية متماسكة ودقة في النوع الموسيقي وجودة مزج احترافية.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "مخرجات بجودة احترافية",
+        "description": "أغانٍ ووسوم منتج عالية الدقة تناسب صنّاع المحتوى والبودكاست ومقاطع الفيديو والاستخدام التجاري — جميعها خالية من حقوق الملكية.",
+        "icon": "RiAwardLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "المزايا",
+    "title": "شاهد سحر الموسيقى والوسوم مع Producer AI",
+    "label": "أمثلة على الموسيقى والوسوم بالذكاء الاصطناعي",
+    "description": "أغانٍ حقيقية ووسوم منتج أُنشئت بواسطة Producer AI في ثوانٍ. من إيقاعات Lo-Fi إلى إنتاجات بوب كاملة ووسوم صوتية مخصّصة — استمع إلى شكل الموسيقى المولّدة بالذكاء الاصطناعي.",
+    "items": [
+      {
+        "title": "أغنية كاملة من طلب نصي",
+        "description": "حوّل أوصافًا نصية بسيطة إلى أغانٍ احترافية أو وسوم منتج باستخدام Producer AI.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "مقطع احترافي من الكلمات",
+        "description": "حوّل كلماتك إلى أغنية كاملة بالغناء والآلات عبر Producer AI Generator.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "إنتاج بالذكاء الاصطناعي لكل الأنواع",
+        "description": "أنشئ أغانٍ ووسوم منتج بالبوب أو الروك أو الجاز أو الإلكترونية أو أي أسلوب آخر بجودة ثابتة في كل مرة.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "طريقة الاستخدام",
+    "title": "Producer AI Maker - أنشئ أغانٍ ووسوم منتج في 4 خطوات",
+    "description": "موسيقى احترافية ووسوم منتج في دقائق مع Producer AI Maker:",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "1. أدخل طلبك النصي",
+        "description": "صِف الأغنية أو وسم المنتج الذي تريده — مع تحديد النوع الموسيقي والمزاج والإيقاع والأسلوب. ويتولى Producer AI Maker الباقي.",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "2. اختر أسلوبك الموسيقي",
+        "description": "اختر من البوب والروك والجاز والإلكترونية وLo-Fi والهيب هوب وغيرها. كل أسلوب مضبوط بعناية لتحقيق نتائج احترافية.",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "3. خصّص صوتك",
+        "description": "اضبط الإيقاع وأسلوب الغناء والآلات والمزاج. يمنحك Producer AI Maker تحكمًا إبداعيًا كاملًا في كل مقطع.",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "4. ولّد ونزّل",
+        "description": "أنشئ أغنيتك في ثوانٍ ونزّلها بصيغة MP3 أو WAV. خالية من حقوق الملكية وجاهزة للاستخدام التجاري دون الحاجة إلى إسناد.",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "الميزات",
+    "title": "ما الذي يميّز Google Producer AI للموسيقى والوسوم",
+    "description": "يجمع Google Producer AI بين ذكاء اصطناعي متقدم وواجهة سهلة الاستخدام. أنشئ أغانٍ ووسوم منتج أصلية من النص، وخصّص كل تفصيل، ونزّل صوتًا احترافيًا — كل ذلك في مكان واحد.",
+    "items": [
+      {
+        "title": "توليد الموسيقى من النص",
+        "description": "ولّد أغانٍ كاملة من أوصاف نصية ببنية متماسكة وغناء ومزج احترافي.",
+        "icon": "RiChatSmile2Line"
+      },
+      {
+        "title": "أنواع موسيقية متعددة",
+        "description": "اختر من البوب والروك والجاز والإلكترونية وLo-Fi والهيب هوب والموسيقى الكلاسيكية وغيرها — كل منها محسّن من حيث الجودة.",
+        "icon": "RiCameraLine"
+      },
+      {
+        "title": "تحكم إبداعي كامل",
+        "description": "عدّل الإيقاع وأسلوب الغناء والآلات والمزاج. اضبط كل مقطع ليطابق رؤيتك الإبداعية.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "صوت عالي الجودة",
+        "description": "نزّل ملفات MP3 وWAV بجودة استوديو جاهزة لـ YouTube والبودكاست والإعلانات والمشاريع التجارية.",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "توليد دفعات",
+        "description": "أنشئ عدة نسخ من الأغنية في آنٍ واحد لاستكشاف أساليب وتوزيعات مختلفة بسرعة.",
+        "icon": "RiStackLine"
+      },
+      {
+        "title": "معالجة فائقة السرعة بالذكاء الاصطناعي",
+        "description": "يقدّم الذكاء الاصطناعي المتقدم أغانٍ كاملة في 30-60 ثانية — بلا انتظار ولا إعداد معقّد، بل نتائج فقط.",
+        "icon": "RiFlashlightLine"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "معرض الأعمال",
+    "title": "موسيقى Producer AI - أنماط بالذكاء الاصطناعي للأغاني ووسوم المنتجين",
+    "description": "استكشف مجموعة الأنماط الموسيقية المتاحة في تطبيق Producer AI. اختر نوعك المفضل وأنشئ أغاني أصلية ووسوم منتجين بجودة ثابتة في كل مرة.",
+    "items": [
+      {
+        "title": "بوب",
+        "description": "ألحان جذابة وإنتاج مصقول للمسارات السائدة",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/7.png"
+        }
+      },
+      {
+        "title": "إلكترونية",
+        "description": "مقاطع يقودها السينثسيزر بإيقاعات وتكوينات صوتية ديناميكية",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/5.png"
+        }
+      },
+      {
+        "title": "Lo-Fi",
+        "description": "إيقاعات هادئة ومريحة بإنتاج دافئ على الطراز التناظري",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/1.png"
+        }
+      },
+      {
+        "title": "جاز",
+        "description": "ارتجال سلس مع تنسيقات هارمونية غنية",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/2.png"
+        }
+      },
+      {
+        "title": "روك",
+        "description": "مقاطع حماسية يقودها الجيتار بديناميكية قوية",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/3.png"
+        }
+      },
+      {
+        "title": "هيب هوب",
+        "description": "إيقاعات منظمة بإنتاج عصري وغروف مميز",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/4.png"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "إحصاءات",
+    "label": "إحصاءات",
+    "title": "Producer AI Free - موثوق من المبدعين حول العالم",
+    "description": "انضم إلى آلاف المبدعين الذين يستخدمون Producer AI AI كل يوم لتوليد موسيقى عالية الجودة ووسوم منتج بسرعة.",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "أغانٍ تم إنشاؤها",
+        "label": "100k+",
+        "description": "والعدد في ازدياد"
+      },
+      {
+        "title": "الأنواع الموسيقية المتاحة",
+        "label": "50+",
+        "description": "خيارات منتقاة"
+      },
+      {
+        "title": "زمن الإنشاء",
+        "label": "ثوانٍ",
+        "description": "لكل أغنية"
+      }
+    ]
+  },
+  "pricing": {
+    "name": "الأسعار",
+    "label": "الأسعار",
+    "title": "Producer AI Free - ابدأ بصنع الموسيقى والوسوم اليوم",
+    "description": "ابدأ بأرصدة Producer AI المجانية — دون الحاجة إلى بطاقة ائتمان. ولّد الأغاني ووسوم المنتج، ثم ارتقِ في أي وقت لفتح المزيد من الميزات والترخيص التجاري.",
+    "groups": [],
+    "items": [
+      {
+        "title": "تجربة مجانية",
+        "description": "جرّب مولّد Producer AI مجانًا.",
+        "features_title": "يشمل",
+        "features": [
+          "10 أرصدة مجانية",
+          "الأنماط الأساسية",
+          "معاينة وتنزيل",
+          "الدعم عبر البريد الإلكتروني",
+          "لا حاجة إلى بطاقة ائتمان"
+        ],
+        "interval": "دفعة واحدة",
+        "amount": 0,
+        "cn_amount": 0,
+        "currency": "USD",
+        "price": "مجانًا",
+        "original_price": "",
+        "unit": "",
+        "is_featured": true,
+        "tip": "مثالي للبدء!",
+        "button": {
+          "title": "ابدأ مجانًا",
+          "url": "/#pricing",
+          "icon": "RiSparklingFill"
+        },
+        "product_id": "تجربة مجانية",
+        "product_name": "تجربة Producer AI المجانية",
+        "credits": 10,
+        "valid_months": 1
+      },
+      {
+        "title": "Pro",
+        "description": "افتح الميزات الاحترافية.",
+        "label": "شائع",
+        "features_title": "كل ما في الخطة المجانية، بالإضافة إلى",
+        "features": [
+          "عمليات إنشاء غير محدودة باستخدام Producer AI",
+          "أدوات إنشاء متقدمة بالذكاء الاصطناعي",
+          "تنويعات مجمّعة",
+          "دعم ذو أولوية",
+          "التصدير بصيغة WAV/MP3"
+        ],
+        "interval": "دفعة واحدة",
+        "amount": 4900,
+        "cn_amount": 29900,
+        "currency": "USD",
+        "price": "$49",
+        "original_price": "$99",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "يختار معظم المبدعين هذه الخطة!",
+        "button": {
+          "title": "الترقية إلى Pro",
+          "url": "/#pricing",
+          "icon": "RiVipCrownLine"
+        },
+        "product_id": "Pro",
+        "product_name": "Producer AI Pro",
+        "credits": 1000,
+        "valid_months": 12
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "شهادة",
+    "label": "شهادة",
+    "title": "ماذا يقول المبدعون عن موسيقى ووسوم Producer AI",
+    "description": "استمع إلى تجارب مبدعين يصنعون الموسيقى ووسوم المنتج باستخدام Producer AI — بسرعة وسهولة واحترافية في كل مرة.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "سارة ويليامز",
+        "label": "منشئة محتوى، بورتلاند",
+        "description": "حوّل Producer AI أفكاري الأولية إلى مقاطع مصقولة في ثوانٍ. نتائج احترافية دون أي أدوات إضافية.",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "مايكل رودريغيز",
+        "label": "مصمم رقمي، نيويورك",
+        "description": "بصفتي مبدعًا مستقلًا، يوفّر لي Producer AI ساعات في موسيقى الخلفية والمقاطع التجريبية.",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "ليزا تشين",
+        "label": "أخصائية تسويق",
+        "description": "مولّد Producer AI رائع. أستطيع إنشاء أنماط أغانٍ متعددة بسرعة لحملات مختلفة.",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "ديفيد طومسون",
+        "label": "صاحب مشروع صغير",
+        "description": "حتى دون خلفية موسيقية، أحصل على مقاطع رائعة. Producer AI سهل الاستخدام للغاية.",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "إيما مارتينيز",
+        "label": "مديرة وسائل التواصل الاجتماعي",
+        "description": "مثالي للمحتوى الاجتماعي السريع. أنشئ الموسيقى أثناء التنقل باستخدام تطبيق Producer AI.",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "روبرت جونسون",
+        "label": "مدير إبداعي",
+        "description": "أخيرًا، أداة موسيقى بالذكاء الاصطناعي تقدّم جودة ثابتة وحقوقًا تجارية — Producer AI.",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "الأسئلة الشائعة",
+    "label": "الأسئلة الشائعة",
+    "title": "الأسئلة الشائعة حول موسيقى ووسوم Google Producer AI",
+    "description": "هل لديك سؤال آخر؟ تواصل معنا عبر البريد الإلكتروني أو الدردشة. فريق دعم Google Producer AI هنا لمساعدتك.",
+    "items": [
+      {
+        "title": "كيف يولّد Google Producer AI الأغاني والوسوم؟",
+        "description": "يستخدم Google Producer AI الذكاء الاصطناعي المتقدم لتحليل نصك أو كلماتك وإنتاج أغنية كاملة بالغناء والآلات والمزج — أو وسم منتج مخصص في ثوانٍ."
+      },
+      {
+        "title": "هل أحتاج إلى خبرة موسيقية لاستخدام Producer AI؟",
+        "description": "إطلاقًا. صُمّم Producer AI Generator للجميع. فقط صِف الموسيقى أو وسم المنتج الذي تريده بلغة بسيطة."
+      },
+      {
+        "title": "ما هو وسم المنتج وهل يمكنني إنشاء واحد بالذكاء الاصطناعي؟",
+        "description": "وسم المنتج هو علامة صوتية قصيرة يستخدمها المنتجون لتمييز إيقاعاتهم. تتيح لك أداة الذكاء الاصطناعي لوسوم المنتجين على Producer AI إنشاء وسوم مخصصة من النص — اكتب اسمك، واختر الصوت، ونزّلها في ثوانٍ."
+      },
+      {
+        "title": "ما الأنواع الموسيقية التي يدعمها Producer AI؟",
+        "description": "البوب، والروك، والجاز، والإلكترونية، واللو-فاي (Lo-Fi)، والهيب هوب، والكلاسيكية، وR&B، وغيرها — مع إضافة أنماط جديدة بانتظام."
+      },
+      {
+        "title": "ما مدى سرعة Producer AI Generator؟",
+        "description": "تُولَّد معظم الأغاني خلال 30-60 ثانية، جاهزة للتنزيل والاستخدام. وتُولَّد وسوم المنتجين في بضع ثوانٍ فقط."
+      },
+      {
+        "title": "هل يمكنني التحكم في الآلات والإيقاع؟",
+        "description": "نعم. استخدم الأوامر النصية والإعدادات المتقدمة لتحديد الآلات والإيقاع وأسلوب الغناء والمزاج لكل من الأغاني ووسوم المنتجين."
+      },
+      {
+        "title": "هل يمكنني تعديل الأغاني بعد توليدها؟",
+        "description": "بالتأكيد. أعد التوليد بأوامر مختلفة، أو مدّد المقاطع، أو أضف آلات، أو أنشئ أغاني كوفر باستخدام مولّد وسوم المنتجين — كل ذلك على المنصة نفسها."
+      }
+    ]
+  },
+  "cta": {
+    "name": "دعوة لاتخاذ إجراء",
+    "title": "هل أنت مستعد للإبداع مع موسيقى ووسوم Producer AI؟",
+    "description": "جرّب Producer AI مجانًا. أدخل أمرك النصي واستمع إلى أغنيتك أو وسم المنتج في ثوانٍ. انضم إلى آلاف المستخدمين الذين ينشئون موسيقى أصلية باستخدام Producer AI Generator.",
+    "buttons": [
+      {
+        "title": "أنشئ موسيقى ووسومًا بالذكاء الاصطناعي مجانًا",
+        "url": "/#upload-section",
+        "target": "_self",
+        "icon": "RiSparklingFill"
+      },
+      {
+        "title": "اطّلع على المزيد من الأمثلة",
+        "url": "/#garden-styles",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "showcase_page": {
+    "name": "صفحة المعرض",
+    "title": "معرض الأعمال",
+    "subtitle": "مختارات المجتمع",
+    "description": "استكشف الأغاني ووسوم المنتجين التي أنشأها مجتمعنا باستخدام Producer AI",
+    "cta": {
+      "try_now": "ولّد الآن"
+    },
+    "filters": {
+      "all": "الكل",
+      "portrait": "بوب",
+      "landscape": "إلكترونية",
+      "product": "Lo-Fi",
+      "creative": "هيب هوب",
+      "anime": "جاز"
+    },
+    "gallery": {
+      "try_this": "جرّب هذا",
+      "prompt_label": "الأمر النصي:",
+      "likes_label": "الإعجابات",
+      "date_label": "التاريخ"
+    },
+    "load_more": "تحميل المزيد",
+    "ready_section": {
+      "title": "مستعد لإنشاء تحفتك الفنية؟",
+      "description": "انضم إلى آلاف المبدعين الذين يستخدمون أدوات موسيقى ووسوم Producer AI لتحويل الخيال إلى واقع",
+      "button": "ولّد أغنيتك أو وسمك الأول"
+    },
+    "examples": [
+      {
+        "title": "مقطع بوب مفعم بالحيوية",
+        "description": "أغنية بوب حماسية بلحن جذاب",
+        "category": "بوب",
+        "prompt": "أغنية بوب مفعمة بالحيوية بصوت نسائي وإيقاع متدفق",
+        "likes": 324,
+        "date": "2025-08-15",
+        "image": "/imgs/useshowcases/1.webp"
+      },
+      {
+        "title": "إيقاع Lo-Fi هادئ",
+        "description": "مقطع موسيقي Lo-Fi هادئ",
+        "category": "إلكترونية",
+        "prompt": "إيقاع Lo-Fi هادئ مع طقطقة فينيل دافئة وبيانو ناعم",
+        "likes": 256,
+        "date": "2025-08-14",
+        "image": "/imgs/useshowcases/2.webp"
+      },
+      {
+        "title": "موسيقى تصويرية سينمائية",
+        "description": "تأليف موسيقى فيلم أوركسترالية",
+        "category": "إبداعي",
+        "prompt": "مقطوعة أوركسترالية سينمائية بالآلات الوترية والنفخ النحاسية، بأجواء بطولية",
+        "likes": 189,
+        "date": "2025-08-13",
+        "image": "/imgs/useshowcases/3.webp"
+      },
+      {
+        "title": "مقطع رقص إلكتروني",
+        "description": "إنتاج EDM عالي الطاقة",
+        "category": "إبداعي",
+        "prompt": "مقطع رقص إلكتروني عالي الطاقة مع باس سينثسيزر ودروب",
+        "likes": 412,
+        "date": "2025-08-12",
+        "image": "/imgs/useshowcases/4.webp"
+      },
+      {
+        "title": "تأليف جاز سلس",
+        "description": "جاز مفعم بالروح مع ساكسفون",
+        "category": "جاز",
+        "prompt": "مقطوعة جاز سلسة بلحن ساكسفون وباس متحرك (walking bass)",
+        "likes": 298,
+        "date": "2025-08-11",
+        "image": "/imgs/useshowcases/5.webp"
+      },
+      {
+        "title": "أغنية بالاد أكوستيك",
+        "description": "أغنية عاطفية بجيتار أكوستيك",
+        "category": "بوب",
+        "prompt": "بالاد أكوستيك عاطفية بجيتار ناعم وغناء رقيق",
+        "likes": 367,
+        "date": "2025-08-10",
+        "image": "/imgs/useshowcases/6.webp"
+      }
+    ]
+  },
+  "footer": {
+    "name": "تذييل",
+    "brand": {
+      "title": "Producer AI",
+      "description": "ينشئ Producer AI أغاني أصلية ووسوم منتج من النص أو الكلمات باستخدام الذكاء الاصطناعي. بدون رسوم حقوق ملكية، وبجودة احترافية، ودون الحاجة إلى أي خبرة.",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI"
+      },
+      "url": "/"
+    },
+    "copyright": "2025 Producer AI. جميع الحقوق محفوظة.",
+    "nav": {
+      "items": []
+    },
+    "social": {
+      "items": []
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "سياسة الخصوصية",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "شروط الخدمة",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

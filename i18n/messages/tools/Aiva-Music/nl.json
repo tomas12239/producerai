@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Met jaarabonnementen bespaar je 20%",
+    "claim_now": "Claim nu",
+    "get_50_off_annual": "Bespaar 20% op jaarplannen",
+    "get_50_off_now": "Profiteer van de jaarlijkse besparingen",
+    "get_more_credits": "Voeg meer credits toe",
+    "limited_offer": "Beperkte aanbieding",
+    "new_user_title": "Nieuwe gebruikers ontvangen gratis tegoeden na registratie",
+    "spots_left": "{count} plekken over"
+  },
+  "blog": {
+    "categories": "Categorieën",
+    "description": "Lees praktische handleidingen over AIVA Music, betere AIVA AI-prompt en sterkere AIVA AI-muziekgenerator-werkstromen voor makers, componisten en editors.",
+    "featured_post": "Uitgelicht Artikel",
+    "latest_posts": "Laatste Berichten",
+    "read_more_text": "Lees meer",
+    "related_posts": "Gerelateerde artikelen",
+    "share": "Deel artikel",
+    "tags": "Trefwoorden",
+    "title": "AIVA AI-blog - Prompttips, compositieworkflows en muziekideeën."
+  },
+  "common": {
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "confirm": "Bevestigen",
+    "delete": "Verwijderen",
+    "download": "Downloaden",
+    "edit": "Bewerken",
+    "error": "Er is iets misgegaan",
+    "filter": "Filter",
+    "loading": "Laden...",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "save": "Opslaan",
+    "search": "Zoeken",
+    "sort": "Sorteren",
+    "success": "Gelukt!",
+    "try_again": "Probeer opnieuw",
+    "upload": "Uploaden",
+    "view": "Bekijken"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Alles Accepteren",
+      "description": "Wij gebruiken cookies om uw ervaring te verbeteren en websiteverkeer te analyseren. U kunt uw voorkeuren op elk moment beheren.",
+      "privacy_link": "Privacyverklaring",
+      "reject_all": "Optioneel weigeren",
+      "saved": "✓ Instellingen Opgeslagen",
+      "settings": "Cookies beheren",
+      "title": "🍪 Cookie-melding"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Verzamelde gegevens: Paginaweergaven, sessieduur, klikwarmtekaarten, apparaatinformatie (geanonimiseerd)",
+        "description": "Help ons begrijpen hoe de website wordt gebruikt om de gebruikerservaring te verbeteren.",
+        "services": [
+          "Google Analytics: Analyse van websiteverkeer en gebruikersgedrag",
+          "Microsoft Clarity: Gebruikerservaring en heatmap-analyse van pagina's",
+          "Plausible Analytics: Privacy-vriendelijke verkeersstatistieken"
+        ],
+        "title": "Analytische cookies"
+      },
+      "description": "Beheer je cookie-voorkeuren. Je kunt deze instellingen op elk moment wijzigen om te beheren hoe we cookies gebruiken om je ervaring te verbeteren.",
+      "info": {
+        "points": [
+          "Je cookievoorkeuren worden 365 dagen opgeslagen in je browser",
+          "U kunt deze instellingen op elk moment wijzigen of alle cookies wissen via uw browser-instellingen.",
+          "Het uitschakelen van bepaalde cookies kan de functionaliteit van de website beïnvloeden",
+          "Als je vragen hebt, bekijk dan onze {privacyLink} of neem contact op met ons ondersteuningsteam"
+        ],
+        "title": "Meer informatie"
+      },
+      "marketing": {
+        "description": "Wordt gebruikt om relevante advertenties en marketinginhoud weer te geven.",
+        "purposes": [
+          "Google Ads en Facebook-advertenties",
+          "Doelgroepreclames en gepersonaliseerde aanbevelingen",
+          "Meet- en optimalisatie van reclame-effectiviteit",
+          "Functies voor integratie met social media"
+        ],
+        "retention": "Gegevensopslag: Maximaal 365 dagen, gebruikers kunnen op elk moment hun toestemming intrekken",
+        "title": "Marketing-cookies"
+      },
+      "necessary": {
+        "always_enabled": "Altijd Ingeschakeld",
+        "description": "Deze cookies zijn essentieel voor de basisfunctionaliteit van de website en kunnen niet worden uitgeschakeld.",
+        "purposes": [
+          "Gebruikersauthenticatie en sessiebeheer",
+          "Websitebeveiliging en -bescherming",
+          "Basisfunctionaliteit en paginanavigatie",
+          "Je voorkeursinstellingen worden onthouden"
+        ],
+        "title": "Noodzakelijke cookies"
+      },
+      "reset_all": "Alle cookies resetten",
+      "save_settings": "Instellingen Opslaan",
+      "title": "Cookie-instellingen"
+    }
+  },
+  "creations": {
+    "login_button": "Ga naar Inloggen",
+    "login_required_description": "Log in om uw muziekwerken te bekijken",
+    "login_required_title": "Log eerst in"
+  },
+  "faq": {
+    "cta_button": "Maak nu muziek",
+    "cta_description": "Begin met een scène, een beschrijving van een muziekcue of een compositieconcept en genereer daarna.",
+    "cta_title": "Klaar om je eerste nummer te maken?",
+    "description": "Antwoorden op de meest voorkomende vragen over AIVA Music, inclusief prompts, structuur, snelheid en hoe je betere resultaten behaalt met AIVA AI en een AIVA AI-muziekgenerator-werkstroom.",
+    "questions": [
+      {
+        "answer": "AIVA Music zet compositieopdrachten, sfeeropmerkingen en scènegestuurde opdrachten om naar speelbare nummers. Hoe duidelijker je bedoeling is, hoe beter AIVA AI een bruikbare muziekboog kan vormgeven.",
+        "question": "Hoe Werkt AIVA Music?"
+      },
+      {
+        "answer": "Ja. Nieuwe gebruikers kunnen gratis tegoeden claimen en AIVA AI testen voordat ze upgraden. Betaalde abonnementen zijn beter als je meer generaties, downloads of commercieel gebruik nodig hebt.",
+        "question": "Kan ik AIVA AI gratis proberen?"
+      },
+      {
+        "answer": "Nee. AIVA Music is geschikt voor beginners, maar een AIVA AI-muziekgenerator wordt nuttiger als de prompt duidelijkere opmerkingen bevat over beweging, instrumentatie en emotionele vorm.",
+        "question": "Heb ik compositie-ervaring nodig?"
+      },
+      {
+        "answer": "AIVA Music kan orkestrale, ambient, trailer-stijl, piano-gestuurde en emotionele begeleidingstracks genereren, samen met andere compositiegerichte stijlen.",
+        "question": "Welke soorten muziek kan AIVA Music maken?"
+      },
+      {
+        "answer": "De meeste generaties zijn klaar in ongeveer 30 tot 60 seconden, afhankelijk van de wachtrijbelasting en de complexiteit van het verzoek. Dat maakt AIVA AI nuttig voor snelle compositiedoorzoeken en scènetesten.",
+        "question": "Hoe lang duurt het om een track te genereren?"
+      },
+      {
+        "answer": "AIVA Music is bijzonder geschikt voor score-achtige, instrumentale en sfeergestuurde werk. Een AIVA AI-muziekgenerator werkt het beste als de prompt gekoppeld is aan sfeer, verhaal of compositie in plaats van aan een songstructuur die voornamelijk uit tekst bestaat.",
+        "question": "Is AIVA Music beter voor scores dan voor liedjes?"
+      },
+      {
+        "answer": "Gebruiksrechten hangen af van je abonnement en de huidige platformvoorwaarden. Bekijk die voorwaarden voordat je AIVA Music of AIVA AI-uitvoeringen gebruikt in klantwerk, advertenties of gemonetiseerde content.",
+        "question": "Kan ik gegenereerde muziek gebruiken in mijn projecten?"
+      },
+      {
+        "answer": "De output is bedoeld voor score-concepten, maker-werkstromen en snelle beoordelingscycli. Duidelijkheid van de prompt, complexiteit van de arrangement en kwaliteit van de herzieningen beïnvloeden allemaal het resultaat.",
+        "question": "Welke audiokwaliteit kan ik verwachten?"
+      },
+      {
+        "answer": "Deze pagina is specifiek gericht op gebruiksscenario's van AIVA Music: composities in filmscore-stijl, prompts op basis van scènes, emotionele structuur en praktische workflows met een AIVA AI-muziekgenerator.",
+        "question": "Wat maakt deze pagina anders dan andere AI-muziekhulpmiddelen?"
+      },
+      {
+        "answer": "Ja. AIVA AI is bijzonder geschikt voor instrumentele opdrachten waar je waarde hecht aan sfeer, tempo, orchestratie en narratieve ondersteuning.",
+        "question": "Kan ik instrumentale nummers maken zonder zang?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Actieve gebruikers",
+      "design_time": "Gemiddelde generatietijd",
+      "gardens_designed": "Nummers gemaakt"
+    },
+    "title": "Veelgestelde vragen over de AIVA AI-muziekgenerator"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "AI-liedje Maker is een platform voor muziek gegenereerd met AI voor soundtracks, thema's, demo's en instrumentale nummers, gebouwd rond praktische compositiewerkstromen.",
+    "copyright": "© 2025 • Song Maker AI Alle rechten voorbehouden.",
+    "privacy_policy": "Privacyverklaring",
+    "terms_of_service": "Algemene voorwaarden"
+  },
+  "garden_styles": {
+    "description": "AIVA AI is bijzonder handig voor soundtrack-denken, emotionele thema's en compositie-gestuurde prompts.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Piano-narratief"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Trailerspanning"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Ambiente Zweving"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Orkestrale Lift"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Kamersfeer"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Fantasy-score"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Minimale puls"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Emotionele begeleiding"
+      }
+    ],
+    "title": "AIVA AI-stijlen"
+  },
+  "header": {
+    "add_credits": "Voeg credits toe",
+    "claim_now": "Claim nu",
+    "credits_remaining": "{count} tegoeden",
+    "for_free": "Gratis",
+    "free_credits": "Gratis Credits",
+    "free_credits_tooltip_desc": "Log in om {count} gratis tegoeden op te vragen en te beginnen met creëren met AIVA Music.",
+    "free_credits_tooltip_title": "Ontvang gratis Credits",
+    "get_free_credits": "Krijg {count} tegoeden",
+    "get_more_credits_desc": "Ga naar Prijslijst om nieuwe tracks te blijven genereren.",
+    "get_more_credits_title": "Meer Credits krijgen",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "showcase": "Showcase"
+  },
+  "hero": {
+    "ai_badge": "AIVA AI",
+    "banner": "Meld je aan om gratis credits te claimen en je eerste AIVA Music-generatie te starten.",
+    "button": "Creëer met AIVA Music",
+    "description": "AIVA Music is nuttig wanneer je wilt overgaan van sfeer, scène of concept naar een meer uitgewerkte muziekconceptversie.",
+    "social_users": "gebruikt voor soundtracks, thema's, trailers en gestructureerde conceptwerk",
+    "subtitle": "Een AI-muziekgenerator voor cinematografische ideeën, thema's en gestructureerde composities.",
+    "title": "AIVA Music AI-muziekgenerator"
+  },
+  "how_it_works": {
+    "description": "Een AIVA AI-muziekgenerator presteert het beste als de prompt het verhaal, de beweging en de emotionele opbouw van het nummer uitlegt.",
+    "steps": {
+      "generate": {
+        "description": "Genereer een versie, luister naar de volledige muziekboog, verfijn vervolgens de prompt of exporteer de beste opname. AIVA AI wordt nuttiger als je meerdere muzikale richtingen vergelijkt in plaats van één geïsoleerde weergave te beoordelen.",
+        "title": "Stap 3: Genereren en beoordelen"
+      },
+      "style": {
+        "description": "Gebruik stijl- en uitsluitingsinstellingen om de instrumentatie, intensiteit en textuur te sturen. Dit is waar AIVA Music specifieker wordt en waar een workflow met een AIVA AI-muziekgenerator zijn vruchten begint af te werpen.",
+        "title": "Stap 2: Vorm het arrangement"
+      },
+      "upload": {
+        "description": "Beschrijf de toon, het tempo en de rol van de muziek. AIVA AI presteert beter als de prompt lijkt op een compositie-opmerking, in plaats van alleen een genrelijst.",
+        "title": "Stap 1: Schrijf de scenebrief"
+      }
+    },
+    "subtitle": "Zo werkt het",
+    "title": "Hoe de AIVA AI-muziekgenerator werkt"
+  },
+  "metadata": {
+    "description": "Gebruik AIVA Music om cinematische thema's, ambient stukken en gestructureerde composities te maken op basis van prompts. Ontdek AIVA AI-workflows en genereer tracks met een AIVA AI-muziekgenerator die is gebouwd voor snelle muziekideeën.",
+    "title": "AIVA Music: soundtrack maken met AI"
+  },
+  "music_gallery": {
+    "description": "Luister naar voorbeelden gemaakt met AIVA Music op gebieden als piano, ambient, cinematisch en orkestraal.",
+    "title": "Demo-tracks van de AIVA AI-muziekgenerator"
+  },
+  "my_credits": {
+    "left_tip": "Resterende credits: {left_credits}",
+    "no_credits": "Geen tegoedrecords",
+    "recharge": "Bijladen",
+    "table": {
+      "credits": "Tegoeden",
+      "trans_no": "Transactienummer",
+      "trans_type": "Type",
+      "updated_at": "Bijgewerkt op"
+    },
+    "title": "Mijn credits"
+  },
+  "my_images": {
+    "copy": "Kopiëren",
+    "credits_used": "Tegoeden Gebruikt",
+    "download": "Downloaden",
+    "elements": "Details van de generatie",
+    "generation_date": "Gegenereerd",
+    "no_images": "Nog geen nummers gemaakt",
+    "status": "Status",
+    "theme": "Stijl",
+    "title": "Mijn Gegenereerde Tracks"
+  },
+  "my_orders": {
+    "description": "Bekijk uw ordergeschiedenis",
+    "no_orders": "Geen bestellingen gevonden",
+    "table": {
+      "amount": "Bedrag",
+      "email": "E-mail",
+      "order_no": "Bestelnummer",
+      "paid_at": "Betaald op",
+      "product_name": "Product"
+    },
+    "title": "Mijn Bestellingen"
+  },
+  "popular_uses": {
+    "description": "AIVA AI is zeer geschikt voor makers die denken in scènes, sferen en structuur.",
+    "title": "Populaire Toepassingen voor AIVA AI",
+    "uses": {
+      "avatar": {
+        "description": "Een AIVA AI-muziekgenerator kan regisseurs, editors of marketingteams helpen om overeenstemming te bereiken over de toon voordat de diepere productie begint.",
+        "title": "Creatieve Richting voor Teams"
+      },
+      "background": {
+        "description": "AIVA AI is nuttig voor reflectieve intro's, scène-overgangen en emotionele ondersteuning met weinig afleiding onder een stem of vertelling.",
+        "title": "Podcast, documentaire en underscore-werk"
+      },
+      "ecommerce": {
+        "description": "Maak muziek die voelt alsof het wordt geleid door sfeer en beweging in plaats van het herhalen van standaard muziekcues. AIVA AI kan helpen om een meer doordachte soundtrackrichting te vormgeven.",
+        "title": "Cinematografische muziek voor visuele content"
+      },
+      "restoration": {
+        "description": "Gebruik een AIVA AI-muziekgenerator om verschillende thema's, opbouwingen of emotionele bogen te vergelijken voordat je er een kiest om verder te ontwikkelen.",
+        "title": "Thema Testen en Variaties"
+      },
+      "text_editing": {
+        "description": "Beschrijf de scène en de emotionele opbouw in woorden, en laat AIVA Music dit omzetten tot een meer gestructureerd muzikaal concept.",
+        "title": "Prompt-gebaseerde compositieconcepten"
+      },
+      "tryon": {
+        "description": "AIVA Music werkt goed wanneer een project een meer op maat gemaakte emotionele contour nodig heeft dan generieke achtergrondaudio kan bieden.",
+        "title": "Aangepaste composities voor verhaalvertelling"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "De waarde van een AIVA AI-muziekgenerator is het vermogen om verhaal, sfeer en arrangementbedoeling om te zetten in een concept dat je daadwerkelijk kunt beoordelen.",
+    "features": {
+      "advanced_ai": {
+        "description": "AIVA Music kan een korte compositieopdracht veranderen in een track die je kunt beoordelen op boog, spanning en emotionele passendheid.",
+        "title": "Werkstroom van prompt naar compositie"
+      },
+      "audio_export": {
+        "description": "Een AIVA AI-muziekgenerator wordt nuttiger als je verschillende dramatische of harmonische richtingen vergelijkt, in plaats van dat je één prompt alles laat doen.",
+        "title": "Ontworpen voor Variatietesten"
+      },
+      "collaborative": {
+        "description": "AIVA AI kan ondersteunen bij soundtrack, trailer, sfeervol, orkest en piano-gericht schrijven, waar timing en emotionele opbouw belangrijk zijn.",
+        "title": "Geschikt voor score-achtige toepassingen"
+      },
+      "commercial_license": {
+        "description": "AIVA Music is waardevol wanneer het resultaat kan overgaan van verkenning naar een echte bewerking, projectconcept of werkende soundtrack-referentie.",
+        "title": "Nuttig voor meer dan alleen experimenten"
+      },
+      "real_time": {
+        "description": "AIVA Music is snel genoeg om te gebruiken tijdens het plannen van scènes, testen van intro's of nakijken van conceptbewerkingen, in plaats van pas nadat het hele concept vastligt.",
+        "title": "Snel genoeg voor echte beoordelingscycli"
+      },
+      "vocal_synthesis": {
+        "description": "AIVA AI werkt bijzonder goed voor instrumentale nummers, cinematografische sferen en stukken waar sfeer meer belangrijk is dan lyricale uitvoering.",
+        "title": "Ontworpen voor Thema en Sfeer"
+      }
+    },
+    "title": "Waarom Makers AIVA AI-muziekgenerator Gebruiken"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Bespaar 20%",
+      "title": "Beperkte Tijd: Bespaar 20% met Jaarlijkse Facturatie"
+    },
+    "cancel_anytime": "Op elk moment opzeggen",
+    "cancel_support_prefix": "Abonnement opzeggen? Neem contact op met het ondersteuningsemailadres:",
+    "countdown": {
+      "black_friday_special": "Alleen {count} plekken over",
+      "hours": "uren",
+      "limited_offer": "Beperkte aanbieding",
+      "minutes": "min",
+      "save_50_annual": "Krijg 50% KORTING op het Jaarabonnement",
+      "seconds": "sec",
+      "subtitle": "Mis onze grootste verkoop niet!",
+      "title": "Beperkte Tijd Aanbod Eindigt Om:"
+    },
+    "credit_pack": {
+      "credits": "{count} tegoeden",
+      "never_expires": "Vervalt nooit"
+    },
+    "credits_per_month": "TEGOEDEN PER MAAND",
+    "credits_per_week": "TEGOEDEN PER WEEK",
+    "credits_per_year": "TEGOEDEN PER JAAR",
+    "custom_price_label": "AANGEPASDE PRIJS",
+    "description": "Kies het abonnement dat past bij hoe vaak je muziek met AIVA Music maakt, test en downloadt.",
+    "groups": [
+      {
+        "description": "Bespaar 20%",
+        "label": "Bespaar 20%",
+        "name": "yearly",
+        "title": "Jaarlijks"
+      },
+      {
+        "description": "Betaal per gebruik",
+        "name": "monthly",
+        "title": "Maandelijks"
+      },
+      {
+        "description": "Probeer het",
+        "name": "weekly",
+        "title": "Wekelijks"
+      },
+      {
+        "description": "Eenmalige aankoop",
+        "name": "one-time",
+        "title": "Eenmalig"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Actief",
+      "badge_limited": "Tijdelijke beperkte aanbieding",
+      "cta": "Krijg het jaarabonnement",
+      "cta_aria": "Schakel over naar het jaarabonnement en scroll naar de prijzen.",
+      "discount": "50%",
+      "live": "LIVE",
+      "pill_cancel": "Op elk moment opzeggen",
+      "pill_money_back": "30-daagse geld-terug garantie",
+      "pill_no_fees": "Geen instelkosten",
+      "rating": "Beoordeling van 4.9/5.0",
+      "social_proof": "Word lid van de 10.000+ gebruikers die zijn overgestapt naar Pro",
+      "subtitle": "Veilig je beste prijs met onze tijdelijke jaarlijkse korting.",
+      "title": "Bespaar op jaarplannen",
+      "upgraded_today": "{count}+ vandaag geüpgraded"
+    },
+    "one_time_description": "Betaal per gebruik - koop tegoeden wanneer je ze nodig hebt, tegoeden verlopen nooit",
+    "payment": {
+      "more": "Meer",
+      "title_prefix": "Betaal veilig en vertrouwd met"
+    },
+    "paywall_notice": "Onvoldoende tegoeden. Upgrade nu om door te gaan — jaarabonnementen besparen je 20%.",
+    "plans": [
+      {
+        "button_title": "Aan de slag",
+        "description": "Probeer AIVA Music zonder voorafbetaling",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Beste jaarlijkse aanbieding voor frequente makers",
+        "features": [
+          "1800 tegoeden per maand",
+          "2400 nummers per maand",
+          "Alle modellen en tools, uniforme prijs per 3 tegoeden",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 8 min per nummer)",
+          "Stemverwijderaar (standaard prijs)",
+          "Stems Splitter (standaard prijzen)",
+          "Privé-generaties",
+          "Cloudopslag voor eeuwig",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "Prioritaire e-mailondersteuning",
+          "Onbeperkte gelijktijdige generaties",
+          "Meer functies (binnenkort beschikbaar)"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "Beste waarde",
+        "price": "$29,99",
+        "tip": "De meeste functies kosten slechts 3 tegoeden met het Jaarlijkse Pro-abonnement; Stem Verwijderaar en Stems Splitter gebruiken standaard prijzen.",
+        "title": "Pro",
+        "unit": "/maand+"
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Een goedkopere jaarlijkse optie voor regelmatig gebruik.",
+        "features": [
+          "300 tegoeden per maand (400 nummers)",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Privé-generaties",
+          "365-daagse cloudopslag",
+          "MP3 downloaden",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "50% KORTING",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie",
+          "Stemverwijderaar",
+          "Stemsplitter"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$7,99",
+        "tip": "Bespaar 20% met jaarlijkse betaling",
+        "title": "Lite",
+        "unit": "/maand"
+      },
+      {
+        "button_title": "Aan de slag",
+        "description": "Begin met maken met een gratis account",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Voor makers, componisten en actieve teams",
+        "features": [
+          "2500 tegoeden per maand",
+          "Alle modellen en tools, uniforme prijs",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 8 min per nummer)",
+          "Stemverwijderaar",
+          "Stemsplitter",
+          "Privé-generaties",
+          "90-daagse cloudopslag",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "Prioritaire e-mailondersteuning",
+          "Onbeperkte gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "label": "Beste waarde",
+        "price": "$29,90",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/maand+"
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Een evenwichtig plan voor solo-creators",
+        "features": [
+          "800 tegoeden per maand",
+          "80 generaties per maand",
+          "160 nummers per maand",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Privé-generaties",
+          "30-daagse cloudopslag",
+          "MP3 downloaden",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$9,90",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/maand"
+      },
+      {
+        "button_title": "Aan de slag",
+        "description": "Probeer de werkstroom gratis",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Probeer nu",
+        "description": "Wekelijkse toegang voor actieve makers",
+        "features": [
+          "200 tegoeden per week",
+          "Alle modellen en tools, uniforme prijs",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Stemverwijderaar",
+          "Stemsplitter",
+          "Privé-generaties",
+          "14-daagse cloudopslag",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "label": "Beste waarde",
+        "price": "$7,99",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/week+"
+      },
+      {
+        "button_title": "Probeer nu",
+        "description": "Een eenvoudige weekelijkse optie.",
+        "features": [
+          "75 tegoeden per week",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 2 min per nummer)",
+          "Privé-generaties",
+          "7-daagse cloudopslag",
+          "MP3 downloaden",
+          "1 gelijktijdige generatie"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$2,99",
+        "tip": "",
+        "title": "Lite",
+        "unit": "per week"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Geschikt voor incidenteel gebruik",
+        "features": [
+          "Starttegoedpakket",
+          "1000 tegoeden",
+          "100 generaties",
+          "200 nummers",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis"
+        ],
+        "features_title": "Perfect om te beginnen:",
+        "group": "one-time",
+        "price": "$20,00",
+        "tip": "",
+        "title": "Starter Pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Ideaal voor professionele makers",
+        "features": [
+          "Groei-tegoedpakket",
+          "3000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis"
+        ],
+        "features_title": "Alles in het startpakket, plus:",
+        "group": "one-time",
+        "label": "Meest Populair",
+        "price": "€50,00",
+        "tip": "",
+        "title": "Groei-pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Meest voordelig voor bedrijven en frequente gebruikers",
+        "features": [
+          "Professionele tegoedpakket",
+          "8000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het groeipakket, plus:",
+        "group": "one-time",
+        "price": "€100,00",
+        "tip": "",
+        "title": "Professionele Pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Meest voordelig voor bedrijven en frequente gebruikers",
+        "features": [
+          "Zakelijke tegoedpakket",
+          "20000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het Professionele pakket, plus:",
+        "group": "one-time",
+        "price": "€200,00",
+        "tip": "",
+        "title": "Zakelijk pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Maximale waarde voor teams",
+        "features": [
+          "Bedrijfstegoedpakket",
+          "100000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het zakelijke pakket, plus:",
+        "group": "one-time",
+        "price": "€800,00",
+        "tip": "",
+        "title": "Enterprise-pakket"
+      }
+    ],
+    "save_50": "Bespaar 20%",
+    "songs_per_month": "NUMMERS PER MAAND",
+    "songs_per_week": "NUMMERS PER WEEK",
+    "songs_per_year": "NUMMERS PER JAAR",
+    "title": "Prijzen voor AIVA AI-muziekgenerator",
+    "yearly_credits": "{count} tegoeden/jaar"
+  },
+  "pricing_faq": {
+    "description": "Krijg antwoorden op veelgestelde vragen over onze prijsplannen en tegoedensysteem",
+    "questions": [
+      {
+        "answer": "Credits worden gebruikt wanneer je muziek genereert of ondersteunde hulpmiddelen op het platform gebruikt. Abonnementscredits worden bijgevuld tijdens hun facturatiecyclus, terwijl eenmalige creditpakketten nooit verlopen.",
+        "question": "Wat zijn credits en hoe werken ze?"
+      },
+      {
+        "answer": "Ja, je kunt je abonnement op elk moment upgraden of downgraden. Upgrades worden direct van kracht, terwijl downgrades pas van kracht worden in de volgende facturatiecyclus. Je huidige tegoeden blijven beschikbaar.",
+        "question": "Kan ik mijn abonnement op elk moment wijzigen?"
+      },
+      {
+        "answer": "Credits van maandabonnementen rollen niet over naar de volgende maand. Credits van jaarabonnementen zijn geldig voor de gehele abonnementsperiode. Eenmalige creditpakketten verlopen nooit. Wij raden u aan een abonnement te kiezen op basis van uw daadwerkelijke gebruiksbehoeften.",
+        "question": "Worden ongebruikte credits overgedragen?"
+      },
+      {
+        "answer": "Wij ondersteunen creditcards, betaalpassen en diverse andere betaalmethodes via Stripe. Alle betalingen worden veilig verwerkt via onze betrouwbare betaalpartners.",
+        "question": "Welke betaalmethodes worden ondersteund?"
+      },
+      {
+        "answer": "Ja, je kunt je abonnement op elk moment opzeggen. Je blijft toegang hebben tot de voordelen van je abonnement tot het einde van je huidige facturatieperiode. Voor hulp bij het opzeggen, neem contact op met ons ondersteuningsteam.",
+        "question": "Kan ik mijn abonnement op elk moment opzeggen?"
+      },
+      {
+        "answer": "Jaarabonnementen bieden aanzienlijke besparingen - tot 20% korting in vergelijking met maandelijkse betaling. Maandabonnementen bieden flexibiliteit met een maandelijkse verbintenis, terwijl jaarabonnementen een betere waarde bieden voor langetermijngebruikers.",
+        "question": "Wat is het verschil tussen maandelijkse en jaarlijkse abonnementen?"
+      },
+      {
+        "answer": "Eenmalige creditpakketten zijn perfect als u geen regelmatige maandelijkse credits nodig heeft. U betaalt eenmalig en krijgt credits die nooit verlopen. Deze zijn ideaal voor incidentele gebruikers of diegenen die onze service willen proberen zonder abonnement.",
+        "question": "Hoe werken eenmalige tegoedpakketten?"
+      },
+      {
+        "answer": "Als u uw credits op hebt, kunt u wachten tot uw volgende facturatiecyclus (voor abonnementen) of extra eenmalige creditpakketten kopen. U kunt ook uw abonnement upgraden om meer maandelijkse credits te krijgen.",
+        "question": "Wat gebeurt er als ik mijn credits opgebruikt heb?"
+      },
+      {
+        "answer": "Nee, er zijn geen verborgen kosten. De prijs die je ziet is precies wat je betaalt. Alle belastingen en verwerkingskosten worden duidelijk weergegeven tijdens de afrekening voordat je je aankoop voltooit.",
+        "question": "Zijn er verborgen kosten?"
+      },
+      {
+        "answer": "Betaalde abonnementen omvatten commerciële gebruiksrechten zoals beschreven in de abonnementsvoorwaarden. Lees het huidige beleid door voordat je gegenereerde nummers gebruikt in advertenties, klantwerk of gemonetiseerde releases.",
+        "question": "Mag ik gegenereerde nummers commercieel gebruiken?"
+      }
+    ],
+    "support": {
+      "description": "Kunt u niet het antwoord vinden dat u zoekt? Ons ondersteuningsteam staat klaar om u te helpen.",
+      "title": "Nog meer vragen? Wij staan klaar om te helpen"
+    },
+    "title": "Veelgestelde Vragen"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Probeer nu"
+    },
+    "description": "Blader door nummers gemaakt met AIVA Music en ontdek hoe verschillende opdrachten harmonie, spanning en sfeer vormgeven.",
+    "filters": {
+      "all": "Alles",
+      "anime": "Anime",
+      "creative": "Creatief",
+      "landscape": "Landschap",
+      "portrait": "Portret",
+      "product": "Product"
+    },
+    "gallery": {
+      "date_label": "Datum",
+      "likes_label": "Vind ik leuk",
+      "prompt_label": "Prompt:",
+      "try_this": "Probeer Dit"
+    },
+    "gallery_description": "Ontdek door de gemeenschap gemaakte nummers die met AIVA Music zijn gemaakt",
+    "gallery_title": "Tentoonstellingsgalerij",
+    "load_more": "Meer laden",
+    "ready_section": {
+      "button": "Begin met maken",
+      "description": "Begin met uw eigen AIVA Music-nummer en zie hoeveel een sterker compositiebrief het resultaat kan verbeteren.",
+      "title": "Klaar om uw meesterwerk te creëren?"
+    },
+    "subtitle": "Uitgelicht door de Gemeenschap",
+    "title": "Showcase van de AIVA AI-muziekgenerator"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "AI-songtekstgenerator",
+    "ai_music_extender": "AI-muziek verlengen met AI",
+    "credits_card_button": "Meer tegoeden toevoegen",
+    "credits_card_description": "Voeg credits toe om ononderbroken muziek te blijven maken",
+    "credits_card_title": "Uw tegoeden",
+    "credits_remaining": "{count} Credits over",
+    "email": "E-mail",
+    "flow_music": "producer ai",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "save_discount": "Bespaar 20%",
+    "tools": "Tools",
+    "upgrade_card_button": "Upgrade Nu",
+    "upgrade_card_description": "Ontgrendel meer generaties, exportopties en geavanceerde muziektools",
+    "upgrade_card_discount": "20% KORTING",
+    "upgrade_card_title": "Ontgrendel Premium",
+    "upgrade_plan": "Plan upgraden"
+  },
+  "sign_modal": {
+    "bonus_banner": "Log nu in en ontvang gratis Credits!",
+    "cancel_title": "Annuleren",
+    "close_title": "Sluiten",
+    "continue": "Doorgaan",
+    "email_placeholder": "Voer hier uw e-mailadres in",
+    "email_sign_in": "Log in met E-mail",
+    "email_title": "E-mail",
+    "forgot_password": "Wachtwoord vergeten?",
+    "github_sign_in": "Log in met GitHub",
+    "google_sign_in": "Log in met Google",
+    "no_account": "Nog geen account?",
+    "or": "Of",
+    "password_placeholder": "Voer uw wachtwoord hier in",
+    "password_title": "Wachtwoord",
+    "sign_in_description": "Log in op uw account",
+    "sign_in_title": "Inloggen",
+    "sign_up_description": "Maak een account aan",
+    "sign_up_title": "Aanmelden"
+  },
+  "testimonials": {
+    "description": "Dit zijn de soorten compositie- en scoringwerkstromen die makers gebruiken in AIVA AI wanneer ze snelheid, structuur en praktische muziekopties nodig hebben.",
+    "reviews": [
+      {
+        "location": "Onafhankelijke regisseur",
+        "name": "Emma Chen",
+        "quote": "AIVA AI hielp me meerdere emotionele versies van dezelfde scène te testen voordat we vastbesloten waren over een definitieve scoringrichting."
+      },
+      {
+        "location": "Muziekdocent",
+        "name": "Alex Wang",
+        "quote": "AIVA Music is nuttig in het onderwijs, omdat studenten kunnen horen hoe tempo en harmonie de emotionele interpretatie van een scène veranderen."
+      },
+      {
+        "location": "Inhoudscreërder",
+        "name": "Sofia Rodriguez",
+        "quote": "Voor narratieve videowerken geeft een AIVA AI-muziekgenerator een schonere eerste versie dan generieke achtergrondbibliotheken."
+      },
+      {
+        "location": "Gameontwikkelaar",
+        "name": "Marcus Zhang",
+        "quote": "Ik gebruik AIVA AI voor het verkennen van game-sferen, omdat ik spanning, rust en beloning kan vergelijken zonder een hele dag te verspillen."
+      },
+      {
+        "location": "Podcastproducent",
+        "name": "Lily Wu",
+        "quote": "AIVA Music hielp me een elegantere intro-klank te maken voor mijn documentairepodcast, zonder de workflow te ingewikkeld te maken."
+      },
+      {
+        "location": "Creatieve strateeg",
+        "name": "David Kim",
+        "quote": "Een AIVA AI-muziekgenerator is nuttig wanneer een campagne verschillende sfeergestuurde opties nodig heeft voordat we overgaan tot de definitieve productie."
+      }
+    ],
+    "title": "Wat makers maken met AIVA AI"
+  },
+  "transformations": {
+    "badge": "AIVA Workflow",
+    "cta_description": "Schrijf de scène, vorm de emotie en genereer een concept in enkele minuten.",
+    "cta_title": "Begin met je eerste AIVA Music-track",
+    "description": "AIVA AI is handig voor scène-eerste schrijven, compositie-schetsen en meer doordachte soundtrack-prompts.",
+    "examples": [
+      {
+        "description": "Als u de emotionele doelstelling van de aanwijzing kunt beschrijven, is dat vaak genoeg voor een nuttige eerste versie. AIVA AI presteert vooral goed als het verzoek een duidelijk narratief of visuele rol heeft.",
+        "style": "Snel opstellen",
+        "title": "Begin met een scène-prompt"
+      },
+      {
+        "description": "Gebruik AIVA Music voor intro's, emotionele overgangen en reflectieve delen waar structuur en terughoudendheid meer tellen dan harde impact.",
+        "style": "Thema-werk",
+        "title": "Bouw emotionele begeleiding"
+      },
+      {
+        "description": "Een AIVA AI-muziekgenerator is nuttiger als de prompt aangeeft waar de muziek moet opkomen, pauzeren, bloeien of oplossen, in plaats van alleen een stijl te noemen.",
+        "style": "Prompt-nauwkeurigheid",
+        "title": "Beheer spanning en ontspanning"
+      },
+      {
+        "description": "AIVA Music kan worden gebruikt voor trailerbedden, documentaireondersteuning, app-sfeer en andere score-gerelateerde functies waarbij het nummer de scène moet dienen.",
+        "style": "Projectondersteuning",
+        "title": "Praktische scores genereren"
+      },
+      {
+        "description": "AIVA AI wordt praktischer wanneer je meerdere versies genereert en de muziekcue kiest die het beste past bij het dramaturgische doel, in plaats van je vast te houden aan de eerste conceptversie.",
+        "style": "Versiebeoordeling",
+        "title": "Vergelijk Compositiepaden"
+      }
+    ],
+    "title": "Verschillende Manieren om AIVA AI te Gebruiken"
+  },
+  "upload": {
+    "add_image_progress": "Bestand toevoegen {count}/5",
+    "additional_details_label": "Extra Details (Optioneel)",
+    "additional_details_placeholder": "bijv., scène-referenties, instrumentatie-opmerkingen, dynamische vorm, geluidstextuur...",
+    "advanced_options": "Geavanceerde opties",
+    "advanced_options_description": "Verfijn hoe AIVA Music uw prompt interpreteert.",
+    "ai_complete": "AIVA Music Complete",
+    "api_errors": {
+      "api_key_missing": "API-sleutel is niet geconfigureerd",
+      "daily_limit_exceeded": "Dagelijks limiet overschreden",
+      "download_failed": "Downloaden van het gegenereerde bestand mislukt",
+      "fetch_image_failed": "Kan afbeelding niet laden",
+      "generation_failed": "Generatie mislukt, probeer het opnieuw",
+      "image_required": "Afbeelding uploaden is verplicht",
+      "insufficient_credits": "Onvoldoende tegoeden",
+      "invalid_api_response": "Ongeldig antwoord van de service, probeer het opnieuw",
+      "invalid_data_url": "Ongeldig beeldgegevensformaat",
+      "invalid_response": "Ongeldige antwoordstructuur",
+      "lyrics_required": "Songteksten zijn vereist voor songtekst naar muziek met AI",
+      "missing_generation_id": "Generatie-ID is verplicht",
+      "missing_task_id": "Taak-ID is verplicht",
+      "no_image_data": "Geen beeldgegevens in het antwoord",
+      "no_image_found": "Geen afbeelding gevonden in het antwoord",
+      "no_image_generated": "Geen afbeelding gegenereerd",
+      "no_task_id": "Kan taak-ID niet ophalen van de service",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Houd je binnen {maxLength} tekens.",
+      "provider_auth_error": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_bad_response": "De muziekdienst gaf een onverwachte reactie terug. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_input_rejected": "De muziekdienst heeft dit verzoek geweigerd. Bewerk je prompt en probeer het opnieuw.",
+      "provider_insufficient_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer. Uw tegoeden zijn terugbetaald.",
+      "provider_missing_task": "De muziekdienst heeft geen taak-ID teruggegeven. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_rate_limited": "De muziekdienst is bezet. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_unavailable": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "query_failed": "Opvragen van de generatiestatus mislukt",
+      "r2_upload_failed": "Uploaden naar opslag is mislukt",
+      "record_not_found": "Generatie-record niet gevonden",
+      "replicate_api_error": "Replicate API-fout",
+      "sign_in_required": "Meld u aan voordat u muziek genereert",
+      "style_too_long": "Muziekstijl is te lang. Houd je binnen {maxLength} tekens.",
+      "suno_api_error": "Fout in de muziekgeneratieservice",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen {maxLength} tekens.",
+      "unexpected_output_format": "Onverwachte outputformaat van het AI-model",
+      "unknown_error": "Er is een onbekende fout opgetreden",
+      "unknown_status": "Onbekende taakstatus",
+      "upload_failed": "Uploaden mislukt",
+      "webhook_processing_failed": "Verwerken van webhook-callback mislukt",
+      "webhook_url_missing": "Webhook URL is niet geconfigureerd"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Formaat",
+    "audio_consistency": "Audio Consistentie",
+    "audio_consistency_description": "Hogere waarden resulteren in een stabielere mix en een meer consistente geluidskarakter",
+    "change": "Klik om uw prompt te bewerken",
+    "clear_btn": "Wissen",
+    "community_guidelines": "Zorg ervoor dat je prompts en songteksten voldoen aan onze communityrichtlijnen en servicevoorwaarden",
+    "creativity": "Creativiteit",
+    "creativity_description": "Hogere waarden leiden de compositie naar gedurfder melodische en dynamische keuzes.",
+    "credits_per_gen": "10 tegoeden",
+    "credits_per_generation": "10 credits per generatie",
+    "description": "Beschrijf de scène, de toon of het composiedoel, en laat AIVA Music vervolgens een speelbaar concept maken.",
+    "download": "Muziek downloaden",
+    "download_failed": "Downloaden mislukt",
+    "download_success": "Nummer succesvol gedownload!",
+    "elements_label": "Extra aanwijzingen (optioneel)",
+    "elements_placeholder": "bijv. tempo, instrumentatie, orkestrale kleur, spanningscurve, emotionele boog...",
+    "enter_prompt_error": "Voer alstublieft een prompt in",
+    "error_selection": "Voer een prompt in en kies een muziekstijl",
+    "exclude_tags": "Sluit tags uit",
+    "exclude_tags_description": "Vertel het model welke geluiden of elementen het moet vermijden",
+    "exclude_tags_placeholder": "bijv. koor, agressieve percussie, vervormde synths...",
+    "female": "Vrouwelijk",
+    "file_size_error": "Bestandsgrootte mag niet meer dan 5MB bedragen.",
+    "file_type_error": "Selecteer een ondersteund bestand aub",
+    "formats": "Maak cinematische thema's, achtergrondtracks en compositieconcepten.",
+    "generate_button": "Genereer muziek",
+    "generate_with_ai_editor": "Genereer muziek",
+    "generate_with_gempix": "Genereer muziek",
+    "generated_image_title": "Gegenereerde Track",
+    "generating": "Je AIVA Music-track aan het maken...",
+    "generating_text": "Je nummer genereren...",
+    "generation_errors": {
+      "copyright_block_desc": "Gebruik originele songteksten of herschrijf de tekst voordat u genereert. Er zijn geen credits in rekening gebracht.",
+      "copyright_block_title": "Met auteursrecht beschermde songteksten gedetecteerd",
+      "generation_error_artist_name": "Namen van artiesten kunnen worden geweigerd",
+      "generation_error_artist_name_action": "Beschrijf het genre, de sfeer en het geluid in plaats van een specifieke artiest te noemen.",
+      "generation_error_audio_failed": "Audio-generatie mislukt",
+      "generation_error_audio_failed_action": "Probeer een duidelijkere prompt met een eenvoudigere stijl.",
+      "generation_error_copyright": "Met auteursrecht beschermde songteksten kunnen worden geweigerd",
+      "generation_error_copyright_action": "Gebruik originele songteksten of herschrijf de songteksten voordat u genereert.",
+      "generation_error_generic": "Muziekgeneratie mislukt",
+      "generation_error_lyrics_empty": "Songteksten ontbreken of zijn te kort.",
+      "generation_error_lyrics_empty_action": "Voeg volledige songteksten toe of schakel over naar alleen instrumentaal.",
+      "generation_error_moderation": "Dit verzoek kon niet worden gegenereerd",
+      "generation_error_moderation_action": "Bewerk de prompt en vermijd beperkte of onveilige inhoud.",
+      "generation_error_network": "Netwerkverbinding mislukt",
+      "generation_error_provider_bad_response": "De muziekdienst gaf een onverwachte reactie.",
+      "generation_error_provider_bad_response_action": "Uw tegoeden zijn terugbetaald. Probeer het binnenkort opnieuw.",
+      "generation_error_provider_input": "De muziekdienst heeft dit verzoek geweigerd.",
+      "generation_error_provider_input_action": "Bewerk de prompt, vermijd beperkte namen of auteursrechtelijk beschermde songteksten en probeer het opnieuw.",
+      "generation_error_provider_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer.",
+      "generation_error_provider_quota_action": "Uw tegoeden zijn terugbetaald. Probeer het later opnieuw.",
+      "generation_error_rate_limited": "De muziekdienst is bezet.",
+      "generation_error_rate_limited_action": "Uw tegoeden zijn terugbetaald. Wacht een ogenblik en probeer het opnieuw.",
+      "generation_error_retry_action": "Controleer uw invoer en probeer het opnieuw.",
+      "generation_error_service": "De muziekdienst is tijdelijk niet beschikbaar",
+      "generation_error_service_action": "Probeer het over een moment opnieuw.",
+      "generation_error_timeout": "Generatie is verlopen",
+      "generation_error_title": "Generatie mislukt",
+      "new_generation": "Nieuwe Generatie",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Verkort het en probeer het opnieuw.",
+      "style_too_long": "Muziekstijl is te lang. Verkort het en probeer het opnieuw.",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen 80 tekens.",
+      "try_again": "Probeer opnieuw"
+    },
+    "generation_failed": "Muziekgeneratie mislukt",
+    "generation_failed_retry": "Muziekgeneratie mislukt, probeer het opnieuw",
+    "generation_progress": {
+      "default_music_title": "Gegenereerde muziek",
+      "music_ready_toast": "Uw muziek is klaar!",
+      "progress_almost_done": "Bijna klaar...",
+      "progress_composing": "Melodie aan het opstellen...",
+      "progress_initializing": "Muziekgeneratie initialiseren...",
+      "progress_instruments": "Instrumenten toevoegen...",
+      "progress_masterpiece": "Je meesterwerk aan het maken...",
+      "progress_preparing": "Uw verzoek wordt voorbereid...",
+      "progress_ready": "Muziek succesvol gegenereerd!",
+      "progress_starting": "Starten..."
+    },
+    "generation_success": "Nummer succesvol gegenereerd!",
+    "image_style_label": "Muziekstijl",
+    "image_style_placeholder": "Kies stijl...",
+    "image_uploaded": "Geüpload: {filename}",
+    "instrumental_only": "Alleen instrumentaal",
+    "login_required": "Log alstublieft in om muziek te genereren",
+    "lyrics_btn": "Songteksten",
+    "lyrics_label": "Songteksten",
+    "male": "Manlijk",
+    "max_images": "Je kunt maximaal 5 bestanden uploaden",
+    "music_style_label": "Muziekstijl",
+    "music_styles": "Muziekstijlen",
+    "music_styles_placeholder": "bijv., orkest, sfeervol, piano-gericht, trailer, kamermuziek...",
+    "number_of_images_label": "Aantal Variaties",
+    "paywall_redirecting": "Doorverwijzen naar prijzen...",
+    "paywall_title": "Je hebt onvoldoende tegoeden om verder te gaan. Upgrade nu en bespaar 20% met jaarlijkse facturatie.",
+    "placeholder_text": "Voer een prompt in, kies een stijl en bekijk hier je AIVA Music-resultaat.",
+    "placeholder_title": "Je gegenereerde track verschijnt hier",
+    "preview_processing_desc": "Wacht alstublieft terwijl de arrangement en mix worden voorbereid...",
+    "preview_processing_tip": "Snelle generatie bezig",
+    "preview_processing_title": "AI verfijnt uw compositie...",
+    "progress_15s": "15 seconden over om te voltooien...",
+    "progress_40s": "40 seconden over om te voltooien...",
+    "progress_almost": "Bijna klaar, alstublieft wachten...",
+    "progress_creating": "AI produceert je track...",
+    "progress_start": "AI interpreteert je prompt...",
+    "prompt": "Beschrijf je muziekidee hier",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "bijv., 'cinematische piano en strijkinstrumenten voor een reflectieve scène, langzame opbouw, emotionele boost, elegante orkestrale textuur'",
+    "random": "Willekeurig",
+    "random_btn": "Willekeurig",
+    "remove_image": "Bestand verwijderen",
+    "result_title": "Uw AIVA Music-track",
+    "sample_desc": "Uw gegenereerde audiopreview verschijnt hier",
+    "sample_tip": "Speel het voorbeeld af om spanning, opbouw en de stroom van de arrangement te bekijken",
+    "sample_title": "Voorbeeldnummer",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Slimme expansie",
+    "song_title": "Titel",
+    "song_title_placeholder": "Optioneel: geef je track een naam",
+    "style_label": "Muziekstijl",
+    "style_placeholder": "Kies een genre of scoringrichting...",
+    "style_weight": "Stijlgewicht",
+    "style_weight_description": "Hogere waarden maken orkestratie en stijlaanwijzingen duidelijker",
+    "t2i_coming": "Meer AIVA Music-creatiemodi komen binnenkort.",
+    "tab_edit": "Bewerk met Chat",
+    "tab_lyrics_to_music": "Songtekst naar muziek",
+    "tab_t2i": "Modus Tekst naar Muziek met AI",
+    "tab_text_to_music": "Tekst naar muziek met AI",
+    "tips_art_styles": "Gebruik zinnen als \"AIVA AI voor cinematografische spanning\" of \"AIVA AI-muziekgenerator voor sfeervolle scoring\" wanneer je een specifieker resultaat wilt.",
+    "tips_composition": "Beschrijf stijgen, pauzes, crescendo's, motieven of overgangen.",
+    "tips_quality": "Voeg woorden toe als 'elegant', 'melancholisch', 'majestueus' of 'minimaal'",
+    "tips_specific": "Vermeld scène, instrumentatie, beweging en emotionele richting.",
+    "tips_title": "Tips voor betere resultaten:",
+    "title": "Creëer muziek met AIVA Music",
+    "unknown_filename": "Onbekend",
+    "upload_image_alt": "Voorbeeld van geüpload bestand",
+    "upload_image_click_text": "Klik om te uploaden of sleep een bestand hierheen",
+    "upload_image_formats": "Ondersteunde formaten zijn afhankelijk van het geselecteerde hulpmiddel, maximaal 5MB",
+    "upload_image_label": "Bestand uploaden",
+    "upload_image_required": "Upload alstublieft een referentiebestand",
+    "upload_success": "Bestand succesvol geüpload!",
+    "vocal_female": "Vrouwelijk",
+    "vocal_gender": "Stem Geslacht",
+    "vocal_label": "Zang",
+    "vocal_male": "Manlijk",
+    "vocal_random": "Willekeurig"
+  },
+  "user": {
+    "admin_system": "Beheersysteem",
+    "api_keys": "API-sleutels",
+    "credits": "Tegoeden",
+    "my_orders": "Mijn Bestellingen",
+    "sign_in": "Inloggen",
+    "sign_out": "Uitloggen",
+    "user_center": "Gebruikerscentrum"
+  },
+  "x_highlights": {
+    "subtitle": "Zie hoe makers praten over opdrachten, compositiewerkstromen en AI-muziekexperimenten op X.",
+    "title": "AIVA AI op X"
+  }
+}

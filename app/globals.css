@@ -1,0 +1,605 @@
+@import "theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* Font display optimization for better performance */
+@font-face {
+  font-family: 'Inter';
+  font-display: swap;
+}
+
+body {
+  overflow-x: clip;
+  background: var(--gradient-1);
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  width: 100%;
+  max-width: 100vw;
+}
+
+.producer-dark-page :where(h1, h2, h3, p, a, button) {
+  overflow-wrap: anywhere;
+}
+
+/* 全局渐变背景类 */
+.gradient-bg-1 {
+  background: var(--gradient-1);
+}
+
+.gradient-bg-2 {
+  background: var(--gradient-2);
+}
+
+.gradient-bg-3 {
+  background: var(--gradient-3);
+}
+
+.gradient-bg-4 {
+  background: var(--gradient-4);
+}
+
+.hero-gradient {
+  background: var(--hero-gradient);
+}
+
+/* Nano Banana 风格优雅渐变效果 */
+.pastel-gradient {
+  background: linear-gradient(135deg, 
+    #0d1117 0%,   /* 深灰蓝 */
+    #161b22 20%,  /* 中灰蓝 */
+    #21262d 40%,  /* 亮灰蓝 */
+    #30363d 60%,  /* 最亮灰蓝 */
+    #21262d 80%,  /* 回到亮灰蓝 */
+    #0d1117 100%  /* 回到深灰蓝 */
+  );
+  background-size: 400% 400%;
+  animation: gradientFlow 15s ease infinite;
+}
+
+.soft-gradient {
+  background: linear-gradient(45deg,
+    #161b22 0%,   /* 深灰蓝 */
+    #21262d 25%,  /* 中灰蓝 */
+    #30363d 50%,  /* 亮灰蓝 */
+    #484f58 75%,  /* 最亮灰蓝 */
+    #161b22 100%  /* 回到深灰蓝 */
+  );
+}
+
+.upload-gradient {
+  background: linear-gradient(180deg,
+    #0d1117 0%,   /* 深灰蓝 */
+    #161b22 33%,  /* 中灰蓝 */
+    #21262d 66%,  /* 亮灰蓝 */
+    #30363d 100%  /* 最亮灰蓝 */
+  );
+}
+
+/* 动画效果 */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Nano Banana 风格卡片样式 */
+.gradient-card {
+  background: rgba(22, 27, 34, 0.8);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(48, 54, 61, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(13, 17, 23, 0.5);
+}
+
+.dark .gradient-card {
+  background: rgba(13, 17, 23, 0.9);
+  border: 1px solid rgba(33, 38, 45, 0.4);
+  box-shadow: 0 8px 32px 0 rgba(1, 4, 9, 0.7);
+}
+
+/* 防止图片加载导致的布局跳跃 */
+img {
+  max-width: 100%;
+
+/* 自定义滑块样式 */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #e2e8f0;
+  outline: none;
+  border-radius: 8px;
+  height: 8px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #08b891, #0a9bc7);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(8, 184, 145, 0.3);
+  transition: all 0.2s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(8, 184, 145, 0.4);
+}
+
+.slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #08b891, #0a9bc7);
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 8px rgba(8, 184, 145, 0.3);
+  transition: all 0.2s ease;
+}
+
+.slider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(8, 184, 145, 0.4);
+}
+  height: auto;
+  display: block;
+}
+
+
+/* 文本截断样式 */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.producer-dark-page,
+.producer-dark-page section {
+  background-color: #11100e !important;
+  color: #f5f1ea;
+}
+
+.producer-dark-page section {
+  background-image: radial-gradient(circle at 18% 8%, rgba(120, 113, 108, 0.18), transparent 28%),
+    linear-gradient(180deg, #11100e 0%, #181512 100%) !important;
+}
+
+.producer-dark-page .bg-white,
+.producer-dark-page .bg-slate-50,
+.producer-dark-page .bg-slate-100,
+.producer-dark-page .bg-background {
+  background-color: #1b1814 !important;
+}
+
+.producer-dark-page .text-slate-950,
+.producer-dark-page .text-gray-900 {
+  color: #f7f1e7 !important;
+}
+
+.producer-dark-page .text-slate-700,
+.producer-dark-page .text-slate-600,
+.producer-dark-page .text-slate-500,
+.producer-dark-page .text-muted-foreground {
+  color: #b8afa3 !important;
+}
+
+.producer-dark-page .border-slate-200,
+.producer-dark-page .border-teal-200,
+.producer-dark-page .border-blue-200,
+.producer-dark-page .border-cyan-200 {
+  border-color: rgba(120, 113, 108, 0.55) !important;
+}
+
+.producer-dark-page .bg-teal-50,
+.producer-dark-page .bg-blue-50,
+.producer-dark-page .bg-cyan-50 {
+  background-color: rgba(68, 64, 60, 0.82) !important;
+}
+
+.producer-dark-page .text-teal-700,
+.producer-dark-page .text-teal-600,
+.producer-dark-page .text-blue-700,
+.producer-dark-page .text-cyan-700 {
+  color: #fbbf24 !important;
+}
+
+.producer-dark-page .hover\:border-teal-300:hover {
+  border-color: rgba(251, 191, 36, 0.72) !important;
+}
+
+.producer-dark-page .hover\:bg-teal-600:hover,
+.producer-dark-page .hover\:bg-teal-200:hover {
+  background-color: #f59e0b !important;
+  color: #1c1917 !important;
+}
+
+/* 为未加载的图片预设最小高度 */
+img:not([src]), img[src=""] {
+  min-height: 200px;
+  background-color: #f3f4f6;
+}
+
+
+/* 移动端适配样式 */
+@media (max-width: 768px) {
+  .hero-gradient,
+  .pastel-gradient,
+  .soft-gradient,
+  .upload-gradient {
+    background-attachment: scroll;
+  }
+  
+  .gradient-card {
+    backdrop-filter: blur(5px);
+  }
+  
+  /* 减少移动端动画强度 */
+  .animate-pulse {
+    animation-duration: 4s;
+  }
+  
+  .animate-bounce {
+    animation-duration: 3s;
+  }
+}
+
+/* 高性能设备优化 */
+@media (prefers-reduced-motion: no-preference) {
+  .gradient-flow {
+    animation: gradientFlow 15s ease infinite;
+  }
+}
+
+/* 低性能设备优化 - 深色主题 */
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .animate-bounce,
+  .gradient-flow {
+    animation: none;
+  }
+  
+  .pastel-gradient {
+    background: #0d1117; /* Nano Banana 风格深灰蓝 */
+  }
+}
+
+/* 暗色模式适配 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --gradient-1: var(--gradient-1);
+    --gradient-2: var(--gradient-2);
+    --gradient-3: var(--gradient-3);
+    --gradient-4: var(--gradient-4);
+    --hero-gradient: var(--hero-gradient);
+  }
+}
+
+/* 触摸设备优化 */
+@media (hover: none) and (pointer: coarse) {
+  .gradient-card:hover {
+    transform: none;
+  }
+  
+  .hover\:scale-105:hover {
+    transform: none;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .gradient-bg-1,
+  .gradient-bg-2,
+  .gradient-bg-3,
+  .gradient-bg-4,
+  .hero-gradient,
+  .pastel-gradient,
+  .soft-gradient,
+  .upload-gradient {
+    background: white !important;
+    color: black !important;
+  }
+}
+
+@keyframes breathe {
+  0%, 100% { 
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% { 
+    transform: scale(1.02);
+    opacity: 0.9;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-in-up {
+  animation: slideInUp 0.8s ease-out forwards;
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* 确保所有容器都能正确适配 */
+  main, section, div {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  :root {
+    --sidebar-background: var(--background);
+    --sidebar-foreground: var(--foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--background);
+    --sidebar-accent-foreground: var(--primary);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+  .dark {
+    --sidebar-background: var(--background);
+    --sidebar-foreground: var(--foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--accent);
+    --sidebar-accent-foreground: var(--accent-foreground);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+}
+
+/* ========================================
+   Pricing Modal Compact Styles (Dark Theme)
+   ======================================== */
+
+/* 弹窗内定价组件紧凑样式 */
+.pricing-modal-compact section {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* 减小标题大小 */
+.pricing-modal-compact h2 {
+  font-size: 1.875rem !important; /* 3xl instead of 5xl */
+  margin-bottom: 0.75rem !important;
+}
+
+/* 减小描述文字大小 */
+.pricing-modal-compact p {
+  font-size: 0.875rem !important; /* sm instead of xl */
+  line-height: 1.25rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* 移除容器额外padding */
+.pricing-modal-compact .container {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* 减小底部间距 */
+.pricing-modal-compact .mx-auto.mb-10 {
+  margin-bottom: 1rem !important;
+}
+
+/* 描述文字单行显示 */
+.pricing-modal-compact .max-w-3xl {
+  max-width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* 减小社交证明间距 */
+.pricing-modal-compact .mt-6 {
+  margin-top: 0.5rem !important;
+}
+
+.pricing-modal-compact .mb-2 {
+  margin-bottom: 0.25rem !important;
+}
+
+/* 减小Badge间距 */
+.pricing-modal-compact .mt-4.flex.justify-center {
+  margin-top: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* 减小卡片间距 */
+.pricing-modal-compact .gap-4 {
+  gap: 0.75rem !important;
+}
+
+/* 减小卡片padding */
+.pricing-modal-compact .p-6 {
+  padding: 1rem !important;
+}
+
+/* 减小标题区域间距 */
+.pricing-modal-compact .mb-4 {
+  margin-bottom: 0.5rem !important;
+}
+
+/* 保持黑色主题背景 */
+.pricing-modal-compact {
+  background: transparent !important;
+}
+
+/* 确保弹窗dialog内容使用深色背景 */
+[data-radix-dialog-content] .pricing-modal-compact,
+[data-vaul-drawer-content] .pricing-modal-compact {
+  background: transparent !important;
+}
+
+/* 紧凑倒计时组件 */
+.pricing-modal-compact .mb-8 {
+  margin-bottom: 1rem !important;
+}
+
+.pricing-modal-compact .text-4xl {
+  font-size: 1.875rem !important;
+}
+
+.pricing-modal-compact .text-5xl {
+  font-size: 2.25rem !important;
+}
+
+/* 减小Features列表间距 */
+.pricing-modal-compact ul {
+  gap: 0.5rem !important;
+}
+
+.pricing-modal-compact li {
+  font-size: 0.875rem !important;
+}
+
+/* 确保所有交互元素可以正常点击 */
+.pricing-modal-compact * {
+  pointer-events: auto !important;
+}
+
+/* 确保 RadioGroup 在最上层且可点击 */
+.pricing-modal-compact [role="radiogroup"] {
+  position: relative !important;
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+}
+
+.pricing-modal-compact [role="radiogroup"] * {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+}
+
+/* 确保 Label 可以点击 */
+.pricing-modal-compact label {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  position: relative !important;
+  z-index: 10000 !important;
+}
+
+/* 确保整个定价组件在最上层 */
+.pricing-modal-compact {
+  position: relative !important;
+  z-index: 9998 !important;
+}
+
+/* 侧边栏定位：从横幅下方开始 */
+/* 方法1：使用 :has() 选择器匹配包含侧边栏的固定定位容器 */
+div:has([data-sidebar="sidebar"]):is([class*="fixed"], [class*="inset-y-0"]) {
+  top: var(--banner-height, 48px) !important;
+  bottom: auto !important;
+  height: calc(100vh - var(--banner-height, 48px)) !important;
+}
+
+/* 方法2：直接针对固定定位且包含侧边栏的div */
+div[class*="fixed"][class*="inset-y-0"]:has([data-sidebar="sidebar"]) {
+  top: var(--banner-height, 48px) !important;
+  bottom: auto !important;
+  height: calc(100vh - var(--banner-height, 48px)) !important;
+}
+
+/* 方法3：使用通用选择器，匹配所有可能的组合 */
+[class*="fixed"][class*="inset-y-0"]:has([data-sidebar="sidebar"]) {
+  top: var(--banner-height, 48px) !important;
+  bottom: auto !important;
+  height: calc(100vh - var(--banner-height, 48px)) !important;
+}
+
+/* 初始化横幅高度变量 */
+:root {
+  --banner-height: 48px;
+}
+
+/* 移动端横幅隐藏时，侧边栏从顶部开始 */
+@media (max-width: 767px) {
+  :root {
+    --banner-height: 0px;
+  }
+  
+  div:has([data-sidebar="sidebar"]):is([class*="fixed"], [class*="inset-y-0"]),
+  div[class*="fixed"][class*="inset-y-0"]:has([data-sidebar="sidebar"]),
+  [class*="fixed"][class*="inset-y-0"]:has([data-sidebar="sidebar"]) {
+    top: 0 !important;
+    bottom: 0 !important;
+    height: 100vh !important;
+  }
+}
+
+/* ========================================
+   Pricing Section - Warm Gold Theme
+   ======================================== */
+.pricing-theme {
+  --primary: 38 90% 55%;
+  --primary-foreground: 0 0% 0%;
+  --ring: 38 90% 55%;
+}
+
+/* Mobile UX safeguards: prevent horizontal overflow & iOS Safari input auto-zoom */
+html, body { overflow-x: clip; }
+@media (max-width: 768px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    font-size: max(16px, 1em);
+  }
+}
+@media (max-width: 639px) { body { padding-bottom: 92px; } }

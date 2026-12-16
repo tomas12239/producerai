@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Met jaarabonnementen bespaar je 20%",
+    "claim_now": "Claim nu",
+    "get_50_off_annual": "Bespaar 20% op jaarplannen",
+    "get_50_off_now": "Profiteer van de jaarlijkse besparingen",
+    "get_more_credits": "Voeg meer credits toe",
+    "limited_offer": "Beperkte aanbieding",
+    "new_user_title": "Nieuwe gebruikers ontvangen gratis tegoeden na registratie",
+    "spots_left": "{count} plekken over"
+  },
+  "blog": {
+    "categories": "Categorieën",
+    "description": "Lees praktische handleidingen over Mubert Music, betere prompts voor de Mubert AI-muziekgenerator en sterkere Mubert AI-tekst naar muziek met AI werkstromen voor makers en redacteurs.",
+    "featured_post": "Uitgelicht Artikel",
+    "latest_posts": "Laatste Berichten",
+    "read_more_text": "Lees meer",
+    "related_posts": "Gerelateerde artikelen",
+    "share": "Deel artikel",
+    "tags": "Trefwoorden",
+    "title": "Mubert Music Blog - Prompttips, Werkstromen voor makers en audio-ideeën"
+  },
+  "common": {
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "confirm": "Bevestigen",
+    "delete": "Verwijderen",
+    "download": "Downloaden",
+    "edit": "Bewerken",
+    "error": "Er is iets misgegaan",
+    "filter": "Filter",
+    "loading": "Laden...",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "save": "Opslaan",
+    "search": "Zoeken",
+    "sort": "Sorteren",
+    "success": "Gelukt!",
+    "try_again": "Probeer opnieuw",
+    "upload": "Uploaden",
+    "view": "Bekijken"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Alles Accepteren",
+      "description": "Wij gebruiken cookies om uw ervaring te verbeteren en websiteverkeer te analyseren. U kunt uw voorkeuren op elk moment beheren.",
+      "privacy_link": "Privacyverklaring",
+      "reject_all": "Optioneel weigeren",
+      "saved": "✓ Instellingen Opgeslagen",
+      "settings": "Cookies beheren",
+      "title": "🍪 Cookie-melding"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Verzamelde gegevens: Paginaweergaven, sessieduur, klikwarmtekaarten, apparaatinformatie (geanonimiseerd)",
+        "description": "Help ons begrijpen hoe de website wordt gebruikt om de gebruikerservaring te verbeteren.",
+        "services": [
+          "Google Analytics: Analyse van websiteverkeer en gebruikersgedrag",
+          "Microsoft Clarity: Gebruikerservaring en heatmap-analyse van pagina's",
+          "Plausible Analytics: Privacy-vriendelijke verkeersstatistieken"
+        ],
+        "title": "Analytische cookies"
+      },
+      "description": "Beheer je cookie-voorkeuren. Je kunt deze instellingen op elk moment wijzigen om te beheren hoe we cookies gebruiken om je ervaring te verbeteren.",
+      "info": {
+        "points": [
+          "Je cookievoorkeuren worden 365 dagen opgeslagen in je browser",
+          "U kunt deze instellingen op elk moment wijzigen of alle cookies wissen via uw browser-instellingen.",
+          "Het uitschakelen van bepaalde cookies kan de functionaliteit van de website beïnvloeden",
+          "Als je vragen hebt, bekijk dan onze {privacyLink} of neem contact op met ons ondersteuningsteam"
+        ],
+        "title": "Meer informatie"
+      },
+      "marketing": {
+        "description": "Wordt gebruikt om relevante advertenties en marketinginhoud weer te geven.",
+        "purposes": [
+          "Google Ads en Facebook-advertenties",
+          "Doelgroepreclames en gepersonaliseerde aanbevelingen",
+          "Meet- en optimalisatie van reclame-effectiviteit",
+          "Functies voor integratie met social media"
+        ],
+        "retention": "Gegevensopslag: Maximaal 365 dagen, gebruikers kunnen op elk moment hun toestemming intrekken",
+        "title": "Marketing-cookies"
+      },
+      "necessary": {
+        "always_enabled": "Altijd Ingeschakeld",
+        "description": "Deze cookies zijn essentieel voor de basisfunctionaliteit van de website en kunnen niet worden uitgeschakeld.",
+        "purposes": [
+          "Gebruikersauthenticatie en sessiebeheer",
+          "Websitebeveiliging en -bescherming",
+          "Basisfunctionaliteit en paginanavigatie",
+          "Je voorkeursinstellingen worden onthouden"
+        ],
+        "title": "Noodzakelijke cookies"
+      },
+      "reset_all": "Alle cookies resetten",
+      "save_settings": "Instellingen Opslaan",
+      "title": "Cookie-instellingen"
+    }
+  },
+  "creations": {
+    "login_button": "Ga naar Inloggen",
+    "login_required_description": "Log in om uw muziekwerken te bekijken",
+    "login_required_title": "Log eerst in"
+  },
+  "faq": {
+    "cta_button": "Maak nu muziek",
+    "cta_description": "Begin met een prompt, een toepassingsgeval voor makers of een ruwe soundtrack-opdracht en genereer er vervolgens vanuit.",
+    "cta_title": "Klaar om je eerste nummer te maken?",
+    "description": "Antwoorden op de meest voorkomende vragen over Mubert, inclusief prompts, snelheid, toepassingsgevallen voor makers en hoe je betere resultaten kunt behalen met Mubert Music en een Mubert AI-muziekgenerator-werkstroom.",
+    "questions": [
+      {
+        "answer": "Mubert zet prompts om in muziek die gebruikt kan worden voor creatieve montages, podcasts, soundtracktesten en achtergrondgeluid. Hoe duidelijker de prompt is over functie en sfeer, hoe beter Mubert Music past bij de opdracht.",
+        "question": "Hoe werkt Mubert?"
+      },
+      {
+        "answer": "Ja. Nieuwe gebruikers kunnen gratis tegoeden claimen en Mubert Music testen voordat ze upgraden. Betaalde abonnementen zijn beter als je meer generaties, downloads of commercieel gebruik nodig hebt.",
+        "question": "Kan ik Mubert Music gratis proberen?"
+      },
+      {
+        "answer": "Nee. Een Mubert AI-muziekgenerator is toegankelijk voor beginners, maar het beloont ook meer gedetailleerde prompts van ervaren makers en editors.",
+        "question": "Heb ik muziekproductie-ervaring nodig?"
+      },
+      {
+        "answer": "Mubert kan ambient-, elektronische, cinematische, opzwepende, minimalistische, zakelijke en sfeerspecifieke muziek voor verschillende creatieve gebruiksscenario's gericht op makers.",
+        "question": "Welke soorten muziek kan Mubert maken?"
+      },
+      {
+        "answer": "De meeste generaties duren ongeveer 30 tot 60 seconden, afhankelijk van de wachtrijomstandigheden en de complexiteit van het verzoek. Dat maakt Mubert AI Text to Music praktisch voor snelle vergelijkingen tijdens het bewerken of plannen.",
+        "question": "Hoe lang duurt het om een track te genereren?"
+      },
+      {
+        "answer": "Mubert is bijzonder sterk voor achtergrondtracks, sfeer, montages voor makers en gebruiksgerichte muziek. Een Mubert AI-muziekgenerator kan nog steeds bredere concepten ondersteunen, maar soundtrack-gerichte toepassingsgevallen zijn waar het zich vaak het meest natuurlijk voelt.",
+        "question": "Is Mubert vooral voor liedjes of voor achtergrondtracks?"
+      },
+      {
+        "answer": "Gebruiksrechten hangen af van je abonnement en de huidige voorwaarden van het platform. Lees die voorwaarden door voordat je Mubert Music of Mubert AI tekst naar muziek met AI-uitvoeringen gebruikt in klantenwerk, advertenties of gemonetiseerde content.",
+        "question": "Kan ik gegenereerde muziek gebruiken in mijn projecten?"
+      },
+      {
+        "answer": "De output is bedoeld voor maker-werkstromen, snelle review-lussen en gebruik van achtergrondaudio. De kwaliteit van de prompt, de complexiteit van de stijl en hoe duidelijk je het gebruiksscenario beschrijven, beïnvloeden allemaal het resultaat.",
+        "question": "Welke audiokwaliteit kan ik verwachten?"
+      },
+      {
+        "answer": "Deze pagina is specifiek gericht op Mubert-gebruiksgevallen: soundtracks voor makers, achtergrondmuziek, op prompt gebaseerde scènerichting en praktische werkstromen voor Mubert AI Tekst naar muziek met AI.",
+        "question": "Wat maakt deze pagina anders dan andere AI-muziekhulpmiddelen?"
+      },
+      {
+        "answer": "Ja. Mubert Music presteert goed voor instrumentele prompts, vooral als je het tempo, de sfeer en de beoogde bewerkingscontext beschrijft.",
+        "question": "Kan ik instrumentale nummers maken zonder zang?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Actieve gebruikers",
+      "design_time": "Gemiddelde generatietijd",
+      "gardens_designed": "Nummers gemaakt"
+    },
+    "title": "Mubert AI tekst naar muziek met AI FAQ"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "Song Maker AI is een AI-aangedreven muziekplatform voor prompts, soundtracks, demo's en achtergrondnummers gebouwd rond praktische creatieve werkstromen.",
+    "copyright": "© 2025 • Song Maker AI Alle rechten voorbehouden.",
+    "privacy_policy": "Privacyverklaring",
+    "terms_of_service": "Algemene voorwaarden"
+  },
+  "garden_styles": {
+    "description": "Mubert Music werkt bijzonder goed voor creatief gerichte soundtracks, instrumentale nummers die draaien om sfeer en loopvriendelijke bewerkingsaanwijzingen.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Ambient Flow"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Cinematische opbouw"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Future Bass"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Deep House"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Lo-fi Rust"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Zakelijk Opwekkend"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Podcastachtergrond"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Minimale Electronica"
+      }
+    ],
+    "title": "Mubert Music Stijlen"
+  },
+  "header": {
+    "add_credits": "Voeg credits toe",
+    "claim_now": "Claim nu",
+    "credits_remaining": "{count} tegoeden",
+    "for_free": "Gratis",
+    "free_credits": "Gratis Credits",
+    "free_credits_tooltip_desc": "Log in om {count} gratis tegoeden op te vragen en te beginnen met maken met Mubert.",
+    "free_credits_tooltip_title": "Ontvang gratis Credits",
+    "get_free_credits": "Krijg {count} tegoeden",
+    "get_more_credits_desc": "Ga naar Prijslijst om nieuwe tracks te blijven genereren.",
+    "get_more_credits_title": "Meer Credits krijgen",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "showcase": "Showcase"
+  },
+  "hero": {
+    "ai_badge": "Mubert Music",
+    "banner": "Log in om gratis tegoeden te claimen en je eerste Mubert-generatie te starten.",
+    "button": "Creëer met Mubert",
+    "description": "Mubert is nuttig als je muziek nodig hebt die begint bij een prompt en snel een bruikbaar resultaat oplevert.",
+    "social_users": "gebruikt voor achtergrondnummers, creatieve montages en snelle audio-ideeën",
+    "subtitle": "Een AI-aangedreven muziekwerkflow voor makers, apps, video's en soundtrack-ideeën.",
+    "title": "Mubert AI-muziekgenerator"
+  },
+  "how_it_works": {
+    "description": "Een Mubert AI-muziekgenerator presteert het beste wanneer de prompt zowel het geluid als de gebruikscontext beschrijft.",
+    "steps": {
+      "generate": {
+        "description": "Genereer het nummer, luister ernaar terug en test het tegen je bewerking, script of concept. Mubert AI tekst naar muziek met AI wordt veel effectiever als je een paar versies vergelijkt en degene houdt die het beste past.",
+        "title": "Stap 3: Genereer en test in context"
+      },
+      "style": {
+        "description": "Kies stijl, uitsluitingen en creatieve instellingen om het resultaat te sturen. Dit is waar Mubert Music preciezer wordt en waar een Mubert AI-muziekgenerator-werkstroom nuttig begint te voelen in plaats van generiek.",
+        "title": "Stap 2: Vorm het geluid"
+      },
+      "upload": {
+        "description": "Begin met genre, energie, tempo en waar de muziek gebruikt gaat worden. Mubert AI Tekst naar muziek met AI reageert beter als de prompt klinkt als een echte opdracht in plaats van een stapel losse tags.",
+        "title": "Stap 1: Schrijf de prompt voor de gebruikszaak"
+      }
+    },
+    "subtitle": "Zo werkt het",
+    "title": "Hoe Mubert AI-muziekgenerator werkt"
+  },
+  "metadata": {
+    "description": "Zet prompts met Mubert AI om in rechtenvrije muziek, achtergrondtracks en snelle muziekconcepten.",
+    "title": "Mubert AI: tekst naar muziek met AI en rechtenvrije muziek"
+  },
+  "music_gallery": {
+    "description": "Luister naar voorbeelden gemaakt met Mubert Music voor ambient, maker, podcast en merkinhoudgebruiksgevallen.",
+    "title": "Mubert Music Demo-nummers"
+  },
+  "my_credits": {
+    "left_tip": "Resterende credits: {left_credits}",
+    "no_credits": "Geen tegoedrecords",
+    "recharge": "Bijladen",
+    "table": {
+      "credits": "Tegoeden",
+      "trans_no": "Transactienummer",
+      "trans_type": "Type",
+      "updated_at": "Bijgewerkt op"
+    },
+    "title": "Mijn credits"
+  },
+  "my_images": {
+    "copy": "Kopiëren",
+    "credits_used": "Tegoeden Gebruikt",
+    "download": "Downloaden",
+    "elements": "Details van de generatie",
+    "generation_date": "Gegenereerd",
+    "no_images": "Nog geen nummers gemaakt",
+    "status": "Status",
+    "theme": "Stijl",
+    "title": "Mijn Gegenereerde Tracks"
+  },
+  "my_orders": {
+    "description": "Bekijk uw ordergeschiedenis",
+    "no_orders": "Geen bestellingen gevonden",
+    "table": {
+      "amount": "Bedrag",
+      "email": "E-mail",
+      "order_no": "Bestelnummer",
+      "paid_at": "Betaald op",
+      "product_name": "Product"
+    },
+    "title": "Mijn Bestellingen"
+  },
+  "popular_uses": {
+    "description": "Mubert AI tekst naar muziek met AI is vooral handig voor makers die duidelijke richting voor achtergrondmuziek nodig hebben, zonder uren te besteden aan het doorzoeken van stockbibliotheken.",
+    "title": "Populaire toepassingen voor Mubert AI Tekst naar muziek met AI",
+    "uses": {
+      "avatar": {
+        "description": "Een Mubert AI Music Generator is handig wanneer productteams, marketeers of app-bouwers een snelle manier nodig hebben om verschillende geluidsrichtingen te testen.",
+        "title": "Audio-concepten voor teams en apps"
+      },
+      "background": {
+        "description": "Mubert AI Text to Music werkt goed voor intro's, ondermuziek, terugkerende thema's en afleidingsarme achtergrondaanwijzingen.",
+        "title": "Podcastachtergronden en YouTube-thema's"
+      },
+      "ecommerce": {
+        "description": "Creëer korte muziek die beelden ondersteunt zonder de aandacht van de boodschap af te leiden. Mubert Music past uitstekend bij dit soort maker-werkstroom.",
+        "title": "Achtergrondmuziek voor advertenties en reels"
+      },
+      "restoration": {
+        "description": "Gebruik een Mubert AI-muziekgenerator om helderdere, donkerdere, rustigere of energiekere versies van dezelfde aanwijzing te vergelijken voordat je de uiteindelijke clip exporteert.",
+        "title": "Snel sfeer testen voor montages"
+      },
+      "text_editing": {
+        "description": "Beschrijf de scène, het ritme en de emotionele toon in woorden, en gebruik dan Mubert Music om te horen hoe dat concept klinkt.",
+        "title": "Prompt-gebaseerde soundtrack-ideeën"
+      },
+      "tryon": {
+        "description": "Maak iets dat dichter bij de toon van je campagne staat, in plaats van te genoegen te nemen met een generiek nummer met de verkeerde tempo of emotionele opbouw.",
+        "title": "Aangepaste muziek voor merkinhoud"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "De waarde van een Mubert AI-muziekgenerator is niet alleen snelheid.",
+    "features": {
+      "advanced_ai": {
+        "description": "Mubert kan korte beschrijvingen omzetten in muziek die onmiddellijk nuttig is om het tempo, de sfeer en de passendheid bij de scène te testen.",
+        "title": "Prompt-naar-track Werkproces"
+      },
+      "audio_export": {
+        "description": "Een krachtige Mubert AI-muziekgenerator-werkstroom stelt je in staat om verschillende richtingen te genereren, ze te vergelijken en alleen de muziekcue te behouden die bij het project past.",
+        "title": "Ontworpen voor snelle vergelijking"
+      },
+      "collaborative": {
+        "description": "Van podcastachtergronden en tutorial-loops tot merkinhoud en app-geluidontwerp past Mubert AI Text to Music zich aan verschillende productiecontexten aan.",
+        "title": "Flexibel voor makerformaten"
+      },
+      "commercial_license": {
+        "description": "Mubert Music is waardevol wanneer het resultaat verder gaat dan alleen nieuwsgierigheid en deel wordt van een echt creatief, marketing- of productwerkproces.",
+        "title": "Nuttig voor meer dan alleen experimenten"
+      },
+      "real_time": {
+        "description": "Mubert Music is snel genoeg om te gebruiken tijdens creatieve beoordelingen, kanaalplanning en ruwe montagetesten in plaats van pas nadat de montage vaststaat.",
+        "title": "Snel genoeg voor live beoordeling"
+      },
+      "vocal_synthesis": {
+        "description": "Mubert Music is bijzonder handig wanneer je tracks nodig hebt die visuele beelden, dialoog of narratief tempo ondersteunen zonder te storend te zijn.",
+        "title": "Ontworpen voor achtergrond en beweging"
+      }
+    },
+    "title": "Waarom makers Mubert AI Music Generator gebruiken"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Bespaar 20%",
+      "title": "Beperkte Tijd: Bespaar 20% met Jaarlijkse Facturatie"
+    },
+    "cancel_anytime": "Op elk moment opzeggen",
+    "cancel_support_prefix": "Abonnement opzeggen? Neem contact op met het ondersteuningsemailadres:",
+    "countdown": {
+      "black_friday_special": "Alleen {count} plekken over",
+      "hours": "uren",
+      "limited_offer": "Beperkte aanbieding",
+      "minutes": "min",
+      "save_50_annual": "Krijg 50% KORTING op het Jaarabonnement",
+      "seconds": "sec",
+      "subtitle": "Mis onze grootste verkoop niet!",
+      "title": "Beperkte Tijd Aanbod Eindigt Om:"
+    },
+    "credit_pack": {
+      "credits": "{count} tegoeden",
+      "never_expires": "Vervalt nooit"
+    },
+    "credits_per_month": "TEGOEDEN PER MAAND",
+    "credits_per_week": "TEGOEDEN PER WEEK",
+    "credits_per_year": "TEGOEDEN PER JAAR",
+    "custom_price_label": "AANGEPASDE PRIJS",
+    "description": "Kies het abonnement dat past bij hoe vaak je muziek maakt, test en downloadt met Mubert.",
+    "groups": [
+      {
+        "description": "Bespaar 20%",
+        "label": "Bespaar 20%",
+        "name": "yearly",
+        "title": "Jaarlijks"
+      },
+      {
+        "description": "Betaal per gebruik",
+        "name": "monthly",
+        "title": "Maandelijks"
+      },
+      {
+        "description": "Probeer het",
+        "name": "weekly",
+        "title": "Wekelijks"
+      },
+      {
+        "description": "Eenmalige aankoop",
+        "name": "one-time",
+        "title": "Eenmalig"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Actief",
+      "badge_limited": "Tijdelijke beperkte aanbieding",
+      "cta": "Krijg het jaarabonnement",
+      "cta_aria": "Schakel over naar het jaarabonnement en scroll naar de prijzen.",
+      "discount": "50%",
+      "live": "LIVE",
+      "pill_cancel": "Op elk moment opzeggen",
+      "pill_money_back": "30-daagse geld-terug garantie",
+      "pill_no_fees": "Geen instelkosten",
+      "rating": "Beoordeling van 4.9/5.0",
+      "social_proof": "Word lid van de 10.000+ gebruikers die zijn overgestapt naar Pro",
+      "subtitle": "Veilig je beste prijs met onze tijdelijke jaarlijkse korting.",
+      "title": "Bespaar op jaarplannen",
+      "upgraded_today": "{count}+ vandaag geüpgraded"
+    },
+    "one_time_description": "Betaal per gebruik - koop tegoeden wanneer je ze nodig hebt, tegoeden verlopen nooit",
+    "payment": {
+      "more": "Meer",
+      "title_prefix": "Betaal veilig en vertrouwd met"
+    },
+    "paywall_notice": "Onvoldoende tegoeden. Upgrade nu om door te gaan — jaarabonnementen besparen je 20%.",
+    "plans": [
+      {
+        "button_title": "Aan de slag",
+        "description": "Probeer Mubert zonder voorafgaande kosten",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Beste jaarlijkse aanbieding voor frequente makers",
+        "features": [
+          "1800 tegoeden per maand",
+          "2400 nummers per maand",
+          "Alle modellen en tools, uniforme prijs per 3 tegoeden",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 8 min per nummer)",
+          "Stemverwijderaar (standaard prijs)",
+          "Stems Splitter (standaard prijzen)",
+          "Privé-generaties",
+          "Cloudopslag voor eeuwig",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "Prioritaire e-mailondersteuning",
+          "Onbeperkte gelijktijdige generaties",
+          "Meer functies (binnenkort beschikbaar)"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "Beste waarde",
+        "price": "$29,99",
+        "tip": "De meeste functies kosten slechts 3 tegoeden met het Jaarlijkse Pro-abonnement; Stem Verwijderaar en Stems Splitter gebruiken standaard prijzen.",
+        "title": "Pro",
+        "unit": "/maand+"
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Een goedkopere jaarlijkse optie voor regelmatig gebruik.",
+        "features": [
+          "300 tegoeden per maand (400 nummers)",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Privé-generaties",
+          "365-daagse cloudopslag",
+          "MP3 downloaden",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "50% KORTING",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie",
+          "Stemverwijderaar",
+          "Stemsplitter"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$7,99",
+        "tip": "Bespaar 20% met jaarlijkse betaling",
+        "title": "Lite",
+        "unit": "/maand"
+      },
+      {
+        "button_title": "Aan de slag",
+        "description": "Begin met maken met een gratis account",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Voor makers, redacteurs en actieve teams",
+        "features": [
+          "2500 tegoeden per maand",
+          "Alle modellen en tools, uniforme prijs",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 8 min per nummer)",
+          "Stemverwijderaar",
+          "Stemsplitter",
+          "Privé-generaties",
+          "90-daagse cloudopslag",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "Prioritaire e-mailondersteuning",
+          "Onbeperkte gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "label": "Beste waarde",
+        "price": "$29,90",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/maand+"
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Een evenwichtig plan voor solo-creators",
+        "features": [
+          "800 tegoeden per maand",
+          "80 generaties per maand",
+          "160 nummers per maand",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Privé-generaties",
+          "30-daagse cloudopslag",
+          "MP3 downloaden",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$9,90",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/maand"
+      },
+      {
+        "button_title": "Aan de slag",
+        "description": "Probeer de werkstroom gratis",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Probeer nu",
+        "description": "Wekelijkse toegang voor actieve makers",
+        "features": [
+          "200 tegoeden per week",
+          "Alle modellen en tools, uniforme prijs",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Stemverwijderaar",
+          "Stemsplitter",
+          "Privé-generaties",
+          "14-daagse cloudopslag",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "label": "Beste waarde",
+        "price": "$7,99",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/week+"
+      },
+      {
+        "button_title": "Probeer nu",
+        "description": "Een eenvoudige weekelijkse optie.",
+        "features": [
+          "75 tegoeden per week",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 2 min per nummer)",
+          "Privé-generaties",
+          "7-daagse cloudopslag",
+          "MP3 downloaden",
+          "1 gelijktijdige generatie"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$2,99",
+        "tip": "",
+        "title": "Lite",
+        "unit": "per week"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Geschikt voor incidenteel gebruik",
+        "features": [
+          "Starttegoedpakket",
+          "1000 tegoeden",
+          "100 generaties",
+          "200 nummers",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis"
+        ],
+        "features_title": "Perfect om te beginnen:",
+        "group": "one-time",
+        "price": "$20,00",
+        "tip": "",
+        "title": "Starter Pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Ideaal voor professionele makers",
+        "features": [
+          "Groei-tegoedpakket",
+          "3000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis"
+        ],
+        "features_title": "Alles in het startpakket, plus:",
+        "group": "one-time",
+        "label": "Meest Populair",
+        "price": "€50,00",
+        "tip": "",
+        "title": "Groei-pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Meest voordelig voor bedrijven en frequente gebruikers",
+        "features": [
+          "Professionele tegoedpakket",
+          "8000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het groeipakket, plus:",
+        "group": "one-time",
+        "price": "€100,00",
+        "tip": "",
+        "title": "Professionele Pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Meest voordelig voor bedrijven en frequente gebruikers",
+        "features": [
+          "Zakelijke tegoedpakket",
+          "20000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het Professionele pakket, plus:",
+        "group": "one-time",
+        "price": "€200,00",
+        "tip": "",
+        "title": "Zakelijk pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Maximale waarde voor teams",
+        "features": [
+          "Bedrijfstegoedpakket",
+          "100000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het zakelijke pakket, plus:",
+        "group": "one-time",
+        "price": "€800,00",
+        "tip": "",
+        "title": "Enterprise-pakket"
+      }
+    ],
+    "save_50": "Bespaar 20%",
+    "songs_per_month": "NUMMERS PER MAAND",
+    "songs_per_week": "NUMMERS PER WEEK",
+    "songs_per_year": "NUMMERS PER JAAR",
+    "title": "Prijzen voor Mubert Music",
+    "yearly_credits": "{count} tegoeden/jaar"
+  },
+  "pricing_faq": {
+    "description": "Krijg antwoorden op veelgestelde vragen over onze prijsplannen en tegoedensysteem",
+    "questions": [
+      {
+        "answer": "Credits worden gebruikt wanneer je muziek genereert of ondersteunde hulpmiddelen op het platform gebruikt. Abonnementscredits worden bijgevuld tijdens hun facturatiecyclus, terwijl eenmalige creditpakketten nooit verlopen.",
+        "question": "Wat zijn credits en hoe werken ze?"
+      },
+      {
+        "answer": "Ja, je kunt je abonnement op elk moment upgraden of downgraden. Upgrades worden direct van kracht, terwijl downgrades pas van kracht worden in de volgende facturatiecyclus. Je huidige tegoeden blijven beschikbaar.",
+        "question": "Kan ik mijn abonnement op elk moment wijzigen?"
+      },
+      {
+        "answer": "Credits van maandabonnementen rollen niet over naar de volgende maand. Credits van jaarabonnementen zijn geldig voor de gehele abonnementsperiode. Eenmalige creditpakketten verlopen nooit. Wij raden u aan een abonnement te kiezen op basis van uw daadwerkelijke gebruiksbehoeften.",
+        "question": "Worden ongebruikte credits overgedragen?"
+      },
+      {
+        "answer": "Wij ondersteunen creditcards, betaalpassen en diverse andere betaalmethodes via Stripe. Alle betalingen worden veilig verwerkt via onze betrouwbare betaalpartners.",
+        "question": "Welke betaalmethodes worden ondersteund?"
+      },
+      {
+        "answer": "Ja, je kunt je abonnement op elk moment opzeggen. Je blijft toegang hebben tot de voordelen van je abonnement tot het einde van je huidige facturatieperiode. Voor hulp bij het opzeggen, neem contact op met ons ondersteuningsteam.",
+        "question": "Kan ik mijn abonnement op elk moment opzeggen?"
+      },
+      {
+        "answer": "Jaarabonnementen bieden aanzienlijke besparingen - tot 20% korting in vergelijking met maandelijkse betaling. Maandabonnementen bieden flexibiliteit met een maandelijkse verbintenis, terwijl jaarabonnementen een betere waarde bieden voor langetermijngebruikers.",
+        "question": "Wat is het verschil tussen maandelijkse en jaarlijkse abonnementen?"
+      },
+      {
+        "answer": "Eenmalige creditpakketten zijn perfect als u geen regelmatige maandelijkse credits nodig heeft. U betaalt eenmalig en krijgt credits die nooit verlopen. Deze zijn ideaal voor incidentele gebruikers of diegenen die onze service willen proberen zonder abonnement.",
+        "question": "Hoe werken eenmalige tegoedpakketten?"
+      },
+      {
+        "answer": "Als u uw credits op hebt, kunt u wachten tot uw volgende facturatiecyclus (voor abonnementen) of extra eenmalige creditpakketten kopen. U kunt ook uw abonnement upgraden om meer maandelijkse credits te krijgen.",
+        "question": "Wat gebeurt er als ik mijn credits opgebruikt heb?"
+      },
+      {
+        "answer": "Nee, er zijn geen verborgen kosten. De prijs die je ziet is precies wat je betaalt. Alle belastingen en verwerkingskosten worden duidelijk weergegeven tijdens de afrekening voordat je je aankoop voltooit.",
+        "question": "Zijn er verborgen kosten?"
+      },
+      {
+        "answer": "Betaalde abonnementen omvatten commerciële gebruiksrechten zoals beschreven in de abonnementsvoorwaarden. Lees het huidige beleid door voordat je gegenereerde nummers gebruikt in advertenties, klantwerk of gemonetiseerde releases.",
+        "question": "Mag ik gegenereerde nummers commercieel gebruiken?"
+      }
+    ],
+    "support": {
+      "description": "Kunt u niet het antwoord vinden dat u zoekt? Ons ondersteuningsteam staat klaar om u te helpen.",
+      "title": "Nog meer vragen? Wij staan klaar om te helpen"
+    },
+    "title": "Veelgestelde Vragen"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Probeer nu"
+    },
+    "description": "Blader door tracks gemaakt met Mubert en bestudeer hoe verschillende prompts genre, beweging en sfeer vormgeven.",
+    "filters": {
+      "all": "Alles",
+      "anime": "Anime",
+      "creative": "Creatief",
+      "landscape": "Landschap",
+      "portrait": "Portret",
+      "product": "Product"
+    },
+    "gallery": {
+      "date_label": "Datum",
+      "likes_label": "Vind ik leuk",
+      "prompt_label": "Prompt:",
+      "try_this": "Probeer Dit"
+    },
+    "gallery_description": "Ontdek community-gemaakte tracks gemaakt met Mubert",
+    "gallery_title": "Tentoonstellingsgalerij",
+    "load_more": "Meer laden",
+    "ready_section": {
+      "button": "Begin met maken",
+      "description": "Begin met je eigen Mubert-track en zie hoeveel een sterkere prompt het resultaat kunt verbeteren voor je video, podcast of productwerkproces.",
+      "title": "Klaar om uw meesterwerk te creëren?"
+    },
+    "subtitle": "Uitgelicht door de Gemeenschap",
+    "title": "Mubert AI-muziekgenerator-tentoonstelling"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "AI-songtekstgenerator",
+    "ai_music_extender": "AI-muziek verlengen met AI",
+    "credits_card_button": "Meer tegoeden toevoegen",
+    "credits_card_description": "Voeg credits toe om ononderbroken muziek te blijven maken",
+    "credits_card_title": "Uw tegoeden",
+    "credits_remaining": "{count} Credits over",
+    "email": "E-mail",
+    "flow_music": "producer ai",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "save_discount": "Bespaar 20%",
+    "tools": "Tools",
+    "upgrade_card_button": "Upgrade Nu",
+    "upgrade_card_description": "Ontgrendel meer generaties, exportopties en geavanceerde muziektools",
+    "upgrade_card_discount": "20% KORTING",
+    "upgrade_card_title": "Ontgrendel Premium",
+    "upgrade_plan": "Plan upgraden"
+  },
+  "sign_modal": {
+    "bonus_banner": "Log nu in en ontvang gratis Credits!",
+    "cancel_title": "Annuleren",
+    "close_title": "Sluiten",
+    "continue": "Doorgaan",
+    "email_placeholder": "Voer hier uw e-mailadres in",
+    "email_sign_in": "Log in met E-mail",
+    "email_title": "E-mail",
+    "forgot_password": "Wachtwoord vergeten?",
+    "github_sign_in": "Log in met GitHub",
+    "google_sign_in": "Log in met Google",
+    "no_account": "Nog geen account?",
+    "or": "Of",
+    "password_placeholder": "Voer uw wachtwoord hier in",
+    "password_title": "Wachtwoord",
+    "sign_in_description": "Log in op uw account",
+    "sign_in_title": "Inloggen",
+    "sign_up_description": "Maak een account aan",
+    "sign_up_title": "Aanmelden"
+  },
+  "testimonials": {
+    "description": "Dit zijn de soorten werkprocessen die makers toepassen in een Mubert AI Music Generator wanneer ze snelheid, passende muziek en praktische soundtrackopties nodig hebben.",
+    "reviews": [
+      {
+        "location": "Video-editor",
+        "name": "Emma Chen",
+        "quote": "Mubert AI-muziekgenerator helpt me de muziekrichting te testen terwijl ik nog de montage aan het vormen ben. Dat bespaart later veel tijd."
+      },
+      {
+        "location": "Muziekdocent",
+        "name": "Alex Wang",
+        "quote": "Mubert Music is gemakkelijk te demonstreren in de les, omdat leerlingen kunnen horen hoe promptdetails de sfeer en het ritme veranderen."
+      },
+      {
+        "location": "Inhoudscreërder",
+        "name": "Sofia Rodriguez",
+        "quote": "Voor YouTube-werk geeft Mubert AI tekst naar muziek met AI me een snellere weg naar achtergrondtracks die passen bij de toon van elke aflevering."
+      },
+      {
+        "location": "Gameontwikkelaar",
+        "name": "Marcus Zhang",
+        "quote": "Ik gebruik een Mubert AI-muziekgenerator om meerdere gameplay-stemmingen te testen voordat ik beslis wat bij de eindscène past."
+      },
+      {
+        "location": "Podcastproducent",
+        "name": "Lily Wu",
+        "quote": "Mubert Music hielp me een herhaalbare introductieluide voor mijn podcast te vinden zonder eindeloos te hoeven zoeken."
+      },
+      {
+        "location": "Merkmarketenaar",
+        "name": "David Kim",
+        "quote": "Mubert AI Text to Music is handig wanneer een campagne verschillende toonopties nodig heeft en we snel moeten beslissen."
+      }
+    ],
+    "title": "Wat makers maken met Mubert AI Music Generator"
+  },
+  "transformations": {
+    "badge": "Mubert Werkproces",
+    "cta_description": "Schrijf het gebruiksscenario, stel de toon in en genereer een concept in enkele minuten.",
+    "cta_title": "Begin met je eerste Mubert-track",
+    "description": "Mubert AI tekst naar muziek met AI werkt voor sfeer-eerste prompts, montagegestuurde soundtracks en meer functionele achtergrondmuziekopdrachten.",
+    "examples": [
+      {
+        "description": "Als je de sfeer en de bestemming van het nummer kent, is dat vaak genoeg voor een nuttige eerste versie. Mubert AI Tekst naar muziek met AI presteert het beste als de prompt aangeeft waar de muziek voor is, en niet alleen welk genre hij lijkt op.",
+        "style": "Snel opstellen",
+        "title": "Begin met een scène-prompt"
+      },
+      {
+        "description": "Gebruik Mubert Music voor reisbewerkingen, productreels, tutorials en visuele uitleg waar het tempo net zo belangrijk is als het genre.",
+        "style": "Bewerkingswerkstroom",
+        "title": "Bouw muziek rond de beweging"
+      },
+      {
+        "description": "Een Mubert AI-muziekgenerator kan sterk veranderen met betere opmerkingen over opbouw, spanning, puls en plaatsing van de drop. Kleine wijzigingen in de prompt kunnen ervoor zorgen dat de cue veel beter past bij een montage.",
+        "style": "Prompt-nauwkeurigheid",
+        "title": "Beheer energie en sfeer"
+      },
+      {
+        "description": "Mubert Music is ook nuttig voor muziek die een functie heeft: loopen, achter dialoog afspelen, de energie behouden tijdens sneden, of secties verbinden zonder te veel aandacht op zich te trekken.",
+        "style": "Makersondersteuning",
+        "title": "Genereer utiliteitsnummers"
+      },
+      {
+        "description": "Mubert AI Tekst naar muziek met AI wordt een stuk nuttiger als je meerdere varianten genereert en degene kiest die het meest passend aanvoelt voor het project in plaats van het eerste resultaat te dwingen te werken.",
+        "style": "Versievergelijking",
+        "title": "Snel verschillende richtingen testen"
+      }
+    ],
+    "title": "Verschillende manieren om Mubert AI tekst naar muziek met AI te gebruiken"
+  },
+  "upload": {
+    "add_image_progress": "Bestand toevoegen {count}/5",
+    "additional_details_label": "Extra Details (Optioneel)",
+    "additional_details_placeholder": "bijv., gebruiksvoorbeeld voor makers, wijzig ritme, ambientale dichtheid, productiereferenties...",
+    "advanced_options": "Geavanceerde opties",
+    "advanced_options_description": "Pas aan hoe Mubert uw prompt interpreteert",
+    "ai_complete": "Mubert Complete",
+    "api_errors": {
+      "api_key_missing": "API-sleutel is niet geconfigureerd",
+      "daily_limit_exceeded": "Dagelijks limiet overschreden",
+      "download_failed": "Downloaden van het gegenereerde bestand mislukt",
+      "fetch_image_failed": "Kan afbeelding niet laden",
+      "generation_failed": "Generatie mislukt, probeer het opnieuw",
+      "image_required": "Afbeelding uploaden is verplicht",
+      "insufficient_credits": "Onvoldoende tegoeden",
+      "invalid_api_response": "Ongeldig antwoord van de service, probeer het opnieuw",
+      "invalid_data_url": "Ongeldig beeldgegevensformaat",
+      "invalid_response": "Ongeldige antwoordstructuur",
+      "lyrics_required": "Songteksten zijn vereist voor songtekst naar muziek met AI",
+      "missing_generation_id": "Generatie-ID is verplicht",
+      "missing_task_id": "Taak-ID is verplicht",
+      "no_image_data": "Geen beeldgegevens in het antwoord",
+      "no_image_found": "Geen afbeelding gevonden in het antwoord",
+      "no_image_generated": "Geen afbeelding gegenereerd",
+      "no_task_id": "Kan taak-ID niet ophalen van de service",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Houd je binnen {maxLength} tekens.",
+      "provider_auth_error": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_bad_response": "De muziekdienst gaf een onverwachte reactie terug. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_input_rejected": "De muziekdienst heeft dit verzoek geweigerd. Bewerk je prompt en probeer het opnieuw.",
+      "provider_insufficient_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer. Uw tegoeden zijn terugbetaald.",
+      "provider_missing_task": "De muziekdienst heeft geen taak-ID teruggegeven. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_rate_limited": "De muziekdienst is bezet. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_unavailable": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "query_failed": "Opvragen van de generatiestatus mislukt",
+      "r2_upload_failed": "Uploaden naar opslag is mislukt",
+      "record_not_found": "Generatie-record niet gevonden",
+      "replicate_api_error": "Replicate API-fout",
+      "sign_in_required": "Meld u aan voordat u muziek genereert",
+      "style_too_long": "Muziekstijl is te lang. Houd je binnen {maxLength} tekens.",
+      "suno_api_error": "Fout in de muziekgeneratieservice",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen {maxLength} tekens.",
+      "unexpected_output_format": "Onverwachte outputformaat van het AI-model",
+      "unknown_error": "Er is een onbekende fout opgetreden",
+      "unknown_status": "Onbekende taakstatus",
+      "upload_failed": "Uploaden mislukt",
+      "webhook_processing_failed": "Verwerken van webhook-callback mislukt",
+      "webhook_url_missing": "Webhook URL is niet geconfigureerd"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Formaat",
+    "audio_consistency": "Audio Consistentie",
+    "audio_consistency_description": "Hogere waarden resulteren in een stabielere mix en een meer consistente geluidskarakter",
+    "change": "Klik om uw prompt te bewerken",
+    "clear_btn": "Wissen",
+    "community_guidelines": "Zorg ervoor dat je prompts en songteksten voldoen aan onze communityrichtlijnen en servicevoorwaarden",
+    "creativity": "Creativiteit",
+    "creativity_description": "Hogere waarden duwen het track naar gedurfdere melodische en textuele keuzes.",
+    "credits_per_gen": "10 tegoeden",
+    "credits_per_generation": "10 credits per generatie",
+    "description": "Beschrijf de muziek die je nodig hebt, kies een stijl en laat Mubert je opdracht omzetten in een afspeelbaar resultaat.",
+    "download": "Muziek downloaden",
+    "download_failed": "Downloaden mislukt",
+    "download_success": "Nummer succesvol gedownload!",
+    "elements_label": "Extra aanwijzingen (optioneel)",
+    "elements_placeholder": "bijv., BPM, energie, instrumentatie, tempo, emotionele boog...",
+    "enter_prompt_error": "Voer alstublieft een prompt in",
+    "error_selection": "Voer een prompt in en kies een muziekstijl",
+    "exclude_tags": "Sluit tags uit",
+    "exclude_tags_description": "Vertel het model welke geluiden of elementen het moet vermijden",
+    "exclude_tags_placeholder": "bijv. zang, vervormde gitaren, zware percussie...",
+    "female": "Vrouwelijk",
+    "file_size_error": "Bestandsgrootte mag niet meer dan 5MB bedragen.",
+    "file_type_error": "Selecteer een ondersteund bestand aub",
+    "formats": "Maak achtergrondnummers, zangconcepten en instrumentale ideeën.",
+    "generate_button": "Genereer muziek",
+    "generate_with_ai_editor": "Genereer muziek",
+    "generate_with_gempix": "Genereer muziek",
+    "generated_image_title": "Gegenereerde Track",
+    "generating": "Je Mubert-track wordt gemaakt...",
+    "generating_text": "Je nummer genereren...",
+    "generation_errors": {
+      "copyright_block_desc": "Gebruik originele songteksten of herschrijf de tekst voordat u genereert. Er zijn geen credits in rekening gebracht.",
+      "copyright_block_title": "Met auteursrecht beschermde songteksten gedetecteerd",
+      "generation_error_artist_name": "Namen van artiesten kunnen worden geweigerd",
+      "generation_error_artist_name_action": "Beschrijf het genre, de sfeer en het geluid in plaats van een specifieke artiest te noemen.",
+      "generation_error_audio_failed": "Audio-generatie mislukt",
+      "generation_error_audio_failed_action": "Probeer een duidelijkere prompt met een eenvoudigere stijl.",
+      "generation_error_copyright": "Met auteursrecht beschermde songteksten kunnen worden geweigerd",
+      "generation_error_copyright_action": "Gebruik originele songteksten of herschrijf de songteksten voordat u genereert.",
+      "generation_error_generic": "Muziekgeneratie mislukt",
+      "generation_error_lyrics_empty": "Songteksten ontbreken of zijn te kort.",
+      "generation_error_lyrics_empty_action": "Voeg volledige songteksten toe of schakel over naar alleen instrumentaal.",
+      "generation_error_moderation": "Dit verzoek kon niet worden gegenereerd",
+      "generation_error_moderation_action": "Bewerk de prompt en vermijd beperkte of onveilige inhoud.",
+      "generation_error_network": "Netwerkverbinding mislukt",
+      "generation_error_provider_bad_response": "De muziekdienst gaf een onverwachte reactie.",
+      "generation_error_provider_bad_response_action": "Uw tegoeden zijn terugbetaald. Probeer het binnenkort opnieuw.",
+      "generation_error_provider_input": "De muziekdienst heeft dit verzoek geweigerd.",
+      "generation_error_provider_input_action": "Bewerk de prompt, vermijd beperkte namen of auteursrechtelijk beschermde songteksten en probeer het opnieuw.",
+      "generation_error_provider_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer.",
+      "generation_error_provider_quota_action": "Uw tegoeden zijn terugbetaald. Probeer het later opnieuw.",
+      "generation_error_rate_limited": "De muziekdienst is bezet.",
+      "generation_error_rate_limited_action": "Uw tegoeden zijn terugbetaald. Wacht een ogenblik en probeer het opnieuw.",
+      "generation_error_retry_action": "Controleer uw invoer en probeer het opnieuw.",
+      "generation_error_service": "De muziekdienst is tijdelijk niet beschikbaar",
+      "generation_error_service_action": "Probeer het over een moment opnieuw.",
+      "generation_error_timeout": "Generatie is verlopen",
+      "generation_error_title": "Generatie mislukt",
+      "new_generation": "Nieuwe Generatie",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Verkort het en probeer het opnieuw.",
+      "style_too_long": "Muziekstijl is te lang. Verkort het en probeer het opnieuw.",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen 80 tekens.",
+      "try_again": "Probeer opnieuw"
+    },
+    "generation_failed": "Muziekgeneratie mislukt",
+    "generation_failed_retry": "Muziekgeneratie mislukt, probeer het opnieuw",
+    "generation_progress": {
+      "default_music_title": "Gegenereerde muziek",
+      "music_ready_toast": "Uw muziek is klaar!",
+      "progress_almost_done": "Bijna klaar...",
+      "progress_composing": "Melodie aan het opstellen...",
+      "progress_initializing": "Muziekgeneratie initialiseren...",
+      "progress_instruments": "Instrumenten toevoegen...",
+      "progress_masterpiece": "Je meesterwerk aan het maken...",
+      "progress_preparing": "Uw verzoek wordt voorbereid...",
+      "progress_ready": "Muziek succesvol gegenereerd!",
+      "progress_starting": "Starten..."
+    },
+    "generation_success": "Nummer succesvol gegenereerd!",
+    "image_style_label": "Muziekstijl",
+    "image_style_placeholder": "Kies stijl...",
+    "image_uploaded": "Geüpload: {filename}",
+    "instrumental_only": "Alleen instrumentaal",
+    "login_required": "Log alstublieft in om muziek te genereren",
+    "lyrics_btn": "Songteksten",
+    "lyrics_label": "Songteksten",
+    "male": "Manlijk",
+    "max_images": "Je kunt maximaal 5 bestanden uploaden",
+    "music_style_label": "Muziekstijl",
+    "music_styles": "Muziekstijlen",
+    "music_styles_placeholder": "bijv. chill elektronisch, ambient, cinematisch, future bass...",
+    "number_of_images_label": "Aantal Variaties",
+    "paywall_redirecting": "Doorverwijzen naar prijzen...",
+    "paywall_title": "Je hebt onvoldoende tegoeden om verder te gaan. Upgrade nu en bespaar 20% met jaarlijkse facturatie.",
+    "placeholder_text": "Voer een prompt in, kies een stijl en bekijk hier je Mubert-resultaat.",
+    "placeholder_title": "Je gegenereerde track verschijnt hier",
+    "preview_processing_desc": "Wacht alstublieft terwijl de arrangement en mix worden voorbereid...",
+    "preview_processing_tip": "Snelle generatie bezig",
+    "preview_processing_title": "AI verfijnt je track...",
+    "progress_15s": "15 seconden over om te voltooien...",
+    "progress_40s": "40 seconden over om te voltooien...",
+    "progress_almost": "Bijna klaar, alstublieft wachten...",
+    "progress_creating": "AI produceert je track...",
+    "progress_start": "AI interpreteert je prompt...",
+    "prompt": "Beschrijf je muziekidee hier",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Bijv. \"opbeurende elektronische achtergrondmuziek voor een reisvlog met warme synths, beweging en een schone drop\"",
+    "random": "Willekeurig",
+    "random_btn": "Willekeurig",
+    "remove_image": "Bestand verwijderen",
+    "result_title": "Uw Mubert-track",
+    "sample_desc": "Uw gegenereerde audiopreview verschijnt hier",
+    "sample_tip": "Speel het voorbeeld af om het tempo, de sfeer en de arrangement te beoordelen.",
+    "sample_title": "Voorbeeldnummer",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Slimme expansie",
+    "song_title": "Titel",
+    "song_title_placeholder": "Optioneel: geef je track een naam",
+    "style_label": "Muziekstijl",
+    "style_placeholder": "Kies een genre of sfeer...",
+    "style_weight": "Stijlgewicht",
+    "style_weight_description": "Hogere waarden maken stijlwijzers en productiekeuzes duidelijker",
+    "t2i_coming": "Er komen binnenkort meer Mubert aanmaakmodi beschikbaar.",
+    "tab_edit": "Bewerk met Chat",
+    "tab_lyrics_to_music": "Songtekst naar muziek",
+    "tab_t2i": "Modus Tekst naar Muziek met AI",
+    "tab_text_to_music": "Tekst naar muziek met AI",
+    "tips_art_styles": "Gebruik zinnen als \"Mubert AI Text to Music voor cinematische ambient\" of \"Mubert Music voor korte advertenties\" wanneer je een meer gericht resultaat wilt.",
+    "tips_composition": "Beschrijf of je een intro, loop, overgang, drop of een ambient bed nodig hebt.",
+    "tips_quality": "Voeg sfeerwoorden toe zoals 'luchtig', 'driving', 'hopeful' of 'minimaal'",
+    "tips_specific": "Vermeld genre, tempo, energie en beoogde toepassing.",
+    "tips_title": "Tips voor betere resultaten:",
+    "title": "Creëer muziek met Mubert",
+    "unknown_filename": "Onbekend",
+    "upload_image_alt": "Voorbeeld van geüpload bestand",
+    "upload_image_click_text": "Klik om te uploaden of sleep een bestand hierheen",
+    "upload_image_formats": "Ondersteunde formaten zijn afhankelijk van het geselecteerde hulpmiddel, maximaal 5MB",
+    "upload_image_label": "Bestand uploaden",
+    "upload_image_required": "Upload alstublieft een referentiebestand",
+    "upload_success": "Bestand succesvol geüpload!",
+    "vocal_female": "Vrouwelijk",
+    "vocal_gender": "Stem Geslacht",
+    "vocal_label": "Zang",
+    "vocal_male": "Manlijk",
+    "vocal_random": "Willekeurig"
+  },
+  "user": {
+    "admin_system": "Beheersysteem",
+    "api_keys": "API-sleutels",
+    "credits": "Tegoeden",
+    "my_orders": "Mijn Bestellingen",
+    "sign_in": "Inloggen",
+    "sign_out": "Uitloggen",
+    "user_center": "Gebruikerscentrum"
+  },
+  "x_highlights": {
+    "subtitle": "Zie hoe makers praten over prompts, achtergrondnummers en AI-muziekwerkflow-experimenten op X.",
+    "title": "Mubert Music op X"
+  }
+}

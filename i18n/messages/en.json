@@ -1,0 +1,1918 @@
+{
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Keep creating",
+    "choose_description": "Choose how you want to pay",
+    "plan_selector_label": "Payment plan",
+    "monthly_option": "Monthly",
+    "one_time_option": "One-time",
+    "monthly_plan_name": "Monthly",
+    "monthly_usage": "{credits} credits",
+    "one_time_plan_name": "One-time",
+    "one_time_usage": "{credits} credits",
+    "best_value": "Best value",
+    "per_month": "/ month",
+    "once": "once",
+    "credits": "{credits} credits",
+    "cancel_anytime": "Cancel anytime",
+    "never_expires": "Never expires",
+    "continue_monthly": "Continue with Monthly",
+    "continue_one_time": "Continue with One-time",
+    "view_more_plans": "View all plans",
+    "back": "Back",
+    "payment_title": "Complete your payment",
+    "payment_description": "Choose a secure payment method",
+    "selected_plan": "Selected plan",
+    "processing": "Processing…",
+    "pay_by_card": "Pay by Card",
+    "pay_paypal": "PayPal",
+    "checkout_failed": "Payment could not be started. Please try again.",
+    "secure_subscription": "Secure payment · Cancel anytime",
+    "secure_one_time": "Secure one-time payment",
+    "purchase_type": "Purchase type",
+    "subscription_option": "Subscription",
+    "billing_period": "Billing period",
+    "billing_monthly": "Monthly",
+    "billing_yearly": "Yearly",
+    "per_year": "/ year",
+    "charged_monthly": "{amount} charged monthly",
+    "charged_yearly": "{amount} charged yearly",
+    "charged_once": "{amount} charged once",
+    "credits_label": "Available credits",
+    "other_payment_methods": "Other payment methods",
+    "included_title": "What's included"
+  },
+  "metadata": {
+    "title": "Producer AI Music - Free Music Generator, No Sign Up, Royalty-Free",
+    "description": "Google Producer AI turns your ideas into professional songs and producer tags — from text or lyrics, right from your browser, no studio needed.",
+    "keywords": "Producer AI, Producer AI music, AI music generator, text to music, free music maker, AI producer tag, producer tag generator, royalty free music"
+  },
+  "user": {
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "credits": "Credits",
+    "api_keys": "API Keys",
+    "my_orders": "My Orders",
+    "user_center": "User Center",
+    "admin_system": "Admin System"
+  },
+  "header": {
+    "home": "Home",
+    "my_creations": "My Creations",
+    "credits_remaining": "{count} Credits",
+    "add_credits": "Add Credits",
+    "showcase": "Showcase",
+    "free_credits": "Free Credits",
+    "free_credits_tooltip_title": "Get free Credits",
+    "free_credits_tooltip_desc": "Sign in to claim {count} free Credits and start creating with Producer AI.",
+    "get_more_credits_title": "Get more credits",
+    "get_more_credits_desc": "Go to Pricing to add more credits",
+    "claim_now": "Claim Now",
+    "get_free_credits": "Get {count} credits",
+    "for_free": "For Free"
+  },
+  "creations": {
+    "title": "My Creations",
+    "login_required_title": "Please Login First",
+    "login_required_description": "Sign in to view and manage your music creations",
+    "login_button": "Sign In to Continue",
+    "empty_description": "Your music creations will appear here",
+    "empty_message": "No music creations yet. Start generating your first track!",
+    "untitled": "Untitled",
+    "track": "track",
+    "track_count": "Music tracks: {count}",
+    "track_number": "Track {number}",
+    "style": "Style",
+    "no_audio": "No audio available",
+    "download_named": "Download {title}",
+    "download_all": "Download all ({count} files)",
+    "download_success": "{title} downloaded successfully!",
+    "download_failed": "Download failed. Please try again.",
+    "not_available": "N/A",
+    "status": {
+      "completed": "Completed",
+      "processing": "Processing",
+      "pending": "Pending",
+      "failed": "Failed"
+    },
+    "upgrade_banner": {
+      "eyebrow": "Continue creating",
+      "title": "Create more tracks today",
+      "description": "Keep building your music library with more credits. Start with an affordable plan and continue generating instantly.",
+      "plan_name": "Lite Monthly",
+      "plan_credits": "Create up to 160 songs",
+      "plan_price": "$9.90",
+      "plan_period": "per month",
+      "cta": "Add Credits",
+      "helper": "Opens pricing without leaving your creations"
+    }
+  },
+  "top_nav": {
+    "secondary_navigation": "Secondary navigation",
+    "open_menu": "Open menu"
+  },
+  "sidebar": {
+    "upgrade_plan": "Upgrade Plan",
+    "save_discount": "Save 20%",
+    "upgrade_card_title": "Unlock Premium",
+    "upgrade_card_description": "Get unlimited access to all features",
+    "upgrade_card_discount": "20% OFF",
+    "upgrade_card_button": "Upgrade Now",
+    "credits_card_title": "Your Credits",
+    "credits_remaining": "{count} Credits Remaining",
+    "credits_card_description": "Get more credits to continue creating",
+    "credits_card_button": "Add More Credits",
+    "home": "Home",
+    "my_creations": "My Creations",
+    "tools": "Tools",
+    "flow_music": "Producer AI",
+    "email": "Email",
+    "ai_lyrics_generator": "AI Lyrics Generator",
+    "ai_music_extender": "AI Music Extender",
+    "tools_label": "Tools",
+    "hunyuan_music": "Hunyuan Music",
+    "lyria_3": "Lyria 3",
+    "lyria_4": "Lyria 4",
+    "ai_music_generator": "AI Music Generator",
+    "suno_v6": "Suno V6",
+    "minimax_music_3_0": "Minimax Music 3.0",
+    "producer_ai_music": "Producer AI Music",
+    "mureka_v9": "Mureka V9",
+    "mubert": "Mubert",
+    "aiva_music": "AIVA Music",
+    "udio": "Udio",
+    "extend": "Extend",
+    "cover": "Cover",
+    "add_tracks": "Add Tracks",
+    "voice_cloning": "Voice Cloning",
+    "vocal_remover": "Vocal Remover",
+    "tad_ai": "Tad AI",
+    "mureka_ai": "Mureka AI",
+    "loudly_ai": "Loudly AI",
+    "soniva_music_ai": "Soniva Music AI",
+    "flow_music_tool": "Flow Music",
+    "music_gpt": "Music GPT",
+    "boomy_ai": "Boomy AI",
+    "ace_step_ai": "ACE-Step AI",
+    "soundraw_ai": "Soundraw AI",
+    "udio_music": "Udio Music",
+    "mubert_music": "Mubert Music",
+    "brev_ai": "Brev AI",
+    "sonauto_ai": "Sonauto AI",
+    "fadr_ai": "Fadr AI",
+    "insmelo_ai": "Insmelo AI",
+    "zona_ai_music": "Zona AI Music",
+    "mozart_ai_music": "Mozart AI Music",
+    "beatoven_ai": "Beatoven AI",
+    "seedmusic_1_0": "SeedMusic 1.0",
+    "ai_vocal_remover": "AI Vocal Remover",
+    "ai_music_remixer": "AI Music Remixer",
+    "ai_cover_generator": "AI Cover Generator",
+    "add_vocals_to_music": "Add Vocals to Music",
+    "ai_instrumental_generator": "AI Instrumental Generator",
+    "ai_voice_changer": "AI Voice Changer",
+    "image_to_music": "AI Image to Music"
+  },
+  "banner": {
+    "new_user_title": "New users get free Credits upon registration",
+    "annual_sale_50": "Annual Sale! Get 20% off",
+    "claim_now": "Claim Now",
+    "get_more_credits": "Get more credits",
+    "limited_offer": "Limited Offer",
+    "spots_left": "{count} spots left",
+    "get_50_off_annual": "Get 50% OFF on Annual Plans",
+    "get_50_off_now": "Get 50% Off Now"
+  },
+  "low_credit_lyrics_modal": {
+    "title": "Create your lyrics first",
+    "subtitle": "You need more credits to generate music.",
+    "description": "Try lyrics generation with your free credits, then turn them into a full song when you are ready.",
+    "lyrics_cta": "Generate Lyrics",
+    "upgrade_cta": "Upgrade",
+    "close_cta": "Maybe later"
+  },
+  "sign_modal": {
+    "sign_in_title": "Sign In",
+    "sign_in_description": "Sign in to your account",
+    "bonus_banner": "Sign in now and get free Credits!",
+    "sign_up_title": "Sign Up",
+    "sign_up_description": "Create an account",
+    "email_title": "Email",
+    "email_placeholder": "Input your email here",
+    "password_title": "Password",
+    "password_placeholder": "Input your password here",
+    "forgot_password": "Forgot password?",
+    "or": "Or",
+    "continue": "Continue",
+    "no_account": "Don't have an account?",
+    "email_sign_in": "Sign in with Email",
+    "google_sign_in": "Sign in with Google",
+    "github_sign_in": "Sign in with GitHub",
+    "close_title": "Close",
+    "cancel_title": "Cancel",
+    "welcome_title": "Welcome to Producer AI",
+    "welcome_subtitle": "Create professional AI music in seconds",
+    "bonus_credits": "Get 10 free credits upon sign up",
+    "feature_title": "Top-tier AI music models",
+    "feature_commercial": "Commercial use license included",
+    "feature_downloads": "High-quality audio downloads",
+    "feature_tools": "Rich professional music creation tools",
+    "google_button": "Continue with Google",
+    "signing_in": "Signing in...",
+    "secure_login": "Secure login · No credit card required · Cancel anytime",
+    "terms_prefix": "By signing up, you agree to our",
+    "terms_and": "and"
+  },
+  "auth_error": {
+    "title": "Sign-in did not complete",
+    "description": "Google could not finish this sign-in attempt. Please try again; your account and credits are safe.",
+    "retry_google": "Try Google again",
+    "retrying": "Opening Google...",
+    "back_home": "Back to home",
+    "error_code": "Error code: {code}",
+    "hint": "If this keeps happening, close extra Google sign-in tabs and start again from this page."
+  },
+  "hero": {
+    "title": "Producer AI Music - Free AI Music Generator By Google",
+    "subtitle": "AI Producer Music Generation • Tag Maker • Creative Platform",
+    "description": "Turn a sentence into a complete song — or your name into a custom producer tag.",
+    "button": "Try Producer AI Free",
+    "ai_badge": "Producer AI",
+    "social_users": "from 99+ happy users • 30+ verified reviews",
+    "banner": "Sign In to get free Credits and start making music and producer tags with Producer AI!"
+  },
+  "upload": {
+    "title": "Producer AI APP - Generate Music & Producer Tags Anywhere",
+    "description": "Create original songs and custom producer tags from any device — type a prompt, pick a style, and get professional results in seconds.",
+    "change": "Click to change prompt",
+    "prompt": "Enter your text prompt here",
+    "formats": "Download as MP3 or WAV — up to studio quality",
+    "style_label": "Music Style",
+    "style_placeholder": "Choose style...",
+    "elements_label": "Additional Details (Optional)",
+    "elements_placeholder": "e.g., mood, tempo, instruments, vocals...",
+    "generating": "Producer AI is creating your song...",
+    "generate_button": "Generate Music",
+    "result_title": "Your Producer AI Generated Song",
+    "ai_complete": "Producer AI",
+    "download": "Download Music",
+    "placeholder_title": "Your Producer AI Generator Song Will Appear Here",
+    "placeholder_text": "Enter your text prompt and choose a style to see your AI-generated song here",
+    "sample_title": "Sample Song",
+    "sample_desc": "Your generated song will appear here",
+    "sample_tip": "Click to play full preview • Swipe to browse more tracks",
+    "error_selection": "Please enter a text prompt and select a music style",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Describe the song you want to create... e.g., 'Upbeat electronic track with female vocals'",
+    "smart_expansion": "Smart Expansion",
+    "number_of_images_label": "Number of Variations",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Music Style",
+    "image_style_placeholder": "Choose style...",
+    "additional_details_label": "Additional Details (Optional)",
+    "additional_details_placeholder": "e.g., mood, tempo, instruments, vocal style...",
+    "generate_with_gempix": "Create with Producer AI Generator",
+    "generate_with_ai_editor": "Create with Producer AI",
+    "generating_text": "Generating...",
+    "credits_per_gen": "10 credits",
+    "tab_text_to_music": "Text to Music",
+    "tab_lyrics_to_music": "Lyrics to Music",
+    "ai_model": "AI Model",
+    "model_chirp_v4": "Chirp V4 (Recommended)",
+    "model_chirp_auk": "Chirp Auk (5000 chars)",
+    "model_chirp_bluejay": "Chirp Bluejay (Latest)",
+    "model_chirp_crow": "Chirp Crow (V5)",
+    "instrumental": "Instrumental",
+    "random": "Random",
+    "lyrics_label": "Lyrics",
+    "lyrics_placeholder": "Enter your song lyrics here...",
+    "tab_edit": "Edit with Chat",
+    "tab_t2i": "Text-to-Music Mode",
+    "t2i_coming": "Text-to-Music is coming soon. Stay tuned!",
+    "tips_title": "Tips for better results:",
+    "tips_specific": "Describe the mood, tempo, and genre you want",
+    "tips_composition": "Mention specific instruments or vocal styles",
+    "tips_art_styles": "Try styles like \"pop\", \"jazz\", \"electronic\", \"lo-fi\"",
+    "tips_quality": "Add details like \"upbeat\", \"cinematic\", \"acoustic\" for better results",
+    "generated_image_title": "Generated Song",
+    "enter_prompt_error": "Please enter a prompt",
+    "upload_image_required": "Please upload an audio reference",
+    "login_required": "Please login to generate music",
+    "progress_start": "AI is analyzing your request...",
+    "progress_15s": "15 seconds left to complete...",
+    "progress_40s": "40 seconds left to complete...",
+    "progress_creating": "AI is creating your song...",
+    "progress_almost": "Almost done, please wait...",
+    "preview_processing_title": "AI is composing your music...",
+    "preview_processing_desc": "Please wait patiently, composition in progress...",
+    "preview_processing_tip": "Lightning-fast generation in progress",
+    "upload_image_label": "Upload Audio Reference",
+    "upload_image_click_text": "Click to upload an audio file or drag it here",
+    "upload_image_formats": "Supports MP3, WAV formats, max 10MB",
+    "upload_image_alt": "Uploaded Audio Preview",
+    "remove_image": "Remove File",
+    "image_uploaded": "Uploaded: {filename}",
+    "aspect_ratio_label": "Song Length",
+    "aspect_ratio": {
+      "9_16": "Short (30s)",
+      "16_9": "Medium (60s)",
+      "1_1": "Standard (90s)",
+      "3_4": "Extended (2min)",
+      "4_3": "Full (3min+)"
+    },
+    "download_success": "Song downloaded successfully!",
+    "download_failed": "Download failed",
+    "max_images": "You can upload up to 5 audio files",
+    "add_image_progress": "Add File {count}/5",
+    "generation_success": "Song generated successfully!",
+    "generation_failed": "Song generation failed",
+    "generation_failed_retry": "Song generation failed, please try again",
+    "file_type_error": "Please select an audio file",
+    "file_size_error": "Audio file size cannot exceed 10MB",
+    "upload_success": "File uploaded successfully!",
+    "unknown_filename": "Unknown",
+    "api_errors": {
+      "prompt_required": "Prompt is required for generation",
+      "image_required": "Audio file is required",
+      "invalid_data_url": "Invalid audio data format",
+      "fetch_image_failed": "Failed to fetch audio",
+      "no_image_generated": "No song generated",
+      "invalid_response": "Invalid response structure",
+      "no_image_found": "No song found in response",
+      "no_image_data": "No song data in response",
+      "upload_failed": "Upload failed",
+      "insufficient_credits": "Insufficient credits",
+      "proxy_vpn_not_allowed": "Free music generation is temporarily unavailable on this network. Your work is still here—turn off your VPN and try again, or upgrade to continue.",
+      "daily_limit_exceeded": "Daily limit exceeded",
+      "generation_failed": "Generation failed, please try again",
+      "api_key_missing": "API key is not configured",
+      "webhook_url_missing": "Webhook URL is not configured",
+      "no_task_id": "Failed to get task ID from service",
+      "suno_api_error": "Music generation service error",
+      "invalid_api_response": "Invalid response from service, please try again",
+      "download_failed": "Failed to download generated file",
+      "r2_upload_failed": "Failed to upload to storage",
+      "missing_generation_id": "Generation ID is required",
+      "record_not_found": "Generation record not found",
+      "query_failed": "Failed to query generation status",
+      "missing_task_id": "Task ID is required",
+      "unknown_status": "Unknown task status",
+      "webhook_processing_failed": "Failed to process webhook callback",
+      "unexpected_output_format": "Unexpected output format from AI model",
+      "replicate_api_error": "Replicate API error",
+      "unknown_error": "An unknown error occurred",
+      "sign_in_required": "Please sign in before generating music",
+      "lyrics_required": "Lyrics are required for Lyrics to Music",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please keep it within {maxLength} characters.",
+      "style_too_long": "Music style is too long. Please keep it within {maxLength} characters.",
+      "title_too_long": "Title is too long. Please keep it within {maxLength} characters.",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "provider_input_rejected": "The music service rejected this request. Please edit your prompt and try again.",
+      "provider_insufficient_quota": "The music service is temporarily out of capacity. Your credits were refunded.",
+      "provider_rate_limited": "The music service is busy. Please try again soon. Your credits were refunded.",
+      "provider_unavailable": "The music service is temporarily unavailable. Please try again soon. Your credits were refunded.",
+      "provider_bad_response": "The music service returned an unexpected response. Please try again soon. Your credits were refunded.",
+      "provider_auth_error": "The music service is temporarily unavailable. Please try again later. Your credits were refunded.",
+      "provider_missing_task": "The music service did not return a task ID. Please try again soon. Your credits were refunded."
+    },
+    "credits_per_generation": "10 credits per generation",
+    "community_guidelines": "Please ensure your content follows our community guidelines and terms of service",
+    "paywall_title": "Insufficient credits. Upgrade now to continue — annual plans save 20%.",
+    "paywall_redirecting": "Redirecting to pricing...",
+    "advanced_options": "Advanced Options",
+    "advanced_options_description": "Fine-tune your music generation",
+    "song_title": "Title",
+    "song_title_placeholder": "Optional: Enter song title",
+    "music_styles": "Music Styles",
+    "music_styles_placeholder": "e.g., pop, rock, jazz, electronic...",
+    "vocal_gender": "Vocal Gender",
+    "vocal_random": "Random",
+    "vocal_male": "Male",
+    "vocal_female": "Female",
+    "exclude_tags": "Exclude Tags",
+    "exclude_tags_placeholder": "e.g., drums, guitar, piano...",
+    "exclude_tags_description": "Specify musical elements to avoid in your generation",
+    "style_weight": "Style Weight",
+    "style_weight_description": "Higher values make the style more pronounced",
+    "creativity": "Creativity",
+    "creativity_description": "Higher values create more experimental and unique music",
+    "audio_consistency": "Audio Consistency",
+    "audio_consistency_description": "Higher values ensure better audio quality and consistency",
+    "generation_progress": {
+      "title_generating": "Generating...",
+      "title_result": "Generation Result",
+      "estimated_time": "Estimated {seconds} seconds remaining",
+      "ai_creating": "AI is creating your unique music...",
+      "success_title": "Song Generated Successfully!",
+      "your_music": "Your Music",
+      "ai_generated_hq": "AI Generated • High Quality",
+      "download_music": "Download Music",
+      "generate_another": "Create Your Next Song",
+      "music_saved": "Your music has been saved and can be downloaded anytime",
+      "commercial_use": "Supports MP3 format, available for commercial use",
+      "view_progress_right": "Check generation progress on the right",
+      "upgrade_title": "Want more songs today?",
+      "upgrade_description": "Upgrade for 800+ credits and keep creating while your idea is fresh.",
+      "upgrade_cta": "Get More Credits",
+      "tracks_generated": "{count, plural, one {# music track generated} other {# music tracks generated}}",
+      "track_name": "Track {number}",
+      "track_description": "AI-generated music {number} of {count}",
+      "download_all": "Download All ({count} files)",
+      "download_track": "Download {title}",
+      "download_success": "Music downloaded successfully!",
+      "download_error": "Download failed, please try again",
+      "progress_initializing": "Initializing music generation...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Creating your masterpiece...",
+      "progress_ready": "Music generated successfully!",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Preparing your request...",
+      "music_ready_toast": "Your music is ready!",
+      "default_music_title": "Generated Music"
+    },
+    "random_btn": "Random",
+    "instrumental_only": "Instrumental only",
+    "lyrics_btn": "Lyrics",
+    "clear_btn": "Clear",
+    "music_style_label": "Music Style",
+    "vocal_label": "Vocal",
+    "prompt_placeholder_music": "A peaceful acoustic guitar melody with soft percussion, perfect for studying or relaxation.",
+    "artist_name_warning_title": "🎤 Tip: Artist Name Detected",
+    "artist_name_warning_desc": "Avoid using specific artist names — the AI may reject them. Try describing the style instead (e.g. 'upbeat pop' instead of 'like Taylor Swift').",
+    "copyright_warning_title": "📝 Tip: Original Lyrics Recommended",
+    "copyright_warning_desc": "Using original lyrics gives the best results. If you use existing song lyrics, the AI may reject them.",
+    "generation_errors": {
+      "refunded_title": "Credits refunded",
+      "refunded_description": "The credits used for this failed generation have been returned to your balance.",
+      "not_charged_title": "No credits charged",
+      "not_charged_description": "This request was stopped before generation, so your credits were not used.",
+      "upgrade_title": "Need more room to create?",
+      "upgrade_description": "View plans for higher limits and more generations when you are ready.",
+      "upgrade_cta": "View Plans",
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "Generation timed out",
+      "generation_error_service_action": "Please try again in a moment.",
+      "generation_error_network": "Network connection failed",
+      "generation_error_retry_action": "Check your input and try again.",
+      "generation_error_artist_name": "Artist names can be rejected",
+      "generation_error_artist_name_action": "Describe the genre, mood, and sound instead of naming a specific artist.",
+      "generation_error_copyright": "Copyrighted lyrics may be rejected",
+      "generation_error_copyright_action": "Use original lyrics or rewrite the lyrics before generating.",
+      "generation_error_moderation": "This request could not be generated",
+      "generation_error_moderation_action": "Edit the prompt and avoid restricted or unsafe content.",
+      "generation_error_service": "The music service is temporarily unavailable",
+      "generation_error_audio_failed": "Audio generation failed",
+      "generation_error_audio_failed_action": "Try a clearer prompt with a simpler style.",
+      "generation_error_lyrics_empty": "Lyrics are missing or too short",
+      "generation_error_lyrics_empty_action": "Add complete lyrics or switch to Instrumental only.",
+      "generation_error_generic": "Music generation failed",
+      "copyright_block_title": "Copyrighted lyrics detected",
+      "copyright_block_desc": "Use original lyrics or rewrite the text before generating. No credits were charged.",
+      "prompt_required": "Prompt is required for generation",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please shorten it and try again.",
+      "style_too_long": "Music style is too long. Please shorten it and try again.",
+      "title_too_long": "Title is too long. Please keep it within 80 characters.",
+      "generation_error_provider_input": "The music service rejected this request.",
+      "generation_error_provider_input_action": "Edit the prompt, avoid restricted names or copyrighted lyrics, and try again.",
+      "generation_error_provider_quota": "The music service is temporarily out of capacity.",
+      "generation_error_provider_quota_action": "Your credits were refunded. Please try again later.",
+      "generation_error_rate_limited": "The music service is busy.",
+      "generation_error_rate_limited_action": "Your credits were refunded. Please wait a moment and try again.",
+      "generation_error_provider_bad_response": "The music service returned an unexpected response.",
+      "generation_error_provider_bad_response_action": "Your credits were refunded. Please try again shortly."
+    },
+    "sample_works": "Sample Works",
+    "genres": {
+      "country": "Country",
+      "folk": "Folk",
+      "rock": "Rock",
+      "blues": "Blues",
+      "classical": "Classical",
+      "disco": "Disco",
+      "funk": "Funk",
+      "pop": "Pop",
+      "jazz": "Jazz",
+      "electronic": "Electronic",
+      "hip_hop": "Hip Hop",
+      "r_and_b": "R&B"
+    },
+    "random_prompts": [
+      "A peaceful acoustic guitar melody with soft percussion, perfect for studying or relaxation.",
+      "Upbeat electronic dance music with energetic synths and driving beats.",
+      "Melancholic piano ballad with emotional strings and subtle vocals.",
+      "Funky bass-driven groove with brass section and rhythmic drums."
+    ],
+    "sample_lyrics": "[Verse]\nWalking down the streets\nBeneath the city lights\nNeon signs flickering\nLighting up the night\n\n[Chorus]\nCity lights, shining bright\nGuiding me through the night\nIn this urban paradise\nEverything feels right"
+  },
+  "garden_styles": {
+    "title": "Producer AI Free - Explore Music Styles & Producer Tags",
+    "description": "Choose from a wide range of genres — from pop and rock to jazz and lo-fi — and let Producer AI Generator create your song or producer tag in any style.",
+    "styles": [
+      {
+        "name": "Pop",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Rock",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Jazz",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Electronic",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Lo-Fi",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Hip Hop",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Classical",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "R&B",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Make a Song in 3 Simple Steps",
+    "subtitle": "How It Works",
+    "cta": "Start Creating",
+    "description": "Describe your idea, pick a style, and let the free AI music generator handle the rest — no instruments, no experience, no software to install.",
+    "steps": {
+      "upload": {
+        "title": "Describe Your Idea",
+        "description": "Tell the AI music generator what you want — \"upbeat pop with female vocals\" or \"dark trap with a producer tag.\" It understands your vision instantly."
+      },
+      "style": {
+        "title": "Pick Your Sound",
+        "description": "Choose vocals or instrumental, select a genre and mood, then add your lyrics or tag name. Everything else is handled by the AI — no musical training needed."
+      },
+      "generate": {
+        "title": "Create and Download",
+        "description": "Click generate and your song or producer tag is ready in seconds. Download royalty-free MP3 or WAV with full commercial rights for any project."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Producer AI Music - Popular Ways to Create Audio",
+    "description": "See how creators use Producer AI music tools to make background tracks, original songs, producer tags, and professional compositions — all from a simple text prompt.",
+    "uses": {
+      "ecommerce": {
+        "title": "Background Music for Videos with Producer AI",
+        "description": "Create royalty-free background tracks for your videos in seconds. Producer AI music generation matches the mood and tempo you need, no music skills required."
+      },
+      "restoration": {
+        "title": "Song Enhancement Using Producer AI Music Tools",
+        "description": "Improve existing tracks with Producer AI tools. Add instruments, adjust arrangements, and refine audio quality with simple prompts."
+      },
+      "tryon": {
+        "title": "Custom Music Creation Powered by Producer AI Music",
+        "description": "Generate personalized music for any project. Producer AI music tools create original compositions that match your creative vision, from brand jingles to demo tracks."
+      },
+      "background": {
+        "title": "Royalty-Free Music with Producer AI Free Online",
+        "description": "Create background music instantly — perfect for YouTube, podcasts, streams, and creative projects. The Producer AI free tier gives you everything you need to start."
+      },
+      "text_editing": {
+        "title": "Lyrics to Music Conversion with Producer AI Generator",
+        "description": "Transform your lyrics into complete songs with vocals and instrumentation. Producer AI Generator reads your words and composes the perfect musical arrangement."
+      },
+      "avatar": {
+        "title": "Original Song & Producer Tag Creation Using Producer AI",
+        "description": "Design unique songs or custom producer tags from scratch. Describe the style, tempo, and mood you want — Producer AI delivers a professional original track every time."
+      }
+    }
+  },
+  "ai_features": {
+    "title": "AI Music Generator Tools for Every Type of Creator",
+    "subtitle": "Creator Workflows",
+    "description": "Google Producer AI gives content creators, musicians, podcasters, and marketing teams professional AI music generation and producer tag tools — royalty-free audio without the studio.",
+    "features": {
+      "analysis": {
+        "title": "For YouTube & Social Media Creators",
+        "description": "Generate copyright-safe background music and producer tags that match your video's mood — original tracks for YouTube, TikTok, and Instagram Reels with no licensing headaches."
+      },
+      "plant_selection": {
+        "title": "For Podcasters & Audio Producers",
+        "description": "Produce intro music, outro themes, background scores, and custom producer tags for your episodes — broadcast-quality audio without hiring a composer."
+      },
+      "plant_database": {
+        "title": "For Musicians & Songwriters",
+        "description": "Break creative blocks with AI music generation — sketch song ideas, extend compositions, explore new genres, and create producer tags to brand your sound."
+      },
+      "design_optimization": {
+        "title": "For Filmmakers & Video Editors",
+        "description": "Score your projects with original AI soundtracks and branded producer tags — from emotional piano to cinematic orchestral, royalty-free and tailored to your narrative."
+      },
+      "seasonal_planning": {
+        "title": "For Advertisers & Marketing Teams",
+        "description": "Create on-brand jingles, campaign music, and sonic logos in minutes — professional audio that reinforces brand identity without the production agency cost."
+      },
+      "instant_results": {
+        "title": "For Brands & Business Teams",
+        "description": "Build consistent sonic branding across websites, social media, and customer touchpoints using AI-generated music and producer tags that make your brand sound professional."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Hear What Others Are Creating with Producer AI",
+    "description": "Hear what Producer AI free users are creating — from lo-fi beats to full pop productions, these AI-generated tracks and producer tags show the range and quality you can expect.",
+    "badge": "Gallery",
+    "tags": {
+      "ballad": "Ballad",
+      "emotional": "Emotional",
+      "indie": "Indie",
+      "casual": "Casual",
+      "fantasy": "Fantasy",
+      "adventure": "Adventure",
+      "electronic": "Electronic",
+      "workout": "Workout",
+      "nostalgic": "Nostalgic",
+      "reflection": "Reflective",
+      "dance": "Dance",
+      "party": "Party",
+      "synthwave": "Synthwave",
+      "night_vibes": "Night vibes",
+      "nature": "Nature",
+      "meditation": "Meditation",
+      "chill": "Chill",
+      "summer": "Summer",
+      "romantic": "Romantic",
+      "love": "Love",
+      "ambient": "Ambient",
+      "rainy_day": "Rainy day",
+      "inspirational": "Inspirational",
+      "motivation": "Motivational"
+    }
+  },
+  "powerful_features": {
+    "title": "Your All-in-One Free AI Music Generator and Producer Tag Maker",
+    "description": "Turn text into songs, create custom producer tags, generate AI vocals, separate stems, and extend tracks — all from one workspace, no studio required.",
+    "features": {
+      "advanced_ai": {
+        "title": "Text to Music & Producer Tag Generator — One Platform",
+        "description": "Combine AI music generation, producer tags, lyrics-to-song, track extension, covers, and stem separation in one tool — describe what you want and get professional audio back, no instruments needed."
+      },
+      "vocal_synthesis": {
+        "title": "AI Vocal Generator & Custom Voice Studio for Songs and Tags",
+        "description": "Natural AI vocals across multiple languages and styles — create songs with emotional delivery or custom producer tag voiceovers without hiring a session singer."
+      },
+      "audio_export": {
+        "title": "Studio-Quality Downloads — MP3, WAV, and Track Stems",
+        "description": "Export AI songs and producer tags as high-resolution WAV or MP3 with individual stems, ready for Spotify, YouTube, and broadcast — straight from your browser."
+      },
+      "real_time": {
+        "title": "Create AI Music Online in Seconds — No Wait, No Download",
+        "description": "One of the fastest AI music makers online delivers complete songs and producer tags in under a minute — extend tracks, create covers, or separate vocals instantly."
+      },
+      "collaborative": {
+        "title": "AI Music Community — Share, Discover, and Get Inspired",
+        "description": "Share your creations, discover trending AI-generated tracks and producer tags, and connect with a global community of AI music producers — all inside the platform."
+      },
+      "commercial_license": {
+        "title": "Royalty-Free AI Music with Full Commercial Rights Included",
+        "description": "Every Producer AI track includes complete commercial licensing — use on YouTube, podcasts, ads, and films, 100% copyright-safe with no extra fees."
+      }
+    },
+    "badge": "Features"
+  },
+  "transformations": {
+    "badge": "Producer AI Platform",
+    "title": "AI Music Generator in Action — Songs, Tags, Covers, and More",
+    "description": "From text-to-music song creation to custom producer tags, AI covers, and track extension — see what the free AI music maker can produce from a simple text prompt.",
+    "cta_title": "Start Creating — Free AI Music Generation Awaits",
+    "cta_description": "Try Producer AI free with zero commitment — no credit card, no download, no skills needed. Create your first AI song or producer tag in seconds and upgrade only when you want more.",
+    "examples": [
+      {
+        "title": "AI Music Generator — Turn Text into Original Songs",
+        "style": "Producer AI Generator",
+        "description": "Describe any musical idea in plain English — from upbeat indie pop to cinematic trailer scores — and this AI song generator delivers a studio-quality track with vocals and instruments in seconds.",
+        "cta": "Create Your AI Song"
+      },
+      {
+        "title": "Lyrics to Song Converter — Hear Your Words Sung",
+        "style": "Producer AI Vocalist",
+        "description": "Paste your lyrics, pick a genre, and the AI music maker transforms your writing into a fully produced track with natural vocals — no singing experience needed.",
+        "cta": "Convert Lyrics to Song"
+      },
+      {
+        "title": "AI Producer Tag Generator — Build Your Sonic Brand",
+        "style": "Producer AI Tag Maker",
+        "description": "Type your tag name, choose a voice style, and generate a professional audio watermark for your beats — music producers use it to build recognisable sonic branding in seconds.",
+        "cta": "Make a Producer Tag"
+      },
+      {
+        "title": "AI Music Extender — Lengthen Any Track Online",
+        "style": "Producer AI Extender",
+        "description": "Extend any AI song or uploaded audio while preserving the original melody and production quality — perfect for longer intros, outros, or background music tracks.",
+        "cta": "Extend Your Track"
+      },
+      {
+        "title": "AI Cover Song Generator — Remix Any Track in Any Style",
+        "style": "Producer AI Cover",
+        "description": "Transform any song into a new genre — pop to jazz, rap to rock, acoustic to electronic — while keeping the original melody, creating unique covers for social media in seconds.",
+        "cta": "Generate an AI Cover"
+      }
+    ],
+    "video_name": "Producer AI demo",
+    "video_description": "See how Producer AI turns text prompts into complete music.",
+    "image_alt": "{title} — {style} music created with Producer AI"
+  },
+  "pricing": {
+    "title": "Pick the Plan That Fits You",
+    "description": "Choose from flexible pricing — free credits to pro subscriptions — all with royalty-free commercial rights.",
+    "countdown": {
+      "title": "Limited Time Offer Ends In:",
+      "subtitle": "Don't miss out on our biggest sale!",
+      "hours": "hrs",
+      "minutes": "mins",
+      "seconds": "secs",
+      "limited_offer": "Limited Offer",
+      "black_friday_special": "Only {count} spots left",
+      "save_50_annual": "Save 20% on Annual Pro"
+    },
+    "offer_banner": {
+      "badge_limited": "Limited Time Offer",
+      "badge_active": "Active",
+      "title": "Save on Annual Plans",
+      "discount": "20%",
+      "subtitle": "Secure your best price with our limited-time annual discount.",
+      "social_proof": "Join 10,000+ users who upgraded to Pro",
+      "rating": "4.9/5.0 rating",
+      "live": "LIVE",
+      "upgraded_today": "{count}+ upgraded today",
+      "pill_no_fees": "No setup fees",
+      "pill_cancel": "Cancel anytime",
+      "pill_money_back": "Unused credits refundable",
+      "cta": "Get Annual Plan",
+      "cta_aria": "Switch to annual plan and scroll to pricing"
+    },
+    "payment": {
+      "title_prefix": "Pay safely and securely with",
+      "more": "More",
+      "paypal": {
+        "loading": "Loading PayPal...",
+        "redirecting": "Opening PayPal…",
+        "popup_blocked": "Your browser blocked the PayPal window. Allow pop-ups and try again.",
+        "wallet_button": "PayPal",
+        "credit_button": "PayPal Credit",
+        "card_button": "Debit or Credit Card",
+        "card_title": "Pay securely by card",
+        "card_description": "Your card details are encrypted and processed directly by PayPal. They never pass through our servers.",
+        "card_number": "Card number",
+        "card_number_placeholder": "Card number",
+        "expiry": "Expiry date",
+        "expiry_placeholder": "MM / YY",
+        "security_code": "Security code",
+        "security_code_placeholder": "CVV",
+        "cardholder_name": "Cardholder name",
+        "cardholder_placeholder": "Name on card (optional)",
+        "card_invalid": "Check your card details and complete all required fields.",
+        "card_loading": "Loading secure card form…",
+        "processing_card": "Processing payment…",
+        "pay_by_card": "Secure card payment",
+        "card_unavailable": "Direct card entry is not available for this account or region. Please use PayPal instead.",
+        "credit_unavailable": "PayPal Credit is unavailable for this buyer.",
+        "powered_by": "Securely processed by PayPal",
+        "sdk_error": "PayPal payment options could not be loaded.",
+        "capture_failed": "We couldn't complete your PayPal payment.",
+        "cancelled": "PayPal checkout cancelled.",
+        "success": "Payment successful.",
+        "login_required": "Log in to pay with PayPal",
+        "retry": "Retry PayPal",
+        "start_failed": "We couldn't start PayPal. You were not charged. Please try again.",
+        "subscription_prepare_failed": "PayPal is taking longer than expected to prepare your subscription. You were not charged. Please try again.",
+        "subscription_create_failed": "We couldn't start your PayPal subscription. You were not charged. Please try again.",
+        "subscription_failed": "We couldn't confirm your PayPal subscription.",
+        "pending": "PayPal is confirming your subscription."
+      }
+    },
+    "annual_badge": {
+      "title": "Limited Time: Save 20% with Annual Billing",
+      "save_tag": "Save 20%"
+    },
+    "yearly_credits": "{count} credits/year",
+    "credit_pack": {
+      "credits": "{count} credits",
+      "never_expires": "Never expires"
+    },
+    "cancel_anytime": "Cancel anytime",
+    "one_time_description": "Pay as you go - buy credits when needed, credits never expire",
+    "cancel_support_prefix": "Cancel subscription, please contact the support email:",
+    "custom_price_label": "CUSTOM PRICE",
+    "credits_per_month": "CREDITS PER MONTH",
+    "credits_per_year": "CREDITS PER YEAR",
+    "credits_per_week": "CREDITS PER WEEK",
+    "songs_per_month": "SONGS PER MONTH",
+    "songs_per_year": "SONGS PER YEAR",
+    "songs_per_week": "SONGS PER WEEK",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annually",
+        "description": "Save 20%",
+        "label": "Save 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Monthly",
+        "description": "Pay as you go",
+        "label": "Save 30%"
+      },
+      {
+        "name": "weekly",
+        "title": "Weekly",
+        "description": "Try it out"
+      },
+      {
+        "name": "one-time",
+        "title": "One Time",
+        "description": "One-time purchase"
+      }
+    ],
+    "paywall_notice": "Insufficient credits. Upgrade now to continue — annual plans save 20%.",
+    "checkout_failed": "Payment could not be started. Please try again.",
+    "save_50": "Save 20%",
+    "plans": [
+      {
+        "title": "Free",
+        "description": "Experience the magic of AI music generation",
+        "price": "Free",
+        "unit": "",
+        "group": "yearly",
+        "label": "FREE",
+        "features_title": "What's included:",
+        "features": [
+          "10 credits",
+          "Text & Lyrics to Music",
+          "Extend Music",
+          "Shared generation queue",
+          "Public Generations",
+          "Lyrics scrolling",
+          "Music sharing",
+          "7-day cloud storage"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Commercial License",
+          "Latest model access",
+          "Upload Music to Extend",
+          "Cover Song",
+          "AI Lyrics Generator",
+          "Add Music Tracks",
+          "Audio upload (not available)",
+          "Download MP3/WAV",
+          "Priority email support"
+        ],
+        "button_title": "Get Started",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Annual Pro plan with ultimate value",
+        "price": "$23.90",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "What's included:",
+        "features": [
+          "36000 credits per year",
+          "3,600 generations (up to 7,200 tracks)",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 6 min per track)",
+          "Private Generations",
+          "365-day cloud storage",
+          "Download MP3",
+          "3 concurrent generations",
+          "Commercial License"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": "Save 20% with annual billing",
+        "discount_percent": 20
+      },
+      {
+        "title": "Lite",
+        "description": "Annual billing with more benefits",
+        "price": "$11.90",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "What's included:",
+        "features": [
+          "12000 credits per year",
+          "1,200 generations (up to 2,400 tracks)",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 4 min per track)",
+          "Private Generations",
+          "365-day cloud storage",
+          "Download MP3",
+          "2 concurrent generations",
+          "Commercial License"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": "Save 20% with annual billing",
+        "discount_percent": 20
+      },
+      {
+        "title": "Free",
+        "description": "Experience the magic of AI music generation",
+        "price": "Free",
+        "unit": "",
+        "group": "monthly",
+        "label": "FREE",
+        "features_title": "What's included:",
+        "features": [
+          "10 credits",
+          "Text & Lyrics to Music",
+          "Extend Music",
+          "Shared generation queue",
+          "Public Generations",
+          "Lyrics scrolling",
+          "Music sharing",
+          "7-day cloud storage"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Commercial License",
+          "Latest model access",
+          "Upload Music to Extend",
+          "Cover Song",
+          "AI Lyrics Generator",
+          "Add Music Tracks",
+          "Audio upload (not available)",
+          "Download MP3/WAV",
+          "Priority email support"
+        ],
+        "button_title": "Get Started",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "For creators and professionals",
+        "price": "$29.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "What's included:",
+        "features": [
+          "3000 credits per month",
+          "600 songs per month",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 6 min per track)",
+          "Private Generations",
+          "60-day cloud storage",
+          "Download MP3",
+          "3 concurrent generations",
+          "Commercial License"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": "Limited-time monthly discount",
+        "discount_percent": 30,
+        "label": "30% OFF"
+      },
+      {
+        "title": "Lite",
+        "description": "Perfect for individual creators",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "What's included:",
+        "features": [
+          "800 credits per month",
+          "80 generations per month",
+          "160 songs per month",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 4 min per track)",
+          "Private Generations",
+          "30-day cloud storage",
+          "Download MP3",
+          "2 concurrent generations",
+          "Commercial License"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": "Limited-time monthly discount",
+        "discount_percent": 30,
+        "label": "30% OFF"
+      },
+      {
+        "title": "Free",
+        "description": "Experience the magic of AI music generation",
+        "price": "Free",
+        "unit": "",
+        "group": "weekly",
+        "label": "FREE",
+        "features_title": "What's included:",
+        "features": [
+          "10 credits",
+          "Text & Lyrics to Music",
+          "Extend Music",
+          "Shared generation queue",
+          "Public Generations",
+          "Lyrics scrolling",
+          "Music sharing",
+          "7-day cloud storage"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Commercial License",
+          "Latest model access",
+          "Upload Music to Extend",
+          "Cover Song",
+          "AI Lyrics Generator",
+          "Add Music Tracks",
+          "Audio upload (not available)",
+          "Download MP3/WAV",
+          "Priority email support"
+        ],
+        "button_title": "Get Started",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "For creators and professionals",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Best Value",
+        "features_title": "What's included:",
+        "features": [
+          "200 credits per week",
+          "All models, tools unified pricing",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 4 min per track)",
+          "Vocal Remover",
+          "Stem Splitter",
+          "Private Generations",
+          "14-day cloud storage",
+          "Download MP3 & WAV",
+          "Commercial License",
+          "2 concurrent generations"
+        ],
+        "button_title": "Try Now",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Perfect for trying out weekly",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "What's included:",
+        "features": [
+          "75 credits per week",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 2 min per track)",
+          "Private Generations",
+          "7-day cloud storage",
+          "Download MP3",
+          "1 concurrent generation",
+          "Commercial License"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support"
+        ],
+        "button_title": "Try Now",
+        "tip": ""
+      },
+      {
+        "title": "Starter Package",
+        "description": "Great for occasional use",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Perfect for getting started:",
+        "features": [
+          "Producer AI Generator Starter Package",
+          "1000 credits",
+          "100 generations",
+          "200 songs",
+          "Producer AI Music Generation",
+          "Unlimited downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Growth Package",
+        "description": "Ideal for professional creators",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Most Popular",
+        "features_title": "Everything in Starter, plus:",
+        "features": [
+          "Producer AI Growth Package",
+          "3000 credits",
+          "Producer AI Generator Music Generation",
+          "Unlimited downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Professional Package",
+        "description": "Best value for businesses & heavy users",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Everything in Growth, plus:",
+        "features": [
+          "Producer AI Generator Professional Package",
+          "8000 credits",
+          "Producer AI Music Generation",
+          "Unlimited downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Business Package",
+        "description": "Best value for businesses & heavy users",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Everything in Professional, plus:",
+        "features": [
+          "Producer AI Generator Business Package",
+          "20000 credits",
+          "Producer AI Music Generation",
+          "Unlimited downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise Package",
+        "description": "Maximum value for teams",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Everything in Business, plus:",
+        "features": [
+          "Producer AI Enterprise Package",
+          "100000 credits",
+          "Producer AI Generator Music Generation",
+          "Unlimited downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      }
+    ],
+    "eyebrow": "Pricing"
+  },
+  "testimonials": {
+    "title": "What Creators Say",
+    "description": "Join thousands of creators using Producer AI to make original songs and producer tags — here is what they say about the quality, speed, and ease of AI music generation.",
+    "reviews": [
+      {
+        "name": "Sarah Mitchell",
+        "location": "Video Creator",
+        "quote": "I used to spend hours digging through stock music sites. Now I type what I need and Producer AI gives me a custom track in under a minute. Cut my editing time by a third at least."
+      },
+      {
+        "name": "Marcus Lee",
+        "location": "Independent Producer",
+        "quote": "I needed a producer tag for my beats and had zero budget for a studio. Typed my name, picked a voice, and had it in ten seconds. It sounds clean — my listeners think I went pro."
+      },
+      {
+        "name": "Lisa Kim",
+        "location": "Podcaster",
+        "quote": "Built my entire podcast intro and outro in one afternoon. Three listeners actually asked who composed my new theme — they would not believe it was AI-generated."
+      },
+      {
+        "name": "David L.",
+        "location": "YouTube Creator",
+        "quote": "I post daily and need fresh music every time. Producer AI lets me match the mood perfectly — lo-fi for study vlogs, upbeat pop for travel content. My subscribers noticed the difference."
+      },
+      {
+        "name": "Emma Jensen",
+        "location": "Beginner Musician",
+        "quote": "I always wanted to write songs but never learned an instrument. I typed out my lyrics, picked pop, and had a full song in under a minute. Made eight tracks in my first week."
+      },
+      {
+        "name": "James Thompson",
+        "location": "Freelance Producer",
+        "quote": "Corporate background scores used to cost me $500+ per track with session musicians. Producer AI delivers professional quality at a fraction of the price. My clients think I found a new production team."
+      }
+    ],
+    "badge": "Reviews"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about the free AI music generator, how it works, pricing, and commercial use — answered for creators and beginners alike.",
+    "cta_title": "Try Producer AI Now",
+    "cta_description": "Start with free credits — no credit card needed.",
+    "cta_button": "Create with Producer AI",
+    "stats": {
+      "gardens_designed": "AI Songs Generated",
+      "cities_served": "Happy Musicians",
+      "design_time": "Seconds Generation Time",
+      "design_value": "1"
+    },
+    "questions": [
+      {
+        "question": "Is Producer AI really free?",
+        "answer": "Yes — the free tier gives you credits to start making songs and producer tags immediately with no credit card required. Upgrade only when you want more."
+      },
+      {
+        "question": "Do I need musical experience to use this AI music generator?",
+        "answer": "No — just describe what you want in plain English. The AI handles the composing, vocals, and production. No instruments or training required."
+      },
+      {
+        "question": "Can I use the AI-generated music commercially?",
+        "answer": "Yes — every song and producer tag includes full commercial rights. Use on YouTube, TikTok, podcasts, ads, and streaming platforms — 100% copyright-safe."
+      },
+      {
+        "question": "How long does it take to generate a song?",
+        "answer": "Most songs are ready in 30–60 seconds. Producer tags generate even faster, usually within a few seconds."
+      },
+      {
+        "question": "What is Producer AI and how does it work?",
+        "answer": "It turns text or lyrics into complete songs and custom producer tags. Describe the genre, mood, or instruments you want — the AI produces a professional track with vocals in seconds."
+      },
+      {
+        "question": "What is a producer tag and can I make one?",
+        "answer": "A producer tag is a short audio watermark producers use on their beats — like a sonic signature. Just type your name, pick a voice style, and download your tag in seconds."
+      },
+      {
+        "question": "Can I use my own lyrics to create a song?",
+        "answer": "Yes — paste your lyrics and the AI generates a complete song with vocals singing your words. Choose the genre and style to match your writing."
+      },
+      {
+        "question": "What music styles does the AI support?",
+        "answer": "Pop, rock, jazz, electronic, lo-fi, hip hop, classical, R&B, and more. You can also customize tempo, mood, and specific instruments."
+      },
+      {
+        "question": "What audio formats can I download?",
+        "answer": "Download your songs and producer tags as MP3 or WAV. All audio is high-quality and ready for use in any project or platform."
+      },
+      {
+        "question": "How many songs can I create with my plan?",
+        "answer": "Free users get credits to start right away. Paid plans offer monthly or yearly allowances and one-time credit packs never expire."
+      },
+      {
+        "question": "What makes Producer AI different from other AI music tools?",
+        "answer": "It combines music generation, producer tags, AI covers, stem separation, and commercial licensing in one platform — all from a text prompt, with songs ready in under a minute."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Explore Music & Tags Created with Producer AI",
+    "subtitle": "Discover AI-generated tracks and producer tags shared by our community. Click a card to view the original post."
+  },
+  "footer": {
+    "brand_description": "Producer AI is the AI music generator and producer tag maker platform that turns your ideas into professional audio — create, download, and share royalty-free music and tags.",
+    "copyright": "2025 Producer AI. All rights reserved.",
+    "privacy_policy": "Privacy Policy",
+    "refund_policy": "Refund Policy",
+    "terms_of_service": "Terms of Service",
+    "about": "About",
+    "blog": "Blog",
+    "product": "Product",
+    "features": "Features",
+    "faq": "FAQ",
+    "pricing": "Pricing",
+    "resources": "Resources",
+    "examples": "Examples",
+    "ai_tools": "AI Tools",
+    "all_ai_music_tools": "All AI Music Tools"
+  },
+  "featured_in": {
+    "title": "Featured In",
+    "description": "Trusted by AI directories, launch platforms, and creator communities that track new music tools."
+  },
+  "featured_on_page": {
+    "title": "Featured On - Producer AI",
+    "description": "Browse the AI directories, launch platforms, and creator communities where Producer AI is listed.",
+    "eyebrow": "Featured On",
+    "heading": "Producer AI around the web",
+    "intro": "A maintained list of AI directories, launch platforms, and creator communities that reference Producer AI.",
+    "visit": "Visit",
+    "schema_name": "Featured On",
+    "schema_description": "AI directories, launch platforms, and creator communities where Producer AI is listed."
+  },
+  "my_credits": {
+    "title": "My Credits",
+    "left_tip": "Remaining Credits: {left_credits}",
+    "no_credits": "No credit records",
+    "recharge": "Recharge",
+    "table": {
+      "trans_no": "Transaction No",
+      "trans_type": "Type",
+      "credits": "Credits",
+      "updated_at": "Updated At"
+    }
+  },
+  "my_orders": {
+    "title": "My Orders",
+    "description": "View your order history",
+    "no_orders": "No orders found",
+    "table": {
+      "order_no": "Order No",
+      "email": "Email",
+      "product_name": "Product",
+      "amount": "Amount",
+      "paid_at": "Paid At"
+    }
+  },
+  "my_images": {
+    "title": "My Generated Songs & Tags",
+    "no_images": "No audio created yet. Start making music and producer tags with Producer AI.",
+    "download": "Download",
+    "copy": "Copy",
+    "generation_date": "Generated",
+    "theme": "Style",
+    "elements": "Generation Details",
+    "credits_used": "Credits Used",
+    "status": "Status",
+    "download_success": "Image downloaded successfully!",
+    "download_error": "Failed to download image.",
+    "image_alt": "{theme} generated image",
+    "credits": "{count} credits",
+    "statuses": {
+      "completed": "Completed",
+      "pending": "Pending",
+      "failed": "Failed"
+    }
+  },
+  "blog": {
+    "title": "Producer AI Blog - AI Music & Producer Tag Tips",
+    "description": "Learn how to create AI music and producer tags with Producer AI. Tips on prompts, genres, lyrics, and production techniques for better AI-generated audio.",
+    "read_more_text": "Read More",
+    "featured_post": "Featured Article",
+    "latest_posts": "Latest Posts",
+    "categories": "Categories",
+    "tags": "Tags",
+    "share": "Share Article",
+    "related_posts": "Related Articles"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "try_again": "Try Again",
+    "success": "Success!",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "play": "Play",
+    "pause": "Pause",
+    "volume": "Volume",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "complete": "Complete",
+    "toggle_sidebar": "Toggle sidebar",
+    "copied": "Copied"
+  },
+  "cookie": {
+    "banner": {
+      "title": "Cookie Notice",
+      "description": "We use cookies to enhance your experience and analyze website traffic. You can manage your preferences at any time.",
+      "privacy_link": "Privacy Policy",
+      "accept_all": "Accept All",
+      "reject_all": "Decline Optional",
+      "settings": "Manage Cookies",
+      "saved": "Settings Saved"
+    },
+    "settings": {
+      "title": "Cookie Settings",
+      "description": "Manage your cookie preferences. You can change these settings at any time to control how we use cookies to enhance your experience.",
+      "necessary": {
+        "title": "Necessary Cookies",
+        "description": "These cookies are essential for the website's basic functionality and cannot be disabled.",
+        "always_enabled": "Always Enabled",
+        "purposes": [
+          "User authentication and session management",
+          "Website security and protection",
+          "Basic functionality and page navigation",
+          "Remembering your preference settings"
+        ]
+      },
+      "analytics": {
+        "title": "Analytics Cookies",
+        "description": "Help us understand how the website is used to improve user experience.",
+        "services": [
+          "Google Analytics: Website traffic and user behavior analysis",
+          "Microsoft Clarity: User experience and page heatmap analysis",
+          "Plausible Analytics: Privacy-friendly traffic statistics"
+        ],
+        "data_collected": "Data collected: Page views, session duration, click heatmaps, device information (anonymized)"
+      },
+      "marketing": {
+        "title": "Marketing Cookies",
+        "description": "Used to display relevant ads and marketing content.",
+        "purposes": [
+          "Google Ads and Facebook advertising",
+          "Retargeting ads and personalized recommendations",
+          "Advertising effectiveness measurement and optimization",
+          "Social media integration features"
+        ],
+        "retention": "Data retention: Maximum 365 days, users can withdraw consent at any time"
+      },
+      "save_settings": "Save Settings",
+      "reset_all": "Reset All Cookies",
+      "info": {
+        "title": "Learn More",
+        "points": [
+          "Your cookie preferences are saved in your browser for 365 days",
+          "You can change these settings at any time or clear all cookies through your browser settings",
+          "Disabling certain cookies may affect some website functionality",
+          "If you have any questions, please check our {privacyLink} or contact our support team"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Community Showcase - Producer AI Music & Tag Gallery",
+    "description": "Explore songs and producer tags created by our community using Producer AI. Get inspired by original tracks, covers, and custom audio tags made from simple text prompts.",
+    "subtitle": "Community Featured",
+    "gallery_title": "Showcase Gallery",
+    "gallery_description": "Original songs and producer tags created by our community using Producer AI and Producer AI Generator",
+    "cta": {
+      "try_now": "Try Now"
+    },
+    "filters": {
+      "all": "All",
+      "portrait": "Pop",
+      "landscape": "Electronic",
+      "product": "Lo-Fi",
+      "creative": "Hip Hop",
+      "anime": "Jazz"
+    },
+    "gallery": {
+      "try_this": "Try This",
+      "prompt_label": "Prompt:",
+      "likes_label": "Likes",
+      "date_label": "Date"
+    },
+    "load_more": "Load More",
+    "ready_section": {
+      "title": "Ready to Create Your Music or Producer Tag?",
+      "description": "Join thousands of creators using Producer AI music and tag tools to turn imagination into reality",
+      "button": "Start Creating"
+    }
+  },
+  "pricing_faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Get answers to common questions about our pricing plans and credits system",
+    "support": {
+      "title": "Have more questions? We're here to help",
+      "description": "Can't find the answer you're looking for? Our support team is ready to assist you.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copy_success": "Email copied to clipboard!",
+      "copy_failed": "Couldn't copy the email address. Please try again."
+    },
+    "questions": [
+      {
+        "question": "What are credits and how do they work?",
+        "answer": "10 credits run 1 music generation (delivering up to 2 track variations). Credits are automatically refilled at the start of each billing cycle — monthly for monthly plans, all at once for yearly plans. One-time credit packs never expire."
+      },
+      {
+        "question": "Can I change my plan anytime?",
+        "answer": "Yes, you can upgrade or downgrade your plan at any time. Upgrades take effect immediately, while downgrades take effect at the next billing cycle. Your current credits will remain available."
+      },
+      {
+        "question": "Do unused credits roll over?",
+        "answer": "Monthly plan credits do not roll over to the next month. Yearly plan credits are valid for the entire subscription period. One-time credit packs never expire. We recommend choosing a plan based on your actual usage needs."
+      },
+      {
+        "question": "What payment methods are supported?",
+        "answer": "We support credit cards, debit cards, and various other payment methods through Stripe. All payments are processed securely through our trusted payment partners."
+      },
+      {
+        "question": "Can I cancel my subscription anytime?",
+        "answer": "Yes, you can cancel your subscription at any time. You'll continue to have access to your plan benefits until the end of your current billing period. For assistance with cancellation, please contact our support team."
+      },
+      {
+        "question": "What's the difference between monthly and yearly plans?",
+        "answer": "Yearly plans offer significant savings — up to 20% off compared to monthly billing. Monthly plans give you flexibility with month-to-month commitment, while yearly plans provide better value for long-term users."
+      },
+      {
+        "question": "How do one-time credit packs work?",
+        "answer": "One-time credit packs are perfect if you don't need regular monthly credits. You pay once and get credits that never expire. These are ideal for occasional users or those who want to try our service without a subscription."
+      },
+      {
+        "question": "What happens if I run out of credits?",
+        "answer": "If you run out of credits, you can either wait for your next billing cycle (for subscription plans) or purchase additional one-time credit packs. You can also upgrade your plan to get more monthly credits."
+      },
+      {
+        "question": "Are there any hidden fees?",
+        "answer": "No, there are no hidden fees. The price you see is exactly what you'll pay. All taxes and processing fees are clearly shown during checkout before you complete your purchase."
+      },
+      {
+        "question": "Can I use generated music commercially?",
+        "answer": "Yes, all our paid plans include commercial usage rights. You can use the AI-generated music for business purposes, marketing, social media, and other commercial applications. Free trial songs may have usage restrictions."
+      }
+    ]
+  },
+  "ai_tools_index": {
+    "metadata": {
+      "title": "AI Music Tools Directory",
+      "description": "Browse AI music tools for song generation, lyrics, audio extension, and model-specific music workflows."
+    },
+    "hero": {
+      "eyebrow": "AI music tools directory",
+      "title": "AI Music Tools",
+      "description": "Find every AI music workflow in one place, from full song generation and model pages to lyrics, song discovery, and audio extension tools."
+    },
+    "categories": {
+      "generators": {
+        "title": "AI Music Generators",
+        "description": "Create songs, instrumentals, melodies, and production-ready drafts with dedicated AI music generators."
+      },
+      "lyrics": {
+        "title": "Lyrics & Songwriting Tools",
+        "description": "Write lyrics, identify songs, and move from ideas into clearer songwriting workflows."
+      },
+      "editing": {
+        "title": "Audio Editing & Extension Tools",
+        "description": "Extend tracks, reshape music, and continue existing audio with focused AI music utilities."
+      },
+      "models": {
+        "title": "AI Music Model Pages",
+        "description": "Compare model-specific music workflows and choose the best entry point for your next track."
+      }
+    },
+    "card_label": "AI music tool",
+    "try_tool": "Open {tool}",
+    "cards": {
+      "flow_music": {
+        "title": "Flow Music",
+        "description": "Use Flow Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "music_gpt": {
+        "title": "Music GPT",
+        "description": "Use Music GPT for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "mureka_ai": {
+        "title": "Mureka AI",
+        "description": "Use Mureka AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "tad_ai": {
+        "title": "Tad AI",
+        "description": "Use Tad AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "soniva_music_ai": {
+        "title": "Soniva Music AI",
+        "description": "Use Soniva Music AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "ace_step_ai": {
+        "title": "ACE-Step AI",
+        "description": "Use ACE-Step AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "aiva_music": {
+        "title": "AIVA Music",
+        "description": "Use AIVA Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "beatoven_ai": {
+        "title": "Beatoven AI",
+        "description": "Use Beatoven AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "boomy_ai": {
+        "title": "Boomy AI",
+        "description": "Use Boomy AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "brev_ai": {
+        "title": "Brev AI",
+        "description": "Use Brev AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "fadr_ai": {
+        "title": "Fadr AI",
+        "description": "Use Fadr AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "insmelo_ai": {
+        "title": "Insmelo AI",
+        "description": "Use Insmelo AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "loudly_ai": {
+        "title": "Loudly AI",
+        "description": "Use Loudly AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "mozart_ai_music": {
+        "title": "Mozart AI Music",
+        "description": "Use Mozart AI Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "mubert_music": {
+        "title": "Mubert Music",
+        "description": "Use Mubert Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "sonauto_ai": {
+        "title": "Sonauto AI",
+        "description": "Use Sonauto AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "soundraw_ai": {
+        "title": "Soundraw AI",
+        "description": "Use Soundraw AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "udio_music": {
+        "title": "Udio Music",
+        "description": "Use Udio Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "zona_ai_music": {
+        "title": "Zona AI Music",
+        "description": "Use Zona AI Music for AI music generation, model comparison, and production-ready song drafts."
+      }
+    }
+  },
+  "featured_music_hub": {
+    "badge": "Featured music hub",
+    "title": "Explore More AI Music Tools",
+    "description": "Jump into focused AI music tools and model pages without turning the homepage into a crowded directory.",
+    "try_tool": "Try {tool}",
+    "scroll_left": "Scroll AI music tools left",
+    "scroll_right": "Scroll AI music tools right",
+    "cards": {
+      "flow-music": {
+        "title": "Flow Music",
+        "label": "Music model",
+        "description": "Use Flow Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "music-gpt": {
+        "title": "Music GPT",
+        "label": "Music model",
+        "description": "Use Music GPT for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "mureka-ai": {
+        "title": "Mureka AI",
+        "label": "Music model",
+        "description": "Use Mureka AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "tad-ai": {
+        "title": "Tad AI",
+        "label": "Music model",
+        "description": "Use Tad AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "soniva-music-ai": {
+        "title": "Soniva Music AI",
+        "label": "Music model",
+        "description": "Use Soniva Music AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "ace-step-ai": {
+        "title": "ACE-Step AI",
+        "label": "Music model",
+        "description": "Use ACE-Step AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "aiva-music": {
+        "title": "AIVA Music",
+        "label": "Music model",
+        "description": "Use AIVA Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "beatoven-ai": {
+        "title": "Beatoven AI",
+        "label": "Music model",
+        "description": "Use Beatoven AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "boomy-ai": {
+        "title": "Boomy AI",
+        "label": "Music model",
+        "description": "Use Boomy AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "brev-ai": {
+        "title": "Brev AI",
+        "label": "Music model",
+        "description": "Use Brev AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "fadr-ai": {
+        "title": "Fadr AI",
+        "label": "Music model",
+        "description": "Use Fadr AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "insmelo-ai": {
+        "title": "Insmelo AI",
+        "label": "Music model",
+        "description": "Use Insmelo AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "loudly-ai": {
+        "title": "Loudly AI",
+        "label": "Music model",
+        "description": "Use Loudly AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "mozart-ai-music": {
+        "title": "Mozart AI Music",
+        "label": "Music model",
+        "description": "Use Mozart AI Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "mubert-music": {
+        "title": "Mubert Music",
+        "label": "Music model",
+        "description": "Use Mubert Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "sonauto-ai": {
+        "title": "Sonauto AI",
+        "label": "Music model",
+        "description": "Use Sonauto AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "soundraw-ai": {
+        "title": "Soundraw AI",
+        "label": "Music model",
+        "description": "Use Soundraw AI for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "udio-music": {
+        "title": "Udio Music",
+        "label": "Music model",
+        "description": "Use Udio Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "zona-ai-music": {
+        "title": "Zona AI Music",
+        "label": "Music model",
+        "description": "Use Zona AI Music for AI music generation, model comparison, and production-ready song drafts."
+      },
+      "seedmusic-1-0": {
+        "label": "AI Music Model",
+        "title": "SeedMusic 1.0",
+        "description": "Draft prompt-to-music ideas with SeedMusic 1.0 preview and Seed Music Pro style controls."
+      }
+    },
+    "card_label": "Music model",
+    "logo_alt": "{tool} logo"
+  },
+  "related_music_tools": {
+    "eyebrow": "Related tools",
+    "title": "Explore More AI Music Tools",
+    "description": "Continue comparing nearby AI music workflows with direct links to focused tool pages.",
+    "try_tool": "Try {tool}"
+  },
+  "artist_name_warning_title": "Artist name detected",
+  "artist_name_warning_desc": "Prompts that mention specific artists may fail. For better results, describe the style, mood, or genre instead.",
+  "copyright_warning_title": "Possible copyrighted lyrics detected",
+  "copyright_warning_desc": "Prompts that copy existing lyrics may fail. For better results, write original lyrics or describe the song idea.",
+  "generation_errors": {
+    "copyright_block_title": "Copyrighted lyrics detected",
+    "copyright_block_desc": "This request was not submitted or charged. Please use original lyrics or describe the song idea instead."
+  },
+  "new_user_gift_modal": {
+    "badge": "Limited-time offer",
+    "title": "New music creator gift!",
+    "subtitle": "Sign up now and claim free music credits",
+    "reward": "Free music credits",
+    "body": "New users get free credits instantly in Producer AI. No credit card required. Start creating original AI songs and instrumentals right away.",
+    "benefit_speed": "Fast music generation",
+    "benefit_quality": "Studio-ready sound",
+    "benefit_no_payment": "No payment required",
+    "dont_remind": "Don't remind me again",
+    "later": "Maybe later"
+  },
+  "login_upgrade_offer": {
+    "badge": "Limited-time upgrade offer",
+    "title": "Limited time: 50% off annual music plans",
+    "subtitle": "Upgrade now to unlock premium AI music creation for less.",
+    "current_balance": "Current balance",
+    "credits": "credits",
+    "offer_line": "Save 50% when you choose annual",
+    "body": "Keep turning ideas into complete songs. Get premium music models, faster queues, high-quality downloads, and enough credits for real tracks.",
+    "benefit_models": "Premium music models",
+    "benefit_priority": "Priority generation",
+    "benefit_downloads": "MP3/WAV downloads",
+    "benefit_creations": "More songs, fewer limits",
+    "cta": "Claim 50% off now",
+    "later": "Maybe later"
+  },
+  "error_page": {
+    "title": "Something went wrong",
+    "description": "We encountered an error while loading this page. Please try again.",
+    "try_again": "Try again",
+    "go_home": "Go home"
+  },
+  "not_found": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "go_home": "Go to Producer AI"
+  },
+  "about_page": {
+    "back_home": "Back to Home",
+    "title": "About Producer AI",
+    "metadata_description": "Learn about Producer AI, the accessible AI music generation platform built for creators.",
+    "mission": {
+      "title": "Our Mission",
+      "paragraph_1": "We believe music creation should be accessible to everyone. Producer AI removes the barrier between musical ideas and finished songs — no instruments, studio, or technical skills required.",
+      "paragraph_2": "Whether you need background music for a video, an intro for a podcast, or simply want to write a song, Producer AI turns your words into production-ready music in seconds."
+    },
+    "what_we_do": {
+      "title": "What We Do",
+      "intro": "Producer AI is an AI-powered music and producer tag generator. Our platform lets you:",
+      "generate_title": "Generate original songs",
+      "generate_text": "from text prompts or your own lyrics",
+      "tags_title": "Create custom producer tags",
+      "tags_text": "for your beats and tracks",
+      "extend_title": "Extend and cover existing songs",
+      "extend_text": "in new styles",
+      "stems_title": "Separate stems and remove vocals",
+      "stems_text": "from any track",
+      "rights": "Generated music is ready for YouTube, podcasts, ads, and streaming. Commercial usage rights depend on your plan."
+    },
+    "why": {
+      "title": "Why We Built It",
+      "text": "Traditional music production tools can be expensive, complex, and difficult to learn. We built Producer AI to give every creator access to practical, high-quality music generation."
+    },
+    "values": {
+      "title": "Our Values",
+      "accessibility_title": "Accessibility first",
+      "accessibility_text": "If you can describe what you want, you can start creating it.",
+      "quality_title": "Quality matters",
+      "quality_text": "We work toward natural, production-ready sound.",
+      "rights_title": "Clear creator rights",
+      "rights_text": "We explain usage rights and plan limits plainly.",
+      "improvement_title": "Constant improvement",
+      "improvement_text": "Music and AI move quickly, so we keep improving our models and tools."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "Questions, feedback, or partnership inquiries? Contact us at"
+    }
+  },
+  "checkout_exit_offer": {
+    "close": "Close offer",
+    "title": "You saved {amount} on this order",
+    "expires": "until your offer expires",
+    "discount": "Your savings",
+    "limited_offer": "Limited-time offer",
+    "leaving_expires": "Expires when you leave",
+    "continue_checkout": "Continue checkout",
+    "decline": "No thanks, give up my discount",
+    "expired": "Offer expired",
+    "checkout_failed": "We couldn't reopen checkout. Please try again."
+  }
+}

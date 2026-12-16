@@ -1,0 +1,1198 @@
+{
+  "metadata": {
+    "title": "Brev AI : générateur de musique IA gratuit | Texte en musique en ligne",
+    "description": "Transformez vos descriptions textuelles en musique instantanément avec Brev AI. Un générateur de musique IA gratuit en ligne, à partir de texte, pour des idées de chansons, des démos et des maquettes de créateurs."
+  },
+  "user": {
+    "sign_in": "Se connecter",
+    "sign_out": "Se déconnecter",
+    "credits": "Crédits",
+    "api_keys": "Clés API",
+    "my_orders": "Mes commandes",
+    "user_center": "Espace utilisateur",
+    "admin_system": "Système d'administration"
+  },
+  "header": {
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "credits_remaining": "{count} Crédits",
+    "add_credits": "Ajouter des crédits",
+    "showcase": "Vitrine",
+    "free_credits": "Crédits gratuits",
+    "free_credits_tooltip_title": "Obtenir des crédits gratuits",
+    "free_credits_tooltip_desc": "Connectez-vous pour réclamer {count} crédits gratuits et commencer à créer avec Brev AI.",
+    "get_more_credits_title": "Obtenir plus de crédits",
+    "get_more_credits_desc": "Rendez-vous sur la page Tarifs pour ajouter des crédits pour de nouvelles générations",
+    "claim_now": "Réclamer maintenant",
+    "get_free_credits": "Obtenir {count} crédits",
+    "for_free": "Gratuitement"
+  },
+  "creations": {
+    "login_required_title": "Veuillez vous connecter d'abord",
+    "login_required_description": "Connectez-vous pour voir vos œuvres musicales",
+    "login_button": "Aller à la connexion"
+  },
+  "sidebar": {
+    "upgrade_plan": "Mettre à niveau le plan",
+    "save_discount": "Économisez 20%",
+    "upgrade_card_title": "Déverrouiller Premium",
+    "upgrade_card_description": "Débloquez plus de générations, d'exports et d'outils musicaux avancés",
+    "upgrade_card_discount": "20% DE RABAIS",
+    "upgrade_card_button": "Mettre à niveau maintenant",
+    "credits_card_title": "Vos crédits",
+    "credits_remaining": "{count} Crédits restants",
+    "credits_card_description": "Ajoutez des crédits pour continuer à explorer de nouvelles idées musicales",
+    "credits_card_button": "Ajouter plus de crédits",
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "tools": "Outils",
+    "flow_music": "producer ai",
+    "email": "E-mail",
+    "ai_lyrics_generator": "Générateur de paroles IA",
+    "ai_music_extender": "Extension de musique IA"
+  },
+  "banner": {
+    "new_user_title": "Les nouveaux utilisateurs reçoivent des crédits gratuits après leur inscription",
+    "annual_sale_50": "Les abonnements annuels permettent d'économiser 20 %",
+    "claim_now": "Réclamer maintenant",
+    "get_more_credits": "Ajouter des crédits",
+    "limited_offer": "Offre limitée",
+    "spots_left": "{count} places restantes",
+    "get_50_off_annual": "Économisez 20 % avec les abonnements annuels",
+    "get_50_off_now": "Profitez des économies annuelles"
+  },
+  "sign_modal": {
+    "sign_in_title": "Se connecter",
+    "sign_in_description": "Connectez-vous à votre compte",
+    "bonus_banner": "Connectez-vous maintenant et obtenez des crédits gratuits !",
+    "sign_up_title": "S'inscrire",
+    "sign_up_description": "Créer un compte",
+    "email_title": "E-mail",
+    "email_placeholder": "Saisissez votre email ici",
+    "password_title": "Mot de passe",
+    "password_placeholder": "Saisissez votre mot de passe ici",
+    "forgot_password": "Mot de passe oublié ?",
+    "or": "Ou",
+    "continue": "Continuer",
+    "no_account": "Vous n'avez pas de compte ?",
+    "email_sign_in": "Se connecter avec Email",
+    "google_sign_in": "Se connecter avec Google",
+    "github_sign_in": "Se connecter avec GitHub",
+    "close_title": "Fermer",
+    "cancel_title": "Annuler"
+  },
+  "hero": {
+    "title": "Brev AI : générateur de musique IA gratuit en ligne",
+    "subtitle": "Transformez un texte en idées musicales en quelques secondes — sans instrument",
+    "description": "Brev AI convertit de courtes descriptions textuelles en maquettes musicales écoutables. Décrivez l'ambiance, le genre ou l'humeur et obtenez rapidement une idée de chanson.",
+    "button": "Créez avec Brev AI",
+    "ai_badge": "Brev AI",
+    "social_users": "utilisé par les auteurs-compositeurs, les créateurs de contenu, les producteurs et les créateurs de démos",
+    "banner": "Connectez-vous pour récupérer vos crédits gratuits et commencer à créer avec Brev AI sur Producer AI."
+  },
+  "upload": {
+    "title": "Créez des idées musicales avec Brev AI",
+    "description": "Décrivez l'ambiance, le genre, la direction vocale ou le cas d'usage, puis générez une esquisse musicale IA ciblée avec Brev AI.",
+    "change": "Cliquez pour modifier votre prompt",
+    "prompt": "Saisissez votre prompt musical ici",
+    "formats": "Générez en quelques secondes des instrumentaux et des idées de chansons selon l'ambiance souhaitée",
+    "style_label": "Direction musicale",
+    "style_placeholder": "Choisissez un genre, une texture ou une ambiance...",
+    "elements_label": "Conseils supplémentaires (facultatif)",
+    "elements_placeholder": "ex. : atmosphère, tempo, texture sonore, instruments, scène...",
+    "generating": "Brev AI façonne votre idée musicale...",
+    "generate_button": "Générer avec Brev AI",
+    "result_title": "Votre Brouillon Musical Brev AI",
+    "ai_complete": "Brev AI Terminé",
+    "download": "Télécharger la musique",
+    "placeholder_title": "Votre résultat Brev AI apparaîtra ici",
+    "placeholder_text": "Saisissez une consigne pour prévisualiser comment Brev AI peut transformer votre prochaine idée de piste.",
+    "sample_title": "Échantillon de piste",
+    "sample_desc": "Votre aperçu audio Brev AI apparaîtra ici",
+    "sample_tip": "Lancez l'aperçu pour vérifier l'énergie, le mouvement et la texture",
+    "error_selection": "Veuillez saisir un prompt et choisir une direction musicale",
+    "prompt_label": "Demande",
+    "prompt_placeholder": "ex. : « electronica ambient lumineuse avec des nappes aériennes, des pulsations subtiles et une montée émotionnelle lente »",
+    "smart_expansion": "Extension intelligente",
+    "number_of_images_label": "Nombre de variations",
+    "seed_label": "Graine (Seed)",
+    "seed_placeholder": "-1",
+    "image_style_label": "Direction musicale",
+    "image_style_placeholder": "Choisissez un style...",
+    "additional_details_label": "Détails supplémentaires (optionnel)",
+    "additional_details_placeholder": "ex. : scène, rythme, profondeur sonore, tempo, instruments prioritaires...",
+    "generate_with_gempix": "Générer la musique",
+    "generate_with_ai_editor": "Générer la musique",
+    "generating_text": "Génération de votre morceau en cours...",
+    "credits_per_gen": "10 crédits",
+    "tab_edit": "Modifier avec Chat",
+    "tab_t2i": "Mode Texte vers Musique",
+    "t2i_coming": "D'autres modes de création Brev AI arrivent bientôt.",
+    "tips_title": "Conseils pour de meilleurs résultats :",
+    "tips_specific": "Décrivez la texture, le rythme et la progression émotionnelle",
+    "tips_composition": "Précisez si vous souhaitez une boucle, une montée, un drop ou une progression évolutive",
+    "tips_art_styles": "Utilisez des descripteurs musicaux comme « ambient », « cinématique », « glitchy » ou « électronique organique »",
+    "tips_quality": "Ajoutez des termes de scène comme « virée nocturne », « méditatif » ou « documentaire scientifique »",
+    "generated_image_title": "Morceau généré",
+    "enter_prompt_error": "Veuillez saisir une demande",
+    "upload_image_required": "Veuillez téléverser un fichier de référence",
+    "login_required": "Veuillez vous connecter pour générer de la musique",
+    "progress_start": "L'IA interprète votre idée musicale...",
+    "progress_15s": "15 secondes restantes...",
+    "progress_40s": "40 secondes restantes...",
+    "progress_creating": "L'IA façonne votre morceau...",
+    "progress_almost": "Presque terminé, veuillez patienter...",
+    "preview_processing_title": "L'IA affine votre musique...",
+    "preview_processing_desc": "Veuillez patienter pendant la préparation de l'arrangement et des couches sonores...",
+    "preview_processing_tip": "Génération rapide en cours",
+    "upload_image_label": "Téléverser un fichier",
+    "upload_image_click_text": "Cliquez pour téléverser ou glissez-déposez un fichier ici",
+    "upload_image_formats": "Les formats pris en charge dépendent de l'outil sélectionné, 5 Mo maximum",
+    "upload_image_alt": "Aperçu du fichier téléversé",
+    "remove_image": "Supprimer le fichier",
+    "image_uploaded": "Téléchargé : {filename}",
+    "aspect_ratio_label": "Format",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "Piste téléchargée avec succès !",
+    "download_failed": "Échec du téléchargement",
+    "max_images": "Vous pouvez téléverser jusqu'à 5 fichiers",
+    "add_image_progress": "Ajouter un fichier {count}/5",
+    "generation_success": "Morceau généré avec succès !",
+    "generation_failed": "La génération musicale a échoué",
+    "generation_failed_retry": "Échec de la génération musicale, veuillez réessayer",
+    "file_type_error": "Veuillez sélectionner un fichier pris en charge",
+    "file_size_error": "La taille du fichier ne peut pas dépasser 5 Mo",
+    "upload_success": "Fichier téléchargé avec succès !",
+    "unknown_filename": "Inconnu",
+    "api_errors": {
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "image_required": "Le téléchargement d'une image est requis",
+      "invalid_data_url": "Format de données d'image non valide",
+      "fetch_image_failed": "Échec de la récupération de l'image",
+      "no_image_generated": "Aucune image générée",
+      "invalid_response": "Structure de réponse invalide",
+      "no_image_found": "Aucune image trouvée dans la réponse",
+      "no_image_data": "Aucune donnée d'image dans la réponse",
+      "upload_failed": "Échec du téléchargement",
+      "insufficient_credits": "Crédits insuffisants",
+      "daily_limit_exceeded": "Limite quotidienne dépassée",
+      "generation_failed": "Échec de la génération, veuillez réessayer",
+      "api_key_missing": "Clé API non configurée",
+      "webhook_url_missing": "URL de webhook non configurée",
+      "no_task_id": "Échec de la récupération de l'identifiant de tâche depuis le service",
+      "suno_api_error": "Erreur du service de génération musicale",
+      "invalid_api_response": "Réponse invalide du service, veuillez réessayer",
+      "download_failed": "Échec du téléchargement du fichier généré",
+      "r2_upload_failed": "Échec du téléchargement vers le stockage",
+      "missing_generation_id": "Identifiant de génération obligatoire",
+      "record_not_found": "Enregistrement de génération introuvable",
+      "query_failed": "Échec de la requête du statut de génération",
+      "missing_task_id": "Identifiant de tâche obligatoire",
+      "unknown_status": "Statut de tâche inconnu",
+      "webhook_processing_failed": "Échec du traitement du rappel webhook",
+      "unexpected_output_format": "Format de sortie inattendu du modèle AI",
+      "replicate_api_error": "Erreur de l'API Replicate",
+      "unknown_error": "Une erreur inconnue est survenue",
+      "sign_in_required": "Veuillez vous connecter avant de générer de la musique",
+      "lyrics_required": "Des paroles sont requises pour l'option Paroles en Musique",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la limiter à {maxLength} caractères.",
+      "style_too_long": "Le style musical est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "provider_input_rejected": "Le service musical a refusé cette demande. Modifiez votre prompt puis réessayez.",
+      "provider_insufficient_quota": "Le service musical manque temporairement de capacité. Vos crédits ont été remboursés.",
+      "provider_rate_limited": "Le service musical est occupé. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_unavailable": "Le service musical est temporairement indisponible. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_bad_response": "Le service musical a renvoyé une réponse inattendue. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_auth_error": "Le service musical est temporairement indisponible. Réessayez plus tard. Vos crédits ont été remboursés.",
+      "provider_missing_task": "Le service musical n’a pas renvoyé d’ID de tâche. Réessayez bientôt. Vos crédits ont été remboursés."
+    },
+    "credits_per_generation": "10 crédits par génération",
+    "community_guidelines": "Veuillez vous assurer que vos prompts et paroles respectent nos règles de la communauté et nos conditions d'utilisation",
+    "paywall_title": "Vous n'avez pas assez de crédits pour continuer. Passez à un forfait supérieur dès maintenant et économisez 20 % avec la facturation annuelle.",
+    "paywall_redirecting": "Redirection vers les tarifs...",
+    "advanced_options": "Options avancées",
+    "advanced_options_description": "Ajustez la façon dont Brev AI interprète votre demande avec les paramètres avancés.",
+    "song_title": "Titre",
+    "song_title_placeholder": "Facultatif : nommez votre morceau",
+    "music_styles": "Styles musicaux",
+    "music_styles_placeholder": "ex. : ambient, cinématique, synthwave, néo-classique...",
+    "vocal_gender": "Voix",
+    "random": "Aléatoire",
+    "male": "Masculin",
+    "female": "Féminin",
+    "vocal_random": "Aléatoire",
+    "vocal_male": "Masculin",
+    "vocal_female": "Féminin",
+    "exclude_tags": "Balises à exclure",
+    "exclude_tags_placeholder": "ex. : batterie agressive, basse saturée, chœurs...",
+    "exclude_tags_description": "Précisez les sons ou motifs que le modèle doit éviter",
+    "style_weight": "Poids du style",
+    "style_weight_description": "Des valeurs plus élevées rendent la direction choisie plus évidente dans le résultat",
+    "creativity": "Créativité",
+    "creativity_description": "Des valeurs plus élevées poussent le modèle vers des choix musicaux plus audacieux",
+    "audio_consistency": "Cohérence audio",
+    "audio_consistency_description": "Des valeurs plus élevées visent une plus grande stabilité du timbre, de la texture et du mixage",
+    "tab_text_to_music": "Texte en musique",
+    "tab_lyrics_to_music": "Paroles en musique",
+    "random_btn": "Aléatoire",
+    "instrumental_only": "Instrumental uniquement",
+    "lyrics_btn": "Paroles",
+    "clear_btn": "Clear",
+    "music_style_label": "Style musical",
+    "vocal_label": "Vocal",
+    "lyrics_label": "Paroles",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "La génération a expiré",
+      "generation_error_service_action": "Veuillez réessayer dans un instant.",
+      "generation_error_network": "Échec de la connexion réseau",
+      "generation_error_retry_action": "Vérifiez votre saisie et réessayez.",
+      "generation_error_artist_name": "Les noms d'artistes peuvent être rejetés",
+      "generation_error_artist_name_action": "Décrivez le genre, l'ambiance et le son plutôt que de nommer un artiste spécifique.",
+      "generation_error_copyright": "Les paroles protégées par le droit d'auteur peuvent être rejetées",
+      "generation_error_copyright_action": "Utilisez des paroles originales ou réécrivez les paroles avant de générer.",
+      "generation_error_moderation": "Cette demande n'a pas pu être générée",
+      "generation_error_moderation_action": "Modifiez la description et évitez le contenu restreint ou non sécurisé.",
+      "generation_error_service": "Le service musical est temporairement indisponible",
+      "generation_error_audio_failed": "La génération audio a échoué",
+      "generation_error_audio_failed_action": "Essayez une description plus claire avec un style plus simple.",
+      "generation_error_lyrics_empty": "Les paroles sont manquantes ou trop courtes",
+      "generation_error_lyrics_empty_action": "Ajoutez des paroles complètes ou passez en mode Instrumental uniquement.",
+      "generation_error_generic": "La génération musicale a échoué",
+      "copyright_block_title": "Paroles protegees detectees",
+      "copyright_block_desc": "Utilisez des paroles originales ou réécrivez le texte avant de générer. Aucun crédit n'a été facturé.",
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la raccourcir et réessayer.",
+      "style_too_long": "Le style musical est trop long. Veuillez le raccourcir et réessayer.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à 80 caractères.",
+      "generation_error_provider_input": "Le service musical a refusé cette demande.",
+      "generation_error_provider_input_action": "Modifiez le prompt, évitez les noms restreints ou les paroles protégées, puis réessayez.",
+      "generation_error_provider_quota": "Le service musical manque temporairement de capacité.",
+      "generation_error_provider_quota_action": "Vos crédits ont été remboursés. Réessayez plus tard.",
+      "generation_error_rate_limited": "Le service musical est occupé.",
+      "generation_error_rate_limited_action": "Vos crédits ont été remboursés. Patientez un instant puis réessayez.",
+      "generation_error_provider_bad_response": "Le service musical a renvoyé une réponse inattendue.",
+      "generation_error_provider_bad_response_action": "Vos crédits ont été remboursés. Réessayez bientôt."
+    },
+    "generation_progress": {
+      "progress_initializing": "Initialisation de la génération musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Création de votre chef-d'œuvre...",
+      "progress_ready": "Musique générée avec succès !",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Préparation de votre demande...",
+      "music_ready_toast": "Votre musique est prête !",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Styles musicaux pour Brev AI",
+    "description": "Brev AI génère de la musique dans de nombreux genres à partir de courtes descriptions textuelles. Ces styles illustrent la variété que vous pouvez obtenir avec quelques mots descriptifs.",
+    "styles": [
+      {
+        "name": "Pop Upbeat",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Electronic Energy",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Acoustic Calm",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Groove Hip Hop",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Ambient Space",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Rock Drive",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "R&B Smooth",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Lo-Fi Chill",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Comment générer de la musique à partir de texte avec Brev AI",
+    "subtitle": "Comment ça marche",
+    "description": "Brev AI convertit rapidement vos descriptions textuelles en maquettes musicales. Décrivez le genre, l'énergie et l'instrumentation — écoutez le résultat en quelques instants.",
+    "steps": {
+      "upload": {
+        "title": "Rédigez votre description musicale",
+        "description": "Décrivez ce que vous voulez entendre : genre, tempo, ambiance, instruments mis en avant, ou même une phrase de paroles."
+      },
+      "style": {
+        "title": "Affinez la direction",
+        "description": "Ajustez la créativité, le poids du style et les préférences de structure pour guider la façon dont Brev AI interprète votre description."
+      },
+      "generate": {
+        "title": "Écoutez et affinez",
+        "description": "Écoutez la maquette musicale générée, ajustez la description et relancez la génération jusqu'à ce que la direction corresponde à votre projet."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Idées de chansons à partir de descriptions textuelles",
+    "description": "Brev AI est conçu pour générer rapidement de la musique à partir de texte, lorsque vous avez besoin d'une idée de chanson ou d'une maquette de démo en quelques secondes.",
+    "uses": {
+      "ecommerce": {
+        "title": "Maquettes de démo",
+        "description": "Transformez une courte description textuelle en une démo de chanson écoutable. Testez vos idées de mélodie avant de vous lancer dans une production complète."
+      },
+      "restoration": {
+        "title": "Musiques de fond pour vidéos sociales",
+        "description": "Générez une musique de fond originale pour vos contenus sociaux en décrivant l'ambiance de la vidéo en une phrase."
+      },
+      "tryon": {
+        "title": "Exploration de genres",
+        "description": "Rédigez une seule description et écoutez-la interprétée dans différents genres pour trouver la bonne direction musicale."
+      },
+      "background": {
+        "title": "Idées de beats rapides",
+        "description": "Décrivez un rythme et une instrumentation pour obtenir une maquette de beat sur laquelle construire dans votre DAW."
+      },
+      "text_editing": {
+        "title": "Débuts de chansons à partir de paroles",
+        "description": "Collez quelques lignes de paroles et laissez Brev AI construire une mélodie et un arrangement autour de vos mots."
+      },
+      "avatar": {
+        "title": "Échantillons sonores pour briefs créatifs",
+        "description": "Générez des références audio à partir de briefs créatifs afin que les équipes s'alignent sur la direction musicale avant la production."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Écoutez des morceaux de démonstration Brev AI",
+    "description": "Prévisualisez des maquettes musicales créées avec Brev AI à partir de descriptions textuelles, dans différents genres et ambiances."
+  },
+  "powerful_features": {
+    "title": "Pourquoi choisir Brev AI pour créer de la musique à partir de texte",
+    "description": "Brev AI transforme de courtes descriptions textuelles en maquettes musicales écoutables en quelques secondes — décrivez simplement l'ambiance, le genre ou l'humeur.",
+    "features": {
+      "advanced_ai": {
+        "title": "Conversion de texte en musique",
+        "description": "Rédigez une courte description et Brev AI la transforme en une maquette musicale écoutable, avec une fidélité au genre et à l'ambiance."
+      },
+      "vocal_synthesis": {
+        "title": "Contrôle du style et du genre",
+        "description": "Précisez le genre, le tempo et l'instrumentation dans votre description textuelle pour des résultats plus précis."
+      },
+      "audio_export": {
+        "title": "Génération rapide de démos",
+        "description": "Générez plusieurs maquettes à partir d'une même description pour comparer les directions avant de poursuivre le développement."
+      },
+      "real_time": {
+        "title": "Boucle d'itération rapide",
+        "description": "Brev AI génère assez rapidement pour être utilisé lors de sessions créatives en temps réel et de sprints d'écriture de chansons."
+      },
+      "collaborative": {
+        "title": "Briefs créatifs à partir de texte",
+        "description": "Transformez vos briefs créatifs écrits en références audio qui aident les équipes à s'aligner sur la direction musicale."
+      },
+      "commercial_license": {
+        "title": "Paramètres de description flexibles",
+        "description": "Réglez la créativité et le poids du style pour ajuster la façon dont Brev AI interprète votre prompt — de fidèle à expérimental."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Flux de travail texte-musique de Brev AI",
+    "title": "Des démos et des maquettes en quelques secondes",
+    "description": "Brev AI transforme vos prompts texte en maquettes musicales pour tester rapidement des idées et créer des démos.",
+    "cta_title": "Lancez votre premier prompt texte",
+    "cta_description": "Écrivez une courte description et écoutez-la en musique en quelques secondes.",
+    "examples": [
+      {
+        "title": "Démo texte vers chanson",
+        "style": "Ébauche rapide",
+        "description": "Décrivez une idée de chanson par écrit et obtenez une démo écoutable. Affinez le prompt pour préciser la direction."
+      },
+      {
+        "title": "Comparaison de genres",
+        "style": "Test de styles",
+        "description": "Écrivez un seul prompt et générez des versions dans différents genres pour comparer les arrangements."
+      },
+      {
+        "title": "Mélodie à partir de paroles",
+        "style": "Écriture de chansons",
+        "description": "Collez quelques lignes de paroles et laissez Brev AI construire une mélodie et un arrangement autour de vos mots."
+      },
+      {
+        "title": "Brief créatif audio",
+        "style": "Flux de travail d'équipe",
+        "description": "Transformez vos briefs créatifs écrits en références audio pour que l'équipe entende la direction avant la production."
+      },
+      {
+        "title": "Ébauche d'idées de beats",
+        "style": "Flux de travail du producteur",
+        "description": "Décrivez un rythme et une instrumentation pour obtenir une ébauche de beat à développer dans votre DAW."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Tarification pour Brev AI",
+    "description": "Choisissez un plan qui correspond à la fréquence à laquelle vous créez et partagez des chansons générées par IA.",
+    "countdown": {
+      "title": "Offre limitée se termine dans :",
+      "subtitle": "Ne manquez pas notre plus grande vente !",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s",
+      "limited_offer": "Offre limitée",
+      "black_friday_special": "Seulement {count} places restantes",
+      "save_50_annual": "Obtenez 50 % DE RÉDUCTION sur l'annuel"
+    },
+    "offer_banner": {
+      "badge_limited": "Offre limitée dans le temps",
+      "badge_active": "Active",
+      "title": "Économisez sur les plans annuels",
+      "discount": "50%",
+      "subtitle": "Obtenez votre meilleur prix avec notre réduction annuelle limitée.",
+      "social_proof": "Rejoignez plus de 10 000 utilisateurs qui sont passés à Pro",
+      "rating": "Note de 4,9/5,0",
+      "live": "EN DIRECT",
+      "upgraded_today": "{count}+ mis à niveau aujourd'hui",
+      "pill_no_fees": "Pas de frais de configuration",
+      "pill_cancel": "Annuler à tout moment",
+      "pill_money_back": "Remboursement sous 30 jours",
+      "cta": "Obtenir le plan annuel",
+      "cta_aria": "Passer au plan annuel et faire défiler vers les tarifs"
+    },
+    "payment": {
+      "title_prefix": "Paiement sécurisé avec",
+      "more": "Plus"
+    },
+    "annual_badge": {
+      "title": "Temps limité : Économisez 20% avec la facturation annuelle",
+      "save_tag": "Économisez 20%"
+    },
+    "yearly_credits": "{count} crédits/année",
+    "credit_pack": {
+      "credits": "{count} crédits",
+      "never_expires": "N'expire jamais"
+    },
+    "cancel_anytime": "Annuler à tout moment",
+    "one_time_description": "Paiement au fur et à mesure — achetez des crédits quand vous en avez besoin, les crédits n'expirent jamais",
+    "cancel_support_prefix": "Annuler l'abonnement, veuillez contacter l'adresse email de support :",
+    "custom_price_label": "PRIX PERSONNALISÉ",
+    "credits_per_month": "CRÉDITS PAR MOIS",
+    "credits_per_year": "CRÉDITS PAR ANNÉE",
+    "credits_per_week": "CRÉDITS PAR SEMAINE",
+    "songs_per_month": "CHANSONS PAR MOIS",
+    "songs_per_year": "CHANSONS PAR ANNÉE",
+    "songs_per_week": "CHANSONS PAR SEMAINE",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annuellement",
+        "description": "Économisez 20%",
+        "label": "Économisez 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Mensuellement",
+        "description": "Payez au fur et à mesure"
+      },
+      {
+        "name": "weekly",
+        "title": "Hebdomadairement",
+        "description": "Essayez le service"
+      },
+      {
+        "name": "one-time",
+        "title": "Unique",
+        "description": "Achat unique"
+      }
+    ],
+    "paywall_notice": "Crédits insuffisants. Mettez à niveau maintenant pour continuer — les plans annuels économisent 20%.",
+    "save_50": "Économisez 20%",
+    "plans": [
+      {
+        "title": "Gratuit",
+        "description": "Découvrez la magie de la génération de musique AI",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Plan Pro annuel avec accès complet",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "1800 crédits par mois",
+          "2400 chansons par mois",
+          "Tous les modèles, outils unifiés à 3 crédits",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléchargement audio (jusqu'à 8 min par piste)",
+          "Suppression vocale (tarification standard)",
+          "Séparateur de pistes (tarification standard)",
+          "Générations privées",
+          "Stockage cloud permanent",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "Support prioritaire par email",
+          "Générations simultanées illimitées",
+          "Plus de fonctionnalités (à venir)"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": "La plupart des fonctionnalités ne coûtent que 3 crédits avec le Pro annuel ; Suppression vocale et Séparateur de pistes utilisent une tarification standard."
+      },
+      {
+        "title": "Lite",
+        "description": "Facturation annuelle avec plus d'avantages",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50 % DE RÉDUCTION",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "300 crédits par mois (400 chansons)",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 365 jours",
+          "Télécharger MP3",
+          "2 générations simultanées"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale",
+          "Suppresseur de voix",
+          "Séparateur de pistes"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": "Économisez 20% avec la facturation annuelle"
+      },
+      {
+        "title": "Gratuit",
+        "description": "Découvrez la magie de la génération de musique AI",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Pour les créateurs et professionnels",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "2500 crédits par mois",
+          "Tous les modèles, tarifs unifiés",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléchargement audio (jusqu'à 8 min par piste)",
+          "Suppresseur de voix",
+          "Séparateur de pistes",
+          "Générations privées",
+          "Stockage cloud de 90 jours",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "Support prioritaire par email",
+          "Générations simultanées illimitées"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Parfait pour les créateurs individuels",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "800 crédits par mois",
+          "80 générations par mois",
+          "160 chansons par mois",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 30 jours",
+          "Télécharger MP3",
+          "2 générations simultanées"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Gratuit",
+        "description": "Découvrez la magie de la génération de musique AI",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Pour les créateurs et professionnels",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "200 crédits par semaine",
+          "Tous les modèles, tarifs unifiés",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Suppresseur de voix",
+          "Séparateur de pistes",
+          "Générations privées",
+          "Stockage cloud pendant 14 jours",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "2 générations simultanées"
+        ],
+        "button_title": "Essayer maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Parfait pour essayer sur une base hebdomadaire",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "75 crédits par semaine",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 2 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 7 jours",
+          "Télécharger MP3",
+          "1 génération simultanée"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale"
+        ],
+        "button_title": "Essayer maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Starter",
+        "description": "Idéal pour un usage occasionnel",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Parfait pour commencer :",
+        "features": [
+          "Pack Démarrage du Générateur de musique IA",
+          "1 000 crédits",
+          "100 générations",
+          "200 chansons",
+          "Génération musicale du Générateur de musique IA",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Growth",
+        "description": "Idéal pour les créateurs professionnels",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Plus populaire",
+        "features_title": "Tout ce qui est dans le forfait Starter, plus :",
+        "features": [
+          "Pack Croissance du Générateur de musique IA",
+          "3 000 crédits",
+          "Génération musicale du Générateur de musique IA",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Professional",
+        "description": "Meilleure valeur pour les entreprises et utilisateurs intensifs",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Growth, plus :",
+        "features": [
+          "Pack Professionnel du Générateur de musique IA",
+          "8 000 crédits",
+          "Génération musicale du Générateur de musique IA",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Business",
+        "description": "Meilleure valeur pour les entreprises et utilisateurs intensifs",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Professional, plus :",
+        "features": [
+          "Pack Business du Générateur de musique IA",
+          "20 000 crédits",
+          "Génération musicale du Générateur de musique IA",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Entreprise",
+        "description": "Valeur maximale pour les équipes",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Business, plus :",
+        "features": [
+          "Pack Entreprise du Générateur de musique IA",
+          "100 000 crédits",
+          "Génération musicale du Générateur de musique IA",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Comment les créateurs utilisent Brev AI",
+    "description": "Auteurs-compositeurs, créateurs de contenu et producteurs utilisent Brev AI pour transformer rapidement des prompts texte en maquettes musicales.",
+    "reviews": [
+      {
+        "name": "Ryan Cho",
+        "location": "Auteure-Compositrice",
+        "quote": "Je décris une idée de refrain par écrit et Brev AI me donne quelque chose à écouter au lieu de fixer une session vide."
+      },
+      {
+        "name": "Mia Larsen",
+        "location": "Créatrice de contenu",
+        "quote": "Pour des fonds de vidéos sociales rapides, décrire l'ambiance en une phrase est plus rapide que parcourir des bibliothèques de morceaux."
+      },
+      {
+        "name": "Eli Torres",
+        "location": "Producteur",
+        "quote": "Brev AI m'aide à tester des directions mélodiques avant de me lancer dans l'arrangement complet."
+      },
+      {
+        "name": "Zara Ahmed",
+        "location": "Directrice Créative",
+        "quote": "Nous l'utilisons pour transformer des briefs de campagne en références audio afin que toute l'équipe entende la direction."
+      },
+      {
+        "name": "Dylan Frost",
+        "location": "Artiste indépendant",
+        "quote": "C'est utile pour capturer une idée d'ambiance quand je n'ai pas d'instruments sous la main pour l'esquisser."
+      },
+      {
+        "name": "Nina Kovac",
+        "location": "Superviseur musical",
+        "quote": "Producer AI me permet de comparer les maquettes de Brev AI avec celles d'autres outils au même endroit."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ sur la génération de musique à partir de texte avec Brev AI",
+    "description": "Questions fréquentes sur la génération de musique à partir de prompts texte avec Brev AI.",
+    "cta_title": "Essayez Brev AI sur Producer AI",
+    "cta_description": "Écrivez un prompt texte et écoutez-le en musique en quelques secondes.",
+    "cta_button": "Créez avec Brev AI",
+    "stats": {
+      "gardens_designed": "Pistes créées",
+      "cities_served": "Utilisateurs Actifs",
+      "design_time": "Temps moyen de génération"
+    },
+    "questions": [
+      {
+        "question": "Est-ce que Brev AI est gratuit ?",
+        "answer": "Les nouveaux utilisateurs reçoivent des crédits gratuits pour essayer la génération texte-musique de Brev AI. Les forfaits payants offrent davantage de générations et des droits d'utilisation commerciale."
+      },
+      {
+        "question": "Quel niveau de détail mon prompt doit-il avoir ?",
+        "answer": "Quelques mots sur le genre et l'ambiance peuvent suffire. Plus de détails sur le tempo, l'instrumentation et l'énergie donnent des résultats plus précis."
+      },
+      {
+        "question": "Peut-il générer des chansons avec des voix ?",
+        "answer": "Oui, Brev AI peut générer des éléments vocaux selon la direction du prompt et les réglages de style choisis."
+      },
+      {
+        "question": "Combien de temps faut-il pour obtenir une maquette musicale ?",
+        "answer": "La plupart des maquettes sont générées en 30 à 60 secondes, ce qui favorise une itération rapide pendant les sessions créatives et l'écriture de chansons."
+      },
+      {
+        "question": "Faut-il un compte pour l'utiliser ?",
+        "answer": "Connectez-vous pour récupérer vos crédits gratuits et commencer à générer. Consultez les conditions actuelles de l'essai gratuit sur votre compte."
+      },
+      {
+        "question": "Quelle qualité audio puis-je attendre ?",
+        "answer": "Brev AI, le générateur de musique IA, produit des maquettes musicales écoutables, adaptées à la revue de démos, au test d'idées et à l'exploration créative. La qualité dépend du niveau de détail du prompt et de la direction de style."
+      },
+      {
+        "question": "En quoi Brev AI se distingue-t-il des autres outils de génération de musique à partir de texte ?",
+        "answer": "Brev AI mise sur des résultats rapides à partir de courts prompts texte — décrivez l'ambiance et obtenez une maquette écoutable en quelques secondes, sans réglages complexes."
+      },
+      {
+        "question": "Puis-je utiliser commercialement la musique générée ?",
+        "answer": "L'utilisation commerciale dépend de votre forfait et des conditions de licence. Consultez la politique actuelle avant de publier."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Découvrez les images éditées avec Nano Banana",
+    "subtitle": "Découvrez des images IA époustouflantes et les publications des créateurs sur X. Cliquez sur une carte pour voir le tweet original."
+  },
+  "footer": {
+    "brand_description": "Producer AI est une plateforme de musique IA qui propose la génération de musique à partir de texte, de la musique de fond, la séparation des stems et des outils de création de chansons pour les créateurs.",
+    "copyright": "© 2025 • Producer AI Tous droits réservés.",
+    "privacy_policy": "Politique de confidentialité",
+    "terms_of_service": "Conditions d'utilisation",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "Mes crédits",
+    "left_tip": "Crédits restants : {left_credits}",
+    "no_credits": "Aucun enregistrement de crédit",
+    "recharge": "Recharger",
+    "table": {
+      "trans_no": "Numéro de transaction",
+      "trans_type": "Type",
+      "credits": "Crédits",
+      "updated_at": "Mis à jour le"
+    }
+  },
+  "my_orders": {
+    "title": "Mes commandes",
+    "description": "Consultez votre historique de commandes",
+    "no_orders": "Aucune commande trouvée",
+    "table": {
+      "order_no": "Numéro de commande",
+      "email": "E-mail",
+      "product_name": "Produit",
+      "amount": "Montant",
+      "paid_at": "Payé le"
+    }
+  },
+  "my_images": {
+    "title": "Mes morceaux générés",
+    "no_images": "Aucune chanson créée pour l'instant",
+    "download": "Télécharger",
+    "copy": "Copier",
+    "generation_date": "Généré le",
+    "theme": "Style",
+    "elements": "Détails de la génération",
+    "credits_used": "Crédits utilisés",
+    "status": "Statut"
+  },
+  "blog": {
+    "title": "Blog Brev AI — Guides texte vers musique",
+    "description": "Découvrez des guides pour transformer vos prompts texte en maquettes musicales avec Brev AI, pour des démos, du contenu social et l'exploration créative."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose a mal tourné",
+    "try_again": "Try Again",
+    "success": "Succès !",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "download": "Télécharger",
+    "upload": "Télécharger",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Avis relatif aux cookies",
+      "description": "Nous utilisons des cookies pour améliorer votre expérience et analyser le trafic du site. Vous pouvez gérer vos préférences à tout moment.",
+      "privacy_link": "Politique de confidentialité",
+      "accept_all": "Accepter tous",
+      "reject_all": "Refuser les optionnels",
+      "settings": "Gérer les cookies",
+      "saved": "✓ Paramètres enregistrés"
+    },
+    "settings": {
+      "title": "Paramètres des cookies",
+      "description": "Gérez vos préférences en matière de cookies. Vous pouvez modifier ces paramètres à tout moment pour contrôler la manière dont nous utilisons les cookies pour améliorer votre expérience.",
+      "necessary": {
+        "title": "Cookies nécessaires",
+        "description": "Ces cookies sont essentiels au fonctionnement basique du site et ne peuvent pas être désactivés.",
+        "always_enabled": "Toujours activés",
+        "purposes": [
+          "Authentification des utilisateurs et gestion des sessions",
+          "Sécurité et protection du site",
+          "Fonctionnalités basiques et navigation sur les pages",
+          "Mémorisation de vos paramètres de préférences"
+        ]
+      },
+      "analytics": {
+        "title": "Cookies analytiques",
+        "description": "Nous aident à comprendre comment le site est utilisé pour améliorer l'expérience utilisateur.",
+        "services": [
+          "Google Analytics : Analyse du trafic du site et du comportement des utilisateurs",
+          "Microsoft Clarity : Analyse de l'expérience utilisateur et des cartes de chaleur des pages",
+          "Plausible Analytics : Statistiques de trafic respectueuses de la vie privée"
+        ],
+        "data_collected": "Données collectées : Vues de page, durée des sessions, cartes de chaleur des clics, informations sur l'appareil (anonymisées)"
+      },
+      "marketing": {
+        "title": "Cookies de marketing",
+        "description": "Utilisés pour afficher des publicités et du contenu marketing pertinents.",
+        "purposes": [
+          "Publicités Google Ads et Facebook",
+          "Publicités de ciblage et recommandations personnalisées",
+          "Mesure et optimisation de l'efficacité des publicités",
+          "Fonctionnalités d'intégration des réseaux sociaux"
+        ],
+        "retention": "Rétention des données : Maximum 365 jours, les utilisateurs peuvent retirer leur consentement à tout moment"
+      },
+      "save_settings": "Enregistrer les paramètres",
+      "reset_all": "Réinitialiser tous les cookies",
+      "info": {
+        "title": "En savoir plus",
+        "points": [
+          "Vos préférences en matière de cookies sont enregistrées dans votre navigateur pendant 365 jours",
+          "Vous pouvez modifier ces paramètres à tout moment ou effacer tous les cookies via les paramètres de votre navigateur",
+          "La désactivation de certains cookies peut affecter certaines fonctionnalités du site",
+          "Si vous avez des questions, veuillez consulter notre {privacyLink} ou contacter notre équipe de support"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Vitrine Brev AI",
+    "description": "Parcourez les brouillons de musique créés avec Brev AI à partir de textes.",
+    "subtitle": "En vedette par la communauté",
+    "gallery_title": "Galerie de démonstration",
+    "gallery_description": "Découvrez les créations de la communauté réalisées avec Brev AI.",
+    "cta": {
+      "try_now": "Essayer maintenant"
+    },
+    "filters": {
+      "all": "Tous",
+      "portrait": "Portrait",
+      "landscape": "Paysage",
+      "product": "Produit",
+      "creative": "Créatif",
+      "anime": "Anime"
+    },
+    "gallery": {
+      "try_this": "Essayez ceci",
+      "prompt_label": "Demande :",
+      "likes_label": "J'aime",
+      "date_label": "Date"
+    },
+    "load_more": "Charger plus",
+    "ready_section": {
+      "title": "Prêt à créer votre brouillon de musique ?",
+      "description": "Écrivez une description et écoutez-la en musique en quelques secondes avec Brev AI.",
+      "button": "Commencer à créer"
+    }
+  },
+  "pricing_faq": {
+    "title": "Questions fréquentes",
+    "description": "Obtenez des réponses aux questions fréquentes sur nos offres tarifaires et notre système de crédits",
+    "support": {
+      "title": "D'autres questions ? Nous sommes là pour vous aider",
+      "description": "Vous ne trouvez pas la réponse à votre question ? Notre équipe d'assistance est prête à vous aider."
+    },
+    "questions": [
+      {
+        "question": "Qu'est-ce que les crédits et comment ça fonctionne ?",
+        "answer": "Les crédits sont utilisés lorsque vous générez de la musique ou lancez les outils pris en charge sur la plateforme. Les crédits d'abonnement se rechargent à chaque cycle de facturation, tandis que les packs à usage unique n'expirent pas."
+      },
+      {
+        "question": "Puis-je modifier mon plan à tout moment ?",
+        "answer": "Oui, vous pouvez mettre à niveau ou rétrograder votre plan à tout moment. Les mises à niveau entrent en vigueur immédiatement, tandis que les rétrogradations prennent effet au prochain cycle de facturation. Vos crédits actuels restent disponibles."
+      },
+      {
+        "question": "Les crédits non utilisés sont-ils reportés ?",
+        "answer": "Les crédits des plans mensuels ne sont pas reportés au mois suivant. Les crédits des plans annuels sont valables pour toute la période d'abonnement. Les forfaits de crédits uniques n'expirent jamais. Nous vous recommandons de choisir un plan adapté à vos besoins d'utilisation réels."
+      },
+      {
+        "question": "Quels modes de paiement sont pris en charge ?",
+        "answer": "Nous acceptons les cartes de crédit, les cartes de débit et divers autres moyens de paiement via Stripe. Tous les paiements sont traités de manière sécurisée par nos partenaires de paiement de confiance."
+      },
+      {
+        "question": "Puis-je annuler mon abonnement à tout moment ?",
+        "answer": "Oui, vous pouvez annuler votre abonnement à tout moment. Vous continuerez à bénéficier des avantages de votre plan jusqu'à la fin de votre cycle de facturation actuel. Pour obtenir de l'aide pour l'annulation, veuillez contacter notre équipe de support."
+      },
+      {
+        "question": "Quelle est la différence entre les plans mensuels et annuels ?",
+        "answer": "Les forfaits annuels offrent des économies importantes, jusqu'à 20 % de réduction par rapport à la facturation mensuelle. Les forfaits mensuels vous offrent la flexibilité d'un engagement de mois en mois, tandis que les forfaits annuels sont plus avantageux pour les utilisateurs à long terme."
+      },
+      {
+        "question": "Comment fonctionnent les forfaits de crédits uniques ?",
+        "answer": "Les forfaits de crédits uniques sont parfaits si vous n'avez pas besoin de crédits mensuels réguliers. Vous payez une fois et obtenez des crédits qui n'expirent jamais. Ces options sont idéales pour les utilisateurs occasionnels ou ceux qui veulent essayer notre service sans abonnement."
+      },
+      {
+        "question": "Que se passe-t-il si je manque de crédits ?",
+        "answer": "Si vous manquez de crédits, vous pouvez soit attendre votre prochain cycle de facturation (pour les plans d'abonnement) soit acheter des forfaits de crédits uniques supplémentaires. Vous pouvez également mettre à niveau votre plan pour obtenir plus de crédits mensuels."
+      },
+      {
+        "question": "Y a-t-il des frais cachés ?",
+        "answer": "Non, il n'y a pas de frais cachés. Le prix que vous voyez est exactement ce que vous paierez. Toutes les taxes et frais de traitement sont clairement indiqués lors du paiement avant de finaliser votre achat."
+      },
+      {
+        "question": "Puis-je utiliser commercialement les chansons générées ?",
+        "answer": "Les forfaits payants incluent des droits d'utilisation commerciale, comme décrit dans les conditions du forfait. Consultez la politique en vigueur avant d'utiliser les chansons générées dans des publicités, des travaux pour des clients ou des sorties monétisées."
+      }
+    ]
+  }
+}

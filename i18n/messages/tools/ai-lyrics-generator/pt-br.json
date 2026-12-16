@@ -1,0 +1,298 @@
+{
+  "faq": {
+    "cta_button": "Escreva em Fluxo Livre",
+    "cta_description": "Mantenha o seu ritmo criativo. Comece com créditos gratuitos — sem interrupções.",
+    "cta_title": "Inicie Seu Fluxo",
+    "description": "Respostas rápidas sobre escrever letras de músicas com o producer ai AI",
+    "questions": [
+      {
+        "answer": "Descreva a ideia da sua música — tema, clima ou história — e o producer ai cria letras originais com estrutura, ritmo e rima adequados. Escolha o gênero, o clima e o idioma para direcionar o resultado.",
+        "question": "Como o producer ai cria letras sem interromper o seu fluxo?"
+      },
+      {
+        "answer": "Sim. Comece a gerar letras de músicas com IA gratuitas com apenas alguns créditos — não é necessária assinatura, cartão de crédito ou cadastro.",
+        "question": "O producer ai é realmente gratuito?"
+      },
+      {
+        "answer": "producer ai foi criado para velocidade e impulso. A interface não atrapalha, para que você possa capturar ideias, iterar e produzir sem atritos.",
+        "question": "Como o producer ai é diferente?"
+      },
+      {
+        "answer": "Sim, você detém todos os direitos sobre cada letra que gerar. Use-as em lançamentos comerciais, streaming ou qualquer projeto.",
+        "question": "Posso usar as letras comercialmente?"
+      },
+      {
+        "answer": "Pop, rock, hip hop, R&B, eletrônica, jazz, lo-fi, folk, clássica, metal, indie e muito mais — com controles de clima e estrutura para cada estilo.",
+        "question": "Quais gêneros o producer ai suporta?"
+      },
+      {
+        "answer": "Mantenha isso natural. 'Uma música acústica calma sobre a sensação da névoa se dissolvendo pela manhã' funciona melhor com a IA do que uma lista de palavras-chave.",
+        "question": "Como consigo obter as melhores letras com o producer ai?"
+      },
+      {
+        "answer": "Sim. Cada letra gerada tem um botão que envia suas palavras para o gerador de canções com IA do producer ai, criando uma faixa completa com vocais.",
+        "question": "Posso transformar as minhas letras de músicas com IA gratuitas em uma música completa?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Escritores em Fluxo Livre",
+      "design_time": "segundos por ideia",
+      "design_value": "1",
+      "gardens_designed": "Ideias capturadas"
+    },
+    "title": "FAQ do Gerador de Letras de Músicas com IA Gratuito"
+  },
+  "featured_music_hub": {
+    "badge": "Mais ferramentas de música",
+    "cards": {
+      "aiva-music": {
+        "ariaLabel": "Abrir o AIVA Music",
+        "cta": "Experimente o AIVA Music",
+        "description": "Crie rascunhos no estilo de trilha sonora com arcos emocionais mais intensos e estrutura composta.",
+        "label": "Modelo de IA Musical"
+      },
+      "lyria-4": {
+        "ariaLabel": "Abrir Lyria 4",
+        "cta": "Experimente o Lyria 4",
+        "description": "Geração de música baseada em prompts para direção melódica rápida e rascunhos polidos.",
+        "label": "Modelo de IA Musical"
+      },
+      "minimax-music-3-0": {
+        "ariaLabel": "Abrir Minimax Music 3.0",
+        "cta": "Tente o Minimax Music 3.0",
+        "description": "Crie rascunhos rápidos de pop, cinematográfico e prontos para criadores a partir de notas de produtor mais claras.",
+        "label": "Modelo de IA Musical"
+      },
+      "mubert": {
+        "ariaLabel": "Abrir Mubert",
+        "cta": "Experimente o Mubert AI",
+        "description": "Gere faixas de fundo e áudio compatível com loops para criadores e equipes de produto.",
+        "label": "Modelo de IA Musical"
+      },
+      "mureka-v9": {
+        "ariaLabel": "Abrir Mureka V9",
+        "cta": "Experimente o Mureka V9",
+        "description": "Acelere a criação de ideias de músicas para refrões, estrutura e mais elementos musicais comerciais.",
+        "label": "Modelo de IA Musical"
+      },
+      "producer-ai-music": {
+        "ariaLabel": "Abrir o Producer AI Music",
+        "cta": "Experimente o Producer AI Music",
+        "description": "Explore a criação de músicas focada em letras, ideias de arranjo e rascunhos de músicas editáveis.",
+        "label": "Modelo de IA Musical"
+      },
+      "suno-v6": {
+        "ariaLabel": "Abrir Suno V6",
+        "cta": "Experimente o Suno V6",
+        "description": "Passe de letras ou uma ideia básica para rascunhos completos de músicas com vocais rapidamente.",
+        "label": "Modelo de IA Musical"
+      },
+      "udio": {
+        "ariaLabel": "Abrir Udio AI",
+        "cta": "Experimente o Udio AI",
+        "description": "Gere ideias de músicas mais completas com vocais flexíveis, seções e variedade de gêneros.",
+        "label": "Modelo de IA Musical"
+      }
+    },
+    "description": "Navegue entre páginas dedicadas de modelos de música e compare diferentes fluxos de criação sem voltar para a página inicial.",
+    "title": "Explore Mais Ferramentas de Música com IA"
+  },
+  "features": {
+    "description": "Escreva letras de músicas sem complicações — gratuitas, rápidas e criadas para manter o seu fluxo criativo em andamento.",
+    "features": {
+      "advanced_ai": {
+        "description": "Capture ideias no momento em que elas surgem. producer ai transforma qualquer faísca em versos, coros e pontes completos e estruturados instantaneamente.",
+        "title": "Da ideia à letra em segundos"
+      },
+      "audio_export": {
+        "description": "Cada letra vem com rótulos claros de [Verso], [Refrão] e [Ponte] — organizada e pronta para usar sem precisar reformatar.",
+        "title": "Saída limpa e estruturada"
+      },
+      "collaborative": {
+        "description": "Envie as suas letras prontas para o gerador de canções com IA producer ai com um clique e receba uma produção completa de volta.",
+        "title": "De Letras à Faixa Completa de Forma Fluida"
+      },
+      "commercial_license": {
+        "description": "Use as letras que gerou em lançamentos comerciais, transmissões ou apresentações. Não é necessária atribuição, sem restrições.",
+        "title": "Suas Letras, Seus Direitos"
+      },
+      "real_time": {
+        "description": "Travado em um coro? Gere versões alternativas em segundos e continue avançando na composição da música.",
+        "title": "Nunca Perca o Impulso"
+      },
+      "vocal_synthesis": {
+        "description": "Pop, rock, hip hop, jazz, eletrônica, lo-fi, indie — a IA se adapta ao estilo que você escolher, com vocabulário e ritmo adequados.",
+        "title": "Fluxo Natural em Qualquer Gênero"
+      }
+    },
+    "title": "Por que usar o gerador de letras de músicas com IA gratuito do producer ai?"
+  },
+  "header": {
+    "home": "Início",
+    "tools": "Ferramentas"
+  },
+  "hero": {
+    "description": "Mantenha o seu impulso criativo em andamento. Descreva a sua ideia de música e o producer ai AI escreve versos, refrões e pontes originais gratuitamente — para que você nunca perca uma boa ideia por bloqueio criativo.",
+    "title": "Gerador de letras de músicas com IA gratuito — Mantenha o ritmo"
+  },
+  "how_it_works": {
+    "description": "Continue escrevendo sem atritos — o producer ai transforma as suas ideias em letras instantaneamente. Sem configuração, sem atrasos.",
+    "steps": {
+      "generate": {
+        "description": "Leia suas letras gratuitas, ajuste uma linha, copie para o seu projeto ou envie-as para o gerador producer ai para uma faixa completa — tudo sem interromper o seu fluxo criativo.",
+        "title": "Revise e Continue Avançando"
+      },
+      "style": {
+        "description": "A IA do producer ai cria versos, coros e pontes suaves e naturais que seguem o estilo e o tom emocional que você escolheu, sem interromper o seu ritmo.",
+        "title": "A IA segue o seu rumo"
+      },
+      "upload": {
+        "description": "Digite do que a sua música se trata — um sentimento, uma cena, uma linha que já tem. Escolha um gênero e um clima para definir a direção.",
+        "title": "Capturar Sua Ideia"
+      }
+    },
+    "title": "Como Gerar Letras de IA Gratuitas em 3 Passos"
+  },
+  "metadata": {
+    "description": "Use o gerador de letras de músicas com IA para criar letra de música com IA a partir da sua ideia e receber versos, refrões e pontes originais em segundos.",
+    "title": "Gerador de letras de músicas com IA gratuito — Mantenha o ritmo | producer ai"
+  },
+  "powerful_features": {
+    "badge": "Recursos"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "Gerador de Letras de Músicas com IA",
+    "ai_music_extender": "Extensor de Música com IA",
+    "email": "E-mail",
+    "flow_music": "producer ai",
+    "home": "Início",
+    "my_creations": "Minhas Criações",
+    "tools": "Ferramentas"
+  },
+  "upload": {
+    "api_errors": {
+      "lyrics_required": "Letras são obrigatórias para Letra para Música com IA",
+      "prompt_required_in_custom_mode": "Letras são obrigatórias, a menos que a opção Apenas Instrumental esteja ativada.",
+      "prompt_too_long": "O prompt está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+      "provider_auth_error": "O serviço de música retornou uma resposta inesperada. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "provider_bad_response": "O serviço de música está temporariamente indisponível. Tente novamente mais tarde. Seus créditos foram reembolsados.",
+      "provider_input_rejected": "O serviço de música rejeitou essa solicitação. Edite o seu prompt e tente novamente.",
+      "provider_insufficient_quota": "O serviço de música está temporariamente sem capacidade. Os seus créditos foram reembolsados.",
+      "provider_missing_task": "O serviço de música não retornou um ID de tarefa. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "provider_rate_limited": "O serviço de música está ocupado. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "provider_unavailable": "O serviço de música está temporariamente indisponível. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "sign_in_required": "Por favor, faça login antes de gerar música",
+      "style_too_long": "O estilo musical está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+      "title_required": "Título é obrigatório para Letra para Música com IA",
+      "title_too_long": "O título está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres."
+    },
+    "auto_option": "Automático",
+    "copied": "Copiado!",
+    "copy": "Copiar",
+    "copy_all": "Copiar Tudo",
+    "error_insufficient_credits": "Créditos insuficientes",
+    "error_network": "Erro de rede. Por favor, verifique a sua conexão.",
+    "error_prompt_required": "Por favor, descreva primeiro a ideia da sua música",
+    "error_timeout": "Tempo limite da geração esgotado. Tente novamente.",
+    "example_lyrics": "Letras de Exemplo",
+    "generate_btn": "Gerar Letras (3 créditos)",
+    "generate_song_btn": "Gerar Música com Essas Letras",
+    "generating": "Escrevendo suas letras...",
+    "generation_errors": {
+      "copyright_block_desc": "Use letras originais ou reescreva o texto antes de gerar. Nenhum crédito foi debitado.",
+      "copyright_block_title": "Letras protegidas por direitos autorais detectadas",
+      "generation_error_artist_name": "Nomes de artistas podem ser rejeitados",
+      "generation_error_artist_name_action": "Descreva o gênero, o tom e o som em vez de nomear um artista específico.",
+      "generation_error_audio_failed": "Falha na geração de áudio",
+      "generation_error_audio_failed_action": "Tente um prompt mais claro com um estilo mais simples.",
+      "generation_error_copyright": "Letras protegidas por direitos autorais podem ser rejeitadas",
+      "generation_error_copyright_action": "Use letras originais ou reescreva as letras antes de gerar.",
+      "generation_error_generic": "Falha na geração de música",
+      "generation_error_lyrics_empty": "Letras ausentes ou muito curtas",
+      "generation_error_lyrics_empty_action": "Adicione letras completas ou mude para apenas instrumental.",
+      "generation_error_moderation": "Esta solicitação não pôde ser gerada",
+      "generation_error_moderation_action": "Edite o prompt e evite conteúdo restrito ou não seguro.",
+      "generation_error_network": "Conexão de rede falhou",
+      "generation_error_provider_bad_response": "O serviço de música retornou uma resposta inesperada.",
+      "generation_error_provider_bad_response_action": "Seus créditos foram reembolsados. Tente novamente em instantes.",
+      "generation_error_provider_input": "O serviço de música rejeitou essa solicitação.",
+      "generation_error_provider_input_action": "Edite o prompt, evite nomes restritos ou letras protegidas por direitos autorais e tente novamente.",
+      "generation_error_provider_quota": "O serviço de música está temporariamente lotado.",
+      "generation_error_provider_quota_action": "Seus créditos foram reembolsados. Tente novamente mais tarde.",
+      "generation_error_rate_limited": "O serviço de música está ocupado.",
+      "generation_error_rate_limited_action": "Seus créditos foram reembolsados. Aguarde um momento e tente novamente.",
+      "generation_error_retry_action": "Verifique a sua entrada e tente novamente.",
+      "generation_error_service": "O serviço de música está temporariamente indisponível",
+      "generation_error_service_action": "Tente novamente em alguns instantes.",
+      "generation_error_timeout": "Geração expirada",
+      "generation_error_title": "Falha na Geração",
+      "new_generation": "Nova Geração",
+      "prompt_required": "É necessário inserir um prompt para gerar",
+      "prompt_required_in_custom_mode": "Letras são obrigatórias, a menos que a opção Apenas Instrumental esteja ativada.",
+      "prompt_too_long": "O prompt é muito longo. Encurte-o e tente novamente.",
+      "style_too_long": "O estilo musical é muito longo. Encurte-o e tente novamente.",
+      "title_required": "Título é obrigatório para Letra para Música com IA",
+      "title_too_long": "O título está muito longo. Por favor, mantenha-o dentro de 80 caracteres.",
+      "try_again": "Tentar Novamente"
+    },
+    "generation_progress": {
+      "default_music_title": "Música Gerada",
+      "music_ready_toast": "Sua música está pronta!",
+      "progress_almost_done": "Quase pronto...",
+      "progress_composing": "Compondo melodia...",
+      "progress_initializing": "Inicializando a geração de música...",
+      "progress_instruments": "Adicionando instrumentos...",
+      "progress_masterpiece": "Criando sua obra-prima...",
+      "progress_preparing": "Preparando sua solicitação...",
+      "progress_ready": "Música gerada com sucesso!",
+      "progress_starting": "Iniciando..."
+    },
+    "lang_chinese": "Chinês",
+    "lang_english": "Inglês",
+    "lang_french": "Francês",
+    "lang_german": "Alemão",
+    "lang_italian": "Italiano",
+    "lang_japanese": "Japonês",
+    "lang_korean": "Coreano",
+    "lang_portuguese": "Português",
+    "lang_spanish": "Espanhol",
+    "language_label": "Idioma",
+    "less_settings": "Menos Configurações",
+    "lyrics_label": "Letras",
+    "max_chars": "/200",
+    "mood_aggressive": "Agresivo",
+    "mood_dark": "Escuro",
+    "mood_dreamy": "Sonhador",
+    "mood_energetic": "Enérgico",
+    "mood_happy": "Alegre",
+    "mood_inspiring": "Inspirador",
+    "mood_label": "Tom",
+    "mood_melancholic": "Melancólico",
+    "mood_romantic": "Romântica",
+    "mood_sad": "Triste",
+    "more_settings": "Mais Configurações",
+    "prompt_label": "Descreva a Ideia da Sua Música",
+    "prompt_placeholder": "Ex.: Uma faixa de jazz suave sobre caminhadas noturnas pela cidade, com uma sensação relaxada e sem pressa...",
+    "result_title": "Letras Geradas",
+    "structure_co": "Apenas Refrão",
+    "structure_freeform": "Formato Livre",
+    "structure_label": "Estrutura",
+    "structure_vc": "Verso-Coro",
+    "structure_vcb": "Verso-Coro-Ponte",
+    "structure_vo": "Apenas Verso",
+    "style_classical": "Clássica",
+    "style_country": "Country",
+    "style_electronic": "Eletrônica",
+    "style_folk": "Folk",
+    "style_hiphop": "Hip Hop",
+    "style_indie": "Indie",
+    "style_jazz": "Jazz",
+    "style_label": "Estilo",
+    "style_metal": "Metal",
+    "style_pop": "Pop",
+    "style_rnb": "R&B",
+    "style_rock": "Rock",
+    "title_label": "Título da Música (opcional)",
+    "title_placeholder": "Insira um título para a sua música"
+  }
+}

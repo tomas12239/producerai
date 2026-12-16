@@ -1,0 +1,1198 @@
+{
+  "metadata": {
+    "title": "Beatoven AI: Royalty-Free AI Background Music | YouTube & Podcasts",
+    "description": "Generate royalty-free background music for YouTube videos, podcasts, and content projects with Beatoven AI. A free AI background music generator for creators."
+  },
+  "user": {
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "credits": "Credits",
+    "api_keys": "API Keys",
+    "my_orders": "My Orders",
+    "user_center": "User Center",
+    "admin_system": "Admin System"
+  },
+  "header": {
+    "home": "Home",
+    "my_creations": "My Creations",
+    "credits_remaining": "{count} Credits",
+    "add_credits": "Add Credits",
+    "showcase": "Showcase",
+    "free_credits": "Free Credits",
+    "free_credits_tooltip_title": "Get free Credits",
+    "free_credits_tooltip_desc": "Sign in to claim {count} free Credits and start creating with Beatoven AI.",
+    "get_more_credits_title": "Get more credits",
+    "get_more_credits_desc": "Go to Pricing to add more credits for new generations",
+    "claim_now": "Claim Now",
+    "get_free_credits": "Get {count} credits",
+    "for_free": "For Free"
+  },
+  "creations": {
+    "login_required_title": "Please Login First",
+    "login_required_description": "Login to view your music works",
+    "login_button": "Go to Login"
+  },
+  "sidebar": {
+    "upgrade_plan": "Upgrade Plan",
+    "save_discount": "Save 20%",
+    "upgrade_card_title": "Unlock Premium",
+    "upgrade_card_description": "Unlock more generations, exports, and advanced music tools",
+    "upgrade_card_discount": "20% OFF",
+    "upgrade_card_button": "Upgrade Now",
+    "credits_card_title": "Your Credits",
+    "credits_remaining": "{count} Credits Remaining",
+    "credits_card_description": "Add credits to keep exploring new music ideas",
+    "credits_card_button": "Add More Credits",
+    "home": "Home",
+    "my_creations": "My Creations",
+    "tools": "Tools",
+    "flow_music": "producer ai",
+    "email": "Email",
+    "ai_lyrics_generator": "AI Lyrics Generator",
+    "ai_music_extender": "AI Music Extender"
+  },
+  "banner": {
+    "new_user_title": "New users receive free credits after registration",
+    "annual_sale_50": "Annual plans save 20%",
+    "claim_now": "Claim Now",
+    "get_more_credits": "Add more credits",
+    "limited_offer": "Limited Offer",
+    "spots_left": "{count} spots left",
+    "get_50_off_annual": "Save 20% on annual plans",
+    "get_50_off_now": "Claim Annual Savings"
+  },
+  "sign_modal": {
+    "sign_in_title": "Sign In",
+    "sign_in_description": "Sign in to your account",
+    "bonus_banner": "Sign in now and get free Credits!",
+    "sign_up_title": "Sign Up",
+    "sign_up_description": "Create an account",
+    "email_title": "Email",
+    "email_placeholder": "Input your email here",
+    "password_title": "Password",
+    "password_placeholder": "Input your password here",
+    "forgot_password": "Forgot password?",
+    "or": "Or",
+    "continue": "Continue",
+    "no_account": "Don't have an account?",
+    "email_sign_in": "Sign in with Email",
+    "google_sign_in": "Sign in with Google",
+    "github_sign_in": "Sign in with GitHub",
+    "close_title": "Close",
+    "cancel_title": "Cancel"
+  },
+  "hero": {
+    "title": "Beatoven AI: Free AI Background Music Generator",
+    "subtitle": "Create royalty-free background music for YouTube videos, podcasts, and more",
+    "description": "Beatoven AI helps creators generate royalty-friendly background music that matches video pacing, podcast tone, and game atmosphere. Check license terms per plan.",
+    "button": "Create with Beatoven AI",
+    "ai_badge": "Beatoven AI",
+    "social_users": "used by video editors, podcast producers, game devs, and content teams",
+    "banner": "Sign in to claim free credits and try Beatoven AI background music on Producer AI."
+  },
+  "upload": {
+    "title": "Create Music Ideas with Beatoven AI",
+    "description": "Describe the mood, genre, vocal direction, or use case, then generate a focused AI music draft with Beatoven AI.",
+    "change": "Click to revise your prompt",
+    "prompt": "Enter your music prompt here",
+    "formats": "Generate mood-driven instrumentals and song ideas in seconds",
+    "style_label": "Music Direction",
+    "style_placeholder": "Choose a genre, texture, or vibe...",
+    "elements_label": "Extra Guidance (Optional)",
+    "elements_placeholder": "e.g., atmosphere, tempo, sonic texture, instruments, scene...",
+    "generating": "Beatoven AI is shaping your music idea...",
+    "generate_button": "Generate with Beatoven AI",
+    "result_title": "Your Beatoven AI Music Draft",
+    "ai_complete": "Beatoven AI Complete",
+    "download": "Download Music",
+    "placeholder_title": "Your Beatoven AI result will appear here",
+    "placeholder_text": "Enter a prompt to preview how Beatoven AI can shape your next track idea.",
+    "sample_title": "Sample Track",
+    "sample_desc": "Your Beatoven AI audio preview will appear here",
+    "sample_tip": "Play the preview to check energy, movement, and texture",
+    "error_selection": "Please enter a prompt and choose a music direction",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "e.g., 'glowing ambient electronica with airy pads, subtle pulses, and a slow emotional build'",
+    "smart_expansion": "Smart Expansion",
+    "number_of_images_label": "Number of Variations",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Music Direction",
+    "image_style_placeholder": "Choose style...",
+    "additional_details_label": "Additional Details (Optional)",
+    "additional_details_placeholder": "e.g., scene, pacing, sonic depth, rhythm, instrument focus...",
+    "generate_with_gempix": "Generate Music",
+    "generate_with_ai_editor": "Generate Music",
+    "generating_text": "Generating your track...",
+    "credits_per_gen": "10 credits",
+    "tab_edit": "Edit with Chat",
+    "tab_t2i": "Text-to-Music Mode",
+    "t2i_coming": "More Beatoven AI creation modes are coming soon.",
+    "tips_title": "Tips for better results:",
+    "tips_specific": "Describe texture, rhythm, and emotional pacing",
+    "tips_composition": "Mention whether you want a loop, build-up, drop, or evolving progression",
+    "tips_art_styles": "Use music descriptors like \"ambient\", \"cinematic\", \"glitchy\", or \"organic electronic\"",
+    "tips_quality": "Add scene language such as \"night drive\", \"meditative\", or \"science documentary\"",
+    "generated_image_title": "Generated Track",
+    "enter_prompt_error": "Please enter a prompt",
+    "upload_image_required": "Please upload a reference file",
+    "login_required": "Please login to generate music",
+    "progress_start": "AI is interpreting your music idea...",
+    "progress_15s": "15 seconds left to complete...",
+    "progress_40s": "40 seconds left to complete...",
+    "progress_creating": "AI is shaping your track...",
+    "progress_almost": "Almost done, please wait...",
+    "preview_processing_title": "AI is refining your music...",
+    "preview_processing_desc": "Please wait while the arrangement and sonic layers are being prepared...",
+    "preview_processing_tip": "Fast generation in progress",
+    "upload_image_label": "Upload File",
+    "upload_image_click_text": "Click to upload or drag a file here",
+    "upload_image_formats": "Supported formats depend on the selected tool, max 5MB",
+    "upload_image_alt": "Uploaded File Preview",
+    "remove_image": "Remove File",
+    "image_uploaded": "Uploaded: {filename}",
+    "aspect_ratio_label": "Format",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "Track downloaded successfully!",
+    "download_failed": "Download failed",
+    "max_images": "You can upload up to 5 files",
+    "add_image_progress": "Add File {count}/5",
+    "generation_success": "Track generated successfully!",
+    "generation_failed": "Music generation failed",
+    "generation_failed_retry": "Music generation failed, please try again",
+    "file_type_error": "Please select a supported file",
+    "file_size_error": "File size cannot exceed 5MB",
+    "upload_success": "File uploaded successfully!",
+    "unknown_filename": "Unknown",
+    "api_errors": {
+      "prompt_required": "Prompt is required for generation",
+      "image_required": "Image upload is required",
+      "invalid_data_url": "Invalid image data format",
+      "fetch_image_failed": "Failed to fetch image",
+      "no_image_generated": "No image generated",
+      "invalid_response": "Invalid response structure",
+      "no_image_found": "No image found in response",
+      "no_image_data": "No image data in response",
+      "upload_failed": "Upload failed",
+      "insufficient_credits": "Insufficient credits",
+      "daily_limit_exceeded": "Daily limit exceeded",
+      "generation_failed": "Generation failed, please try again",
+      "api_key_missing": "API key is not configured",
+      "webhook_url_missing": "Webhook URL is not configured",
+      "no_task_id": "Failed to get task ID from service",
+      "suno_api_error": "Music generation service error",
+      "invalid_api_response": "Invalid response from service, please try again",
+      "download_failed": "Failed to download generated file",
+      "r2_upload_failed": "Failed to upload to storage",
+      "missing_generation_id": "Generation ID is required",
+      "record_not_found": "Generation record not found",
+      "query_failed": "Failed to query generation status",
+      "missing_task_id": "Task ID is required",
+      "unknown_status": "Unknown task status",
+      "webhook_processing_failed": "Failed to process webhook callback",
+      "unexpected_output_format": "Unexpected output format from AI model",
+      "replicate_api_error": "Replicate API error",
+      "unknown_error": "An unknown error occurred",
+      "sign_in_required": "Please sign in before generating music",
+      "lyrics_required": "Lyrics are required for Lyrics to Music",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please keep it within {maxLength} characters.",
+      "style_too_long": "Music style is too long. Please keep it within {maxLength} characters.",
+      "title_too_long": "Title is too long. Please keep it within {maxLength} characters.",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "provider_input_rejected": "The music service rejected this request. Please edit your prompt and try again.",
+      "provider_insufficient_quota": "The music service is temporarily out of capacity. Your credits were refunded.",
+      "provider_rate_limited": "The music service is busy. Please try again soon. Your credits were refunded.",
+      "provider_unavailable": "The music service is temporarily unavailable. Please try again soon. Your credits were refunded.",
+      "provider_bad_response": "The music service returned an unexpected response. Please try again soon. Your credits were refunded.",
+      "provider_auth_error": "The music service is temporarily unavailable. Please try again later. Your credits were refunded.",
+      "provider_missing_task": "The music service did not return a task ID. Please try again soon. Your credits were refunded."
+    },
+    "credits_per_generation": "10 credits per generation",
+    "community_guidelines": "Please ensure your prompts and lyrics follow our community guidelines and terms of service",
+    "paywall_title": "You do not have enough credits to continue. Upgrade now and save 20% with annual billing.",
+    "paywall_redirecting": "Redirecting to pricing...",
+    "advanced_options": "Advanced Options",
+    "advanced_options_description": "Fine-tune how Beatoven AI interprets your prompt with advanced settings.",
+    "song_title": "Title",
+    "song_title_placeholder": "Optional: name your track",
+    "music_styles": "Music Styles",
+    "music_styles_placeholder": "e.g., ambient, cinematic, synthwave, neo-classical...",
+    "vocal_gender": "Vocal Gender",
+    "random": "Random",
+    "male": "Male",
+    "female": "Female",
+    "vocal_random": "Random",
+    "vocal_male": "Male",
+    "vocal_female": "Female",
+    "exclude_tags": "Exclude Tags",
+    "exclude_tags_placeholder": "e.g., aggressive drums, distorted bass, choir...",
+    "exclude_tags_description": "Specify sounds or motifs you want the model to avoid",
+    "style_weight": "Style Weight",
+    "style_weight_description": "Higher values make the chosen direction more obvious in the result",
+    "creativity": "Creativity",
+    "creativity_description": "Higher values push the model toward more adventurous musical choices",
+    "audio_consistency": "Audio Consistency",
+    "audio_consistency_description": "Higher values aim for steadier tone, texture, and mix consistency",
+    "tab_text_to_music": "Text to Music",
+    "tab_lyrics_to_music": "Lyrics to Music",
+    "random_btn": "Random",
+    "instrumental_only": "Instrumental only",
+    "lyrics_btn": "Lyrics",
+    "clear_btn": "Clear",
+    "music_style_label": "Music Style",
+    "vocal_label": "Vocal",
+    "lyrics_label": "Lyrics",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "Generation timed out",
+      "generation_error_service_action": "Please try again in a moment.",
+      "generation_error_network": "Network connection failed",
+      "generation_error_retry_action": "Check your input and try again.",
+      "generation_error_artist_name": "Artist names can be rejected",
+      "generation_error_artist_name_action": "Describe the genre, mood, and sound instead of naming a specific artist.",
+      "generation_error_copyright": "Copyrighted lyrics may be rejected",
+      "generation_error_copyright_action": "Use original lyrics or rewrite the lyrics before generating.",
+      "generation_error_moderation": "This request could not be generated",
+      "generation_error_moderation_action": "Edit the prompt and avoid restricted or unsafe content.",
+      "generation_error_service": "The music service is temporarily unavailable",
+      "generation_error_audio_failed": "Audio generation failed",
+      "generation_error_audio_failed_action": "Try a clearer prompt with a simpler style.",
+      "generation_error_lyrics_empty": "Lyrics are missing or too short",
+      "generation_error_lyrics_empty_action": "Add complete lyrics or switch to Instrumental only.",
+      "generation_error_generic": "Music generation failed",
+      "copyright_block_title": "Copyrighted lyrics detected",
+      "copyright_block_desc": "Use original lyrics or rewrite the text before generating. No credits were charged.",
+      "prompt_required": "Prompt is required for generation",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please shorten it and try again.",
+      "style_too_long": "Music style is too long. Please shorten it and try again.",
+      "title_too_long": "Title is too long. Please keep it within 80 characters.",
+      "generation_error_provider_input": "The music service rejected this request.",
+      "generation_error_provider_input_action": "Edit the prompt, avoid restricted names or copyrighted lyrics, and try again.",
+      "generation_error_provider_quota": "The music service is temporarily out of capacity.",
+      "generation_error_provider_quota_action": "Your credits were refunded. Please try again later.",
+      "generation_error_rate_limited": "The music service is busy.",
+      "generation_error_rate_limited_action": "Your credits were refunded. Please wait a moment and try again.",
+      "generation_error_provider_bad_response": "The music service returned an unexpected response.",
+      "generation_error_provider_bad_response_action": "Your credits were refunded. Please try again shortly."
+    },
+    "generation_progress": {
+      "progress_initializing": "Initializing music generation...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Creating your masterpiece...",
+      "progress_ready": "Music generated successfully!",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Preparing your request...",
+      "music_ready_toast": "Your music is ready!",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Background Music Styles for Beatoven AI",
+    "description": "Beatoven AI generates royalty-free background music across common creator formats — from cinematic underscores to ambient podcast beds.",
+    "styles": [
+      {
+        "name": "Pop Upbeat",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Electronic Energy",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Acoustic Calm",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Hip Hop Groove",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Ambient Space",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Rock Drive",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "R&B Smooth",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Lo-Fi Chill",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "How to Create Background Music with Beatoven AI",
+    "subtitle": "How It Works",
+    "description": "Beatoven AI turns scene descriptions into background tracks that match video pacing, podcast tone, and content mood without needing music production skills.",
+    "steps": {
+      "upload": {
+        "title": "Describe the scene or mood",
+        "description": "Tell Beatoven AI what the content is about — a product demo, a travel vlog, a podcast intro — and the emotional tone you need."
+      },
+      "style": {
+        "title": "Pick the music direction",
+        "description": "Choose from cinematic, ambient, electronic, acoustic, or upbeat genres. Adjust pacing to match your edit."
+      },
+      "generate": {
+        "title": "Get a royalty-friendly track",
+        "description": "Beatoven AI generates a background track that fits your content length and mood. Review usage terms per your plan."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Background Tracks for Videos and Podcasts",
+    "description": "Beatoven AI is built for creators who need mood-driven background music that fits specific content types.",
+    "uses": {
+      "ecommerce": {
+        "title": "YouTube Background Tracks",
+        "description": "Generate intro music, background beds, and outro themes that match your channel tone and video pacing."
+      },
+      "restoration": {
+        "title": "Podcast Music and Beds",
+        "description": "Create intro music, outro themes, and transition beds that give your podcast a consistent audio identity."
+      },
+      "tryon": {
+        "title": "Game Background Audio",
+        "description": "Build loop-friendly background tracks for game levels, menus, and indie project soundscapes."
+      },
+      "background": {
+        "title": "Social Media Music",
+        "description": "Produce short background clips for TikTok, Instagram Reels, and YouTube Shorts that fit the content mood."
+      },
+      "text_editing": {
+        "title": "Ad and Campaign Scoring",
+        "description": "Create background music for product ads, brand campaigns, and explainer videos. Review license terms for commercial use."
+      },
+      "avatar": {
+        "title": "Corporate and Presentation Music",
+        "description": "Generate background tracks for slide decks, training videos, and internal communications."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Hear Beatoven AI Background Tracks",
+    "description": "Listen to background tracks created with Beatoven AI for video, podcast, and game projects."
+  },
+  "powerful_features": {
+    "title": "Why Creators Need Beatoven AI",
+    "description": "Beatoven AI creates background music that fits your video, podcast, or game project — no music production skills required.",
+    "features": {
+      "advanced_ai": {
+        "title": "Mood-Driven Generation",
+        "description": "Describe the emotional tone and Beatoven AI builds a background track that matches the pacing of your content."
+      },
+      "vocal_synthesis": {
+        "title": "Scene-Aware Composition",
+        "description": "Set the scene — interview, action sequence, tutorial — and the music adapts to fit the narrative structure."
+      },
+      "audio_export": {
+        "title": "Royalty-Friendly Licensing",
+        "description": "Background tracks are generated for content use. Review the specific license terms on your plan for commercial projects."
+      },
+      "real_time": {
+        "title": "Fast Enough for Edit Review",
+        "description": "Generate background music while editing. Test different moods against the timeline without stopping production."
+      },
+      "collaborative": {
+        "title": "Multi-Format Support",
+        "description": "Beatoven AI works for YouTube videos, podcast episodes, game levels, social clips, and short-form content."
+      },
+      "commercial_license": {
+        "title": "Mood and Pacing Control",
+        "description": "Describe the emotional tone and pacing of your content — Beatoven AI adjusts the background music to match."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Beatoven AI Background Workflow",
+    "title": "Music for YouTube, Podcasts, and Games",
+    "description": "Beatoven AI generates background music for content creators who need mood-appropriate tracks fast.",
+    "cta_title": "Start Your First Background Track",
+    "cta_description": "Describe your content, pick a mood, and generate a matching background track.",
+    "examples": [
+      {
+        "title": "YouTube Background Music",
+        "style": "Video Content",
+        "description": "Beatoven AI creates intro music, background beds, and outro themes that match your channel tone."
+      },
+      {
+        "title": "Podcast Intro and Outro",
+        "style": "Audio Content",
+        "description": "Generate podcast intro music, transition beds, and outro themes that give your show a consistent identity."
+      },
+      {
+        "title": "Game Level Underscore",
+        "style": "Game Audio",
+        "description": "Build loop-friendly ambient tracks for game menus, levels, and indie projects."
+      },
+      {
+        "title": "Social Media Soundtrack",
+        "style": "Short Form",
+        "description": "Create background clips for TikTok, Reels, and Shorts that fit the content mood. Check license terms for monetized use."
+      },
+      {
+        "title": "Ad Campaign Background",
+        "style": "Commercial",
+        "description": "Generate background music for product demos, brand ads, and explainer videos. Review license terms before use."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing for Beatoven AI",
+    "description": "Pick a plan that fits how often you create and share AI-generated songs.",
+    "countdown": {
+      "title": "Limited Time Offer Ends In:",
+      "subtitle": "Don't miss out on our biggest sale!",
+      "hours": "hrs",
+      "minutes": "mins",
+      "seconds": "secs",
+      "limited_offer": "Limited Offer",
+      "black_friday_special": "Only {count} spots left",
+      "save_50_annual": "Get 50% OFF on Annual"
+    },
+    "offer_banner": {
+      "badge_limited": "Limited Time Offer",
+      "badge_active": "Active",
+      "title": "Save on Annual Plans",
+      "discount": "50%",
+      "subtitle": "Secure your best price with our limited-time annual discount.",
+      "social_proof": "Join 10,000+ users who upgraded to Pro",
+      "rating": "4.9/5.0 rating",
+      "live": "LIVE",
+      "upgraded_today": "{count}+ upgraded today",
+      "pill_no_fees": "No setup fees",
+      "pill_cancel": "Cancel anytime",
+      "pill_money_back": "30-day money back",
+      "cta": "Get Annual Plan",
+      "cta_aria": "Switch to annual plan and scroll to pricing"
+    },
+    "payment": {
+      "title_prefix": "Pay safely and securely with",
+      "more": "More"
+    },
+    "annual_badge": {
+      "title": "Limited Time: Save 20% with Annual Billing",
+      "save_tag": "Save 20%"
+    },
+    "yearly_credits": "{count} credits/year",
+    "credit_pack": {
+      "credits": "{count} credits",
+      "never_expires": "Never expires"
+    },
+    "cancel_anytime": "Cancel anytime",
+    "one_time_description": "Pay as you go - buy credits when needed, credits never expire",
+    "cancel_support_prefix": "Cancel subscription, please contact the support email:",
+    "custom_price_label": "CUSTOM PRICE",
+    "credits_per_month": "CREDITS PER MONTH",
+    "credits_per_year": "CREDITS PER YEAR",
+    "credits_per_week": "CREDITS PER WEEK",
+    "songs_per_month": "SONGS PER MONTH",
+    "songs_per_year": "SONGS PER YEAR",
+    "songs_per_week": "SONGS PER WEEK",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annually",
+        "description": "Save 20%",
+        "label": "Save 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Monthly",
+        "description": "Pay as you go"
+      },
+      {
+        "name": "weekly",
+        "title": "Weekly",
+        "description": "Try it out"
+      },
+      {
+        "name": "one-time",
+        "title": "One Time",
+        "description": "One-time purchase"
+      }
+    ],
+    "paywall_notice": "Insufficient credits. Upgrade now to continue — annual plans save 20%.",
+    "save_50": "Save 20%",
+    "plans": [
+      {
+        "title": "Free",
+        "description": "Experience the magic of AI music generation",
+        "price": "Free",
+        "unit": "",
+        "group": "yearly",
+        "label": "FREE",
+        "features_title": "What's included:",
+        "features": [
+          "10 credits",
+          "Text & Lyrics to Music",
+          "Extend Music",
+          "Shared generation queue",
+          "Public Generations",
+          "Lyrics scrolling",
+          "Music sharing",
+          "7-day cloud storage"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Commercial License",
+          "Latest model access",
+          "Upload Music to Extend",
+          "Cover Song",
+          "AI Lyrics Generator",
+          "Add Music Tracks",
+          "Audio upload (not available)",
+          "Download MP3/WAV",
+          "Priority email support"
+        ],
+        "button_title": "Get Started",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Annual Pro plan with full access",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "Best Value",
+        "features_title": "What's included:",
+        "features": [
+          "1800 credits per month",
+          "2400 songs per month",
+          "All models, tools unified 3 credits pricing",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 8 min per track)",
+          "Vocal Remover (standard pricing)",
+          "Stem Splitter (standard pricing)",
+          "Private Generations",
+          "Forever cloud storage",
+          "Download MP3 & WAV",
+          "Commercial License",
+          "Priority email support",
+          "Unlimited concurrent generations",
+          "More Features (coming soon)"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": "Most features only 3 credits with Annual Pro; Vocal Remover & Stem Splitter use standard pricing."
+      },
+      {
+        "title": "Lite",
+        "description": "Annual billing with more benefits",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50% OFF",
+        "features_title": "What's included:",
+        "features": [
+          "300 credits per month (400 songs)",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 4 min per track)",
+          "Private Generations",
+          "365-day cloud storage",
+          "Download MP3",
+          "2 concurrent generations"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support",
+          "Commercial License",
+          "Vocal Remover",
+          "Stem Splitter"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": "Save 20% with annual billing"
+      },
+      {
+        "title": "Free",
+        "description": "Experience the magic of AI music generation",
+        "price": "Free",
+        "unit": "",
+        "group": "monthly",
+        "label": "FREE",
+        "features_title": "What's included:",
+        "features": [
+          "10 credits",
+          "Text & Lyrics to Music",
+          "Extend Music",
+          "Shared generation queue",
+          "Public Generations",
+          "Lyrics scrolling",
+          "Music sharing",
+          "7-day cloud storage"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Commercial License",
+          "Latest model access",
+          "Upload Music to Extend",
+          "Cover Song",
+          "AI Lyrics Generator",
+          "Add Music Tracks",
+          "Audio upload (not available)",
+          "Download MP3/WAV",
+          "Priority email support"
+        ],
+        "button_title": "Get Started",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "For creators and professionals",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "Best Value",
+        "features_title": "What's included:",
+        "features": [
+          "2500 credits per month",
+          "All models, tools unified pricing",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 8 min per track)",
+          "Vocal Remover",
+          "Stem Splitter",
+          "Private Generations",
+          "90-day cloud storage",
+          "Download MP3 & WAV",
+          "Commercial License",
+          "Priority email support",
+          "Unlimited concurrent generations"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Perfect for individual creators",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "What's included:",
+        "features": [
+          "800 credits per month",
+          "80 generations per month",
+          "160 songs per month",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 4 min per track)",
+          "Private Generations",
+          "30-day cloud storage",
+          "Download MP3",
+          "2 concurrent generations"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support",
+          "Commercial License"
+        ],
+        "button_title": "Subscribe Now",
+        "tip": ""
+      },
+      {
+        "title": "Free",
+        "description": "Experience the magic of AI music generation",
+        "price": "Free",
+        "unit": "",
+        "group": "weekly",
+        "label": "FREE",
+        "features_title": "What's included:",
+        "features": [
+          "10 credits",
+          "Text & Lyrics to Music",
+          "Extend Music",
+          "Shared generation queue",
+          "Public Generations",
+          "Lyrics scrolling",
+          "Music sharing",
+          "7-day cloud storage"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Commercial License",
+          "Latest model access",
+          "Upload Music to Extend",
+          "Cover Song",
+          "AI Lyrics Generator",
+          "Add Music Tracks",
+          "Audio upload (not available)",
+          "Download MP3/WAV",
+          "Priority email support"
+        ],
+        "button_title": "Get Started",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "For creators and professionals",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Best Value",
+        "features_title": "What's included:",
+        "features": [
+          "200 credits per week",
+          "All models, tools unified pricing",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 4 min per track)",
+          "Vocal Remover",
+          "Stem Splitter",
+          "Private Generations",
+          "14-day cloud storage",
+          "Download MP3 & WAV",
+          "Commercial License",
+          "2 concurrent generations"
+        ],
+        "button_title": "Try Now",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Perfect for trying out weekly",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "What's included:",
+        "features": [
+          "75 credits per week",
+          "Latest model access",
+          "Text & Lyrics to Music",
+          "AI Lyrics Generator",
+          "Extend & Cover Song",
+          "Upload Music to Extend",
+          "Add Music Tracks",
+          "Audio upload (up to 2 min per track)",
+          "Private Generations",
+          "7-day cloud storage",
+          "Download MP3",
+          "1 concurrent generation"
+        ],
+        "not_included_title": "Not included:",
+        "not_included": [
+          "Download WAV",
+          "Priority email support",
+          "Commercial License"
+        ],
+        "button_title": "Try Now",
+        "tip": ""
+      },
+      {
+        "title": "Starter Package",
+        "description": "Great for occasional use",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Perfect for getting started:",
+        "features": [
+          "Starter credit pack",
+          "1000 credits",
+          "100 generations",
+          "200 songs",
+          "Create tracks and music sketches",
+          "Unlimited track downloads",
+          "Permanent generation history"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Growth Package",
+        "description": "Ideal for professional creators",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Most Popular",
+        "features_title": "Everything in Starter, plus:",
+        "features": [
+          "Growth credit pack",
+          "3000 credits",
+          "Create tracks and music sketches",
+          "Unlimited track downloads",
+          "Permanent generation history"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Professional Package",
+        "description": "Best value for businesses & heavy users",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Everything in Growth, plus:",
+        "features": [
+          "Professional credit pack",
+          "8000 credits",
+          "Create tracks and music sketches",
+          "Unlimited track downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Business Package",
+        "description": "Best value for businesses & heavy users",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Everything in Professional, plus:",
+        "features": [
+          "Business credit pack",
+          "20000 credits",
+          "Create tracks and music sketches",
+          "Unlimited track downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise Package",
+        "description": "Maximum value for teams",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Everything in Business, plus:",
+        "features": [
+          "Enterprise credit pack",
+          "100000 credits",
+          "Create tracks and music sketches",
+          "Unlimited track downloads",
+          "Permanent generation history",
+          "Commercial Use License"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "How Creators Use Beatoven AI",
+    "description": "Video editors, podcasters, and game devs use Beatoven AI for fast background music that fits their content.",
+    "reviews": [
+      {
+        "name": "Lena Park",
+        "location": "Video Editor",
+        "quote": "Beatoven AI helps me try background music options against the timeline without leaving my editing software mindset."
+      },
+      {
+        "name": "Jake Morrison",
+        "location": "Podcast Producer",
+        "quote": "I use it to generate intro and outro music that actually sounds like it belongs to my show."
+      },
+      {
+        "name": "Sophie Chen",
+        "location": "Game Developer",
+        "quote": "For indie game prototypes, Beatoven AI gives me placeholder tracks that match the scene mood."
+      },
+      {
+        "name": "Marco Velez",
+        "location": "Content Strategist",
+        "quote": "It saves time when I need to present multiple music directions for a campaign without licensing 5 tracks upfront."
+      },
+      {
+        "name": "Aisha Patel",
+        "location": "YouTube Creator",
+        "quote": "Beatoven AI generates background music that fits my video pacing better than generic library tracks."
+      },
+      {
+        "name": "Tom Novak",
+        "location": "Brand Producer",
+        "quote": "Producer AI makes it easy to compare Beatoven AI with other music tools on the same platform."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Beatoven AI Background Music FAQs",
+    "description": "Common questions about generating background music for videos, podcasts, and content projects.",
+    "cta_title": "Try Beatoven AI on Producer AI",
+    "cta_description": "Start with a scene description and generate a matching background track.",
+    "cta_button": "Create with Beatoven AI",
+    "stats": {
+      "gardens_designed": "Songs Created",
+      "cities_served": "Active Users",
+      "design_time": "Average Generation Time"
+    },
+    "questions": [
+      {
+        "question": "Is Beatoven AI free to use?",
+        "answer": "New users get free credits to try Beatoven AI background music. Paid plans offer more generations, downloads, and commercial use options."
+      },
+      {
+        "question": "Can I use the background music on YouTube?",
+        "answer": "Yes. Beatoven AI background tracks can be used in YouTube videos. Review the license terms on your plan for monetized content."
+      },
+      {
+        "question": "Is the music really royalty-free?",
+        "answer": "Usage terms depend on your plan. Check the current license terms on your account for royalty-free coverage and commercial use."
+      },
+      {
+        "question": "Do I need music production skills?",
+        "answer": "No. Describe the scene or mood in plain language and Beatoven AI generates a matching background track automatically."
+      },
+      {
+        "question": "How long does generation take?",
+        "answer": "Most background tracks generate within 30 to 60 seconds, so you can test multiple moods against your content during editing."
+      },
+      {
+        "question": "What audio quality can I expect?",
+        "answer": "Beatoven AI outputs are designed for content use — clean enough for YouTube, podcasts, and video projects. Prompt clarity and style direction affect the result."
+      },
+      {
+        "question": "What content formats does it work for?",
+        "answer": "Beatoven AI works for YouTube videos, podcast episodes, game audio, social media clips, ads, and presentation music."
+      },
+      {
+        "question": "How is Beatoven AI different from other music tools?",
+        "answer": "Beatoven AI focuses on mood-driven background music for specific content formats — video pacing, podcast tone, and game atmosphere — rather than general songwriting."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Creator Highlights on X",
+    "subtitle": "See how creators talk about AI music workflows on X."
+  },
+  "footer": {
+    "brand_description": "Producer AI is an AI music platform offering background music generation, stem separation, text-to-music, and AI song creation tools for creators.",
+    "copyright": "© 2025 • Producer AI All rights reserved.",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "My Credits",
+    "left_tip": "Remaining Credits: {left_credits}",
+    "no_credits": "No credit records",
+    "recharge": "Recharge",
+    "table": {
+      "trans_no": "Transaction No",
+      "trans_type": "Type",
+      "credits": "Credits",
+      "updated_at": "Updated At"
+    }
+  },
+  "my_orders": {
+    "title": "My Orders",
+    "description": "View your order history",
+    "no_orders": "No orders found",
+    "table": {
+      "order_no": "Order No",
+      "email": "Email",
+      "product_name": "Product",
+      "amount": "Amount",
+      "paid_at": "Paid At"
+    }
+  },
+  "my_images": {
+    "title": "My Generated Tracks",
+    "no_images": "No songs created yet",
+    "download": "Download",
+    "copy": "Copy",
+    "generation_date": "Generated",
+    "theme": "Style",
+    "elements": "Generation Details",
+    "credits_used": "Credits Used",
+    "status": "Status"
+  },
+  "blog": {
+    "title": "Beatoven AI Blog — Background Music for Creators",
+    "description": "Read guides on using Beatoven AI for YouTube music, podcast background tracks, and content scoring workflows."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "try_again": "Try Again",
+    "success": "Success!",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Cookie Notice",
+      "description": "We use cookies to enhance your experience and analyze website traffic. You can manage your preferences at any time.",
+      "privacy_link": "Privacy Policy",
+      "accept_all": "Accept All",
+      "reject_all": "Decline Optional",
+      "settings": "Manage Cookies",
+      "saved": "✓ Settings Saved"
+    },
+    "settings": {
+      "title": "Cookie Settings",
+      "description": "Manage your cookie preferences. You can change these settings at any time to control how we use cookies to enhance your experience.",
+      "necessary": {
+        "title": "Necessary Cookies",
+        "description": "These cookies are essential for the website's basic functionality and cannot be disabled.",
+        "always_enabled": "Always Enabled",
+        "purposes": [
+          "User authentication and session management",
+          "Website security and protection",
+          "Basic functionality and page navigation",
+          "Remembering your preference settings"
+        ]
+      },
+      "analytics": {
+        "title": "Analytics Cookies",
+        "description": "Help us understand how the website is used to improve user experience.",
+        "services": [
+          "Google Analytics: Website traffic and user behavior analysis",
+          "Microsoft Clarity: User experience and page heatmap analysis",
+          "Plausible Analytics: Privacy-friendly traffic statistics"
+        ],
+        "data_collected": "Page views, session duration, click heatmaps, device information (anonymized)"
+      },
+      "marketing": {
+        "title": "Marketing Cookies",
+        "description": "Used to display relevant ads and marketing content.",
+        "purposes": [
+          "Google Ads and Facebook advertising",
+          "Retargeting ads and personalized recommendations",
+          "Advertising effectiveness measurement and optimization",
+          "Social media integration features"
+        ],
+        "retention": "Data retention: Maximum 365 days, users can withdraw consent at any time"
+      },
+      "save_settings": "Save Settings",
+      "reset_all": "Reset All Cookies",
+      "info": {
+        "title": "Learn More",
+        "points": [
+          "Your cookie preferences are saved in your browser for 365 days",
+          "You can change these settings at any time or clear all cookies through your browser settings",
+          "Disabling certain cookies may affect some website functionality",
+          "If you have any questions, please check our {privacyLink} or contact our support team"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Beatoven AI Showcase",
+    "description": "Browse background music created with Beatoven AI for video, podcast, and game projects.",
+    "subtitle": "Community Featured",
+    "gallery_title": "Showcase Gallery",
+    "gallery_description": "Explore community background tracks made with Beatoven AI.",
+    "cta": {
+      "try_now": "Try Now"
+    },
+    "filters": {
+      "all": "All",
+      "portrait": "Portrait",
+      "landscape": "Landscape",
+      "product": "Product",
+      "creative": "Creative",
+      "anime": "Anime"
+    },
+    "gallery": {
+      "try_this": "Try This",
+      "prompt_label": "Prompt:",
+      "likes_label": "Likes",
+      "date_label": "Date"
+    },
+    "load_more": "Load More",
+    "ready_section": {
+      "title": "Ready to Create Your Background Track?",
+      "description": "Describe your content mood and let Beatoven AI generate a matching background track.",
+      "button": "Start Creating"
+    }
+  },
+  "pricing_faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Get answers to common questions about our pricing plans and credits system",
+    "support": {
+      "title": "Have more questions? We're here to help",
+      "description": "Can't find the answer you're looking for? Our support team is ready to assist you."
+    },
+    "questions": [
+      {
+        "question": "What are credits and how do they work?",
+        "answer": "Credits are used when you generate music or run supported tools on the platform. Subscription credits refill on their billing cycle, while one-time packs do not expire."
+      },
+      {
+        "question": "Can I change my plan anytime?",
+        "answer": "Yes, you can upgrade or downgrade your plan at any time. Upgrades take effect immediately, while downgrades take effect at the next billing cycle. Your current credits will remain available."
+      },
+      {
+        "question": "Do unused credits roll over?",
+        "answer": "Monthly plan credits do not roll over to the next month. Yearly plan credits are valid for the entire subscription period. One-time credit packs never expire. We recommend choosing a plan based on your actual usage needs."
+      },
+      {
+        "question": "What payment methods are supported?",
+        "answer": "We support credit cards, debit cards, and various other payment methods through Stripe. All payments are processed securely through our trusted payment partners."
+      },
+      {
+        "question": "Can I cancel my subscription anytime?",
+        "answer": "Yes, you can cancel your subscription at any time. You'll continue to have access to your plan benefits until the end of your current billing period. For assistance with cancellation, please contact our support team."
+      },
+      {
+        "question": "What's the difference between monthly and yearly plans?",
+        "answer": "Yearly plans offer significant savings - up to 20% off compared to monthly billing. Monthly plans give you flexibility with month-to-month commitment, while yearly plans provide better value for long-term users."
+      },
+      {
+        "question": "How do one-time credit packs work?",
+        "answer": "One-time credit packs are perfect if you don't need regular monthly credits. You pay once and get credits that never expire. These are ideal for occasional users or those who want to try our service without a subscription."
+      },
+      {
+        "question": "What happens if I run out of credits?",
+        "answer": "If you run out of credits, you can either wait for your next billing cycle (for subscription plans) or purchase additional one-time credit packs. You can also upgrade your plan to get more monthly credits."
+      },
+      {
+        "question": "Are there any hidden fees?",
+        "answer": "No, there are no hidden fees. The price you see is exactly what you'll pay. All taxes and processing fees are clearly shown during checkout before you complete your purchase."
+      },
+      {
+        "question": "Can I use generated songs commercially?",
+        "answer": "Paid plans include commercial usage rights as described in the plan terms. Review the current policy before using generated songs in ads, client work, or monetized releases."
+      }
+    ]
+  }
+}

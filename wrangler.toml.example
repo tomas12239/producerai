@@ -1,0 +1,24 @@
+name = "ai-music-generator"
+compatibility_date = "2024-07-29"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
+
+
+[[r2_buckets]]
+binding = "MEDIA_R2_BUCKET"
+bucket_name = "your-media-bucket"
+
+[vars]
+RUNWARE_API_BASE_URL = "https://api.runware.ai"
+RUNWARE_MUSIC_MODEL = "runware:ace-step@v1.5-xl-turbo"
+RUNWARE_MUSIC_DURATION_SECONDS = "180"
+RUNWARE_MUSIC_WEBHOOK_URL = "https://www.producerai.art/api/runware-music-webhook"
+
+# Configure RUNWARE_API_KEY and RUNWARE_WEBHOOK_SECRET with `wrangler secret put`.
+PAYPAL_CLIENT_ID = ""
+PAYPAL_MODE = "sandbox"
+PAYPAL_WEBHOOK_ID = ""
+PAYPAL_SMART_BUTTONS_ENABLED = "true"
+
+# Configure PAYPAL_CLIENT_SECRET with:
+# pnpm wrangler secret put PAYPAL_CLIENT_SECRET

@@ -1,0 +1,298 @@
+{
+  "faq": {
+    "cta_button": "Schrijf in vrije flow",
+    "cta_description": "Blijf uw creatieve momentum behouden. Begin met gratis tegoeden — geen onderbrekingen.",
+    "cta_title": "Begin uw flow",
+    "description": "Snelle antwoorden over het schrijven van songteksten met producer ai AI",
+    "questions": [
+      {
+        "answer": "Beschrijf uw songidee — thema, sfeer of verhaal — en producer ai's AI genereert originele songteksten met de juiste structuur, ritme en rijme. Kies het genre, de sfeer en de taal om de richting te sturen.",
+        "question": "Hoe creëert producer ai's AI songteksten zonder uw flow te onderbreken?"
+      },
+      {
+        "answer": "Ja. Begin met het genereren van gratis AI-songteksten met slechts een paar credits — geen abonnement, geen creditcard en geen aanmelding vereist.",
+        "question": "Is producer ai echt gratis?"
+      },
+      {
+        "answer": "producer ai is gebouwd voor snelheid en momentum. De interface blijft uit de weg, zodat u ideeën kunt opvangen, itereren en produceren zonder wrijving.",
+        "question": "Hoe verschilt producer ai?"
+      },
+      {
+        "answer": "Ja, u behoudt de volledige rechten op elke songtekst die u genereert. Gebruik ze in commerciële releases, streaming of elk project.",
+        "question": "Mag ik de songteksten commercieel gebruiken?"
+      },
+      {
+        "answer": "Pop, rock, hip hop, R&B, electronic, jazz, lo-fi, folk, klassiek, metal, indie en meer — met sfeer- en structuurbedieningen voor elk.",
+        "question": "Welke genres ondersteunt producer ai?"
+      },
+      {
+        "answer": "Houd het natuurlijk. 'Een rustige akoestische lied over het gevoel van mist die 's ochtends opheft' vloeit beter door de AI dan een lijst met trefwoorden.",
+        "question": "Hoe krijg ik de beste songteksten uit producer ai?"
+      },
+      {
+        "answer": "Ja. Elke gegenereerde songtekst heeft een knop die uw woorden naar de producer ai AI-liedjesgenerator stuurt, waardoor een volledig nummer met zang ontstaat.",
+        "question": "Kan ik mijn gratis AI-songteksten omzetten tot een compleet nummer?"
+      }
+    ],
+    "stats": {
+      "cities_served": "flow-schrijvers",
+      "design_time": "seconden per idee",
+      "design_value": "1",
+      "gardens_designed": "Ideeën vastgelegd"
+    },
+    "title": "Gratis AI-songtekstgenerator — Veelgestelde vragen"
+  },
+  "featured_music_hub": {
+    "badge": "Meer muziektools",
+    "cards": {
+      "aiva-music": {
+        "ariaLabel": "Open AIVA Music",
+        "cta": "Probeer AIVA Music",
+        "description": "Maak soundtrack-achtige concepten met sterkere emotionele bochten en doordachte structuur.",
+        "label": "Muziekmodel"
+      },
+      "lyria-4": {
+        "ariaLabel": "Open Lyria 4",
+        "cta": "Probeer Lyria 4",
+        "description": "Prompt-gestuurde muziekgeneratie voor snelle melodische richting en verfijnde ontwerpen.",
+        "label": "Muziekmodel"
+      },
+      "minimax-music-3-0": {
+        "ariaLabel": "Open Minimax Music 3.0",
+        "cta": "Probeer Minimax Music 3.0",
+        "description": "Maak snelle pop-, filmachtige en voor makers geschikte concepten op basis van duidelijkere producer-opmerkingen.",
+        "label": "Muziekmodel"
+      },
+      "mubert": {
+        "ariaLabel": "Open Mubert",
+        "cta": "Probeer Mubert",
+        "description": "Genereer achtergrondtracks en loopvriendelijke audio voor makers en productteams.",
+        "label": "Muziekmodel"
+      },
+      "mureka-v9": {
+        "ariaLabel": "Open Mureka V9",
+        "cta": "Probeer Mureka V9",
+        "description": "Probeer snellere songconceptie voor hooks, structuur en meer commerciële muziekaanwijzingen.",
+        "label": "Muziekmodel"
+      },
+      "producer-ai-music": {
+        "ariaLabel": "Open Producer AI Music",
+        "cta": "Probeer Producer AI Music",
+        "description": "Ontdek op songtekst gebaseerd songschrijven, arrangeerideeën en bewerkbare songschetsen.",
+        "label": "Muziekmodel"
+      },
+      "suno-v6": {
+        "ariaLabel": "Open Suno V6",
+        "cta": "Probeer Suno V6",
+        "description": "Ga snel van songteksten of een ruw idee naar volledige liedconcepten met zang.",
+        "label": "Muziekmodel"
+      },
+      "udio": {
+        "ariaLabel": "Open Udio",
+        "cta": "Probeer Udio",
+        "description": "Genereer completere songideeën met flexibele zangpartijen, secties en genrekeuzes.",
+        "label": "Muziekmodel"
+      }
+    },
+    "description": "Navigeer tussen speciale muziekmodelpagina's en vergelijk verschillende creatiewerkstromen zonder terug te keren naar de startpagina.",
+    "title": "Ontdek meer AI-muziektools"
+  },
+  "features": {
+    "description": "Schrijf songteksten zonder wrijving — gratis, snel en ontworpen om je creatieve stroom in stand te houden.",
+    "features": {
+      "advanced_ai": {
+        "description": "Vang ideeën op het moment dat ze opkomen. producer ai zet elk vonkje direct om in complete, gestructureerde coupletten, refreinen en bruggen.",
+        "title": "Van gedachte tot songtekst in seconden"
+      },
+      "audio_export": {
+        "description": "Elke songtekst wordt geleverd met duidelijke labels [Verse], [Chorus], [Bridge] — georganiseerd en klaar voor gebruik zonder heropmaak.",
+        "title": "Opgeruimde, georganiseerde output"
+      },
+      "collaborative": {
+        "description": "Stuur uw voltooide songteksten naar de producer ai songgenerator met één klik en ontvang een volledige productie terug.",
+        "title": "Van songteksten naar een volledig nummer naadloos"
+      },
+      "commercial_license": {
+        "description": "Gebruik uw gegenereerde songteksten in commerciële releases, streaming of optredens. Geen vermelding nodig, geen beperkingen.",
+        "title": "Je Songteksten, Je Rechten"
+      },
+      "real_time": {
+        "description": "Vastgelopen op een refrein? Genereer alternatieve versies in seconden en houd het nummer op weg.",
+        "title": "Verlies nooit je momentum"
+      },
+      "vocal_synthesis": {
+        "description": "Pop, rock, hip hop, jazz, electronic, lo-fi, indie — de AI past zich aan uw gekozen stijl aan met passende woordenschat en ritme.",
+        "title": "Natuurlijke flow in elk genre"
+      }
+    },
+    "title": "Waarom de producer ai Gratis AI-songtekstgenerator gebruiken?"
+  },
+  "header": {
+    "home": "Startpagina",
+    "tools": "Tools"
+  },
+  "hero": {
+    "description": "Blijf je creatieve momentum in stand houden. Beschrijf je songidee en producer ai AI schrijft originele coupletten, refreinen en bruggen gratis — dus je verliest nooit een goed idee door schrijversblok.",
+    "title": "Gratis AI-songtekstgenerator — Blijf in de flow"
+  },
+  "how_it_works": {
+    "description": "Blijf schrijven zonder wrijving — producer ai zet je ideeën direct om in songteksten. Geen installatie, geen vertraging.",
+    "steps": {
+      "generate": {
+        "description": "Lees uw gratis songteksten, pas een regel aan, kopieer ze naar uw project of stuur ze naar de producer ai generator voor een compleet nummer — allemaal zonder uw flow te onderbreken.",
+        "title": "Beoordelen en doorgaan"
+      },
+      "style": {
+        "description": "De AI van producer ai genereert vloeiende, natuurlijke coupletten, refreinen en bruggen die voldoen aan uw gekozen stijl en emotionele toon, zonder uw creatieve momentum te breken.",
+        "title": "AI past zich aan jouw richting aan"
+      },
+      "upload": {
+        "description": "Typ wat je liedje gaat over — een gevoel, een scène, een regel die je al hebt. Kies een genre en sfeer om de richting te bepalen.",
+        "title": "Vang uw idee op"
+      }
+    },
+    "title": "Hoe gratis AI-songteksten in 3 stappen verlopen"
+  },
+  "metadata": {
+    "description": "Gebruik de AI-songtekstgenerator om een songtekst te maken met AI en ontvang binnen enkele seconden originele coupletten, refreinen en bridges.",
+    "title": "AI-songtekstgenerator — songtekst maken met AI | Producer AI"
+  },
+  "powerful_features": {
+    "badge": "Functies"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "AI-songtekstgenerator",
+    "ai_music_extender": "AI-muziek verlengen met AI",
+    "email": "E-mail",
+    "flow_music": "producer ai",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "tools": "Tools"
+  },
+  "upload": {
+    "api_errors": {
+      "lyrics_required": "Songteksten zijn vereist voor songtekst naar muziek met AI",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Houd je binnen {maxLength} tekens.",
+      "provider_auth_error": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_bad_response": "De muziekdienst gaf een onverwachte reactie terug. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_input_rejected": "De muziekdienst heeft dit verzoek geweigerd. Bewerk je prompt en probeer het opnieuw.",
+      "provider_insufficient_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer. Uw tegoeden zijn terugbetaald.",
+      "provider_missing_task": "De muziekdienst heeft geen taak-ID teruggegeven. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_rate_limited": "De muziekdienst is bezet. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_unavailable": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "sign_in_required": "Meld u aan voordat u muziek genereert",
+      "style_too_long": "Muziekstijl is te lang. Houd je binnen {maxLength} tekens.",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen {maxLength} tekens."
+    },
+    "auto_option": "Auto",
+    "copied": "Gekopieerd!",
+    "copy": "Kopiëren",
+    "copy_all": "Alles kopiëren",
+    "error_insufficient_credits": "Onvoldoende tegoeden",
+    "error_network": "Netwerkfout. Controleer uw verbinding.",
+    "error_prompt_required": "Beschrijf eerst uw songidee",
+    "error_timeout": "Generatie is verlopen. Probeer het opnieuw.",
+    "example_lyrics": "Voorbeeldsongteksten",
+    "generate_btn": "Genereer songteksten (3 tegoeden)",
+    "generate_song_btn": "Genereer muziek met deze songteksten",
+    "generating": "Uw songteksten worden geschreven...",
+    "generation_errors": {
+      "copyright_block_desc": "Gebruik originele songteksten of herschrijf de tekst voordat u genereert. Er zijn geen credits in rekening gebracht.",
+      "copyright_block_title": "Met auteursrecht beschermde songteksten gedetecteerd",
+      "generation_error_artist_name": "Namen van artiesten kunnen worden geweigerd",
+      "generation_error_artist_name_action": "Beschrijf het genre, de sfeer en het geluid in plaats van een specifieke artiest te noemen.",
+      "generation_error_audio_failed": "Audio-generatie mislukt",
+      "generation_error_audio_failed_action": "Probeer een duidelijkere prompt met een eenvoudigere stijl.",
+      "generation_error_copyright": "Met auteursrecht beschermde songteksten kunnen worden geweigerd",
+      "generation_error_copyright_action": "Gebruik originele songteksten of herschrijf de songteksten voordat u genereert.",
+      "generation_error_generic": "Muziekgeneratie mislukt",
+      "generation_error_lyrics_empty": "Songteksten ontbreken of zijn te kort.",
+      "generation_error_lyrics_empty_action": "Voeg volledige songteksten toe of schakel over naar alleen instrumentaal.",
+      "generation_error_moderation": "Dit verzoek kon niet worden gegenereerd",
+      "generation_error_moderation_action": "Bewerk de prompt en vermijd beperkte of onveilige inhoud.",
+      "generation_error_network": "Netwerkverbinding mislukt",
+      "generation_error_provider_bad_response": "De muziekdienst gaf een onverwachte reactie.",
+      "generation_error_provider_bad_response_action": "Uw tegoeden zijn terugbetaald. Probeer het binnenkort opnieuw.",
+      "generation_error_provider_input": "De muziekdienst heeft dit verzoek geweigerd.",
+      "generation_error_provider_input_action": "Bewerk de prompt, vermijd beperkte namen of auteursrechtelijk beschermde songteksten en probeer het opnieuw.",
+      "generation_error_provider_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer.",
+      "generation_error_provider_quota_action": "Uw tegoeden zijn terugbetaald. Probeer het later opnieuw.",
+      "generation_error_rate_limited": "De muziekdienst is bezet.",
+      "generation_error_rate_limited_action": "Uw tegoeden zijn terugbetaald. Wacht een ogenblik en probeer het opnieuw.",
+      "generation_error_retry_action": "Controleer uw invoer en probeer het opnieuw.",
+      "generation_error_service": "De muziekdienst is tijdelijk niet beschikbaar",
+      "generation_error_service_action": "Probeer het over een moment opnieuw.",
+      "generation_error_timeout": "Generatie is verlopen",
+      "generation_error_title": "Generatie mislukt",
+      "new_generation": "Nieuwe Generatie",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Verkort het en probeer het opnieuw.",
+      "style_too_long": "Muziekstijl is te lang. Verkort het en probeer het opnieuw.",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen 80 tekens.",
+      "try_again": "Probeer opnieuw"
+    },
+    "generation_progress": {
+      "default_music_title": "Gegenereerde muziek",
+      "music_ready_toast": "Uw muziek is klaar!",
+      "progress_almost_done": "Bijna klaar...",
+      "progress_composing": "Melodie aan het opstellen...",
+      "progress_initializing": "Muziekgeneratie initialiseren...",
+      "progress_instruments": "Instrumenten toevoegen...",
+      "progress_masterpiece": "Je meesterwerk aan het maken...",
+      "progress_preparing": "Uw verzoek wordt voorbereid...",
+      "progress_ready": "Muziek succesvol gegenereerd!",
+      "progress_starting": "Starten..."
+    },
+    "lang_chinese": "Chinees",
+    "lang_english": "Engels",
+    "lang_french": "Frans",
+    "lang_german": "Duits",
+    "lang_italian": "Italiaans",
+    "lang_japanese": "Japans",
+    "lang_korean": "Koreaans",
+    "lang_portuguese": "Portugees",
+    "lang_spanish": "Spaans",
+    "language_label": "Taal",
+    "less_settings": "Minder instellingen",
+    "lyrics_label": "Songteksten",
+    "max_chars": "/200",
+    "mood_aggressive": "Agressief",
+    "mood_dark": "Donker",
+    "mood_dreamy": "Dromerig",
+    "mood_energetic": "Energetisch",
+    "mood_happy": "Blij",
+    "mood_inspiring": "Inspirerend",
+    "mood_label": "Sfeer",
+    "mood_melancholic": "Melancholisch",
+    "mood_romantic": "Romantisch",
+    "mood_sad": "Triest",
+    "more_settings": "Meer instellingen",
+    "prompt_label": "Beschrijf uw liedidee",
+    "prompt_placeholder": "Bijv. een rustige jazznummer over nachtelijke stadswandelingen, met een ontspannen, slingerend gevoel...",
+    "result_title": "Gegenereerde songteksten",
+    "structure_co": "Alleen refrein",
+    "structure_freeform": "Vrije vorm",
+    "structure_label": "Structuur",
+    "structure_vc": "Couplet-Refrein",
+    "structure_vcb": "Couplet-Refrein-Brug",
+    "structure_vo": "Alleen couplet",
+    "style_classical": "Klassiek",
+    "style_country": "Land",
+    "style_electronic": "Electronisch",
+    "style_folk": "Folk",
+    "style_hiphop": "Hip Hop",
+    "style_indie": "Indie",
+    "style_jazz": "Jazz",
+    "style_label": "Stijl",
+    "style_metal": "Metal",
+    "style_pop": "Pop",
+    "style_rnb": "R&B",
+    "style_rock": "Rock",
+    "title_label": "Liedtitel (optioneel)",
+    "title_placeholder": "Voer een titel in voor uw nummer"
+  }
+}

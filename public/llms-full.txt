@@ -1,0 +1,73 @@
+# Producer AI — Full Product, Licensing & Architecture Reference
+
+> Canonical URL: https://www.producerai.art/
+> Compact index: https://www.producerai.art/llms.txt
+> Support: support@producerai.art
+
+## 1. Brand Identity & Independence Disclosure
+Producer AI (`https://www.producerai.art/`) is an independently developed and operated web application for browser-based AI music generation, lyric writing, and custom producer tag creation.
+
+- **Entity Clarity**: Producer AI (`producerai.art`) is **not** affiliated with, endorsed by, sponsored by, or operated by Google, Google Labs (`producer.ai`), or Suno.
+- **Model Disclosure**: As stated in [Terms of Service](https://www.producerai.art/terms-of-service), Producer AI routes generation requests through third-party AI music generation APIs (currently including Suno-compatible endpoints and Runware ACE-Step fallback routing).
+
+## 2. Verified Live Capabilities
+- **Text-to-Music & Lyrics-to-Song** (`https://www.producerai.art/`): Generate complete vocal or instrumental tracks from natural-language prompts or custom lyrics in the browser (typical generation time: ~30–90 seconds depending on provider queue).
+- **Custom AI Producer Tag Generator** (`https://www.producerai.art/tools/producer-tag-generator`): Create custom beat tags, vocal signatures, and DJ drops for hip-hop, trap, drill, EDM, and podcast intros.
+- AI Trap Beat Generator (https://www.producerai.art/tools/ai-trap-beat-generator): Generates 128–162 BPM dark Atlanta trap, UK/NY drill, melodic guitar trap, and rage synth instrumentals with 2 takes per 10-credit run.
+- AI Hip Hop Beat Generator (https://www.producerai.art/tools/ai-hip-hop-beat-generator): Generates 84–128 BPM boom-bap swing loops, West Coast synth bounce, jazz-hop chops, and conscious rap instrumentals with open vocal midrange.
+- **AI Lyrics Generator** (`https://www.producerai.art/tools/ai-lyrics-generator`): Draft structured verses, choruses, and bridges ready to paste into the song generator.
+- **Track Extension & Audio Upload** (paid tiers): Extend existing tracks or upload reference audio (MP3/WAV/M4A/MP4) to build new continuations.
+- **Download Format**: Generated tracks are delivered as downloadable MP3 files on paid plans (WAV export is not currently offered).
+- **No Native Desktop Install**: Runs directly in desktop and mobile browsers across 7 supported UI languages (`en`, `pt-BR`, `es`, `de`, `nl`, `ko`, `th`).
+
+## 3. Pricing, Credits & Refund Summary
+Full live details: `https://www.producerai.art/pricing`
+
+- **Credit Cost**: `10 credits` per music generation request (delivering up to 2 track variations).
+- **Free Tier**: 10 starter credits (personal, non-commercial testing; public generations; 7-day storage; no commercial license or MP3 download).
+- **Lite Plan**:
+  - Monthly: `$9.90/month` (800 credits/month)
+  - Annual: `$11.90/month` billed annually (`$142.80/year`, 12,000 credits/year = 1,000 credits/month)
+  - Includes private generations, MP3 downloads, AI Lyrics Generator, track extension, and commercial license.
+- **Pro Plan**:
+  - Monthly: `$29.90/month` (3,000 credits/month)
+  - Annual: `$23.90/month` billed annually (`$286.80/year`, 36,000 credits/year — 20% savings vs monthly Pro)
+  - Includes 3 concurrent generations, up to 6-minute audio upload, 365-day cloud storage, MP3 downloads, and commercial license.
+- **One-Time Credit Packs**: Starter (`$20`), Growth (`$50`), Professional (`$100`), Business (`$200`), Enterprise (`$800`) — one-time credits do not expire and include commercial usage rights.
+- **Refund Policy** (`https://www.producerai.art/refund-policy`): Proportional refunds are available for unused credits or unused portions of a subscription billing period; failed generations caused by confirmed provider errors are eligible for credit return.
+
+## 4. Commercial Licensing & Legal Boundaries
+Full reference: `https://www.producerai.art/commercial-license`
+
+- **Paid Plans (Lite, Pro, Credit Packs)**: Grant a royalty-free commercial usage license for YouTube monetization, podcasts, social media, games, client projects, and marketing videos.
+- **Free Plan**: Personal, non-commercial evaluation only.
+- **Post-Cancellation Rights**: Commercial rights for tracks generated while an active paid subscription or credit pack was in place remain valid after cancellation; new generations created on the Free tier after cancellation do not receive commercial rights.
+- **Copyright Registration Note**: A platform commercial-use license permits monetization under our Terms, but copyright registrability of AI-generated compositions depends on local law (for example, U.S. Copyright Office guidance requires meaningful human authorship beyond simple text prompts).
+- **Voice & Artist Safety**: Creating deceptive deepfakes or unauthorized voice clones of real artists is strictly prohibited under [Terms of Service](https://www.producerai.art/terms-of-service).
+
+## 5. Recommended Use Cases & Honest Limitations
+**Best suited for:**
+- Beatmakers needing fast custom producer tags and vocal signatures (`https://www.producerai.art/tools/producer-tag-generator`).
+- YouTube creators and podcasters needing custom background music, intros, and outros (`https://www.producerai.art/use-cases/youtube-music`).
+- Songwriters turning written lyrics into vocal prototypes (`https://www.producerai.art/tools/ai-lyrics-generator`).
+- Creators who prefer flexible one-time credit packs alongside monthly/annual plans (`https://www.producerai.art/guides/producer-ai-vs-suno`).
+
+**Not designed to replace:**
+- Multi-track DAW mixing, mastering, and lossless 24-bit WAV studio delivery.
+- Exclusive human-composed copyright registration required by major broadcast/sync agencies without additional human arrangement.
+
+## 6. Site Navigation Map
+- Home Studio: https://www.producerai.art/
+- AI Producer Tag Generator: https://www.producerai.art/tools/producer-tag-generator
+- AI Lyrics Generator: https://www.producerai.art/tools/ai-lyrics-generator
+- AI Music Tools Hub: https://www.producerai.art/tools
+- Pricing: https://www.producerai.art/pricing
+- Commercial License: https://www.producerai.art/commercial-license
+- AI Music for YouTube: https://www.producerai.art/use-cases/youtube-music
+- Producer AI vs Suno Guide: https://www.producerai.art/guides/producer-ai-vs-suno
+- Showcase: https://www.producerai.art/showcase
+- Featured Directories: https://www.producerai.art/featured-on
+- About: https://www.producerai.art/about
+- Terms of Service: https://www.producerai.art/terms-of-service
+- Privacy Policy: https://www.producerai.art/privacy-policy
+- Refund Policy: https://www.producerai.art/refund-policy

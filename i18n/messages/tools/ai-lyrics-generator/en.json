@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "title": "Free AI Lyrics Generator — Stay in Flow | producer ai",
+    "description": "Generate free AI song lyrics without breaking your flow. Describe your idea and get original verses, choruses, and bridges in seconds. No sign-up needed."
+  },
+  "header": {
+    "home": "Home",
+    "tools": "Tools"
+  },
+  "hero": {
+    "title": "Free AI Lyrics Generator — Stay in Flow",
+    "description": "Keep your creative momentum going. Describe your song idea and producer ai AI writes original verses, choruses, and bridges for free — so you never lose a good thought to writer's block."
+  },
+  "upload": {
+    "prompt_label": "Describe Your Song Idea",
+    "prompt_placeholder": "E.g., A smooth jazz track about late-night city walks, with a relaxed, meandering feel...",
+    "title_label": "Song Title (optional)",
+    "title_placeholder": "Enter a title for your song",
+    "generate_btn": "Generate Lyrics (3 credits)",
+    "generating": "Writing your lyrics...",
+    "copy_all": "Copy All",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "lyrics_label": "Lyrics",
+    "generate_song_btn": "Generate Music with These Lyrics",
+    "error_prompt_required": "Please describe your song idea first",
+    "error_insufficient_credits": "Insufficient credits",
+    "error_timeout": "Generation timed out. Please try again.",
+    "error_network": "Network error. Please check your connection.",
+    "result_title": "Generated Lyrics",
+    "max_chars": "/200",
+    "more_settings": "More Settings",
+    "less_settings": "Less Settings",
+    "mood_label": "Mood",
+    "structure_label": "Structure",
+    "style_label": "Style",
+    "language_label": "Language",
+    "auto_option": "Auto",
+    "example_lyrics": "Example Lyrics",
+    "mood_happy": "Happy",
+    "mood_sad": "Sad",
+    "mood_energetic": "Energetic",
+    "mood_romantic": "Romantic",
+    "mood_melancholic": "Melancholic",
+    "mood_dark": "Dark",
+    "mood_inspiring": "Inspiring",
+    "mood_dreamy": "Dreamy",
+    "mood_aggressive": "Aggressive",
+    "structure_vc": "Verse-Chorus",
+    "structure_vcb": "Verse-Chorus-Bridge",
+    "structure_vo": "Verse-Only",
+    "structure_co": "Chorus-Only",
+    "structure_freeform": "Freeform",
+    "style_pop": "Pop",
+    "style_rock": "Rock",
+    "style_hiphop": "Hip Hop",
+    "style_rnb": "R&B",
+    "style_country": "Country",
+    "style_electronic": "Electronic",
+    "style_jazz": "Jazz",
+    "style_folk": "Folk",
+    "style_classical": "Classical",
+    "style_metal": "Metal",
+    "style_indie": "Indie",
+    "lang_english": "English",
+    "lang_spanish": "Spanish",
+    "lang_french": "French",
+    "lang_german": "German",
+    "lang_italian": "Italian",
+    "lang_portuguese": "Portuguese",
+    "lang_japanese": "Japanese",
+    "lang_korean": "Korean",
+    "lang_chinese": "Chinese",
+    "api_errors": {
+      "sign_in_required": "Please sign in before generating music",
+      "lyrics_required": "Lyrics are required for Lyrics to Music",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please keep it within {maxLength} characters.",
+      "style_too_long": "Music style is too long. Please keep it within {maxLength} characters.",
+      "title_too_long": "Title is too long. Please keep it within {maxLength} characters.",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "provider_input_rejected": "The music service rejected this request. Please edit your prompt and try again.",
+      "provider_insufficient_quota": "The music service is temporarily out of capacity. Your credits were refunded.",
+      "provider_rate_limited": "The music service is busy. Please try again soon. Your credits were refunded.",
+      "provider_unavailable": "The music service is temporarily unavailable. Please try again soon. Your credits were refunded.",
+      "provider_bad_response": "The music service returned an unexpected response. Please try again soon. Your credits were refunded.",
+      "provider_auth_error": "The music service is temporarily unavailable. Please try again later. Your credits were refunded.",
+      "provider_missing_task": "The music service did not return a task ID. Please try again soon. Your credits were refunded."
+    },
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "Generation timed out",
+      "generation_error_service_action": "Please try again in a moment.",
+      "generation_error_network": "Network connection failed",
+      "generation_error_retry_action": "Check your input and try again.",
+      "generation_error_artist_name": "Artist names can be rejected",
+      "generation_error_artist_name_action": "Describe the genre, mood, and sound instead of naming a specific artist.",
+      "generation_error_copyright": "Copyrighted lyrics may be rejected",
+      "generation_error_copyright_action": "Use original lyrics or rewrite the lyrics before generating.",
+      "generation_error_moderation": "This request could not be generated",
+      "generation_error_moderation_action": "Edit the prompt and avoid restricted or unsafe content.",
+      "generation_error_service": "The music service is temporarily unavailable",
+      "generation_error_audio_failed": "Audio generation failed",
+      "generation_error_audio_failed_action": "Try a clearer prompt with a simpler style.",
+      "generation_error_lyrics_empty": "Lyrics are missing or too short",
+      "generation_error_lyrics_empty_action": "Add complete lyrics or switch to Instrumental only.",
+      "generation_error_generic": "Music generation failed",
+      "copyright_block_title": "Copyrighted lyrics detected",
+      "copyright_block_desc": "Use original lyrics or rewrite the text before generating. No credits were charged.",
+      "prompt_required": "Prompt is required for generation",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please shorten it and try again.",
+      "style_too_long": "Music style is too long. Please shorten it and try again.",
+      "title_too_long": "Title is too long. Please keep it within 80 characters.",
+      "generation_error_provider_input": "The music service rejected this request.",
+      "generation_error_provider_input_action": "Edit the prompt, avoid restricted names or copyrighted lyrics, and try again.",
+      "generation_error_provider_quota": "The music service is temporarily out of capacity.",
+      "generation_error_provider_quota_action": "Your credits were refunded. Please try again later.",
+      "generation_error_rate_limited": "The music service is busy.",
+      "generation_error_rate_limited_action": "Your credits were refunded. Please wait a moment and try again.",
+      "generation_error_provider_bad_response": "The music service returned an unexpected response.",
+      "generation_error_provider_bad_response_action": "Your credits were refunded. Please try again shortly."
+    },
+    "generation_progress": {
+      "progress_initializing": "Initializing music generation...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Creating your masterpiece...",
+      "progress_ready": "Music generated successfully!",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Preparing your request...",
+      "music_ready_toast": "Your music is ready!",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "how_it_works": {
+    "title": "How Free AI Lyrics Flow in 3 Steps",
+    "steps": {
+      "upload": {
+        "title": "Capture Your Idea",
+        "description": "Type what your song is about — a feeling, a scene, a line you already have. Pick a genre and mood to set the direction."
+      },
+      "style": {
+        "title": "AI Flows with Your Direction",
+        "description": "producer ai's AI generates smooth, natural verses, choruses, and bridges that follow your chosen style and emotional tone without breaking your momentum."
+      },
+      "generate": {
+        "title": "Review and Keep Moving",
+        "description": "Read your free lyrics, tweak a line, copy to your project, or send them to the producer ai generator for a full track — all without breaking stride."
+      }
+    },
+    "description": "Keep writing without friction — producer ai turns your ideas into lyrics instantly. No setup, no delays."
+  },
+  "features": {
+    "title": "Why Use producer ai Free AI Lyrics Generator",
+    "description": "Write song lyrics without friction — free, fast, and designed to keep your creative flow going",
+    "features": {
+      "advanced_ai": {
+        "title": "From Thought to Lyrics in Seconds",
+        "description": "Capture ideas the moment they arrive. producer ai turns any spark into complete, structured verses, choruses, and bridges instantly."
+      },
+      "vocal_synthesis": {
+        "title": "Natural Flow in Any Genre",
+        "description": "Pop, rock, hip hop, jazz, electronic, lo-fi, indie — the AI adapts to your chosen style with appropriate vocabulary and rhythm."
+      },
+      "audio_export": {
+        "title": "Clean, Structured Output",
+        "description": "Every lyric comes with clear [Verse], [Chorus], [Bridge] labels — organized and ready to use without reformatting."
+      },
+      "real_time": {
+        "title": "Never Lose Momentum",
+        "description": "Stuck on a chorus? Generate alternate versions in seconds and keep the song moving forward."
+      },
+      "collaborative": {
+        "title": "From Lyrics to Full Track Seamlessly",
+        "description": "Send your finished lyrics to the producer ai song generator with one click and get a complete production back."
+      },
+      "commercial_license": {
+        "title": "Your Lyrics, Your Rights",
+        "description": "Use your generated lyrics in commercial releases, streaming, or performances. No attribution needed, no restrictions."
+      }
+    }
+  },
+  "faq": {
+    "title": "Free AI Lyrics Generator FAQ",
+    "description": "Quick answers about writing song lyrics with producer ai AI",
+    "cta_title": "Start Your Flow",
+    "cta_description": "Keep your creative momentum going. Start with free credits — no interruptions.",
+    "cta_button": "Write in Free Flow",
+    "stats": {
+      "gardens_designed": "ideas captured",
+      "cities_served": "flow writers",
+      "design_time": "seconds per idea",
+      "design_value": "1"
+    },
+    "questions": [
+      {
+        "question": "How does producer ai's AI create lyrics without breaking your flow?",
+        "answer": "Describe your song idea — theme, mood, or story — and producer ai's AI generates original lyrics with proper structure, rhythm, and rhyme. Pick the genre, mood, and language to guide the direction."
+      },
+      {
+        "question": "Is producer ai really free?",
+        "answer": "Yes. Start generating free AI lyrics with just a few credits — no subscription, no credit card, and no sign-up required."
+      },
+      {
+        "question": "How is producer ai different?",
+        "answer": "producer ai is built for speed and momentum. The interface stays out of your way so you can capture ideas, iterate, and produce without friction."
+      },
+      {
+        "question": "Can I use the lyrics commercially?",
+        "answer": "Yes, you own full rights to every lyric you generate. Use them in commercial releases, streaming, or any project."
+      },
+      {
+        "question": "What genres does producer ai support?",
+        "answer": "Pop, rock, hip hop, R&B, electronic, jazz, lo-fi, folk, classical, metal, indie, and more — with mood and structure controls for each."
+      },
+      {
+        "question": "How do I get the best lyrics from producer ai?",
+        "answer": "Keep it natural. 'A mellow acoustic song about the feeling of fog lifting in the morning' flows better through the AI than a list of keywords."
+      },
+      {
+        "question": "Can I turn my free AI lyrics into a full song?",
+        "answer": "Yes. Each generated lyric has a button that sends your words to the producer ai song generator, creating a complete track with vocals."
+      }
+    ]
+  },
+  "sidebar": {
+    "home": "Home",
+    "my_creations": "My Creations",
+    "tools": "Tools",
+    "flow_music": "producer ai",
+    "email": "Email",
+    "ai_lyrics_generator": "AI Lyrics Generator",
+    "ai_music_extender": "AI Music Extender"
+  },
+  "powerful_features": {
+    "badge": "Features"
+  },
+  "featured_music_hub": {
+    "badge": "More music tools",
+    "title": "Explore More AI Music Tools",
+    "description": "Move between dedicated music model pages and compare different creation workflows without going back to the homepage.",
+    "cards": {
+      "lyria-4": {
+        "description": "Prompt-led music generation for fast melodic direction and polished drafts.",
+        "label": "Music model",
+        "cta": "Try Lyria 4",
+        "ariaLabel": "Open Lyria 4"
+      },
+      "suno-v6": {
+        "description": "Move from lyrics or a rough idea into full song drafts with vocals fast.",
+        "label": "Music model",
+        "cta": "Try Suno V6",
+        "ariaLabel": "Open Suno V6"
+      },
+      "producer-ai-music": {
+        "description": "Explore lyric-first songwriting, arrangement ideas, and editable song sketches.",
+        "label": "Music model",
+        "cta": "Try Producer AI Music",
+        "ariaLabel": "Open Producer AI Music"
+      },
+      "minimax-music-3-0": {
+        "description": "Build quick pop, cinematic, and creator-ready drafts from clearer producer notes.",
+        "label": "Music model",
+        "cta": "Try Minimax Music 3.0",
+        "ariaLabel": "Open Minimax Music 3.0"
+      },
+      "mureka-v9": {
+        "description": "Try faster song ideation for hooks, structure, and more commercial music cues.",
+        "label": "Music model",
+        "cta": "Try Mureka V9",
+        "ariaLabel": "Open Mureka V9"
+      },
+      "mubert": {
+        "description": "Generate background tracks and loop-friendly audio for creators and product teams.",
+        "label": "Music model",
+        "cta": "Try Mubert",
+        "ariaLabel": "Open Mubert"
+      },
+      "aiva-music": {
+        "description": "Create soundtrack-style drafts with stronger emotional arcs and composed structure.",
+        "label": "Music model",
+        "cta": "Try AIVA Music",
+        "ariaLabel": "Open AIVA Music"
+      },
+      "udio": {
+        "description": "Generate fuller song ideas with flexible vocals, sections, and genre range.",
+        "label": "Music model",
+        "cta": "Try Udio",
+        "ariaLabel": "Open Udio"
+      }
+    }
+  }
+}

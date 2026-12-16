@@ -1,0 +1,1194 @@
+{
+  "banner": {
+    "annual_sale_50": "Mit Jahrestarifen sparst du 20%",
+    "claim_now": "Jetzt einlösen",
+    "get_50_off_annual": "Sparen Sie 20% bei jährlichen Plänen",
+    "get_50_off_now": "Jährliche Einsparungen in Anspruch nehmen",
+    "get_more_credits": "Weitere Credits hinzufügen",
+    "limited_offer": "Begrenztes Angebot",
+    "new_user_title": "Neue Nutzer erhalten nach der Registrierung kostenlose Credits.",
+    "spots_left": "{count} Plätze übrig"
+  },
+  "blog": {
+    "description": "Lesen Sie Anleitungen zum Erstellen von Songs aus Text und Fotos mit Mozart AI Music, darunter Tipps zur Lyrics-Bearbeitung und zum Gesangsstil.",
+    "title": "Mozart AI Music Blog – Anleitungen zu Text zu Musik mit KI und Bild zu Song mit KI"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "download": "Herunterladen",
+    "edit": "Bearbeiten",
+    "error": "Etwas ist schiefgelaufen",
+    "filter": "Filter",
+    "loading": "Laden...",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "save": "Speichern",
+    "search": "Suchen",
+    "sort": "Sortieren",
+    "success": "Erfolg!",
+    "try_again": "Erneut versuchen",
+    "upload": "Hochladen",
+    "view": "Anzeigen"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Alle akzeptieren",
+      "description": "Wir verwenden Cookies, um deine Erfahrung zu verbessern und den Website-Traffic zu analysieren. Du kannst deine Einstellungen jederzeit verwalten.",
+      "privacy_link": "Datenschutzerklärung",
+      "reject_all": "Optional ablehnen",
+      "saved": "✓ Einstellungen gespeichert",
+      "settings": "Cookies verwalten",
+      "title": "🍪 Cookie-Hinweis"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Erfasste Daten: Seitenaufrufe, Sitzungsdauer, Click-Heatmaps, Geräteinformationen (anonymisiert)",
+        "description": "Helfen Sie uns zu verstehen, wie die Website genutzt wird, um die Nutzererfahrung zu verbessern.",
+        "services": [
+          "Google Analytics: Analyse des Website-Traffics und Nutzerverhaltens",
+          "Microsoft Clarity: Benutzererfahrung und Seiten-Heatmap-Analyse",
+          "Plausible Analytics: Datenschutzfreundliche Traffic-Statistiken"
+        ],
+        "title": "Analyse-Cookies"
+      },
+      "description": "Verwalte deine Cookie-Einstellungen. Du kannst diese Einstellungen jederzeit ändern, um zu steuern, wie wir Cookies verwenden, um dein Erlebnis zu verbessern.",
+      "info": {
+        "points": [
+          "Ihre Cookie-Einstellungen werden 365 Tage lang in Ihrem Browser gespeichert",
+          "Du kannst diese Einstellungen jederzeit ändern oder alle Cookies über deine Browsereinstellungen löschen",
+          "Das Deaktivieren bestimmter Cookies kann einige Website-Funktionen beeinträchtigen",
+          "Wenn Sie Fragen haben, besuchen Sie bitte unseren {privacyLink} oder kontaktieren Sie unser Support-Team."
+        ],
+        "title": "Mehr erfahren"
+      },
+      "marketing": {
+        "description": "Wird verwendet, um relevante Werbung und Marketinginhalte anzuzeigen.",
+        "purposes": [
+          "Google Ads und Facebook-Werbung",
+          "Retargeting-Werbung und personalisierte Empfehlungen",
+          "Messung und Optimierung der Werbewirksamkeit",
+          "Integration von Social-Media-Funktionen"
+        ],
+        "retention": "Datenspeicherung: Maximal 365 Tage, Nutzer können ihre Zustimmung jederzeit widerrufen",
+        "title": "Marketing-Cookies"
+      },
+      "necessary": {
+        "always_enabled": "Immer aktiviert",
+        "description": "Diese Cookies sind essenziell für die grundlegende Funktionsweise der Website und können nicht deaktiviert werden.",
+        "purposes": [
+          "Benutzerauthentifizierung und Sitzungsverwaltung",
+          "Website-Sicherheit und -Schutz",
+          "Grundlegende Funktionalität und Seitennavigation",
+          "Deine Einstellungen werden gespeichert"
+        ],
+        "title": "Notwendige Cookies"
+      },
+      "reset_all": "Alle Cookies zurücksetzen",
+      "save_settings": "Einstellungen speichern",
+      "title": "Cookie-Einstellungen"
+    }
+  },
+  "creations": {
+    "login_button": "Zum Login gehen",
+    "login_required_description": "Melden Sie sich an, um Ihre Musikwerke anzuzeigen",
+    "login_required_title": "Bitte zuerst anmelden"
+  },
+  "faq": {
+    "cta_button": "Erstelle mit Mozart AI Music",
+    "cta_description": "Erstellen Sie eine Eingabeaufforderung oder laden Sie ein Foto hoch und erhalten Sie einen bearbeitbaren Song.",
+    "cta_title": "Probieren Sie Mozart AI Music auf Producer AI aus.",
+    "description": "Häufig gestellte Fragen zum Erstellen von Songs aus Text und Fotos mit Mozart AI Music.",
+    "questions": [
+      {
+        "answer": "Neue Nutzer erhalten kostenlose Guthaben, um die Song-Erstellung mit Mozart AI Music auszuprobieren. Bezahlpläne bieten mehr Generierungen, Downloads und die kommerzielle Nutzung.",
+        "question": "Ist Mozart AI Music kostenlos?"
+      },
+      {
+        "answer": "Ja. Bearbeite die generierten Lyrics direkt und generiere den Song neu, um die Änderungen in der Gesangsperformance zu hören.",
+        "question": "Kann ich die Lyrics nach der Generierung bearbeiten?"
+      },
+      {
+        "answer": "Laden Sie ein Foto hoch, und Mozart AI Music interpretiert die Szene, die Stimmung und die Farben als kreative Orientierung für den Song.",
+        "question": "Wie funktioniert Bild-zu-Song mit KI?"
+      },
+      {
+        "answer": "Ja, du kannst zwischen männlichen und weiblichen Stimmen wählen und die Stimmeigenschaften anpassen, um zur Stimmung des Songs zu passen.",
+        "question": "Kann ich den Stimmtyp auswählen?"
+      },
+      {
+        "answer": "Mozart AI Music erstellt vollständige Songs mit Gesang, Arrangement und Produktion. Die Ergebnisse hängen von der Klarheit der Eingabeaufforderung und der Stilrichtung ab.",
+        "question": "Wie ist die Songqualität?"
+      },
+      {
+        "answer": "Mozart AI Music akzeptiert sowohl Text-Eingabeaufforderungen als auch Fotos als kreative Eingaben und ermöglicht es dir, nach der Erstellung Songtexte und den Gesangsstil anzupassen.",
+        "question": "Wie unterscheidet sich Mozart AI Music von reinen Text-basierten Song-Generatoren?"
+      },
+      {
+        "answer": "Die Nutzungsrechte hängen von deinem Tarifplan ab. Prüfe die Lizenzbedingungen, bevor du Songs in kommerziellen Projekten verwendest.",
+        "question": "Kann ich die Songs in meinen Projekten verwenden?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Aktive Nutzer",
+      "design_time": "Durchschnittliche Generierungszeit",
+      "gardens_designed": "Erstellte Songs"
+    },
+    "title": "Mozart AI Music: Häufig gestellte Fragen zur Songgenerierung"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "Producer AI ist eine KI-Musikplattform, die Kreativen die Erstellung von Liedern aus Text zu Musik mit KI und Bild zu Song mit KI, KI-Hintergrundmusik erstellen, Stem-Tools sowie die Bearbeitung von Songtexten zur Verfügung stellt.",
+    "copyright": "© 2025 • Producer AI Alle Rechte vorbehalten.",
+    "privacy_policy": "Datenschutzerklärung",
+    "terms_of_service": "Nutzungsbedingungen"
+  },
+  "garden_styles": {
+    "description": "Mozart AI Music erstellt Songs aus Text und Fotos in verschiedenen Genres, jede mit bearbeitbaren Lyrics und Gesangscharakter.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Pop Upbeat"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Elektronische Energie"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Akustische Ruhe"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Hip-Hop-Groove"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Ambient Space"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Rock Drive"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Sanfte R&B"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Lo-Fi Chill"
+      }
+    ],
+    "title": "Erstellungsstile für Mozart AI Music"
+  },
+  "header": {
+    "add_credits": "Guthaben hinzufügen",
+    "claim_now": "Jetzt einlösen",
+    "credits_remaining": "{count} Credits",
+    "for_free": "Kostenlos",
+    "free_credits": "Kostenlose Credits",
+    "free_credits_tooltip_desc": "Melde dich an, um {count} kostenlose Credits einzulösen und mit Mozart AI Music zu erstellen.",
+    "free_credits_tooltip_title": "Kostenlose Credits erhalten",
+    "get_free_credits": "Erhalten Sie {count} Credits",
+    "get_more_credits_desc": "Zur Preisseite gehen, um weitere Credits für neue Generierungen hinzuzufügen",
+    "get_more_credits_title": "Mehr Credits erhalten",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "showcase": "Showcase"
+  },
+  "hero": {
+    "ai_badge": "Mozart AI Music",
+    "banner": "Melden Sie sich an, um kostenlose Guthaben einzulösen und mit Mozart AI Music auf Producer AI Songs zu erstellen.",
+    "button": "Erstelle mit Mozart AI Music",
+    "description": "Mozart AI Music wandelt geschriebene Ideen und Bilder in vollständige Lieder um, mit anpassbaren Songtexten, Gesangsstil und Arrangement.",
+    "social_users": "Wird von Kreativen, Songschreibern, Social-Media-Erstellern und Ideenforschenden genutzt.",
+    "subtitle": "Wandeln Sie Textaufforderungen oder Fotos in bearbeitbare KI-Lieder mit Liedtexten um.",
+    "title": "Mozart AI Music: KI-Song-Generator kostenlos aus Text oder Foto"
+  },
+  "how_it_works": {
+    "description": "Mozart AI Music wandelt Textbeschreibungen oder Fotos in vollständige Lieder um, mit anpassbaren Songtexten, Gesangsstil und Arrangement.",
+    "steps": {
+      "generate": {
+        "description": "Erhalte ein vollständiges Lied mit Gesang. Passe die Songtexte oder den Stil an und generiere neu, bis es deiner Vorstellung entspricht.",
+        "title": "Generieren Sie den Song und teilen Sie ihn"
+      },
+      "style": {
+        "description": "Mozart AI Music ermöglicht es dir, die Songtexte anzupassen, männliche oder weibliche Stimmen auszuwählen und den Gesamtestil festzulegen.",
+        "title": "Songtext und Stimmcharakter bearbeiten"
+      },
+      "upload": {
+        "description": "Beschreiben Sie das gewünschte Lied mit Wörtern oder laden Sie ein Foto hoch, um Stimmung, Thema und Genre zu inspirieren.",
+        "title": "Gib eine Eingabeaufforderung ein oder lade ein Foto hoch."
+      }
+    },
+    "subtitle": "So funktioniert es",
+    "title": "Wie man Lieder aus Text oder Fotos erstellt"
+  },
+  "metadata": {
+    "description": "Wandeln Sie Textbeschreibungen oder Fotos mit Mozart AI Music in vollständige Lieder um. Ein kostenloser KI-Song-Generator aus Text und Bild für Kreative.",
+    "title": "Mozart AI Music: Text zu Lied kostenlos | Bild zu Song mit KI"
+  },
+  "music_gallery": {
+    "description": "Sehen Sie sich Songs vor, die mit Mozart AI Music aus Text-Eingaben und Fotos über verschiedene Genres hinweg erstellt wurden.",
+    "title": "Mozart AI Music-Erstellungsproben"
+  },
+  "my_credits": {
+    "left_tip": "Verbleibende Credits: {left_credits}",
+    "no_credits": "Keine Kreditaufzeichnungen",
+    "recharge": "Aufladen",
+    "table": {
+      "credits": "Credits",
+      "trans_no": "Transaktionsnummer",
+      "trans_type": "Typ",
+      "updated_at": "Aktualisiert am"
+    },
+    "title": "Mein Guthaben"
+  },
+  "my_images": {
+    "copy": "Kopieren",
+    "credits_used": "Verwendetes Guthaben",
+    "download": "Herunterladen",
+    "elements": "Generierungsdetails",
+    "generation_date": "Generiert",
+    "no_images": "Noch keine Songs erstellt",
+    "status": "Status",
+    "theme": "Stil",
+    "title": "Meine generierten Spuren"
+  },
+  "my_orders": {
+    "description": "Bestellverlauf anzeigen",
+    "no_orders": "Keine Bestellungen gefunden",
+    "table": {
+      "amount": "Betrag",
+      "email": "E-Mail",
+      "order_no": "Bestell-Nr.",
+      "paid_at": "Bezahlt am",
+      "product_name": "Produkt"
+    },
+    "title": "Meine Bestellungen"
+  },
+  "popular_uses": {
+    "description": "Mozart AI Music wandelt Text-Eingaben und Fotos in bearbeitbare Songs mit vollständiger Gesangs- und Instrumental-Besetzung um.",
+    "title": "Lieder aus Text, Fotos und Ideen",
+    "uses": {
+      "avatar": {
+        "description": "Exportieren und teilen Sie Ihre KI-generierten Lieder als Demo-Referenzen, Social-Media-Beiträge oder kreative Vorschläge.",
+        "title": "Teilbare Song-Entwürfe"
+      },
+      "background": {
+        "description": "Erstelle Song-Cover mit KI-Stimmen, indem du den Originaltrack und den gewünschten Stil beschreibst.",
+        "title": "Erstellung von Stimm-Covers"
+      },
+      "ecommerce": {
+        "description": "Beschreiben Sie das gewünschte Lied – Thema, Genre, Energie – und Mozart AI Music erstellt einen vollständigen Track aus Ihren Wörtern.",
+        "title": "Text zu Lied"
+      },
+      "restoration": {
+        "description": "Laden Sie ein Foto hoch und lassen Sie Mozart AI Music Stimmung, Farben und Szene als musikalische Komposition interpretieren.",
+        "title": "Foto zu Lied"
+      },
+      "text_editing": {
+        "description": "Nimm eine einzige Idee und generiere mehrere Versionen in verschiedenen Genres, um kreative Richtungen zu vergleichen.",
+        "title": "Song-Entwürfe in mehreren Stilen"
+      },
+      "tryon": {
+        "description": "Bearbeite die generierten Lyrics direkt und generiere den Song neu mit deinen aktualisierten Wörtern und Formulierungen.",
+        "title": "Lyrics-Bearbeitungsablauf"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "Mozart AI Music wandelt Textbeschreibungen oder Fotos in vollständige Lieder um, mit anpassbaren Songtexten, Gesangsstil und Arrangement.",
+    "features": {
+      "advanced_ai": {
+        "description": "Gib eine Eingabeaufforderung ein oder lade ein Foto hoch, um den Song zu inspirieren. Mozart AI Music interpretiert beides als kreative Richtung.",
+        "title": "Text- und Foto-Eingabe"
+      },
+      "audio_export": {
+        "description": "Wähle zwischen männlichen und weiblichen Stimmen und passe die Stimmeigenschaften an, um zur Stimmung des Songs zu passen.",
+        "title": "Auswahl des Gesangsstils"
+      },
+      "collaborative": {
+        "description": "Exportiere Song-Entwürfe, um sie mit Mitarbeitern zu teilen, als Social-Media-Inhalt zu nutzen oder als kreative Konzepte vorzustellen.",
+        "title": "Teilbare Song-Entwürfe"
+      },
+      "commercial_license": {
+        "description": "Laden Sie ein Foto als kreative Eingabe hoch — Mozart AI Music interpretiert die Szene, die Stimmung und die Farben als Orientierung für den Song.",
+        "title": "Foto-Inspirierte Song-Richtung"
+      },
+      "real_time": {
+        "description": "Passe ein paar Wörter in den Songtexten an und generiere neu, um zu hören, wie andere Formulierungen das Lied beeinflussen.",
+        "title": "Schnelle Anpassung der Songtexte"
+      },
+      "vocal_synthesis": {
+        "description": "Bearbeite die generierten Lyrics direkt und generiere den Song neu, wobei deine Änderungen auf die Gesangsperformance angewendet werden.",
+        "title": "Bearbeitbare Songtexte"
+      }
+    },
+    "title": "Warum mit Mozart AI Music beginnen?"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Sparen Sie 20%",
+      "title": "Begrenzte Zeit: Sparen Sie 20% bei jährlicher Abrechnung"
+    },
+    "cancel_anytime": "Jederzeit kündbar",
+    "cancel_support_prefix": "Kündige dein Abonnement, wende dich an den Support per E-Mail:",
+    "countdown": {
+      "black_friday_special": "Nur {count} Plätze übrig",
+      "hours": "Std",
+      "limited_offer": "Begrenztes Angebot",
+      "minutes": "Min",
+      "save_50_annual": "Erhalte 50% Rabatt auf den Jahrestarif",
+      "seconds": "Sek",
+      "subtitle": "Verpassen Sie nicht unser größstes Sonderangebot!",
+      "title": "Begrenztes Angebot endet in:"
+    },
+    "credit_pack": {
+      "credits": "{count} Guthaben",
+      "never_expires": "Läuft nie ab"
+    },
+    "credits_per_month": "GUTHABEN PRO MONAT",
+    "credits_per_week": "GUTHABEN PRO WOCHE",
+    "credits_per_year": "GUTHABEN PRO JAHR",
+    "custom_price_label": "INDIVIDUELLER PREIS",
+    "description": "Wählen Sie einen Tarif, der zu Ihrer Häufigkeit der Erstellung und Freigabe von KI-generierten Liedern passt",
+    "groups": [
+      {
+        "description": "Sparen Sie 20%",
+        "label": "Sparen Sie 20%",
+        "name": "yearly",
+        "title": "Jährlich"
+      },
+      {
+        "description": "Zahlen nach Verbrauch",
+        "name": "monthly",
+        "title": "Monatlich"
+      },
+      {
+        "description": "Probier es aus",
+        "name": "weekly",
+        "title": "Wöchentlich"
+      },
+      {
+        "description": "Einmaliger Kauf",
+        "name": "one-time",
+        "title": "Einmalig"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Aktiv",
+      "badge_limited": "Zeitlich begrenztes Angebot",
+      "cta": "Jährlichen Plan erhalten",
+      "cta_aria": "Wechseln Sie zum Jahresabonnement und scrollen Sie zu den Preisen",
+      "discount": "50 %",
+      "live": "LIVE",
+      "pill_cancel": "Jederzeit kündbar",
+      "pill_money_back": "30-Tage Geld-zurück-Garantie",
+      "pill_no_fees": "Keine Einrichtungsgebühren",
+      "rating": "Bewertung von 4,9/5,0",
+      "social_proof": "Treten 10.000+ Nutzer bei, die auf Pro aufgerüstet haben",
+      "subtitle": "Sichern Sie sich den besten Preis mit unserem zeitlich begrenzten Jahresrabatt.",
+      "title": "Sparen Sie bei jährlichen Plänen",
+      "upgraded_today": "{count}+ heute aufgerüstet"
+    },
+    "one_time_description": "Zahlen Sie nur, was Sie nutzen – kaufen Sie Guthaben bei Bedarf, Guthaben laufen nie ab",
+    "payment": {
+      "more": "Mehr",
+      "title_prefix": "Zahlen Sie sicher und geschützt mit"
+    },
+    "paywall_notice": "Nicht genügend Guthaben. Jetzt upgraden, um fortzufahren – Jahresabonnements sparen 20%.",
+    "plans": [
+      {
+        "button_title": "Loslegen",
+        "description": "Erleben Sie die Magie der KI-Musikgenerierung",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Jährlicher Pro-Plan mit vollem Zugriff",
+        "features": [
+          "1800 Guthaben pro Monat",
+          "2400 Songs pro Monat",
+          "Alle Modelle und Tools vereint – Preis mit 3 Credits",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 8 Min pro Spur)",
+          "Stimmenentferner (Standardpreis)",
+          "Stem-Splitter (Standardpreise)",
+          "Private Generierungen",
+          "Dauerhafter Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "Prioritäre E-Mail-Support",
+          "Unbegrenzte gleichzeitige Generierungen",
+          "Weitere Funktionen (in Kürze verfügbar)"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "Bester Wert",
+        "price": "29,99 $",
+        "tip": "Die meisten Funktionen kosten nur 3 Credits bei Annual Pro; Vocal Remover & Stem Splitter verwenden Standardpreise.",
+        "title": "Pro",
+        "unit": "/Monat+"
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Jährliche Abrechnung mit mehr Vorteilen",
+        "features": [
+          "300 Guthaben pro Monat (400 Songs)",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Private Generierungen",
+          "365-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "50 % RABATT",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz",
+          "Stimmenentferner",
+          "Stem-Splitter"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "7,99 €",
+        "tip": "Sparen Sie 20 % bei jährlicher Abrechnung",
+        "title": "Lite",
+        "unit": "/Monat"
+      },
+      {
+        "button_title": "Loslegen",
+        "description": "Erleben Sie die Magie der KI-Musikgenerierung",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Für Kreative und Profis",
+        "features": [
+          "2500 Guthaben pro Monat",
+          "Alle Modelle und Tools vereint: Einheitlicher Preis",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 8 Min pro Spur)",
+          "Stimmenentferner",
+          "Stem-Splitter",
+          "Private Generierungen",
+          "90-Tages-Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "Prioritäre E-Mail-Support",
+          "Unbegrenzte gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "label": "Bester Wert",
+        "price": "29,90 $",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/Monat+"
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Perfekt für einzelne Kreative",
+        "features": [
+          "800 Guthaben pro Monat",
+          "80 Generierungen pro Monat",
+          "160 Songs pro Monat",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Private Generierungen",
+          "30-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "9,90 $",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/Monat"
+      },
+      {
+        "button_title": "Loslegen",
+        "description": "Erleben Sie die Magie der KI-Musikgenerierung",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt testen",
+        "description": "Für Kreative und Profis",
+        "features": [
+          "200 Guthaben pro Woche",
+          "Alle Modelle und Tools vereint: Einheitlicher Preis",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Stimmenentferner",
+          "Stem-Splitter",
+          "Private Generierungen",
+          "14-Tages-Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "label": "Bester Wert",
+        "price": "7,99 €",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/Woche+"
+      },
+      {
+        "button_title": "Jetzt testen",
+        "description": "Perfekt zum wöchentlichen Ausprobieren",
+        "features": [
+          "75 Guthaben pro Woche",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 2 Min pro Spur)",
+          "Private Generierungen",
+          "7-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "1 gleichzeitige Generierung"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "2,99 $",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/Woche"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Perfekt für gelegentliche Nutzung",
+        "features": [
+          "Start-Guthaben-Paket",
+          "1000 Guthaben",
+          "100 Generierungen",
+          "200 Songs",
+          "Tracks und Musikskizzen erstellen",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf"
+        ],
+        "features_title": "Perfekt zum Einstieg:",
+        "group": "one-time",
+        "price": "20,00 $",
+        "tip": "",
+        "title": "Einsteigerpaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Ideal für professionelle Kreative",
+        "features": [
+          "Wachstums-Credit-Paket",
+          "3000 Guthaben",
+          "Tracks und Musikskizzen erstellen",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf"
+        ],
+        "features_title": "Alles aus dem Einsteigerpaket plus:",
+        "group": "one-time",
+        "label": "Am beliebtesten",
+        "price": "50,00 €",
+        "tip": "",
+        "title": "Wachstumspaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Bester Wert für Unternehmen und häufige Nutzer",
+        "features": [
+          "Professionelles Guthaben-Paket",
+          "8000 Guthaben",
+          "Tracks und Musikskizzen erstellen",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles aus dem Wachstumspaket plus:",
+        "group": "one-time",
+        "price": "100,00 €",
+        "tip": "",
+        "title": "Professionelles Paket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Bester Wert für Unternehmen und häufige Nutzer",
+        "features": [
+          "Geschäfts-Guthaben-Paket",
+          "20.000 Guthaben",
+          "Tracks und Musikskizzen erstellen",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles im Profipaket plus:",
+        "group": "one-time",
+        "price": "200,00 €",
+        "tip": "",
+        "title": "Geschäftspaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Maximaler Wert für Teams",
+        "features": [
+          "Enterprise-Credit-Paket",
+          "100.000 Guthaben",
+          "Tracks und Musikskizzen erstellen",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles aus dem Geschäftspaket plus:",
+        "group": "one-time",
+        "price": "800,00 €",
+        "tip": "",
+        "title": "Unternehmenspaket"
+      }
+    ],
+    "save_50": "Sparen Sie 20%",
+    "songs_per_month": "SONGS PRO MONAT",
+    "songs_per_week": "SONGS PRO WOCHE",
+    "songs_per_year": "SONGS PRO JAHR",
+    "title": "Preise für Mozart AI Music",
+    "yearly_credits": "{count} Guthaben/Jahr"
+  },
+  "pricing_faq": {
+    "description": "Erhalte Antworten auf häufige Fragen zu unseren Preismusen und dem Credits-System",
+    "questions": [
+      {
+        "answer": "Credits werden verwendet, wenn Sie Musik generieren oder unterstützte Tools auf der Plattform ausführen. Abonnement-Credits werden pro Abrechnungszyklus nachgefüllt, einmalige Pakete laufen nicht ab.",
+        "question": "Was sind Credits und wie funktionieren sie?"
+      },
+      {
+        "answer": "Ja, du kannst deinen Tarif jederzeit upgraden oder downgraden. Upgrades werden sofort wirksam, während Downgrades erst im nächsten Abrechnungszyklus wirksam werden. Deine vorhandenen Guthaben bleiben erhalten.",
+        "question": "Kann ich meinen Abonnementplan jederzeit ändern?"
+      },
+      {
+        "answer": "Monatliche Plan-Guthaben werden nicht auf den nächsten Monat übertragen. Jährliche Plan-Guthaben sind für die gesamte Abonnementlaufzeit gültig. Einmalige Guthaben-Pakete laufen nie ab. Wir empfehlen, einen Plan entsprechend Ihren tatsächlichen Nutzungsbedürfnissen zu wählen.",
+        "question": "Werden ungenutzte Credits übertragen?"
+      },
+      {
+        "answer": "Wir unterstützen Kreditkarten, Debitkarten und verschiedene weitere Zahlungsmethoden über Stripe. Alle Zahlungen werden sicher über unsere vertrauenswürdigen Zahlungspartner abgewickelt.",
+        "question": "Welche Zahlungsmethoden werden unterstützt?"
+      },
+      {
+        "answer": "Ja, du kannst dein Abonnement jederzeit kündigen. Du behältst den Zugriff auf die Vorteile deines Tarifs bis zum Ende deines aktuellen Abrechnungszeitraums. Wende dich bei Unterstützung bei der Kündigung an unser Support-Team.",
+        "question": "Kann ich mein Abonnement jederzeit kündigen?"
+      },
+      {
+        "answer": "Jährliche Pläne bieten erhebliche Einsparungen – bis zu 20% Rabatt im Vergleich zur monatlichen Abrechnung. Monatliche Pläne bieten Flexibilität bei monatlicher Bindung, während jährliche Pläne bessere Wertigkeit für langfristige Nutzer bieten.",
+        "question": "Was ist der Unterschied zwischen monatlichen und jährlichen Tarifen?"
+      },
+      {
+        "answer": "Einmalige Guthaben-Pakete sind ideal, wenn du keine regelmäßigen monatlichen Guthaben benötigst. Du zahlst einmal und erhältst Guthaben, die nie ablaufen. Diese eignen sich perfekt für gelegentliche Nutzer oder alle, die unseren Service ohne Abonnement testen möchten.",
+        "question": "Wie funktionieren Einmal-Credit-Pakete?"
+      },
+      {
+        "answer": "Wenn du deine Credits aufgebraucht hast, kannst du entweder auf deinen nächsten Abrechnungszyklus warten (für Abonnementpläne) oder zusätzliche Einmal-Credit-Pakete kaufen. Du kannst auch deinen Plan upgraden, um mehr monatliche Credits zu erhalten.",
+        "question": "Was passiert, wenn ich meine Credits aufgebraucht habe?"
+      },
+      {
+        "answer": "Nein, es gibt keine versteckten Gebühren. Der angezeigte Preis ist genau der Betrag, den Sie zahlen werden. Alle Steuern und Bearbeitungsgebühren werden während des Bestellvorgangs vor Abschluss Ihres Kaufs klar angezeigt.",
+        "question": "Gibt es versteckte Gebühren?"
+      },
+      {
+        "answer": "Bezahlte Pläne umfassen kommerzielle Nutzungsrechte, wie in den Planbedingungen beschrieben. Prüfe die aktuelle Richtlinie, bevor du generierte Songs in Werbung, Kundenprojekten oder monetisierten Veröffentlichungen verwendest.",
+        "question": "Kann ich generierte Lieder kommerziell nutzen?"
+      }
+    ],
+    "support": {
+      "description": "Haben Sie nicht die gesuchte Antwort? Unser Support-Team steht Ihnen gerne zur Verfügung.",
+      "title": "Haben Sie weitere Fragen? Wir helfen gerne weiter"
+    },
+    "title": "Häufig gestellte Fragen"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Jetzt testen"
+    },
+    "description": "Durchsuchen Sie Songs, die mit Mozart AI Music aus Text-Eingaben und Fotos erstellt wurden.",
+    "filters": {
+      "all": "Alle",
+      "anime": "Anime",
+      "creative": "Kreativ",
+      "landscape": "Querformat",
+      "portrait": "Hochformat",
+      "product": "Produkt"
+    },
+    "gallery": {
+      "date_label": "Datum",
+      "likes_label": "Gefällt mir",
+      "prompt_label": "Prompt:",
+      "try_this": "Probier das aus"
+    },
+    "gallery_description": "Entdecken Sie Songs aus der Community, die mit Mozart AI Music erstellt wurden.",
+    "gallery_title": "Präsentationsgalerie",
+    "load_more": "Mehr laden",
+    "ready_section": {
+      "button": "Mit der Erstellung beginnen",
+      "description": "Erstellen Sie eine Eingabeaufforderung oder laden Sie ein Foto hoch und erhalten Sie einen bearbeitbaren Song mit Mozart AI Music.",
+      "title": "Bereit, deinen Song zu erstellen?"
+    },
+    "subtitle": "Community-vorgestellt",
+    "title": "Mozart AI Music Präsentation"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "KI-Songtext-Generator",
+    "ai_music_extender": "KI-Musikverlängerer",
+    "credits_card_button": "Mehr Credits hinzufügen",
+    "credits_card_description": "Fügen Sie Guthaben hinzu, um weiterhin neue Musikideen zu erkunden",
+    "credits_card_title": "Deine Credits",
+    "credits_remaining": "{count} Credits übrig",
+    "email": "E-Mail",
+    "flow_music": "producer ai",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "save_discount": "Sparen Sie 20%",
+    "tools": "Werkzeuge",
+    "upgrade_card_button": "Jetzt upgraden",
+    "upgrade_card_description": "Schalte weitere Generierungen, Exporte und fortschrittliche Musikwerkzeuge frei",
+    "upgrade_card_discount": "20% RABATT",
+    "upgrade_card_title": "Premium freischalten",
+    "upgrade_plan": "Tarif upgraden"
+  },
+  "sign_modal": {
+    "bonus_banner": "Melden Sie sich jetzt an und erhalten Sie kostenlose Guthaben!",
+    "cancel_title": "Abbrechen",
+    "close_title": "Schließen",
+    "continue": "Weiter",
+    "email_placeholder": "Geben Sie hier Ihre E-Mail-Adresse ein",
+    "email_sign_in": "Mit E-Mail anmelden",
+    "email_title": "E-Mail",
+    "forgot_password": "Passwort vergessen?",
+    "github_sign_in": "Mit GitHub anmelden",
+    "google_sign_in": "Mit Google anmelden",
+    "no_account": "Noch kein Konto?",
+    "or": "Oder",
+    "password_placeholder": "Gib dein Passwort hier ein",
+    "password_title": "Passwort",
+    "sign_in_description": "Melden Sie sich bei Ihrem Konto an",
+    "sign_in_title": "Anmelden",
+    "sign_up_description": "Konto erstellen",
+    "sign_up_title": "Registrieren"
+  },
+  "testimonials": {
+    "description": "Kreative, Songwriter und Ideenforscher nutzen Mozart AI Music, um Text und Fotos in bearbeitbare Songs umzuwandeln.",
+    "reviews": [
+      {
+        "location": "Kreativer",
+        "name": "Aria Singh",
+        "quote": "Ich habe ein Foto von meiner Reise hochgeladen und Mozart AI Music hat daraus ein Lied gemacht, das die Stimmung perfekt eingefangen hat."
+      },
+      {
+        "location": "Songwriter",
+        "name": "Noah Bennett",
+        "quote": "Die Liedtext-Bearbeitungsfunktion ist die, die ich am häufigsten nutze. Ich kann Wörter anpassen und neu generieren, bis die Stimme meiner Vorstellung entspricht."
+      },
+      {
+        "location": "Social Media Manager",
+        "name": "Clara Young",
+        "quote": "Ich erstelle originale Lieder für Markenbeiträge, indem ich die Stimmung der Kampagne in einem Satz beschreibe."
+      },
+      {
+        "location": "Indie-Produzent",
+        "name": "Ethan Walsh",
+        "quote": "Mozart AI Music hilft mir, schnell Songentwürfe aus Textideen zu erstellen. Die Vielgenre-Ausgabe ist zum Vergleichen nützlich."
+      },
+      {
+        "location": "Musikliebhaber",
+        "name": "Mia Romano",
+        "quote": "Ich mache Fotos meines Tages und wandele sie in Lieder um. Es ist genauso ein kreatives Tagebuch-Tool wie ein Musik-Tool."
+      },
+      {
+        "location": "Kreativer Technologe",
+        "name": "James Park",
+        "quote": "Producer AI erleichtert es, Mozart AI Music neben anderen KI-Song-Generatoren auf derselben Website zu testen."
+      }
+    ],
+    "title": "Wie Kreative Mozart AI Music nutzen"
+  },
+  "transformations": {
+    "badge": "Mozart AI Music Arbeitsablauf",
+    "cta_description": "Erstellen Sie eine Eingabeaufforderung oder laden Sie ein Foto hoch und erhalten Sie einen bearbeitbaren Song.",
+    "cta_title": "Erstelle deinen ersten Text- oder Foto-Song",
+    "description": "Mozart AI Music erstellt Songs aus Text und Fotos mit bearbeitbaren Lyrics und Gesangsstil-Steuerung.",
+    "examples": [
+      {
+        "description": "Beschreiben Sie ein Liedthema mit Wörtern und Mozart AI Music erstellt einen vollständigen Track mit Gesang und Arrangement.",
+        "style": "Texteingabe",
+        "title": "Textbeschreibung zu Song"
+      },
+      {
+        "description": "Lade ein Foto hoch und lass die KI die Szene als Lied mit passender Stimmung und Energie interpretieren.",
+        "style": "Visuelle Eingabe",
+        "title": "Bild zu Musikkomposition"
+      },
+      {
+        "description": "Passe die generierten Songtexte an und generiere das Lied neu, um zu hören, wie Wortänderungen den Gesang beeinflussen.",
+        "style": "Bearbeitungsworkflow",
+        "title": "Songtext-Bearbeitung und -Neugenerierung"
+      },
+      {
+        "description": "Erstelle KI-Gesangs-Cover, indem du den Originaltrack und die gewünschte Stilrichtung beschreibst.",
+        "style": "Cover-Arbeitsablauf",
+        "title": "Erstellung von Stimm-Covers"
+      },
+      {
+        "description": "Nehmen Sie eine Textaufforderung und generieren Sie Versionen in verschiedenen Genres, um sie vor der Auswahl zu vergleichen.",
+        "style": "Test der Song-Richtung",
+        "title": "Mehrfach-Stil-Entwurf-Export"
+      }
+    ],
+    "title": "Text- und Foto-Song-Ideen"
+  },
+  "upload": {
+    "add_image_progress": "Datei hinzufügen {count}/5",
+    "additional_details_label": "Zusätzliche Details (Optional)",
+    "additional_details_placeholder": "z. B. Szene, Tempo, klangliche Tiefe, Rhythmus, Fokus auf Instrumente...",
+    "advanced_options": "Erweiterte Optionen",
+    "advanced_options_description": "Passe an, wie Mozart AI Music deine Eingabeaufforderung mit erweiterten Einstellungen interpretiert.",
+    "ai_complete": "Mozart AI Music abgeschlossen",
+    "api_errors": {
+      "api_key_missing": "API-Schlüssel ist nicht konfiguriert",
+      "daily_limit_exceeded": "Tägliches Limit überschritten",
+      "download_failed": "Herunterladen der generierten Datei fehlgeschlagen",
+      "fetch_image_failed": "Bild konnte nicht geladen werden",
+      "generation_failed": "Generierung fehlgeschlagen, bitte versuche es erneut",
+      "image_required": "Bild-Upload ist erforderlich",
+      "insufficient_credits": "Nicht genügend Guthaben",
+      "invalid_api_response": "Ungültige Antwort vom Dienst, bitte versuche es erneut",
+      "invalid_data_url": "Ungültiges Bilddatenformat",
+      "invalid_response": "Ungültige Antwortstruktur",
+      "lyrics_required": "Liedtexte sind erforderlich für Text zu Musik mit KI",
+      "missing_generation_id": "Generierungs-ID ist erforderlich",
+      "missing_task_id": "Task-ID ist erforderlich",
+      "no_image_data": "Keine Bilddaten in der Antwort gefunden",
+      "no_image_found": "Kein Bild in der Antwort gefunden",
+      "no_image_generated": "Kein Bild erstellt",
+      "no_task_id": "Abrufen der Aufgaben-ID vom Dienst fehlgeschlagen",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Prompt ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "provider_auth_error": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_input_rejected": "Der Musikdienst hat diese Anfrage abgelehnt. Passen Sie Ihre Prompt an und versuchen Sie es erneut.",
+      "provider_insufficient_quota": "Der Musikdienst ist vorübergehend ausgelastet. Ihre Guthaben wurden erstattet.",
+      "provider_missing_task": "Der Musikdienst hat keine Aufgaben-ID zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_rate_limited": "Der Musikdienst ist derzeit ausgelastet. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_unavailable": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "query_failed": "Status der Generierung konnte nicht abgefragt werden",
+      "r2_upload_failed": "Hochladen in den Speicher fehlgeschlagen",
+      "record_not_found": "Generationsdatensatz nicht gefunden",
+      "replicate_api_error": "Replicate API-Fehler",
+      "sign_in_required": "Bitte melden Sie sich an, bevor Sie Musik generieren",
+      "style_too_long": "Musikstil ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "suno_api_error": "Fehler bei dem Musikgenerierungsdienst",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "unexpected_output_format": "Unerwartetes Ausgabeformat vom KI-Modell",
+      "unknown_error": "Ein unbekannter Fehler ist aufgetreten",
+      "unknown_status": "Unbekannter Aufgabenstatus",
+      "upload_failed": "Upload fehlgeschlagen",
+      "webhook_processing_failed": "Webhook-Callback konnte nicht verarbeitet werden",
+      "webhook_url_missing": "Webhook-URL ist nicht konfiguriert"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Format",
+    "audio_consistency": "Audiokonstanz",
+    "audio_consistency_description": "Höhere Werte zielen auf eine stabilere Tonlage, Textur und Mischkonsistenz ab.",
+    "change": "Klicken Sie, um Ihre Prompt zu überarbeiten",
+    "clear_btn": "Klar",
+    "community_guidelines": "Bitte stelle sicher, dass deine Prompts und Lyrics unseren Community-Richtlinien und Nutzungsbedingungen entsprechen.",
+    "creativity": "Kreativität",
+    "creativity_description": "Höhere Werte lenken das Modell zu abenteuerlicheren musikalischen Entscheidungen.",
+    "credits_per_gen": "10 Credits",
+    "credits_per_generation": "10 Guthaben pro Generierung",
+    "description": "Beschreibe die Stimmung, das Genre, die Stimmlerichtung oder den Anwendungsfall, dann generiere einen fokussierten KI-Musik-Entwurf mit Mozart AI Music.",
+    "download": "Musik herunterladen",
+    "download_failed": "Download fehlgeschlagen",
+    "download_success": "Track erfolgreich heruntergeladen!",
+    "elements_label": "Zusätzliche Anleitung (Optional)",
+    "elements_placeholder": "z. B. Atmosphäre, Tempo, Klangtextur, Instrumente, Szene...",
+    "enter_prompt_error": "Bitte gib einen Prompt ein",
+    "error_selection": "Geben Sie bitte eine Prompt ein und wählen Sie eine Musikrichtung",
+    "exclude_tags": "Tags ausschließen",
+    "exclude_tags_description": "Gib Klänge oder Motive an, die das Modell vermeiden soll",
+    "exclude_tags_placeholder": "z. B. aggressive Drums, verzerrter Bass, Chor...",
+    "female": "Weiblich",
+    "file_size_error": "Die Dateigröße darf 5 MB nicht überschreiten",
+    "file_type_error": "Bitte wähle eine unterstützte Datei aus",
+    "formats": "Erzeuge stimmungsgetriebene Instrumentalstücke und Songideen in Sekunden",
+    "generate_button": "Generiere mit Mozart AI Music",
+    "generate_with_ai_editor": "Musik generieren",
+    "generate_with_gempix": "Musik generieren",
+    "generated_image_title": "Generierte Spur",
+    "generating": "Mozart AI Music gestaltet deine Musikidee...",
+    "generating_text": "Dein Track wird generiert...",
+    "generation_errors": {
+      "copyright_block_desc": "Verwenden Sie originalen Liedtext oder überarbeiten Sie den Text vor der Generierung. Es wurden keine Guthaben abgebucht.",
+      "copyright_block_title": "Urheberrechtlich geschützte Liedtexte erkannt",
+      "generation_error_artist_name": "Künstlernamen können abgelehnt werden",
+      "generation_error_artist_name_action": "Beschreiben Sie Genre, Stimmung und Sound, anstatt einen bestimmten Künstler zu nennen.",
+      "generation_error_audio_failed": "Audio-Generierung fehlgeschlagen",
+      "generation_error_audio_failed_action": "Versuchen Sie eine klarere Eingabeaufforderung mit einem einfacheren Stil.",
+      "generation_error_copyright": "Urheberrechtlich geschützte Liedtexte können abgelehnt werden",
+      "generation_error_copyright_action": "Nutze die ursprünglichen Songtexte oder überarbeite die Songtexte, bevor du generierst.",
+      "generation_error_generic": "Musik-Generierung fehlgeschlagen",
+      "generation_error_lyrics_empty": "Songtexte fehlen oder sind zu kurz",
+      "generation_error_lyrics_empty_action": "Füge vollständige Songtexte hinzu oder wechsle zum Nur-Instrumental-Modus.",
+      "generation_error_moderation": "Diese Anfrage konnte nicht generiert werden",
+      "generation_error_moderation_action": "Passen Sie Ihre Prompt an und vermeiden Sie eingeschränkte oder unsichere Inhalte.",
+      "generation_error_network": "Netzwerkverbindung fehlgeschlagen",
+      "generation_error_provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben.",
+      "generation_error_provider_bad_response_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es in Kürze erneut.",
+      "generation_error_provider_input": "Der Musikdienst hat diese Anfrage abgelehnt.",
+      "generation_error_provider_input_action": "Passe die Eingabeaufforderung an, vermeide geschützte Namen oder urheberrechtlich geschützte Songtexte und versuche es erneut.",
+      "generation_error_provider_quota": "Der Musikdienst hat vorübergehend keine freien Kapazitäten mehr.",
+      "generation_error_provider_quota_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es später erneut.",
+      "generation_error_rate_limited": "Der Musikdienst ist ausgelastet.",
+      "generation_error_rate_limited_action": "Ihre Guthaben wurden erstattet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+      "generation_error_retry_action": "Überprüfe deine Eingabe und versuche es erneut.",
+      "generation_error_service": "Der Musikdienst ist vorübergehend nicht verfügbar",
+      "generation_error_service_action": "Bitte versuchen Sie es gleich nochmal.",
+      "generation_error_timeout": "Generierung abgelaufen",
+      "generation_error_title": "Generierung fehlgeschlagen",
+      "new_generation": "Neue Generation",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Die Eingabeaufforderung ist zu lang. Bitte kürzen Sie sie und versuchen Sie es erneut.",
+      "style_too_long": "Der Musikstil ist zu lang. Bitte kürzen Sie ihn und versuchen Sie es erneut.",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von 80 Zeichen.",
+      "try_again": "Erneut versuchen"
+    },
+    "generation_failed": "Musik-Generierung fehlgeschlagen",
+    "generation_failed_retry": "Musikgenerierung fehlgeschlagen, bitte versuche es erneut",
+    "generation_progress": {
+      "default_music_title": "Generierte Musik",
+      "music_ready_toast": "Deine Musik ist fertig!",
+      "progress_almost_done": "Fast erledigt...",
+      "progress_composing": "Melodie wird komponiert...",
+      "progress_initializing": "Musikgenerierung wird initialisiert...",
+      "progress_instruments": "Instrumente werden hinzugefügt...",
+      "progress_masterpiece": "Ihr Meisterwerk wird erstellt...",
+      "progress_preparing": "Ihre Anfrage wird vorbereitet...",
+      "progress_ready": "Musik wurde erfolgreich generiert!",
+      "progress_starting": "Startet..."
+    },
+    "generation_success": "Track erfolgreich generiert!",
+    "image_style_label": "Musikrichtung",
+    "image_style_placeholder": "Stil auswählen...",
+    "image_uploaded": "Hochgeladen: {filename}",
+    "instrumental_only": "Nur Instrumental",
+    "login_required": "Bitte melden Sie sich an, um Musik zu erstellen",
+    "lyrics_btn": "Liedtexte",
+    "lyrics_label": "Liedtexte",
+    "male": "Männlich",
+    "max_images": "Du kannst bis zu 5 Dateien hochladen",
+    "music_style_label": "Musikstil",
+    "music_styles": "Musikstile",
+    "music_styles_placeholder": "z. B. Ambient, Kinomusik, Synthwave, Neoklassik...",
+    "number_of_images_label": "Anzahl der Variationen",
+    "paywall_redirecting": "Weiterleitung zur Preise-Seite...",
+    "paywall_title": "Sie haben nicht genügend Guthaben, um fortzufahren. Jetzt upgraden und sparen Sie 20 % bei jährlicher Abrechnung.",
+    "placeholder_text": "Gib eine Eingabeaufforderung ein, um zu sehen, wie Mozart AI Music deine nächste Track-Idee gestalten kann.",
+    "placeholder_title": "Ihr Mozart AI Music-Ergebnis wird hier angezeigt",
+    "preview_processing_desc": "Bitte warten Sie, während das Arrangement und die klanglichen Ebenen vorbereitet werden...",
+    "preview_processing_tip": "Schnelle Generierung läuft",
+    "preview_processing_title": "KI verfeinert Ihre Musik...",
+    "progress_15s": "Noch 15 Sekunden zum Abschließen...",
+    "progress_40s": "Noch 40 Sekunden zum Abschließen...",
+    "progress_almost": "Fast fertig, bitte warten...",
+    "progress_creating": "KI gestaltet Ihren Track...",
+    "progress_start": "KI interpretiert deine Musikidee...",
+    "prompt": "Gib hier deine Musik-Prompt ein",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "z. B. 'strahlende ambient-Elektronik mit luftigen Pads, subtilen Pulsen und einem langsamen emotionalen Aufbau'",
+    "random": "Zufällig",
+    "random_btn": "Zufällig",
+    "remove_image": "Datei entfernen",
+    "result_title": "Dein Mozart AI Music Musik-Entwurf",
+    "sample_desc": "Ihre Mozart AI Music-Audio-Vorschau wird hier angezeigt",
+    "sample_tip": "Vorschau abspielen, um Energie, Dynamik und Textur zu prüfen",
+    "sample_title": "Muster-Track",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Intelligente Erweiterung",
+    "song_title": "Titel",
+    "song_title_placeholder": "Optional: Benennen Sie Ihre Spur",
+    "style_label": "Musikrichtung",
+    "style_placeholder": "Wählen Sie ein Genre, eine Textur oder eine Stimmung...",
+    "style_weight": "Stilgewicht",
+    "style_weight_description": "Höhere Werte machen die gewählte Richtung im Ergebnis deutlicher.",
+    "t2i_coming": "Weitere Erstellungsmodi für Mozart AI Music werden bald verfügbar sein.",
+    "tab_edit": "Mit Chat bearbeiten",
+    "tab_lyrics_to_music": "Songtext zu Musik",
+    "tab_t2i": "Text-zu-Musik-Modus",
+    "tab_text_to_music": "Text zu Musik mit KI",
+    "tips_art_styles": "Verwenden Sie Musikbeschreibungen wie „ambient“, „filmisch“, „glitchy“ oder „organische Elektronik“",
+    "tips_composition": "Gib an, ob du eine Schleife, einen Aufbau, einen Drop oder eine sich entwickelnde Progression haben möchtest.",
+    "tips_quality": "Fügen Sie Szenenbeschreibungen wie „Nachtfahrt“, „meditativ“ oder „Wissenschaftsdokumentation“ hinzu",
+    "tips_specific": "Textur, Rhythmus und emotionales Tempo beschreiben",
+    "tips_title": "Tipps für bessere Ergebnisse:",
+    "title": "Erstellen Sie Musikideen mit Mozart AI Music",
+    "unknown_filename": "Unbekannt",
+    "upload_image_alt": "Vorschau der hochgeladenen Datei",
+    "upload_image_click_text": "Klicke zum Hochladen oder ziehe eine Datei hierher",
+    "upload_image_formats": "Unterstützte Formate hängen vom ausgewählten Tool ab, maximal 5 MB",
+    "upload_image_label": "Datei hochladen",
+    "upload_image_required": "Bitte laden Sie eine Referenzdatei hoch.",
+    "upload_success": "Datei erfolgreich hochgeladen!",
+    "vocal_female": "Weiblich",
+    "vocal_gender": "Gesangsgender",
+    "vocal_label": "Gesang",
+    "vocal_male": "Männlich",
+    "vocal_random": "Zufällig"
+  },
+  "user": {
+    "admin_system": "Admin-System",
+    "api_keys": "API Keys",
+    "credits": "Credits",
+    "my_orders": "Meine Bestellungen",
+    "sign_in": "Anmelden",
+    "sign_out": "Abmelden",
+    "user_center": "Benutzerzentrum"
+  },
+  "x_highlights": {
+    "subtitle": "Erfahren Sie, wie Kreative über KI-Musik-Workflows auf X sprechen.",
+    "title": "Creator-Highlights auf X"
+  }
+}

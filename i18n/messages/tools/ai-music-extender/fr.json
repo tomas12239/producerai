@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "title": "Extension musicale IA gratuite — Un flow sans interruption | producer ai",
+    "description": "Prolongez vos morceaux gratuitement grâce à l'extension musicale IA transparente de producer ai. Importez n'importe quel audio et obtenez des prolongements naturels qui s'enchaînent parfaitement. Sans inscription."
+  },
+  "user": {
+    "sign_in": "Se connecter",
+    "sign_out": "Se déconnecter",
+    "credits": "Crédits",
+    "api_keys": "Clés API",
+    "my_orders": "Mes commandes",
+    "user_center": "Espace utilisateur",
+    "admin_system": "Système d'administration"
+  },
+  "header": {
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "credits_remaining": "{count} Crédits",
+    "add_credits": "Ajouter des crédits",
+    "showcase": "Vitrine",
+    "free_credits": "Crédits gratuits",
+    "free_credits_tooltip_title": "Obtenir des crédits gratuits",
+    "free_credits_tooltip_desc": "Connectez-vous pour réclamer {count} crédits gratuits et commencer à prolonger de la musique avec l'IA.",
+    "get_more_credits_title": "Obtenir plus de crédits",
+    "get_more_credits_desc": "Allez sur la page des tarifs pour continuer à prolonger de nouveaux morceaux",
+    "claim_now": "Réclamer maintenant",
+    "get_free_credits": "Obtenir {count} crédits",
+    "for_free": "Gratuitement"
+  },
+  "sidebar": {
+    "upgrade_plan": "Mettre à niveau le plan",
+    "save_discount": "Économisez 20%",
+    "upgrade_card_title": "Déverrouiller Premium",
+    "upgrade_card_description": "Débloquez plus d'extensions, d'exports et d'outils musicaux avancés",
+    "upgrade_card_discount": "20% DE RABAIS",
+    "upgrade_card_button": "Mettre à niveau maintenant",
+    "credits_card_title": "Vos crédits",
+    "credits_remaining": "{count} Crédits restants",
+    "credits_card_description": "Ajoutez des crédits pour continuer à prolonger de la musique sans interruption",
+    "credits_card_button": "Ajouter plus de crédits",
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "tools": "Outils",
+    "flow_music": "producer ai",
+    "email": "E-mail",
+    "ai_lyrics_generator": "Générateur de paroles IA",
+    "ai_music_extender": "Extension de musique IA"
+  },
+  "hero": {
+    "title": "Extension musicale IA gratuite — Un flow sans interruption",
+    "subtitle": "Importez n'importe quel morceau et prolongez-le naturellement",
+    "description": "Importez gratuitement n'importe quel fichier audio et laissez l'IA de producer ai prolonger votre morceau avec de nouvelles sections qui s'enchaînent naturellement à l'original — des prolongements transparents qui semblent avoir toujours été là."
+  },
+  "upload": {
+    "tab_upload": "Importer un Audio",
+    "tab_record": "Depuis Ma Musique",
+    "dropzone_title": "Glissez-déposez votre audio ici",
+    "dropzone_desc": "MP3, WAV ou autres formats (max 2 minutes)",
+    "dropzone_button": "Choisir un Fichier Audio",
+    "upload_success": "Audio importé avec succès !",
+    "upload_failed": "Échec de l'import, veuillez réessayer",
+    "file_too_large": "Fichier trop volumineux. Durée maximale de 2 minutes.",
+    "file_type_error": "Format non pris en charge. Utilisez MP3, WAV ou M4A.",
+    "music_name_label": "Nom du Morceau",
+    "music_name_placeholder": "ex. Mon Morceau Prolongé",
+    "music_style_label": "Style musical",
+    "music_style_placeholder": "ex. pop entraînante avec éléments électroniques",
+    "music_style_random": "Aléatoire",
+    "mood_label": "Ambiance",
+    "mood_auto": "Auto",
+    "mood_energetic": "Énergique",
+    "mood_calm": "Calme",
+    "mood_sad": "Triste",
+    "mood_happy": "Joyeux",
+    "lyrics_label": "Paroles / Description",
+    "lyrics_placeholder": "Décrivez ce que vous voulez dans la partie prolongée...",
+    "lyrics_random": "Aléatoire",
+    "instrumental_label": "Instrumental Seulement",
+    "model_label": "Modèle",
+    "extend_button": "Étendre de la musique",
+    "extend_button_loading": "Prolongement...",
+    "advanced_title": "Paramètres Avancés",
+    "continue_at_label": "Prolonger à partir de (secondes)",
+    "continue_at_placeholder": "Auto",
+    "style_weight_label": "Poids du Style (0-1)",
+    "prompt_tip": "Gardez vos prompts originaux. Évitez de nommer de vraies chansons ou artistes.",
+    "credits_per_gen": "10 crédits",
+    "vocal_label": "Voix",
+    "vocal_random": "Aléatoire",
+    "vocal_male": "Masculin",
+    "vocal_female": "Féminin",
+    "generation_progress": {
+      "title_generating": "Prolongement de Votre Morceau",
+      "title_result": "Votre Morceau Prolongé",
+      "tracks_generated": "{count, plural, one {# piste musicale générée} other {# pistes musicales générées}}",
+      "track_name": "Piste {number}",
+      "track_description": "Musique générée par IA {number} sur {count}",
+      "download_all": "Tout télécharger ({count} fichiers)",
+      "download_track": "Télécharger {title}",
+      "download_success": "Musique téléchargée avec succès !",
+      "download_error": "Échec du téléchargement, veuillez réessayer",
+      "progress_initializing": "Initialisation de la génération musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Création de votre chef-d'œuvre...",
+      "progress_ready": "Musique générée avec succès !",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Préparation de votre demande...",
+      "music_ready_toast": "Votre musique est prête !",
+      "default_music_title": "Generated Music"
+    },
+    "api_errors": {
+      "sign_in_required": "Veuillez vous connecter avant de générer de la musique",
+      "lyrics_required": "Des paroles sont requises pour l'option Paroles en Musique",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la limiter à {maxLength} caractères.",
+      "style_too_long": "Le style musical est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "provider_input_rejected": "Le service musical a refusé cette demande. Modifiez votre prompt puis réessayez.",
+      "provider_insufficient_quota": "Le service musical manque temporairement de capacité. Vos crédits ont été remboursés.",
+      "provider_rate_limited": "Le service musical est occupé. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_unavailable": "Le service musical est temporairement indisponible. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_bad_response": "Le service musical a renvoyé une réponse inattendue. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_auth_error": "Le service musical est temporairement indisponible. Réessayez plus tard. Vos crédits ont été remboursés.",
+      "provider_missing_task": "Le service musical n’a pas renvoyé d’ID de tâche. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "audio_url_required": "Veuillez d’abord importer un fichier audio.",
+      "db_record_failed": "La tâche a été créée, mais son enregistrement a échoué. Les crédits ont été remboursés. Veuillez réessayer.",
+      "audio_catalog_match": "Cet audio correspond à un titre publié et ne peut pas être prolongé pour des raisons de droits d’auteur. Crédits remboursés."
+    },
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "La génération a expiré",
+      "generation_error_service_action": "Veuillez réessayer dans un instant.",
+      "generation_error_network": "Échec de la connexion réseau",
+      "generation_error_retry_action": "Vérifiez votre saisie et réessayez.",
+      "generation_error_artist_name": "Les noms d'artistes peuvent être rejetés",
+      "generation_error_artist_name_action": "Décrivez le genre, l'ambiance et le son plutôt que de nommer un artiste spécifique.",
+      "generation_error_copyright": "Les paroles protégées par le droit d'auteur peuvent être rejetées",
+      "generation_error_copyright_action": "Utilisez des paroles originales ou réécrivez les paroles avant de générer.",
+      "generation_error_moderation": "Cette demande n'a pas pu être générée",
+      "generation_error_moderation_action": "Modifiez la description et évitez le contenu restreint ou non sécurisé.",
+      "generation_error_service": "Le service musical est temporairement indisponible",
+      "generation_error_audio_failed": "La génération audio a échoué",
+      "generation_error_audio_failed_action": "Essayez une description plus claire avec un style plus simple.",
+      "generation_error_lyrics_empty": "Les paroles sont manquantes ou trop courtes",
+      "generation_error_lyrics_empty_action": "Ajoutez des paroles complètes ou passez en mode Instrumental uniquement.",
+      "generation_error_generic": "La génération musicale a échoué",
+      "copyright_block_title": "Paroles protegees detectees",
+      "copyright_block_desc": "Utilisez des paroles originales ou réécrivez le texte avant de générer. Aucun crédit n'a été facturé.",
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la raccourcir et réessayer.",
+      "style_too_long": "Le style musical est trop long. Veuillez le raccourcir et réessayer.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à 80 caractères.",
+      "generation_error_provider_input": "Le service musical a refusé cette demande.",
+      "generation_error_provider_input_action": "Modifiez le prompt, évitez les noms restreints ou les paroles protégées, puis réessayez.",
+      "generation_error_provider_quota": "Le service musical manque temporairement de capacité.",
+      "generation_error_provider_quota_action": "Vos crédits ont été remboursés. Réessayez plus tard.",
+      "generation_error_rate_limited": "Le service musical est occupé.",
+      "generation_error_rate_limited_action": "Vos crédits ont été remboursés. Patientez un instant puis réessayez.",
+      "generation_error_provider_bad_response": "Le service musical a renvoyé une réponse inattendue.",
+      "generation_error_provider_bad_response_action": "Vos crédits ont été remboursés. Réessayez bientôt."
+    }
+  },
+  "garden_styles": {
+    "title": "Styles de Prolongement",
+    "description": "Choisissez un style d'extension qui s'harmonise avec votre audio.",
+    "styles": [
+      {
+        "name": "Prolongement Pop",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Prolongement Rock",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Remix Électronique",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Élan orchestral",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Fusion Jazz",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Dérive ambiante",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Groove Hip Hop",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Chaleur Acoustique",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Comment fonctionne l'extension musicale IA transparente",
+    "steps": {
+      "upload": {
+        "title": "Importez votre morceau",
+        "description": "Commencez avec un fichier MP3, WAV ou M4A. L'IA de producer ai analyse le tempo, la tonalité et la structure de votre morceau pour créer une suite qui s'enchaîne naturellement."
+      },
+      "style": {
+        "title": "Choisissez la direction suivante",
+        "description": "Choisissez un style, définissez l'ambiance, sélectionnez vos préférences vocales et décrivez l'atmosphère que vous souhaitez donner au prolongement."
+      },
+      "generate": {
+        "title": "Générez votre prolongement parfaitement fluide",
+        "description": "Laissez l'IA prolonger votre morceau avec de nouveaux éléments qui s'enchaînent parfaitement à votre création originale. Prévisualisez, ajustez et téléchargez — entièrement gratuitement."
+      }
+    },
+    "description": "Importez un morceau, définissez votre direction et laissez l'IA de producer ai prolonger naturellement votre création — gratuit pour commencer, sans aucune friction.",
+    "subtitle": "Comment ça marche"
+  },
+  "popular_uses": {
+    "title": "Des façons de prolonger de la musique en toute fluidité, gratuitement",
+    "description": "Les créateurs utilisent l'IA de producer ai pour prolonger leurs chansons avec des suites fluides et naturelles.",
+    "uses": {
+      "ecommerce": {
+        "title": "Transformez un extrait en chanson complète en toute fluidité",
+        "description": "Prolongez un hook ou un riff en un morceau complet. L'IA construit des sections qui découlent naturellement de votre idée d'origine."
+      },
+      "restoration": {
+        "title": "Ajoutez des sections qui s'enchaînent naturellement",
+        "description": "Besoin d'une intro ou d'un pont ? Laissez l'IA prolonger votre musique avec des sections qui semblent avoir toujours fait partie de la chanson."
+      },
+      "tryon": {
+        "title": "Remixez avec une transition naturelle",
+        "description": "Importez un morceau et prolongez-le dans un style différent. L'IA rend la transition imperceptible et naturelle."
+      },
+      "background": {
+        "title": "Prolongez votre musique en douceur",
+        "description": "Transformez des boucles instrumentales en morceaux plus longs sans coupures abruptes — des enchaînements fluides pour vos vidéos et vos podcasts."
+      },
+      "text_editing": {
+        "title": "Développez vos maquettes en arrangements naturels",
+        "description": "Importez des démos brutes et laissez l'IA les développer en arrangements plus riches qui s'enchaînent naturellement."
+      },
+      "avatar": {
+        "title": "Une collaboration en toute fluidité",
+        "description": "Prolongez les maquettes de vos coauteurs avec l'IA. Essayez différentes directions qui se fondent toutes en douceur."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Morceaux de démonstration du prolongateur IA de producer ai",
+    "description": "Écoutez des morceaux prolongés sans rupture grâce à l'IA de producer ai, dans les styles pop, rock, électro et ambient."
+  },
+  "powerful_features": {
+    "title": "Pourquoi utiliser le prolongateur de musique IA gratuit de producer ai",
+    "description": "Prolongez un court extrait audio en morceaux fluides et naturels, gratuitement — des suites sans rupture ni transitions maladroites",
+    "features": {
+      "advanced_ai": {
+        "title": "Analyse de la fluidité naturelle",
+        "description": "L'IA analyse la tonalité, le tempo, la structure des accords et la courbe d'énergie pour générer des prolongements qui découlent naturellement de votre morceau d'origine."
+      },
+      "vocal_synthesis": {
+        "title": "Un prolongement cohérent et fluide",
+        "description": "De la pop à l'ambient, l'IA préserve le genre et l'atmosphère de votre original pour que le prolongement se fonde en une seule pièce musicale continue."
+      },
+      "audio_export": {
+        "title": "Plusieurs versions fluides",
+        "description": "Générez plusieurs prolongements gratuits à partir d'un seul fichier. Comparez l'enchaînement de chacun avec votre original et choisissez le plus fluide."
+      },
+      "real_time": {
+        "title": "Un flux de travail rapide et fluide",
+        "description": "Traitez votre audio rapidement et itérez sans briser votre élan créatif — la plupart des prolongements en moins de 90 secondes."
+      },
+      "collaborative": {
+        "title": "Exploration créative en toute fluidité",
+        "description": "Prolongez dans de nouvelles directions et découvrez des pistes musicales qui découlent naturellement de votre point de départ."
+      },
+      "commercial_license": {
+        "title": "Une qualité de sortie parfaitement fluide",
+        "description": "Les morceaux prolongés conservent une qualité audio professionnelle adaptée aux maquettes, au travail en studio et aux productions de contenus fluides."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Prolongateur de musique gratuit",
+    "title": "Prolongez votre musique en toute fluidité, gratuitement",
+    "description": "Le prolongateur IA de producer ai crée des suites sans rupture. Voici comment les créateurs prolongent leurs morceaux naturellement.",
+    "cta_title": "Commencez votre prolongement fluide gratuitement",
+    "cta_description": "Importez un morceau et laissez l'IA prolonger votre musique en toute fluidité.",
+    "examples": [
+      {
+        "title": "Passez d'un hook à une chanson complète en toute fluidité",
+        "style": "Du hook au morceau complet",
+        "description": "Vous avez un riff percutant mais pas d'arrangement ? L'IA prolonge votre hook en une chanson complète qui s'enchaîne naturellement."
+      },
+      {
+        "title": "Ajoutez des intros et des outros harmonieuses",
+        "style": "Expansion structurelle",
+        "description": "Besoin d'une intro fluide ou d'un outro naturel ? L'IA génère des sections qui se fondent sans rupture."
+      },
+      {
+        "title": "Remixez avec des transitions naturelles",
+        "style": "Adaptation de genre",
+        "description": "Importez un morceau et prolongez-le dans un style différent avec des transitions fluides et naturelles."
+      },
+      {
+        "title": "Créez des pièces ambient fluides",
+        "style": "Extension ambient",
+        "description": "Prolongez des boucles instrumentales en morceaux plus longs qui s'enchaînent harmonieusement du début à la fin."
+      },
+      {
+        "title": "Comparez les directions d'enchaînement",
+        "style": "Exploration de versions",
+        "description": "Générez plusieurs versions gratuites et comparez l'enchaînement de chacune avec votre original. Choisissez la plus fluide."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Ce que les créateurs disent du prolongateur IA de producer ai",
+    "description": "Des musiciens racontent comment ils créent gratuitement des suites de chansons sans rupture grâce à l'IA de producer ai.",
+    "reviews": [
+      {
+        "name": "David Kim",
+        "location": "Producteur Musical",
+        "quote": "J'avais un riff de guitare de 15 secondes. producer ai l'a prolongé en un morceau complet avec une telle fluidité qu'on ne distingue plus où se termine l'original et où commence l'IA. Cela m'a fait gagner tout un après-midi."
+      },
+      {
+        "name": "Rachel Adams",
+        "location": "Créateur de vidéos",
+        "quote": "Ma vidéo avait besoin d'une musique de fond qui s'enchaîne naturellement. J'ai importé une boucle et producer ai l'a prolongée sans rupture jusqu'à 2 minutes."
+      },
+      {
+        "name": "Marcus Chen",
+        "location": "Productrice de Podcasts",
+        "quote": "Notre intro était trop courte. Plutôt que de réenregistrer, j'ai utilisé producer ai pour l'allonger naturellement. On dirait qu'elle a toujours eu cette durée."
+      },
+      {
+        "name": "Elena Torres",
+        "location": "Artiste indépendant",
+        "quote": "J'avais enregistré une démo sans réussir à trouver le pont. producer ai a proposé trois extensions fluides, et l'une est devenue la version finale de mon album."
+      },
+      {
+        "name": "James Wilson",
+        "location": "Développeur de jeux",
+        "quote": "La musique de jeu doit rester fluide, quelle que soit sa durée. producer ai étend mes boucles avec des transitions naturelles à chaque fois."
+      },
+      {
+        "name": "Sofia Martinez",
+        "location": "Compositrice Freelance",
+        "quote": "Les clients veulent des versions plus longues qui sonnent de façon continue. J'étends avec producer ai — un résultat sans coupure, des heures gagnées par projet."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ gratuite sur AI Music Extender",
+    "description": "Questions fréquentes sur l'extension musicale fluide avec producer ai AI.",
+    "cta_title": "Prêt pour une extension fluide gratuite ?",
+    "cta_description": "Importez votre morceau et laissez l'IA créer des suites fluides. Commencez avec des crédits gratuits.",
+    "cta_button": "Étendre le flow gratuitement",
+    "stats": {
+      "gardens_designed": "extensions fluides",
+      "cities_served": "créateurs de flow",
+      "design_time": "secondes par flow"
+    },
+    "questions": [
+      {
+        "question": "Comment producer ai crée-t-il des suites de chansons fluides ?",
+        "answer": "Importez un morceau : l'IA analyse sa tonalité, son tempo et sa courbe d'énergie. Elle génère de nouveaux passages qui s'enchaînent naturellement avec votre original — sans transition maladroite."
+      },
+      {
+        "question": "L'extenseur de producer ai est-il vraiment gratuit ?",
+        "answer": "Oui. Commencez à étendre de la musique en toute fluidité gratuitement avec quelques crédits — sans abonnement ni carte bancaire."
+      },
+      {
+        "question": "Qu'est-ce qui distingue producer ai ?",
+        "answer": "producer ai mise sur des transitions naturelles. Chaque extension est conçue pour donner l'impression d'une seule pièce de musique continue, et non d'une boucle ou d'un raccord."
+      },
+      {
+        "question": "Combien de temps cela prend-il ?",
+        "answer": "La plupart des extensions se terminent en 30 à 90 secondes."
+      },
+      {
+        "question": "Quels contrôles ai-je ?",
+        "answer": "Définissez le style, l'ambiance, la préférence vocale et décrivez ce que vous voulez. Activez Instrumental uniquement pour des extensions purement instrumentales."
+      },
+      {
+        "question": "Quels formats de fichiers sont pris en charge ?",
+        "answer": "Fichiers MP3, WAV et M4A de moins de 2 minutes."
+      },
+      {
+        "question": "Puis-je utiliser les pistes étendues commercialement ?",
+        "answer": "Les droits d'utilisation dépendent de votre forfait. Consultez les conditions en vigueur avant tout usage commercial."
+      }
+    ]
+  },
+  "footer": {
+    "brand_description": "Prolongateur de musique IA gratuit — prolongez des chansons et de l'audio en toute fluidité avec producer ai AI.",
+    "copyright": "© 2025 • producer ai Tous droits réservés.",
+    "privacy_policy": "Politique de confidentialité",
+    "terms_of_service": "Conditions d'utilisation",
+    "blog": "Blog"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose a mal tourné",
+    "try_again": "Try Again",
+    "success": "Succès !",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "download": "Télécharger",
+    "upload": "Télécharger",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer"
+  }
+}

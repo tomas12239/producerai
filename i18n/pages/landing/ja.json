@@ -1,0 +1,629 @@
+{
+  "template": "shipany-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Producer AI",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI - AI音楽＆プロデューサータグ生成ツールをオンラインで無料利用"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "機能",
+          "url": "/#feature",
+          "icon": "HiOutlineSparkles"
+        },
+        {
+          "title": "ショーケース",
+          "url": "/showcase",
+          "icon": "RiGalleryLine"
+        },
+        {
+          "title": "料金",
+          "url": "/pricing",
+          "icon": "MdPayment"
+        },
+        {
+          "title": "ツール",
+          "url": "/",
+          "icon": "RiSparklingLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Producer AI 無料版 - AI音楽＆プロデューサータグ プラットフォーム",
+    "highlight_text": "AI音楽＆タグ",
+    "description": "あなたの言葉をオリジナル楽曲やカスタムプロデューサータグに変える、Producer AI 無料プラン。一文を入力し、ジャンルを選ぶだけで、あとはAIにお任せ — スキルもソフトウェアも不要、必要なのはあなたの想像力だけです。<br/>プロ品質のプロデューサー音楽をわずか数秒で。",
+    "announcement": {
+      "label": "フリー",
+      "title": "今すぐ無料でAI音楽＆タグを作成",
+      "url": "/pricing"
+    },
+    "tip": "スキル不要 — Producer AI AI がテキストから素晴らしい楽曲とプロデューサータグを制作",
+    "buttons": [
+      {
+        "title": "AIで音楽＆タグの制作を始める",
+        "icon": "RiSparklingFill",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "Producer AI AI の作例を見る",
+        "icon": "RiEyeLine",
+        "url": "/#showcase",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "高度なAI音楽＆タグ技術を搭載",
+    "items": [
+      {
+        "title": "ニューラルネットワーク",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "ニューラルネットワーク"
+        }
+      },
+      {
+        "title": "ディープラーニング",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "ディープラーニング"
+        }
+      },
+      {
+        "title": "オーディオシンセシス",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "オーディオシンセシス"
+        }
+      },
+      {
+        "title": "スタイルトランスファー",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "スタイルトランスファー"
+        }
+      },
+      {
+        "title": "AI処理",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "AI処理"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Google Producer AI - オンラインAI音楽＆プロデューサータグ生成ツール",
+    "label": "Producer AIを選ぶ理由",
+    "description": "スタジオはもう不要。Producer AI Generator は高度なAIを使い、テキストや歌詞からオリジナルのプロデューサー音楽やカスタムプロデューサータグを数秒で制作します。BGM、デモトラック、ボーカル入りのフル楽曲、カスタムプロデューサータグなど、必要なものはすべて1つのプロンプトから生成でき、経験は不要です。",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "items": [
+      {
+        "title": "即座にAIが生成",
+        "description": "プロンプトを入力すると、Producer AI Generator がボーカルと楽器入りのプロ品質の楽曲やプロデューサータグを数秒で制作します。",
+        "icon": "RiTimeLine"
+      },
+      {
+        "title": "高度なAI生成",
+        "description": "一貫した構成、ジャンルの正確さ、プロ品質のミキシングを備えた、AIによる作曲とプロデューサータグ生成。",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "プロ品質の出力",
+        "description": "クリエイター、ポッドキャスト、動画、商用利用に適した高忠実度の楽曲とプロデューサータグ — すべてロイヤリティフリー。",
+        "icon": "RiAwardLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Producer AI AI の音楽＆タグの魅力を体感",
+    "label": "AI音楽＆タグの作例",
+    "description": "Producer AI AI で数秒で制作された実際の楽曲とプロデューサータグ。Lo-Fi ビートから本格的なポップ作品、カスタムオーディオタグまで — AI音楽生成がどんな音かを聴いてみましょう。",
+    "items": [
+      {
+        "title": "テキストプロンプトから完成楽曲",
+        "description": "シンプルなテキストの説明を、Producer AI AI でプロ品質の楽曲やプロデューサータグに変換します。",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "歌詞からプロ品質のトラック",
+        "description": "歌詞をボーカルと楽器演奏入りの完成楽曲に変える、Producer AI Generator。",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "あらゆるジャンルのAI制作",
+        "description": "ポップ、ロック、ジャズ、エレクトロニックなど、あらゆるスタイルで楽曲とプロデューサータグを、毎回安定した品質で制作します。",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Producer AI Maker - 4ステップで楽曲＆プロデューサータグを作成",
+    "description": "Producer AI Maker なら、プロ品質の音楽とプロデューサータグを数分で：",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "image_position": "左",
+    "text_align": "中央",
+    "items": [
+      {
+        "title": "1. テキストプロンプトを入力",
+        "description": "作りたい楽曲やプロデューサータグを説明しましょう — ジャンル、雰囲気、テンポ、スタイルを含めてください。あとは Producer AI Maker がお任せします。",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "2. 音楽スタイルを選択",
+        "description": "ポップ、ロック、ジャズ、エレクトロニック、Lo-Fi、ヒップホップなどから選択できます。各スタイルはプロ品質の結果に合わせて調整されています。",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "3. サウンドをカスタマイズ",
+        "description": "テンポ、ボーカルスタイル、楽器、雰囲気を細かく調整。Producer AI Maker はすべてのトラックにクリエイティブなコントロールを与えます。",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "4. 生成してダウンロード",
+        "description": "楽曲を数秒で制作し、MP3 または WAV でダウンロード。ロイヤリティフリーで商用利用可能、クレジット表記も不要です。",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "Google Producer AIが音楽＆タグ制作で選ばれる理由",
+    "description": "Google Producer AIは高度なAIと直感的なインターフェースを融合。テキストからのAI音楽生成でオリジナル曲やプロデューサータグを作り、細部までカスタマイズしてプロ品質の音声をダウンロード——すべて一か所で完結します。",
+    "items": [
+      {
+        "title": "テキストから音楽生成",
+        "description": "テキストの説明から、一貫した構成・ボーカル・プロ品質のミックスを備えた完成曲をAI作曲で生成します。",
+        "icon": "RiChatSmile2Line"
+      },
+      {
+        "title": "複数の音楽ジャンル",
+        "description": "ポップ、ロック、ジャズ、エレクトロニック、ローファイ、ヒップホップ、クラシックなどから選べます — それぞれ品質最適化されています",
+        "icon": "RiCameraLine"
+      },
+      {
+        "title": "完全なクリエイティブ制御",
+        "description": "テンポ、ボーカルスタイル、楽器、ムードを調整。すべてのトラックをあなたの創造イメージに合わせて細かく仕上げられます。",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "高音質オーディオ",
+        "description": "スタジオ品質のMP3・WAVファイルをダウンロード。YouTube、ポッドキャスト、広告、商用プロジェクトにそのまま使えます。",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "バッチ生成",
+        "description": "1曲から複数のバリエーションを一度に生成し、さまざまなスタイルやアレンジをすばやく試せます。",
+        "icon": "RiStackLine"
+      },
+      {
+        "title": "超高速AI処理",
+        "description": "高度なAIが30〜60秒で1曲を完成——待ち時間も複雑な設定も不要、結果だけが手に入ります。",
+        "icon": "RiFlashlightLine"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Producer AI Music - 楽曲＆プロデューサータグ向けAIスタイル",
+    "description": "Producer AI APPで利用できる多彩な音楽スタイルを見てみましょう。ジャンルを選べば、毎回安定した品質でAI曲作りやオリジナルのプロデューサータグを作成できます。",
+    "items": [
+      {
+        "title": "ポップ",
+        "description": "メインストリーム向けトラックのための耳に残るメロディと洗練されたプロダクション",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/7.png"
+        }
+      },
+      {
+        "title": "エレクトロニック",
+        "description": "シンセサイザーを軸にした、ダイナミックなビートとテクスチャを持つトラック",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/5.png"
+        }
+      },
+      {
+        "title": "ローファイ",
+        "description": "温かみのあるアナログスタイルのプロダクションを伴う、くつろげるビート",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/1.png"
+        }
+      },
+      {
+        "title": "ジャズ",
+        "description": "豊かなハーモニックなアレンジを伴うスムーズなインプロビゼーション",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/2.png"
+        }
+      },
+      {
+        "title": "ロック",
+        "description": "力強いダイナミクスを持つ、エネルギッシュなギター軸のトラック",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/3.png"
+        }
+      },
+      {
+        "title": "ヒップホップ",
+        "description": "モダンなプロダクションとグルーヴを持つリズミカルなビート",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/4.png"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "統計",
+    "title": "Producer AI 無料版 - 世界中のクリエイターに信頼されています",
+    "description": "毎日Producer AI AIを使ってスピーディーかつ高品質な音楽とプロデューサータグを生成している、数千人のクリエイターに加わりましょう。",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "作成された曲数",
+        "label": "10万曲以上",
+        "description": "そして増加中"
+      },
+      {
+        "title": "利用可能なジャンル",
+        "label": "50+",
+        "description": "キュレーション済みのオプション"
+      },
+      {
+        "title": "生成時間",
+        "label": "秒",
+        "description": "1曲あたり"
+      }
+    ]
+  },
+  "pricing": {
+    "name": "pricing",
+    "label": "料金",
+    "title": "Producer AI 無料版 - 今日から音楽とタグの制作を始めよう",
+    "description": "Producer AIの無料クレジットで始めましょう。クレジットカードは不要です。楽曲やプロデューサータグを生成し、いつでもアップグレードしてより多くの機能と商用ライセンスを利用できます。",
+    "groups": [],
+    "items": [
+      {
+        "title": "無料トライアル",
+        "description": "Producer AI Generatorを無料でお試しください。",
+        "features_title": "含まれる内容",
+        "features": [
+          "10回分の無料クレジット",
+          "基本的なスタイル",
+          "プレビューとダウンロード",
+          "メールサポート",
+          "クレジットカードは不要"
+        ],
+        "interval": "one-time",
+        "amount": 0,
+        "cn_amount": 0,
+        "currency": "USD",
+        "price": "フリー",
+        "original_price": "",
+        "unit": "",
+        "is_featured": true,
+        "tip": "始めるのに最適です!",
+        "button": {
+          "title": "無料で始める",
+          "url": "/#pricing",
+          "icon": "RiSparklingFill"
+        },
+        "product_id": "free-trial",
+        "product_name": "Producer AI Free Trial",
+        "credits": 10,
+        "valid_months": 1
+      },
+      {
+        "title": "Pro",
+        "description": "プロ向け機能を解放します",
+        "label": "人気",
+        "features_title": "フリープランのすべてに加え",
+        "features": [
+          "Producer AIの生成回数無制限",
+          "先進的なAI生成ツール",
+          "バッチバリエーション",
+          "優先サポート",
+          "WAV/MP3へのエクスポート"
+        ],
+        "interval": "one-time",
+        "amount": 4900,
+        "cn_amount": 29900,
+        "currency": "USD",
+        "price": "$49",
+        "original_price": "$99",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "ほとんどのクリエイターがこれを選んでいます!",
+        "button": {
+          "title": "プロプランにアップグレード",
+          "url": "/#pricing",
+          "icon": "RiVipCrownLine"
+        },
+        "product_id": "pro",
+        "product_name": "Producer AI Pro",
+        "credits": 1000,
+        "valid_months": 12
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "お客様の声",
+    "title": "クリエイターが語るProducer AIの音楽＆タグ",
+    "description": "Producer AIで音楽やプロデューサータグを制作するクリエイターの声をご紹介します。毎回スピーディーで簡単、そしてプロフェッショナルな仕上がりです。",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "サラ・ウィリアムズ",
+        "label": "ポートランド在住、コンテンツクリエイター",
+        "description": "Producer AIが私の漠然としたアイデアを数秒で洗練されたトラックに変えてくれました。追加のツールなしでプロ級の結果が得られます。",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "マイケル・ロドリゲス",
+        "label": "ニューヨーク在住、デジタルデザイナー",
+        "description": "フリーランスのクリエイターとして、Producer AI AIのおかげでBGMやデモトラックの制作時間が大幅に短縮されました。",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "リサ・チェン",
+        "label": "マーケティングスペシャリスト",
+        "description": "Producer AI Generatorは素晴らしいです。さまざまなキャンペーン向けに多様な曲調を素早く制作できます。",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "デビッド・トンプソン",
+        "label": "小規模ビジネスオーナー",
+        "description": "音楽の知識が全くなくても、素晴らしいトラックが作成できます。Producer AIは非常に使いやすいです",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "エマ・マルティネス",
+        "label": "ソーシャルメディアマネージャー",
+        "description": "手軽なソーシャルコンテンツに最適です。Producer AI APPで外出先でも音楽を生成しています。",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "ロバート・ジョンソン",
+        "label": "Creative Director",
+        "description": "ついに、安定した品質と商用利用権を両立するAI音楽ツール、Producer AI AIが登場しました。",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Google Producer AIの音楽＆タグ制作に関するよくある質問",
+    "description": "その他のご質問はありますか？メールまたはチャットでお問い合わせください。Google Producer AIのサポートがお手伝いします。",
+    "items": [
+      {
+        "title": "Google Producer AIはどのように曲やタグを生成しますか？",
+        "description": "Google Producer AIは高度なAIでテキストや歌詞を解析し、ボーカル・楽器・ミックスを含む完成曲、またはカスタムプロデューサータグを数秒で生成します。"
+      },
+      {
+        "title": "Producer AIを使うのに音楽の経験は必要ですか?",
+        "description": "まったく必要ありません。Producer AI Generatorは誰でも使えるように作られています。作りたい音楽やプロデューサータグを普通の言葉で説明するだけです。"
+      },
+      {
+        "title": "プロデューサータグとは何ですか？AIで作れますか？",
+        "description": "プロデューサータグとは、プロデューサーが自分のビートをブランディングするための短い音声ウォーターマークです。Producer AIのプロデューサータグAIツールなら、テキストからカスタムタグを作成——名前を入力し、声を選んで数秒でダウンロードできます。"
+      },
+      {
+        "title": "Producer AI AIはどんなジャンルに対応していますか？",
+        "description": "ポップ、ロック��ジャズ、エレクトロニック、ローファイ、ヒップホップ、クラシック、R&Bなど — 新しいスタイルは定期的に追加されます"
+      },
+      {
+        "title": "Producer AI Generatorはどれくらい速いですか？",
+        "description": "ほとんどの曲は30〜60秒で生成され、すぐにダウンロードして使えます。プロデューサータグはわずか数秒で生成されます。"
+      },
+      {
+        "title": "楽器とテンポを制御できますか?",
+        "description": "はい。プロンプトと詳細設定を使って、曲とプロデューサータグの両方で楽器、テンポ、ボーカルスタイル、ムードを指定できます。"
+      },
+      {
+        "title": "生成後に曲を編集できますか？",
+        "description": "もちろんです。さまざまなプロンプトで再生成したり、AI楽曲延長でトラックを延ばしたり、楽器を追加したり、プロデューサータグジェネレーターでカバーを作成したり——すべて同じプラットフォーム内で行えます。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Producer AI AIの音楽＆タグ制作を始めませんか？",
+    "description": "Producer AI AIを無料でお試しください。テキストプロンプトを入力すれば、数秒で曲やプロデューサータグが聴けます。Producer AI Generatorでオリジナル音楽を作る何千人ものユーザーに加わりましょう。",
+    "buttons": [
+      {
+        "title": "無料でAI音楽＆タグを作成",
+        "url": "/#upload-section",
+        "target": "_self",
+        "icon": "RiSparklingFill"
+      },
+      {
+        "title": "さらに実例を見る",
+        "url": "/#garden-styles",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "showcase_page": {
+    "name": "showcase_page",
+    "title": "ギャラリー",
+    "subtitle": "コミュニティ注目",
+    "description": "Producer AI AIを使ってコミュニティが制作した曲やプロデューサータグをチェック",
+    "cta": {
+      "try_now": "今すぐ生成"
+    },
+    "filters": {
+      "all": "すべて",
+      "portrait": "ポップ",
+      "landscape": "エレクトロニック",
+      "product": "ローファイ",
+      "creative": "ヒップホップ",
+      "anime": "ジャズ"
+    },
+    "gallery": {
+      "try_this": "これを試す",
+      "prompt_label": "プロンプト:",
+      "likes_label": "いいね",
+      "date_label": "日付"
+    },
+    "load_more": "さらに読み込む",
+    "ready_section": {
+      "title": "あなたの傑作を作る準備はできましたか？",
+      "description": "Producer AIの音楽・タグツールを使って想像力を現実に変えている何千人ものクリエイターに加わりましょう。",
+      "button": "最初の曲やタグを生成してみましょう"
+    },
+    "examples": [
+      {
+        "title": "アップビートなポップトラック",
+        "description": "耳に残るメロディを持つエネルギッシュなポップ曲",
+        "category": "ポップ",
+        "prompt": "女性ボーカルとドライビングなビートを持つアップビートなポップ曲",
+        "likes": 324,
+        "date": "2025-08-15",
+        "image": "/imgs/useshowcases/1.webp"
+      },
+      {
+        "title": "くつろげるローファイビート",
+        "description": "くつろげるローファイのインストゥルメンタルトラック",
+        "category": "エレクトロニック",
+        "prompt": "温かみのあるビニールノイズと柔らかいピアノを使ったくつろげるローファイビート",
+        "likes": 256,
+        "date": "2025-08-14",
+        "image": "/imgs/useshowcases/2.webp"
+      },
+      {
+        "title": "シネマティック・サウンドトラック",
+        "description": "オーケストラによる映画用スコアの作曲",
+        "category": "クリエイティブ",
+        "prompt": "弦楽器と金管楽器を使用した英雄的な雰囲気のシネマティック・オーケストラ曲",
+        "likes": 189,
+        "date": "2025-08-13",
+        "image": "/imgs/useshowcases/3.webp"
+      },
+      {
+        "title": "エレクトロニック・ダンス・トラック",
+        "description": "エネルギーに満ちたEDMの制作",
+        "category": "クリエイティブ",
+        "prompt": "シンセベースとドロップを使用したエネルギーに満ちたエレクトロニック・ダンス曲",
+        "likes": 412,
+        "date": "2025-08-12",
+        "image": "/imgs/useshowcases/4.webp"
+      },
+      {
+        "title": "スムース・ジャズの作曲",
+        "description": "サックスを使用した心のこもったジャズ",
+        "category": "ジャズ",
+        "prompt": "サックスのメロディとウォーキングベースを使用したスムース・ジャズ曲",
+        "likes": 298,
+        "date": "2025-08-11",
+        "image": "/imgs/useshowcases/5.webp"
+      },
+      {
+        "title": "アコースティック・バラード",
+        "description": "情感豊かなアコースティックギターの曲",
+        "category": "ポップ",
+        "prompt": "柔らかなギターと柔らかなボーカルを使用した情感豊かなアコースティック・バラード",
+        "likes": 367,
+        "date": "2025-08-10",
+        "image": "/imgs/useshowcases/6.webp"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Producer AI",
+      "description": "Producer AIは、AIを使ってテキストや歌詞からオリジナルの楽曲やプロデューサータグを制作します。ロイヤリティフリーでプロ品質、経験も不要です。",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI"
+      },
+      "url": "/"
+    },
+    "copyright": "2025 Producer AI. All rights reserved.",
+    "nav": {
+      "items": []
+    },
+    "social": {
+      "items": []
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "プライバシーポリシー",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "利用規約",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

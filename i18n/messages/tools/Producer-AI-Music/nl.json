@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Met jaarabonnementen bespaar je 20%",
+    "claim_now": "Claim nu",
+    "get_50_off_annual": "Bespaar 20% op jaarplannen",
+    "get_50_off_now": "Profiteer van de jaarlijkse besparingen",
+    "get_more_credits": "Voeg meer credits toe",
+    "limited_offer": "Beperkte aanbieding",
+    "new_user_title": "Nieuwe gebruikers ontvangen gratis tegoeden na registratie",
+    "spots_left": "{count} plekken over"
+  },
+  "blog": {
+    "categories": "Categorieën",
+    "description": "Lees praktische handleidingen over Producer AI Music, betere prompts voor Producer Music ai en hoe je meer kunt halen uit de werkstroom van een AI-muziekgenerator.",
+    "featured_post": "Uitgelicht Artikel",
+    "latest_posts": "Laatste Berichten",
+    "read_more_text": "Lees meer",
+    "related_posts": "Gerelateerde artikelen",
+    "share": "Deel artikel",
+    "tags": "Trefwoorden",
+    "title": "Producer AI Music Blog - Prompts, werkflowtips en demo-ideeën"
+  },
+  "common": {
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "confirm": "Bevestigen",
+    "delete": "Verwijderen",
+    "download": "Downloaden",
+    "edit": "Bewerken",
+    "error": "Er is iets misgegaan",
+    "filter": "Filter",
+    "loading": "Laden...",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "save": "Opslaan",
+    "search": "Zoeken",
+    "sort": "Sorteren",
+    "success": "Gelukt!",
+    "try_again": "Probeer opnieuw",
+    "upload": "Uploaden",
+    "view": "Bekijken"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Alles Accepteren",
+      "description": "Wij gebruiken cookies om uw ervaring te verbeteren en websiteverkeer te analyseren. U kunt uw voorkeuren op elk moment beheren.",
+      "privacy_link": "Privacyverklaring",
+      "reject_all": "Optioneel weigeren",
+      "saved": "✓ Instellingen Opgeslagen",
+      "settings": "Cookies beheren",
+      "title": "🍪 Cookie-melding"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Verzamelde gegevens: Paginaweergaven, sessieduur, klikwarmtekaarten, apparaatinformatie (geanonimiseerd)",
+        "description": "Help ons begrijpen hoe de website wordt gebruikt om de gebruikerservaring te verbeteren.",
+        "services": [
+          "Google Analytics: Analyse van websiteverkeer en gebruikersgedrag",
+          "Microsoft Clarity: Gebruikerservaring en heatmap-analyse van pagina's",
+          "Plausible Analytics: Privacy-vriendelijke verkeersstatistieken"
+        ],
+        "title": "Analytische cookies"
+      },
+      "description": "Beheer je cookie-voorkeuren. Je kunt deze instellingen op elk moment wijzigen om te beheren hoe we cookies gebruiken om je ervaring te verbeteren.",
+      "info": {
+        "points": [
+          "Je cookievoorkeuren worden 365 dagen opgeslagen in je browser",
+          "U kunt deze instellingen op elk moment wijzigen of alle cookies wissen via uw browser-instellingen.",
+          "Het uitschakelen van bepaalde cookies kan de functionaliteit van de website beïnvloeden",
+          "Als je vragen hebt, bekijk dan onze {privacyLink} of neem contact op met ons ondersteuningsteam"
+        ],
+        "title": "Meer informatie"
+      },
+      "marketing": {
+        "description": "Wordt gebruikt om relevante advertenties en marketinginhoud weer te geven.",
+        "purposes": [
+          "Google Ads en Facebook-advertenties",
+          "Doelgroepreclames en gepersonaliseerde aanbevelingen",
+          "Meet- en optimalisatie van reclame-effectiviteit",
+          "Functies voor integratie met social media"
+        ],
+        "retention": "Gegevensopslag: Maximaal 365 dagen, gebruikers kunnen op elk moment hun toestemming intrekken",
+        "title": "Marketing-cookies"
+      },
+      "necessary": {
+        "always_enabled": "Altijd Ingeschakeld",
+        "description": "Deze cookies zijn essentieel voor de basisfunctionaliteit van de website en kunnen niet worden uitgeschakeld.",
+        "purposes": [
+          "Gebruikersauthenticatie en sessiebeheer",
+          "Websitebeveiliging en -bescherming",
+          "Basisfunctionaliteit en paginanavigatie",
+          "Je voorkeursinstellingen worden onthouden"
+        ],
+        "title": "Noodzakelijke cookies"
+      },
+      "reset_all": "Alle cookies resetten",
+      "save_settings": "Instellingen Opslaan",
+      "title": "Cookie-instellingen"
+    }
+  },
+  "creations": {
+    "login_button": "Ga naar Inloggen",
+    "login_required_description": "Log in om uw muziekwerken te bekijken",
+    "login_required_title": "Log eerst in"
+  },
+  "faq": {
+    "cta_button": "Maak nu muziek",
+    "cta_description": "Begin met een prompt, een songtekst of een ruwe productie-idee en genereer verder vanaf daar.",
+    "cta_title": "Klaar om je eerste nummer te maken?",
+    "description": "Antwoorden op de meest voorkomende vragen over Producer AI Music, inclusief het schrijven van prompts, songteksten, snelheid en hoe je betere resultaten kunt behalen.",
+    "questions": [
+      {
+        "answer": "Producer AI Music verandert prompts, songteksten en stijlnotities in liedden of instrumentale stukken. Hoe duidelijker uw productiebrief is, hoe beter de uitvoer overeenkomt met uw bedoeling.",
+        "question": "Hoe werkt Producer AI Music?"
+      },
+      {
+        "answer": "Ja. Nieuwe gebruikers kunnen gratis tegoeden opnemen en de werkstroom testen voordat ze upgraden. Betaalde abonnementen zijn beter als je meer generaties, downloads of commercieel gebruik nodig hebt.",
+        "question": "Kan ik Producer AI Music gratis proberen?"
+      },
+      {
+        "answer": "Nee. Beginner kunnen beginnen met eenvoudige prompts, terwijl meer ervaren gebruikers preciezere Producer Music ai-brieven kunnen opstellen met details over de opbouw en geluidsontwerp.",
+        "question": "Heb ik productie-ervaring nodig om het te gebruiken?"
+      },
+      {
+        "answer": "Producer AI Music kan pop, trap, house, cinematisch, indie, ambient, akoestisch en veel hybride stijlen verwerken. Je kunt ook de sfeer, het tempo, de instrumentatie en de zangkarakteristieken sturen.",
+        "question": "Welke soorten muziek kan Producer AI Music genereren?"
+      },
+      {
+        "answer": "De meeste generaties zijn klaar in ongeveer 30 tot 60 seconden, afhankelijk van de wachtrijstatus en de complexiteit van het verzoek. Dat maakt een AI-muziekgenerator geschikt voor snelle vergelijkingsessies.",
+        "question": "Hoe lang duurt het om een track te genereren?"
+      },
+      {
+        "answer": "Ja. Plak je songtekst, voeg stijlrichting toe en laat Producer AI Music er een vocale conceptversie omheen bouwen. Dit is een van de sterkste toepassingsmogelijkheden van Producer Music ai voor songwriters.",
+        "question": "Gebruik zinnen als \"udio ai music generator voor alt-pop\" of \"Udio AI Music voor cinematische trap\" als je een specifieker resultaat wilt."
+      },
+      {
+        "answer": "Gebruiksrechten hangen af van je huidige abonnement en de platformvoorwaarden die eraan zijn gekoppeld. Bekijk die voorwaarden voordat je de resultaten van de producer music generator gebruikt in klantwerk, advertenties of gemonetiseerde releases.",
+        "question": "Kan ik gegenereerde muziek gebruiken in mijn projecten?"
+      },
+      {
+        "answer": "De output is gemaakt voor demo's, contentgebruik en snelle reviewcycli. De kwaliteit van de prompt, de complexiteit van de stijl en het aantal iteraties beïnvloeden allemaal hoe verfijnd het eindresultaat aanvoelt.",
+        "question": "Welke audiokwaliteit kan ik verwachten?"
+      },
+      {
+        "answer": "Deze pagina is specifiek geschreven rond Producer AI Music en producer-georiënteerde werkstromen: prompt-opstellen, songteksttesten, arrangementvergelijking en snelle creatieve iteratie.",
+        "question": "Wat maakt deze pagina anders dan andere AI-muziekhulpmiddelen?"
+      },
+      {
+        "answer": "Ja. Vertel Producer AI Music dat je een instrumentale track wilt en beschrijf de beoogde sfeer, tempo en instrumentatie. Dit werkt goed voor contentachtergronden, intro's en underscore-muziek.",
+        "question": "Kan ik instrumentale nummers maken zonder zang?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Actieve gebruikers",
+      "design_time": "Gemiddelde generatietijd",
+      "gardens_designed": "Nummers gemaakt"
+    },
+    "title": "Producer AI Music Veelgestelde Vragen"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "Song Maker AI is een AI-muziekgenerator voor het maken van liedjes, demo's en instrumentale ideeën op basis van prompts, songteksten en productie-aantekeningen.",
+    "copyright": "© 2025 • Song Maker AI Alle rechten voorbehouden.",
+    "privacy_policy": "Privacyverklaring",
+    "terms_of_service": "Algemene voorwaarden"
+  },
+  "garden_styles": {
+    "description": "Producer AI Music dekt mainstream genres, niche sferen en hybride productierichtingen.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Radio Pop"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Cinematische trailer"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Trap / Drill"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Melodic House"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Akoestische Folk"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "R&B-groef"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Lo-fi Studie"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Ambiente Score"
+      }
+    ],
+    "title": "Producer AI Music Stijlen"
+  },
+  "header": {
+    "add_credits": "Voeg credits toe",
+    "claim_now": "Claim nu",
+    "credits_remaining": "{count} tegoeden",
+    "for_free": "Gratis",
+    "free_credits": "Gratis Credits",
+    "free_credits_tooltip_desc": "Log in om {count} gratis Credits te claimen en start met creëren met Producer AI Music.",
+    "free_credits_tooltip_title": "Ontvang gratis Credits",
+    "get_free_credits": "Krijg {count} tegoeden",
+    "get_more_credits_desc": "Ga naar Prijslijst om nieuwe tracks te blijven genereren.",
+    "get_more_credits_title": "Meer Credits krijgen",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "showcase": "Showcase"
+  },
+  "hero": {
+    "ai_badge": "Producer Music ai",
+    "banner": "Log in om gratis tegoeden op te nemen en je eerste Producer AI Music-sessie te starten.",
+    "button": "Creëren met Producer AI Music",
+    "description": "Gebruik Producer AI Music om ruwe prompts om te zetten naar volledige liedjes, instrumentale tracks en bruikbare demo's.",
+    "social_users": "gebruikt voor demo’s, inhoudssoundtracks en songwriting-conceptversies.",
+    "subtitle": "Een AI-muziekgenerator voor producers, schrijvers en snelle creatieve teams",
+    "title": "Producer AI Music-generator"
+  },
+  "how_it_works": {
+    "description": "Producer AI Music houdt de werkwijze simpel: schrijf een duidelijke prompt, bepaal de productierichting en genereer een track die je direct kunt bekijken.",
+    "steps": {
+      "generate": {
+        "description": "Start de generatie, bekijk het resultaat en download of herzie het. Een goede AI-muziekgenerator gaat niet over één perfecte poging, maar over sneller naar een betere versie toewerken.",
+        "title": "Stap 3: Genereer en vergelijk"
+      },
+      "style": {
+        "description": "Gebruik muziekstijlen, uitsluitingen en creatieve bedieningselementen om het resultaat te sturen. Dit is waar Producer Music ai meer begint te lijken op een praktische producer-werkstroom dan een generieke prompt-veld.",
+        "title": "Stap 2: Pas het geluid aan"
+      },
+      "upload": {
+        "description": "Begin met een genre, sfeer, BPM en zangrichting, of plak uw songteksten in. Producer AI Music reageert beter als uw prompt lijkt op een echte productienotitie in plaats van een enkel trefwoord.",
+        "title": "Stap 1: Schrijf de opdracht"
+      }
+    },
+    "subtitle": "Zo werkt het",
+    "title": "Hoe Producer AI Music werkt"
+  },
+  "metadata": {
+    "description": "Producer AI Music helpt u liedden te bouwen op basis van prompts, songteksten en arrangementideeën. Gebruik onze AI-muziekgenerator om hooks te schetsen, de genrerichting te vormen en snel gepolijste muziek te genereren.",
+    "title": "Producer AI Music | Tracks, demo's en songideeën online maken"
+  },
+  "music_gallery": {
+    "description": "Bekijk hoe Producer AI Music verschillende genres, sferen en arrangementdoelstellingen afhandelt bij vocale nummers en instrumentale tracks.",
+    "title": "Luister naar Producer AI Music Demo's"
+  },
+  "my_credits": {
+    "left_tip": "Resterende credits: {left_credits}",
+    "no_credits": "Geen tegoedrecords",
+    "recharge": "Bijladen",
+    "table": {
+      "credits": "Tegoeden",
+      "trans_no": "Transactienummer",
+      "trans_type": "Type",
+      "updated_at": "Bijgewerkt op"
+    },
+    "title": "Mijn credits"
+  },
+  "my_images": {
+    "copy": "Kopiëren",
+    "credits_used": "Tegoeden Gebruikt",
+    "download": "Downloaden",
+    "elements": "Details van de generatie",
+    "generation_date": "Gegenereerd",
+    "no_images": "Nog geen nummers gemaakt",
+    "status": "Status",
+    "theme": "Stijl",
+    "title": "Mijn Gegenereerde Tracks"
+  },
+  "my_orders": {
+    "description": "Bekijk uw ordergeschiedenis",
+    "no_orders": "Geen bestellingen gevonden",
+    "table": {
+      "amount": "Bedrag",
+      "email": "E-mail",
+      "order_no": "Bestelnummer",
+      "paid_at": "Betaald op",
+      "product_name": "Product"
+    },
+    "title": "Mijn Bestellingen"
+  },
+  "popular_uses": {
+    "description": "Producer AI Music werkt voor liedschrijven, contentproductie en snelle conceptontwikkeling.",
+    "title": "Hoe makers Producer AI Music gebruiken",
+    "uses": {
+      "avatar": {
+        "description": "Gebruik Producer Music ai om medewerkers rond een richting af te stemmen, en verfijn vervolgens met meer gedetailleerde prompts voor een AI-muziekgenerator zodra het project concreter wordt. Producer Music ai is vooral handig in een vroeg stadium van een project, wanneer de opdracht nog wijzigt.",
+        "title": "Referentieproject voor teams"
+      },
+      "background": {
+        "description": "Genereer intro’s, achtergrondtracks en terugkerende thema’s die op het kanaal zijn afgestemd. Producer Music ai is vooral nuttig voor terugkerende episodische formaten.",
+        "title": "Podcast en YouTube Music"
+      },
+      "ecommerce": {
+        "description": "Maak korte, gedenkwaardige tracks voor lanceringen, demo's en betaalde creatieve projecten. Producer AI Music helpt teams de toon te testen voordat ze zich vastleggen op een eindscore, en een AI-muziekgenerator maakt die verkenning veel sneller.",
+        "title": "Soundtracks voor advertenties en productvideo's"
+      },
+      "restoration": {
+        "description": "Verander een schetsidee in een vollere arrangement zodat je het tempo, de refreinopbouw en de klankrichting kunt beoordelen. Dit is waar een AI-muziekgenerator echte tijd bespaart.",
+        "title": "Demo-uitbreiding voor Producers"
+      },
+      "text_editing": {
+        "description": "Plak je geschreven tekst en luister hoe het klinkt als een echt nummer. Producer AI Music biedt songwriters een snelle manier om melodie en opbouw te testen voordat ze opnemen.",
+        "title": "Liedteksten naar liedconcepten"
+      },
+      "tryon": {
+        "description": "Maak muziek voor evenementen, interne lanceringen of merkgestuurde verhalen, zonder elk project te beperken tot dezelfde standaard soundtrack.",
+        "title": "Aangepaste nummers voor campagnes en evenementen"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "Producer AI Music is ontworpen voor snelle output, duidelijkere richting en herhaalbare creatieve testen.",
+    "features": {
+      "advanced_ai": {
+        "description": "Begin met een ruw idee en verander het in een volledige muzikale richting. Producer AI Music kan veel sneller overgaan van concept naar afspeelbaar resultaat dan een handgeschreven eerste conceptdraft.",
+        "title": "Prompt-naar-Track Creatie"
+      },
+      "audio_export": {
+        "description": "Een AI-muziekgenerator is het meest waardevol als je snel verschillende richtingen kunt creëren, ze met elkaar kunt vergelijken en alleen de veelbelovende versies kunt behouden.",
+        "title": "Ontworpen voor iteratie"
+      },
+      "collaborative": {
+        "description": "Van alt-pop en drill tot ambient en cinematisch, Producer Music ai ondersteunt een breed scala aan stijlen en laat je toch de textuur, energie en opbouw sturen. Een AI-muziekgenerator wordt veel nuttiger wanneer dat bereik wordt gecombineerd met duidelijke promptcontrole.",
+        "title": "Genrebereik en Productiecontrole"
+      },
+      "commercial_license": {
+        "description": "Of je nu een demo, een inhoudssoundtrack of een eerste conceptversie voor een opdrachtgever maakt, een AI-muziekgenerator moet iets opleveren waar je daadwerkelijk op kunt reageren en dat je kunt verfijnen.",
+        "title": "Nuttig voor daadwerkelijk werk"
+      },
+      "real_time": {
+        "description": "Producer AI Music houdt het proces soepel, zodat je opties zonder vertraging kunt meebrengen in een sessie, een klantreview of een interne contentwerkstroom.",
+        "title": "Snelle doorlooptijd voor creatieve review"
+      },
+      "vocal_synthesis": {
+        "description": "Gebruik Producer Music ai om te testen hoe geschreven songteksten passen in een volledige arrangement, met zang, structuur en instrumentale dynamiek die eromheen is gebouwd.",
+        "title": "Ondersteuning voor songteksten, zang en arrangement"
+      }
+    },
+    "title": "Waarom Producer AI Music gebruiken?"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Bespaar 20%",
+      "title": "Beperkte Tijd: Bespaar 20% met Jaarlijkse Facturatie"
+    },
+    "cancel_anytime": "Op elk moment opzeggen",
+    "cancel_support_prefix": "Abonnement opzeggen? Neem contact op met het ondersteuningsemailadres:",
+    "countdown": {
+      "black_friday_special": "Alleen {count} plekken over",
+      "hours": "uren",
+      "limited_offer": "Beperkte aanbieding",
+      "minutes": "min",
+      "save_50_annual": "Krijg 50% KORTING op het Jaarabonnement",
+      "seconds": "sec",
+      "subtitle": "Mis onze grootste verkoop niet!",
+      "title": "Beperkte Tijd Aanbod Eindigt Om:"
+    },
+    "credit_pack": {
+      "credits": "{count} tegoeden",
+      "never_expires": "Vervalt nooit"
+    },
+    "credits_per_month": "TEGOEDEN PER MAAND",
+    "credits_per_week": "TEGOEDEN PER WEEK",
+    "credits_per_year": "TEGOEDEN PER JAAR",
+    "custom_price_label": "AANGEPASDE PRIJS",
+    "description": "Kies het abonnement dat past bij hoe vaak je muziek maakt, test en downloadt.",
+    "groups": [
+      {
+        "description": "Bespaar 20%",
+        "label": "Bespaar 20%",
+        "name": "yearly",
+        "title": "Jaarlijks"
+      },
+      {
+        "description": "Betaal per gebruik",
+        "name": "monthly",
+        "title": "Maandelijks"
+      },
+      {
+        "description": "Probeer het",
+        "name": "weekly",
+        "title": "Wekelijks"
+      },
+      {
+        "description": "Eenmalige aankoop",
+        "name": "one-time",
+        "title": "Eenmalig"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Actief",
+      "badge_limited": "Tijdelijke beperkte aanbieding",
+      "cta": "Krijg het jaarabonnement",
+      "cta_aria": "Schakel over naar het jaarabonnement en scroll naar de prijzen.",
+      "discount": "50%",
+      "live": "LIVE",
+      "pill_cancel": "Op elk moment opzeggen",
+      "pill_money_back": "30-daagse geld-terug garantie",
+      "pill_no_fees": "Geen instelkosten",
+      "rating": "Beoordeling van 4.9/5.0",
+      "social_proof": "Word lid van de 10.000+ gebruikers die zijn overgestapt naar Pro",
+      "subtitle": "Veilig je beste prijs met onze tijdelijke jaarlijkse korting.",
+      "title": "Bespaar op jaarplannen",
+      "upgraded_today": "{count}+ vandaag geüpgraded"
+    },
+    "one_time_description": "Betaal per gebruik - koop tegoeden wanneer je ze nodig hebt, tegoeden verlopen nooit",
+    "payment": {
+      "more": "Meer",
+      "title_prefix": "Betaal veilig en vertrouwd met"
+    },
+    "paywall_notice": "Onvoldoende tegoeden. Upgrade nu om door te gaan — jaarabonnementen besparen je 20%.",
+    "plans": [
+      {
+        "button_title": "Aan de slag",
+        "description": "Probeer Producer AI Music zonder voorafgaande kosten",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Beste jaarlijkse aanbieding voor frequente makers",
+        "features": [
+          "1800 tegoeden per maand",
+          "2400 nummers per maand",
+          "Alle modellen en tools, uniforme prijs per 3 tegoeden",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 8 min per nummer)",
+          "Stemverwijderaar (standaard prijs)",
+          "Stems Splitter (standaard prijzen)",
+          "Privé-generaties",
+          "Cloudopslag voor eeuwig",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "Prioritaire e-mailondersteuning",
+          "Onbeperkte gelijktijdige generaties",
+          "Meer functies (binnenkort beschikbaar)"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "Beste waarde",
+        "price": "$29,99",
+        "tip": "De meeste functies kosten slechts 3 tegoeden met het Jaarlijkse Pro-abonnement; Stem Verwijderaar en Stems Splitter gebruiken standaard prijzen.",
+        "title": "Pro",
+        "unit": "/maand+"
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Een goedkopere jaarlijkse optie voor regelmatig gebruik.",
+        "features": [
+          "300 tegoeden per maand (400 nummers)",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Privé-generaties",
+          "365-daagse cloudopslag",
+          "MP3 downloaden",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "yearly",
+        "label": "50% KORTING",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie",
+          "Stemverwijderaar",
+          "Stemsplitter"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$7,99",
+        "tip": "Bespaar 20% met jaarlijkse betaling",
+        "title": "Lite",
+        "unit": "/maand"
+      },
+      {
+        "button_title": "Aan de slag",
+        "description": "Begin met maken met een gratis account",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Voor producers, makers en drukke teams",
+        "features": [
+          "2500 tegoeden per maand",
+          "Alle modellen en tools, uniforme prijs",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 8 min per nummer)",
+          "Stemverwijderaar",
+          "Stemsplitter",
+          "Privé-generaties",
+          "90-daagse cloudopslag",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "Prioritaire e-mailondersteuning",
+          "Onbeperkte gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "label": "Beste waarde",
+        "price": "$29,90",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/maand+"
+      },
+      {
+        "button_title": "Abonneer u nu",
+        "description": "Een evenwichtig plan voor solo-creators",
+        "features": [
+          "800 tegoeden per maand",
+          "80 generaties per maand",
+          "160 nummers per maand",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Privé-generaties",
+          "30-daagse cloudopslag",
+          "MP3 downloaden",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "monthly",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$9,90",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/maand"
+      },
+      {
+        "button_title": "Aan de slag",
+        "description": "Probeer de werkstroom gratis",
+        "features": [
+          "10 tegoeden",
+          "Tekst & Songtekst naar muziek met AI",
+          "Muziek Verlengen",
+          "Gedeelde generatiewachtrij",
+          "Publieke generaties",
+          "Songtekst scrollen",
+          "Muziek delen",
+          "7-daagse cloudopslag"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "label": "GRATIS",
+        "not_included": [
+          "Commerciële licentie",
+          "Toegang tot het nieuwste model",
+          "Upload muziek om te verlengen",
+          "Covernummer",
+          "AI-songtekstgenerator",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (niet beschikbaar)",
+          "MP3/WAV downloaden",
+          "Prioritaire e-mailondersteuning"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "Gratis",
+        "tip": "",
+        "title": "Gratis",
+        "unit": ""
+      },
+      {
+        "button_title": "Probeer nu",
+        "description": "Wekelijkse toegang voor actieve makers",
+        "features": [
+          "200 tegoeden per week",
+          "Alle modellen en tools, uniforme prijs",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 4 min per nummer)",
+          "Stemverwijderaar",
+          "Stemsplitter",
+          "Privé-generaties",
+          "14-daagse cloudopslag",
+          "MP3 en WAV downloaden",
+          "Commerciële licentie",
+          "2 gelijktijdige generaties"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "label": "Beste waarde",
+        "price": "$7,99",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/week+"
+      },
+      {
+        "button_title": "Probeer nu",
+        "description": "Een eenvoudige weekelijkse optie.",
+        "features": [
+          "75 tegoeden per week",
+          "Toegang tot het nieuwste model",
+          "Tekst & Songtekst naar muziek met AI",
+          "AI-songtekstgenerator",
+          "Muziek verlengen & Cover-nummer",
+          "Upload muziek om te verlengen",
+          "Muzieksporen toevoegen",
+          "Audio uploaden (maximaal 2 min per nummer)",
+          "Privé-generaties",
+          "7-daagse cloudopslag",
+          "MP3 downloaden",
+          "1 gelijktijdige generatie"
+        ],
+        "features_title": "Wat is inbegrepen:",
+        "group": "weekly",
+        "not_included": [
+          "WAV downloaden",
+          "Prioritaire e-mailondersteuning",
+          "Commerciële licentie"
+        ],
+        "not_included_title": "Niet inbegrepen:",
+        "price": "$2,99",
+        "tip": "",
+        "title": "Lite",
+        "unit": "per week"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Geschikt voor incidenteel gebruik",
+        "features": [
+          "Starttegoedpakket",
+          "1000 tegoeden",
+          "100 generaties",
+          "200 nummers",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis"
+        ],
+        "features_title": "Perfect om te beginnen:",
+        "group": "one-time",
+        "price": "$20,00",
+        "tip": "",
+        "title": "Starter Pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Ideaal voor professionele makers",
+        "features": [
+          "Groei-tegoedpakket",
+          "3000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis"
+        ],
+        "features_title": "Alles in het startpakket, plus:",
+        "group": "one-time",
+        "label": "Meest Populair",
+        "price": "€50,00",
+        "tip": "",
+        "title": "Groei-pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Meest voordelig voor bedrijven en frequente gebruikers",
+        "features": [
+          "Professionele tegoedpakket",
+          "8000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het groeipakket, plus:",
+        "group": "one-time",
+        "price": "€100,00",
+        "tip": "",
+        "title": "Professionele Pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Meest voordelig voor bedrijven en frequente gebruikers",
+        "features": [
+          "Zakelijke tegoedpakket",
+          "20000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het Professionele pakket, plus:",
+        "group": "one-time",
+        "price": "€200,00",
+        "tip": "",
+        "title": "Zakelijk pakket"
+      },
+      {
+        "button_title": "Koop nu",
+        "description": "Maximale waarde voor teams",
+        "features": [
+          "Bedrijfstegoedpakket",
+          "100000 tegoeden",
+          "Maak nummers en instrumentale stukken",
+          "Onbeperkte downloads van tracks",
+          "Permanente generatiegeschiedenis",
+          "Commerciële gebruiksvergunning"
+        ],
+        "features_title": "Alles in het zakelijke pakket, plus:",
+        "group": "one-time",
+        "price": "€800,00",
+        "tip": "",
+        "title": "Enterprise-pakket"
+      }
+    ],
+    "save_50": "Bespaar 20%",
+    "songs_per_month": "NUMMERS PER MAAND",
+    "songs_per_week": "NUMMERS PER WEEK",
+    "songs_per_year": "NUMMERS PER JAAR",
+    "title": "Eenvoudige prijzen voor Producer AI Music",
+    "yearly_credits": "{count} tegoeden/jaar"
+  },
+  "pricing_faq": {
+    "description": "Krijg antwoorden op veelgestelde vragen over onze prijsplannen en tegoedensysteem",
+    "questions": [
+      {
+        "answer": "Credits worden gebruikt wanneer je muziek genereert of ondersteunde hulpmiddelen op het platform gebruikt. Abonnementscredits worden bijgevuld tijdens hun facturatiecyclus, terwijl eenmalige creditpakketten nooit verlopen.",
+        "question": "Wat zijn credits en hoe werken ze?"
+      },
+      {
+        "answer": "Ja, je kunt je abonnement op elk moment upgraden of downgraden. Upgrades worden direct van kracht, terwijl downgrades pas van kracht worden in de volgende facturatiecyclus. Je huidige tegoeden blijven beschikbaar.",
+        "question": "Kan ik mijn abonnement op elk moment wijzigen?"
+      },
+      {
+        "answer": "Credits van maandabonnementen rollen niet over naar de volgende maand. Credits van jaarabonnementen zijn geldig voor de gehele abonnementsperiode. Eenmalige creditpakketten verlopen nooit. Wij raden u aan een abonnement te kiezen op basis van uw daadwerkelijke gebruiksbehoeften.",
+        "question": "Worden ongebruikte credits overgedragen?"
+      },
+      {
+        "answer": "Wij ondersteunen creditcards, betaalpassen en diverse andere betaalmethodes via Stripe. Alle betalingen worden veilig verwerkt via onze betrouwbare betaalpartners.",
+        "question": "Welke betaalmethodes worden ondersteund?"
+      },
+      {
+        "answer": "Ja, je kunt je abonnement op elk moment opzeggen. Je blijft toegang hebben tot de voordelen van je abonnement tot het einde van je huidige facturatieperiode. Voor hulp bij het opzeggen, neem contact op met ons ondersteuningsteam.",
+        "question": "Kan ik mijn abonnement op elk moment opzeggen?"
+      },
+      {
+        "answer": "Jaarabonnementen bieden aanzienlijke besparingen - tot 20% korting in vergelijking met maandelijkse betaling. Maandabonnementen bieden flexibiliteit met een maandelijkse verbintenis, terwijl jaarabonnementen een betere waarde bieden voor langetermijngebruikers.",
+        "question": "Wat is het verschil tussen maandelijkse en jaarlijkse abonnementen?"
+      },
+      {
+        "answer": "Eenmalige creditpakketten zijn perfect als u geen regelmatige maandelijkse credits nodig heeft. U betaalt eenmalig en krijgt credits die nooit verlopen. Deze zijn ideaal voor incidentele gebruikers of diegenen die onze service willen proberen zonder abonnement.",
+        "question": "Hoe werken eenmalige tegoedpakketten?"
+      },
+      {
+        "answer": "Als u uw credits op hebt, kunt u wachten tot uw volgende facturatiecyclus (voor abonnementen) of extra eenmalige creditpakketten kopen. U kunt ook uw abonnement upgraden om meer maandelijkse credits te krijgen.",
+        "question": "Wat gebeurt er als ik mijn credits opgebruikt heb?"
+      },
+      {
+        "answer": "Nee, er zijn geen verborgen kosten. De prijs die je ziet is precies wat je betaalt. Alle belastingen en verwerkingskosten worden duidelijk weergegeven tijdens de afrekening voordat je je aankoop voltooit.",
+        "question": "Zijn er verborgen kosten?"
+      },
+      {
+        "answer": "Betaalde abonnementen omvatten commerciële gebruiksrechten zoals beschreven in de abonnementsvoorwaarden. Lees het huidige beleid door voordat je gegenereerde nummers gebruikt in advertenties, klantwerk of gemonetiseerde releases.",
+        "question": "Mag ik gegenereerde nummers commercieel gebruiken?"
+      }
+    ],
+    "support": {
+      "description": "Kunt u niet het antwoord vinden dat u zoekt? Ons ondersteuningsteam staat klaar om u te helpen.",
+      "title": "Nog meer vragen? Wij staan klaar om te helpen"
+    },
+    "title": "Veelgestelde Vragen"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Probeer nu"
+    },
+    "description": "Blader door tracks gemaakt met Producer AI Music en zie hoe verschillende prompts genre, sfeer en arrangement bepalen.",
+    "filters": {
+      "all": "Alles",
+      "anime": "Anime",
+      "creative": "Creatief",
+      "landscape": "Landschap",
+      "portrait": "Portret",
+      "product": "Product"
+    },
+    "gallery": {
+      "date_label": "Datum",
+      "likes_label": "Vind ik leuk",
+      "prompt_label": "Prompt:",
+      "try_this": "Probeer Dit"
+    },
+    "gallery_description": "Ontdek tracks gemaakt door de community met Producer AI Music",
+    "gallery_title": "Tentoonstellingsgalerij",
+    "load_more": "Meer laden",
+    "ready_section": {
+      "button": "Begin met maken",
+      "description": "Maak je eigen Producer AI Music-track en zie hoeveel verder een sterkere prompt het resultaat kan brengen.",
+      "title": "Klaar om uw meesterwerk te creëren?"
+    },
+    "subtitle": "Uitgelicht door de Gemeenschap",
+    "title": "Producer AI-muziekshowcase"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "AI-songtekstgenerator",
+    "ai_music_extender": "AI-muziek verlengen met AI",
+    "credits_card_button": "Meer tegoeden toevoegen",
+    "credits_card_description": "Voeg credits toe om tracks zonder onderbreking te blijven bouwen",
+    "credits_card_title": "Uw tegoeden",
+    "credits_remaining": "{count} Credits over",
+    "email": "E-mail",
+    "flow_music": "producer ai",
+    "home": "Startpagina",
+    "my_creations": "Mijn creaties",
+    "save_discount": "Bespaar 20%",
+    "tools": "Tools",
+    "upgrade_card_button": "Upgrade Nu",
+    "upgrade_card_description": "Ontgrendel meer generaties, exportopties en geavanceerde muziektools",
+    "upgrade_card_discount": "20% KORTING",
+    "upgrade_card_title": "Ontgrendel Premium",
+    "upgrade_plan": "Plan upgraden"
+  },
+  "sign_modal": {
+    "bonus_banner": "Log nu in en ontvang gratis Credits!",
+    "cancel_title": "Annuleren",
+    "close_title": "Sluiten",
+    "continue": "Doorgaan",
+    "email_placeholder": "Voer hier uw e-mailadres in",
+    "email_sign_in": "Log in met E-mail",
+    "email_title": "E-mail",
+    "forgot_password": "Wachtwoord vergeten?",
+    "github_sign_in": "Log in met GitHub",
+    "google_sign_in": "Log in met Google",
+    "no_account": "Nog geen account?",
+    "or": "Of",
+    "password_placeholder": "Voer uw wachtwoord hier in",
+    "password_title": "Wachtwoord",
+    "sign_in_description": "Log in op uw account",
+    "sign_in_title": "Inloggen",
+    "sign_up_description": "Maak een account aan",
+    "sign_up_title": "Aanmelden"
+  },
+  "testimonials": {
+    "description": "Dit zijn de soorten werkprocessen die makers in Producer AI Music gebruiken als ze snelheid, richting en bruikbare concepten nodig hebben.",
+    "reviews": [
+      {
+        "location": "Onafhankelijke Songwriter",
+        "name": "Emma Chen",
+        "quote": "Producer AI Music helpt me ideeën voor refreinen veel sneller te testen dan wanneer ik ruwe stemopnames maak. Ik kan direct horen of een hook de moeite waard is om verder te ontwikkelen."
+      },
+      {
+        "location": "Muziekdocent",
+        "name": "Alex Wang",
+        "quote": "Ik gebruik Producer Music ai-voorbeelden in de les omdat studenten arrangementbeslissingen veel sneller begrijpen als ze onmiddellijke varianties kunnen beluisteren."
+      },
+      {
+        "location": "Inhoudscreërder",
+        "name": "Sofia Rodriguez",
+        "quote": "Voor YouTube-opdrachten geeft deze producer music generator een betere uitgangspunt dan dat ik door generieke stocktracks hoef te zoeken."
+      },
+      {
+        "location": "Gameontwikkelaar",
+        "name": "Marcus Zhang",
+        "quote": "Producer AI Music is nuttig als ik verschillende toonrichtingen voor een gamescène nodig heb voordat ik beslis wat er in de uiteindelijke build moet."
+      },
+      {
+        "location": "Podcastproducent",
+        "name": "Lily Wu",
+        "quote": "Producer Music ai hielp me een herhaalbaar introgeluid voor mijn podcast te vinden zonder oneindig veel aangepaste revisies te betalen."
+      },
+      {
+        "location": "Creatieve strateeg",
+        "name": "David Kim",
+        "quote": "Wanneer we snel een conceptsoundtrack nodig hebben, zorgt de AI-muziekgenerator ervoor dat we snel genoeg tot een overtuigend concept komen voor interne beoordeling."
+      }
+    ],
+    "title": "Hoe mensen Producer AI Music gebruiken"
+  },
+  "transformations": {
+    "badge": "Producer AI Music Werkstroom",
+    "cta_description": "Schrijf het idee, leid de productie en genereer een conceptdraft in enkele minuten.",
+    "cta_title": "Begin met je eerste Producer AI Music-track",
+    "description": "Producer AI Music ondersteunt eenvoudige prompts, songtekst-eerste songschrijven, en meer gedetailleerde opdrachten als je meer creatieve controle nodig hebt.",
+    "examples": [
+      {
+        "description": "Een korte opmerking zoals 'late-night R&B met intieme zang en schonder refrein' volstaat om een nuttige eerste versie te krijgen. Producer AI Music werkt het best als je van een vaag concept naar iets wat je daadwerkelijk kunt horen wilt gaan.",
+        "style": "Snel concepten opstellen",
+        "title": "Start met een productieopmerking"
+      },
+      {
+        "description": "Plak volledige songteksten en laat Producer Music ai ze omzetten naar een zangconcept met melodie en structuur. Dit helpt songschrijvers om zinsopbouw en emotionele kracht te testen voordat ze een opnamesessie beginnen.",
+        "style": "Schrijversworkflow",
+        "title": "Bouw op basis van songteksten"
+      },
+      {
+        "description": "Gebruik de AI-muziekgenerator met preciezere opmerkingen over drums, synths-texturen, tempo en stemkarakter. Kleine veranderingen in de prompt kunnen het resultaat voldoende veranderen om het de moeite waard te maken om te vergelijken.",
+        "style": "Gedetailleerde richting",
+        "title": "Regel genre en sfeer"
+      },
+      {
+        "description": "Producer AI Music werkt ook goed voor intro's, ondersteunende muziek en achtergrondtracks waar zang storend zou zijn. Het is een praktische optie voor kanalen, podcasts en merkinhoud.",
+        "style": "Inhoudsmuziek",
+        "title": "Genereer instrumentalen"
+      },
+      {
+        "description": "Producer Music ai wordt nuttiger zodra je meerdere hooks, sferen of arrangementpaden naast elkaar vergelijkt. Een producer music generator moet je helpen zwakke ideeën snel af te wijzen, in plaats van slechts één resultaat te produceren.",
+        "style": "Creatieve Testen",
+        "title": "Vergelijk meerdere richtingen"
+      }
+    ],
+    "title": "Verschillende manieren om Producer AI Music te gebruiken"
+  },
+  "upload": {
+    "add_image_progress": "Bestand toevoegen {count}/5",
+    "additional_details_label": "Extra Details (Optioneel)",
+    "additional_details_placeholder": "bijv., arrangementopmerkingen, referenties, sfeerwisselingen, geluidstextuur...",
+    "advanced_options": "Geavanceerde opties",
+    "advanced_options_description": "Pas aan hoe Producer AI Music uw prompt interpreteert",
+    "ai_complete": "Producer AI Music Compleet",
+    "api_errors": {
+      "api_key_missing": "API-sleutel is niet geconfigureerd",
+      "daily_limit_exceeded": "Dagelijks limiet overschreden",
+      "download_failed": "Downloaden van het gegenereerde bestand mislukt",
+      "fetch_image_failed": "Kan afbeelding niet laden",
+      "generation_failed": "Generatie mislukt, probeer het opnieuw",
+      "image_required": "Afbeelding uploaden is verplicht",
+      "insufficient_credits": "Onvoldoende tegoeden",
+      "invalid_api_response": "Ongeldig antwoord van de service, probeer het opnieuw",
+      "invalid_data_url": "Ongeldig beeldgegevensformaat",
+      "invalid_response": "Ongeldige antwoordstructuur",
+      "lyrics_required": "Songteksten zijn vereist voor songtekst naar muziek met AI",
+      "missing_generation_id": "Generatie-ID is verplicht",
+      "missing_task_id": "Taak-ID is verplicht",
+      "no_image_data": "Geen beeldgegevens in het antwoord",
+      "no_image_found": "Geen afbeelding gevonden in het antwoord",
+      "no_image_generated": "Geen afbeelding gegenereerd",
+      "no_task_id": "Kan taak-ID niet ophalen van de service",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Houd je binnen {maxLength} tekens.",
+      "provider_auth_error": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_bad_response": "De muziekdienst gaf een onverwachte reactie terug. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_input_rejected": "De muziekdienst heeft dit verzoek geweigerd. Bewerk je prompt en probeer het opnieuw.",
+      "provider_insufficient_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer. Uw tegoeden zijn terugbetaald.",
+      "provider_missing_task": "De muziekdienst heeft geen taak-ID teruggegeven. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_rate_limited": "De muziekdienst is bezet. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "provider_unavailable": "De muziekdienst is tijdelijk niet beschikbaar. Probeer het later opnieuw. Je tegoeden zijn teruggestort.",
+      "query_failed": "Opvragen van de generatiestatus mislukt",
+      "r2_upload_failed": "Uploaden naar opslag is mislukt",
+      "record_not_found": "Generatie-record niet gevonden",
+      "replicate_api_error": "Replicate API-fout",
+      "sign_in_required": "Meld u aan voordat u muziek genereert",
+      "style_too_long": "Muziekstijl is te lang. Houd je binnen {maxLength} tekens.",
+      "suno_api_error": "Fout in de muziekgeneratieservice",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen {maxLength} tekens.",
+      "unexpected_output_format": "Onverwachte outputformaat van het AI-model",
+      "unknown_error": "Er is een onbekende fout opgetreden",
+      "unknown_status": "Onbekende taakstatus",
+      "upload_failed": "Uploaden mislukt",
+      "webhook_processing_failed": "Verwerken van webhook-callback mislukt",
+      "webhook_url_missing": "Webhook URL is niet geconfigureerd"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Formaat",
+    "audio_consistency": "Audio Consistentie",
+    "audio_consistency_description": "Hogere waarden resulteren in een stabielere mix en een meer consistente geluidskarakter",
+    "change": "Klik om uw prompt te bewerken",
+    "clear_btn": "Wissen",
+    "community_guidelines": "Zorg ervoor dat je prompts en songteksten voldoen aan onze communityrichtlijnen en servicevoorwaarden",
+    "creativity": "Creativiteit",
+    "creativity_description": "Hogere waarden brengen het nummer naar meer gedurfde melodische en arrangementkeuzes.",
+    "credits_per_gen": "10 tegoeden",
+    "credits_per_generation": "10 credits per generatie",
+    "description": "Beschrijf het nummer dat je wilt, plak je songtekst als je die hebt, en laat Producer AI Music een snelle eerste versie maken.",
+    "download": "Muziek downloaden",
+    "download_failed": "Downloaden mislukt",
+    "download_success": "Nummer succesvol gedownload!",
+    "elements_label": "Extra aanwijzingen (optioneel)",
+    "elements_placeholder": "bijv., BPM, instrumenten, zangtoon, songstructuur, mixgevoel…",
+    "enter_prompt_error": "Voer alstublieft een prompt in",
+    "error_selection": "Voer een prompt in en kies een muziekstijl",
+    "exclude_tags": "Sluit tags uit",
+    "exclude_tags_description": "Vertel het model welke geluiden of elementen het moet vermijden",
+    "exclude_tags_placeholder": "bijv., koor, versterkte gitaar, zware 808's...",
+    "female": "Vrouwelijk",
+    "file_size_error": "Bestandsgrootte mag niet meer dan 5MB bedragen.",
+    "file_type_error": "Selecteer een ondersteund bestand aub",
+    "formats": "Maak vocale tracks, instrumentale nummers en demo-klaar ideeën",
+    "generate_button": "Genereer muziek",
+    "generate_with_ai_editor": "Genereer muziek",
+    "generate_with_gempix": "Genereer muziek",
+    "generated_image_title": "Gegenereerde Track",
+    "generating": "Bezig met het maken van je Producer AI Music-track...",
+    "generating_text": "Je nummer genereren...",
+    "generation_errors": {
+      "copyright_block_desc": "Gebruik originele songteksten of herschrijf de tekst voordat u genereert. Er zijn geen credits in rekening gebracht.",
+      "copyright_block_title": "Met auteursrecht beschermde songteksten gedetecteerd",
+      "generation_error_artist_name": "Namen van artiesten kunnen worden geweigerd",
+      "generation_error_artist_name_action": "Beschrijf het genre, de sfeer en het geluid in plaats van een specifieke artiest te noemen.",
+      "generation_error_audio_failed": "Audio-generatie mislukt",
+      "generation_error_audio_failed_action": "Probeer een duidelijkere prompt met een eenvoudigere stijl.",
+      "generation_error_copyright": "Met auteursrecht beschermde songteksten kunnen worden geweigerd",
+      "generation_error_copyright_action": "Gebruik originele songteksten of herschrijf de songteksten voordat u genereert.",
+      "generation_error_generic": "Muziekgeneratie mislukt",
+      "generation_error_lyrics_empty": "Songteksten ontbreken of zijn te kort.",
+      "generation_error_lyrics_empty_action": "Voeg volledige songteksten toe of schakel over naar alleen instrumentaal.",
+      "generation_error_moderation": "Dit verzoek kon niet worden gegenereerd",
+      "generation_error_moderation_action": "Bewerk de prompt en vermijd beperkte of onveilige inhoud.",
+      "generation_error_network": "Netwerkverbinding mislukt",
+      "generation_error_provider_bad_response": "De muziekdienst gaf een onverwachte reactie.",
+      "generation_error_provider_bad_response_action": "Uw tegoeden zijn terugbetaald. Probeer het binnenkort opnieuw.",
+      "generation_error_provider_input": "De muziekdienst heeft dit verzoek geweigerd.",
+      "generation_error_provider_input_action": "Bewerk de prompt, vermijd beperkte namen of auteursrechtelijk beschermde songteksten en probeer het opnieuw.",
+      "generation_error_provider_quota": "De muziekdienst heeft tijdelijk geen capaciteit meer.",
+      "generation_error_provider_quota_action": "Uw tegoeden zijn terugbetaald. Probeer het later opnieuw.",
+      "generation_error_rate_limited": "De muziekdienst is bezet.",
+      "generation_error_rate_limited_action": "Uw tegoeden zijn terugbetaald. Wacht een ogenblik en probeer het opnieuw.",
+      "generation_error_retry_action": "Controleer uw invoer en probeer het opnieuw.",
+      "generation_error_service": "De muziekdienst is tijdelijk niet beschikbaar",
+      "generation_error_service_action": "Probeer het over een moment opnieuw.",
+      "generation_error_timeout": "Generatie is verlopen",
+      "generation_error_title": "Generatie mislukt",
+      "new_generation": "Nieuwe Generatie",
+      "prompt_required": "Prompt is verplicht voor generatie",
+      "prompt_required_in_custom_mode": "Songteksten zijn vereist tenzij Alleen instrumentaal is ingeschakeld.",
+      "prompt_too_long": "Prompt is te lang. Verkort het en probeer het opnieuw.",
+      "style_too_long": "Muziekstijl is te lang. Verkort het en probeer het opnieuw.",
+      "title_required": "Titel is vereist voor songtekst naar muziek met AI",
+      "title_too_long": "Titel is te lang. Houd je binnen 80 tekens.",
+      "try_again": "Probeer opnieuw"
+    },
+    "generation_failed": "Muziekgeneratie mislukt",
+    "generation_failed_retry": "Muziekgeneratie mislukt, probeer het opnieuw",
+    "generation_progress": {
+      "default_music_title": "Gegenereerde muziek",
+      "music_ready_toast": "Uw muziek is klaar!",
+      "progress_almost_done": "Bijna klaar...",
+      "progress_composing": "Melodie aan het opstellen...",
+      "progress_initializing": "Muziekgeneratie initialiseren...",
+      "progress_instruments": "Instrumenten toevoegen...",
+      "progress_masterpiece": "Je meesterwerk aan het maken...",
+      "progress_preparing": "Uw verzoek wordt voorbereid...",
+      "progress_ready": "Muziek succesvol gegenereerd!",
+      "progress_starting": "Starten..."
+    },
+    "generation_success": "Nummer succesvol gegenereerd!",
+    "image_style_label": "Muziekstijl",
+    "image_style_placeholder": "Kies stijl...",
+    "image_uploaded": "Geüpload: {filename}",
+    "instrumental_only": "Alleen instrumentaal",
+    "login_required": "Log alstublieft in om muziek te genereren",
+    "lyrics_btn": "Songteksten",
+    "lyrics_label": "Songteksten",
+    "male": "Manlijk",
+    "max_images": "Je kunt maximaal 5 bestanden uploaden",
+    "music_style_label": "Muziekstijl",
+    "music_styles": "Muziekstijlen",
+    "music_styles_placeholder": "bijv. synthwave, trap soul, indie rock, cinematic house...",
+    "number_of_images_label": "Aantal Variaties",
+    "paywall_redirecting": "Doorverwijzen naar prijzen...",
+    "paywall_title": "Je hebt onvoldoende tegoeden om verder te gaan. Upgrade nu en bespaar 20% met jaarlijkse facturatie.",
+    "placeholder_text": "Voer een prompt in, kies een stijl en bekijk hier je Producer AI Music-resultaat.",
+    "placeholder_title": "Je gegenereerde track verschijnt hier",
+    "preview_processing_desc": "Wacht alstublieft terwijl de arrangement en mix worden voorbereid...",
+    "preview_processing_tip": "Snelle generatie bezig",
+    "preview_processing_title": "AI verfijnt je nummer...",
+    "progress_15s": "15 seconden over om te voltooien...",
+    "progress_40s": "40 seconden over om te voltooien...",
+    "progress_almost": "Bijna klaar, alstublieft wachten...",
+    "progress_creating": "AI produceert je track...",
+    "progress_start": "AI interpreteert je prompt...",
+    "prompt": "Beschrijf je muziekidee hier",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "bijv., 'donkere electro-pop met heldere vrouwelijke zang, spanning in het couplet, explosief refrein, glanzende mix'",
+    "random": "Willekeurig",
+    "random_btn": "Willekeurig",
+    "remove_image": "Bestand verwijderen",
+    "result_title": "Uw Producer AI Music-track",
+    "sample_desc": "Uw gegenereerde audiopreview verschijnt hier",
+    "sample_tip": "Speel het sample af om de hook, arrangement en zangtoon te controleren.",
+    "sample_title": "Voorbeeldnummer",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Slimme expansie",
+    "song_title": "Titel",
+    "song_title_placeholder": "Optioneel: geef je track een naam",
+    "style_label": "Muziekstijl",
+    "style_placeholder": "Kies een genre of productiesfeer...",
+    "style_weight": "Stijlgewicht",
+    "style_weight_description": "Hogere waarden maken genre- en productiecues duidelijker",
+    "t2i_coming": "Meer creatiemodi voor Producer AI Music komen binnenkort.",
+    "tab_edit": "Bewerk met Chat",
+    "tab_lyrics_to_music": "Songtekst naar muziek",
+    "tab_t2i": "Modus Tekst naar Muziek met AI",
+    "tab_text_to_music": "Tekst naar muziek met AI",
+    "tips_art_styles": "Gebruik referenties zoals 'Producer Music ai voor dark trap' of 'AI-muziekgenerator voor cinematische pop' als je een strakkere opdracht nodig hebt.",
+    "tips_composition": "Beschrijf secties zoals intro, couplet, pre-refrein, hook, brug of drop.",
+    "tips_quality": "Gebruik sfeerwoorden zoals 'anthemisch', 'warm', 'clubgeschikt' of 'melancholisch'.",
+    "tips_specific": "Vermeld genre, tempo, arrangement en vocale richting",
+    "tips_title": "Tips voor betere resultaten:",
+    "title": "Tracks maken met Producer AI Music",
+    "unknown_filename": "Onbekend",
+    "upload_image_alt": "Voorbeeld van geüpload bestand",
+    "upload_image_click_text": "Klik om te uploaden of sleep een bestand hierheen",
+    "upload_image_formats": "Ondersteunde formaten zijn afhankelijk van het geselecteerde hulpmiddel, maximaal 5MB",
+    "upload_image_label": "Bestand uploaden",
+    "upload_image_required": "Upload alstublieft een referentiebestand",
+    "upload_success": "Bestand succesvol geüpload!",
+    "vocal_female": "Vrouwelijk",
+    "vocal_gender": "Stem Geslacht",
+    "vocal_label": "Zang",
+    "vocal_male": "Manlijk",
+    "vocal_random": "Willekeurig"
+  },
+  "user": {
+    "admin_system": "Beheersysteem",
+    "api_keys": "API-sleutels",
+    "credits": "Tegoeden",
+    "my_orders": "Mijn Bestellingen",
+    "sign_in": "Inloggen",
+    "sign_out": "Uitloggen",
+    "user_center": "Gebruikerscentrum"
+  },
+  "x_highlights": {
+    "subtitle": "Zie hoe makers praten over prompts, demo's en experimenten met AI-muziekwerkstromen op X.",
+    "title": "Producer AI Music op X"
+  }
+}

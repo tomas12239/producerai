@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "title": "Générateur de chansons IA Suno V6 gratuit en ligne | Libre de droits",
+    "description": "Produisez des démos professionnelles, des maquettes prêtes pour la radio et des concepts de chansons aboutis avec Suno V6 sur Producer AI. De la démo au master avec Suno 6 Music AI."
+  },
+  "user": {
+    "sign_in": "Se connecter",
+    "sign_out": "Se déconnecter",
+    "credits": "Crédits",
+    "api_keys": "Clés API",
+    "my_orders": "Mes commandes",
+    "user_center": "Espace utilisateur",
+    "admin_system": "Système d'administration"
+  },
+  "header": {
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "credits_remaining": "{count} Crédits",
+    "add_credits": "Ajouter des crédits",
+    "showcase": "Vitrine",
+    "free_credits": "Crédits gratuits",
+    "free_credits_tooltip_title": "Obtenir des crédits gratuits",
+    "free_credits_tooltip_desc": "Connectez-vous pour récupérer {count} crédits gratuits et commencer dès aujourd'hui avec Suno V6.",
+    "get_more_credits_title": "Obtenir plus de crédits",
+    "get_more_credits_desc": "Consultez les tarifs pour continuer à générer de nouveaux titres",
+    "claim_now": "Réclamer maintenant",
+    "get_free_credits": "Obtenir {count} crédits",
+    "for_free": "Gratuitement"
+  },
+  "creations": {
+    "login_required_title": "Veuillez vous connecter d'abord",
+    "login_required_description": "Connectez-vous pour voir vos œuvres musicales",
+    "login_button": "Aller à la connexion"
+  },
+  "sidebar": {
+    "upgrade_plan": "Mettre à niveau le plan",
+    "save_discount": "Économisez 20%",
+    "upgrade_card_title": "Déverrouiller Premium",
+    "upgrade_card_description": "Débloquez plus de générations, de téléchargements et d'outils musicaux avancés",
+    "upgrade_card_discount": "20% DE RABAIS",
+    "upgrade_card_button": "Mettre à niveau maintenant",
+    "credits_card_title": "Vos crédits",
+    "credits_remaining": "{count} Crédits restants",
+    "credits_card_description": "Ajoutez des crédits pour continuer à créer des chansons sans interruption",
+    "credits_card_button": "Ajouter plus de crédits",
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "tools": "Outils",
+    "flow_music": "producer ai",
+    "email": "E-mail",
+    "ai_lyrics_generator": "Générateur de paroles IA",
+    "ai_music_extender": "Extension de musique IA"
+  },
+  "banner": {
+    "new_user_title": "Les nouveaux utilisateurs reçoivent des crédits gratuits après leur inscription",
+    "annual_sale_50": "Les abonnements annuels permettent d'économiser 20 %",
+    "claim_now": "Réclamer maintenant",
+    "get_more_credits": "Ajouter des crédits",
+    "limited_offer": "Offre limitée",
+    "spots_left": "{count} places restantes",
+    "get_50_off_annual": "Économisez 20 % avec les abonnements annuels",
+    "get_50_off_now": "Profitez des économies annuelles"
+  },
+  "sign_modal": {
+    "sign_in_title": "Se connecter",
+    "sign_in_description": "Connectez-vous à votre compte",
+    "bonus_banner": "Connectez-vous maintenant et obtenez des crédits gratuits !",
+    "sign_up_title": "S'inscrire",
+    "sign_up_description": "Créer un compte",
+    "email_title": "E-mail",
+    "email_placeholder": "Saisissez votre email ici",
+    "password_title": "Mot de passe",
+    "password_placeholder": "Saisissez votre mot de passe ici",
+    "forgot_password": "Mot de passe oublié ?",
+    "or": "Ou",
+    "continue": "Continuer",
+    "no_account": "Vous n'avez pas de compte ?",
+    "email_sign_in": "Se connecter avec Email",
+    "google_sign_in": "Se connecter avec Google",
+    "github_sign_in": "Se connecter avec GitHub",
+    "close_title": "Fermer",
+    "cancel_title": "Annuler"
+  },
+  "hero": {
+    "title": "Générateur de chansons IA Suno V6 gratuit en ligne | Libre de droits",
+    "subtitle": "Produisez des démos prêtes pour la radio, des maquettes de chansons soignées et de la musique de qualité professionnelle grâce à une production assistée par IA",
+    "description": "Producer AI, votre générateur de musique IA, intègre Suno V6 à votre chaîne de production professionnelle. Créez des démos prêtes pour la radio, des maquettes de chansons soignées et des morceaux conceptuels de qualité studio.",
+    "button": "Créer avec Suno V6",
+    "ai_badge": "Suno 6 Music AI",
+    "social_users": "utilisé par les producteurs de musique, les équipes A&R et les auteurs-compositeurs professionnels pour la production de démos",
+    "banner": "Connectez-vous pour réclamer des crédits gratuits et commencer à produire des maquettes professionnelles avec Suno V6 sur Producer AI."
+  },
+  "upload": {
+    "title": "Produisez des maquettes professionnelles avec Suno V6",
+    "description": "Décrivez la chanson que vous souhaitez produire — style, structure, approche de production — et Suno V6 sur Producer AI livre une maquette aboutie.",
+    "change": "Cliquez pour modifier votre invite",
+    "prompt": "Décrivez votre idée de chanson ici",
+    "formats": "Créez des titres avec voix ou des instrumentaux en quelques secondes",
+    "style_label": "Style musical",
+    "style_placeholder": "Choisissez un genre ou une ambiance...",
+    "elements_label": "Direction supplémentaire (facultatif)",
+    "elements_placeholder": "ex. : tempo, ambiance, instruments, époque, timbre vocal...",
+    "generating": "Création de votre titre Suno V6...",
+    "generate_button": "Générer la musique",
+    "result_title": "Votre titre Suno V6",
+    "ai_complete": "Suno V6 terminé",
+    "download": "Télécharger la musique",
+    "placeholder_title": "Votre chanson générée apparaîtra ici",
+    "placeholder_text": "Saisissez une consigne, choisissez un style et prévisualisez ici votre résultat Suno V6.",
+    "sample_title": "Échantillon de piste",
+    "sample_desc": "L'aperçu audio généré apparaîtra ici",
+    "sample_tip": "Lancez l'extrait pour prévisualiser la structure, les voix et l'ambiance",
+    "error_selection": "Veuillez saisir un prompt et choisir un style musical",
+    "prompt_label": "Demande",
+    "prompt_placeholder": "ex. : « indie pop cinématique avec voix féminines chaleureuses, refrain plein d'espoir et batterie live »",
+    "smart_expansion": "Extension intelligente",
+    "number_of_images_label": "Nombre de variations",
+    "seed_label": "Graine (Seed)",
+    "seed_placeholder": "-1",
+    "image_style_label": "Style musical",
+    "image_style_placeholder": "Choisissez un style...",
+    "additional_details_label": "Détails supplémentaires (optionnel)",
+    "additional_details_placeholder": "ex. : BPM, arrangement, instruments, références, ambiance de production...",
+    "generate_with_gempix": "Générer la musique",
+    "generate_with_ai_editor": "Générer la musique",
+    "generating_text": "Génération de votre morceau en cours...",
+    "credits_per_gen": "10 crédits",
+    "tab_edit": "Modifier avec Chat",
+    "tab_t2i": "Mode Texte vers Musique",
+    "t2i_coming": "D'autres modes de création Suno V6 arrivent bientôt.",
+    "tips_title": "Conseils pour de meilleurs résultats :",
+    "tips_specific": "Mentionnez le genre, le tempo, les instruments et le style vocal",
+    "tips_composition": "Décrivez la structure souhaitée, comme intro, couplet, drop ou refrain",
+    "tips_art_styles": "Ajoutez des références comme « afrobeat », « synth-pop », « bande-annonce cinématique » ou « folk acoustique »",
+    "tips_quality": "Utilisez des mots d'ambiance comme « hymnique », « onirique », « sombre » ou « prêt pour la radio »",
+    "generated_image_title": "Morceau généré",
+    "enter_prompt_error": "Veuillez saisir une demande",
+    "upload_image_required": "Veuillez téléverser un fichier de référence",
+    "login_required": "Veuillez vous connecter pour générer de la musique",
+    "progress_start": "L'IA interprète votre prompt...",
+    "progress_15s": "15 secondes restantes...",
+    "progress_40s": "40 secondes restantes...",
+    "progress_creating": "L'IA compose votre titre...",
+    "progress_almost": "Presque terminé, veuillez patienter...",
+    "preview_processing_title": "L'IA peaufine votre chanson...",
+    "preview_processing_desc": "Veuillez patienter pendant la préparation de l'arrangement et du mixage...",
+    "preview_processing_tip": "Génération rapide en cours",
+    "upload_image_label": "Téléverser un fichier",
+    "upload_image_click_text": "Cliquez pour téléverser ou glissez-déposez un fichier ici",
+    "upload_image_formats": "Les formats pris en charge dépendent de l'outil sélectionné, 5 Mo maximum",
+    "upload_image_alt": "Aperçu du fichier téléversé",
+    "remove_image": "Supprimer le fichier",
+    "image_uploaded": "Téléchargé : {filename}",
+    "aspect_ratio_label": "Format",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "Piste téléchargée avec succès !",
+    "download_failed": "Échec du téléchargement",
+    "max_images": "Vous pouvez téléverser jusqu'à 5 fichiers",
+    "add_image_progress": "Ajouter un fichier {count}/5",
+    "generation_success": "Morceau généré avec succès !",
+    "generation_failed": "La génération musicale a échoué",
+    "generation_failed_retry": "Échec de la génération musicale, veuillez réessayer",
+    "file_type_error": "Veuillez sélectionner un fichier pris en charge",
+    "file_size_error": "La taille du fichier ne peut pas dépasser 5 Mo",
+    "upload_success": "Fichier téléchargé avec succès !",
+    "unknown_filename": "Inconnu",
+    "api_errors": {
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "image_required": "Le téléchargement d'une image est requis",
+      "invalid_data_url": "Format de données d'image non valide",
+      "fetch_image_failed": "Échec de la récupération de l'image",
+      "no_image_generated": "Aucune image générée",
+      "invalid_response": "Structure de réponse invalide",
+      "no_image_found": "Aucune image trouvée dans la réponse",
+      "no_image_data": "Aucune donnée d'image dans la réponse",
+      "upload_failed": "Échec du téléchargement",
+      "insufficient_credits": "Crédits insuffisants",
+      "daily_limit_exceeded": "Limite quotidienne dépassée",
+      "generation_failed": "Échec de la génération, veuillez réessayer",
+      "api_key_missing": "Clé API non configurée",
+      "webhook_url_missing": "URL de webhook non configurée",
+      "no_task_id": "Échec de la récupération de l'identifiant de tâche depuis le service",
+      "suno_api_error": "Erreur du service de génération musicale",
+      "invalid_api_response": "Réponse invalide du service, veuillez réessayer",
+      "download_failed": "Échec du téléchargement du fichier généré",
+      "r2_upload_failed": "Échec du téléchargement vers le stockage",
+      "missing_generation_id": "Identifiant de génération obligatoire",
+      "record_not_found": "Enregistrement de génération introuvable",
+      "query_failed": "Échec de la requête du statut de génération",
+      "missing_task_id": "Identifiant de tâche obligatoire",
+      "unknown_status": "Statut de tâche inconnu",
+      "webhook_processing_failed": "Échec du traitement du rappel webhook",
+      "unexpected_output_format": "Format de sortie inattendu du modèle AI",
+      "replicate_api_error": "Erreur de l'API Replicate",
+      "unknown_error": "Une erreur inconnue est survenue",
+      "sign_in_required": "Veuillez vous connecter avant de générer de la musique",
+      "lyrics_required": "Des paroles sont requises pour l'option Paroles en Musique",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la limiter à {maxLength} caractères.",
+      "style_too_long": "Le style musical est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "provider_input_rejected": "Le service musical a refusé cette demande. Modifiez votre prompt puis réessayez.",
+      "provider_insufficient_quota": "Le service musical manque temporairement de capacité. Vos crédits ont été remboursés.",
+      "provider_rate_limited": "Le service musical est occupé. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_unavailable": "Le service musical est temporairement indisponible. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_bad_response": "Le service musical a renvoyé une réponse inattendue. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_auth_error": "Le service musical est temporairement indisponible. Réessayez plus tard. Vos crédits ont été remboursés.",
+      "provider_missing_task": "Le service musical n’a pas renvoyé d’ID de tâche. Réessayez bientôt. Vos crédits ont été remboursés."
+    },
+    "credits_per_generation": "10 crédits par génération",
+    "community_guidelines": "Veuillez vous assurer que vos paroles et consignes respectent nos règles de la communauté et nos conditions d'utilisation",
+    "paywall_title": "Vous n'avez pas assez de crédits pour continuer. Passez à un forfait supérieur dès maintenant et économisez 20 % avec la facturation annuelle.",
+    "paywall_redirecting": "Redirection vers les tarifs...",
+    "advanced_options": "Options avancées",
+    "advanced_options_description": "Affinez la façon dont Suno V6 interprète votre prompt",
+    "song_title": "Titre",
+    "song_title_placeholder": "Facultatif : nommez votre morceau",
+    "music_styles": "Styles musicaux",
+    "music_styles_placeholder": "ex. : alt-pop, drill, house, cinématique...",
+    "vocal_gender": "Voix",
+    "random": "Aléatoire",
+    "male": "Masculin",
+    "female": "Féminin",
+    "vocal_random": "Aléatoire",
+    "vocal_male": "Masculin",
+    "vocal_female": "Féminin",
+    "exclude_tags": "Balises à exclure",
+    "exclude_tags_placeholder": "ex. : charleston trap, guitare saturée, chœurs...",
+    "exclude_tags_description": "Indiquez au modèle quels sons ou éléments éviter",
+    "style_weight": "Poids du style",
+    "style_weight_description": "Des valeurs plus élevées rendent les repères de genre et les choix de production plus évidents",
+    "creativity": "Créativité",
+    "creativity_description": "Des valeurs plus élevées poussent le modèle vers des choix mélodiques et d'arrangement plus audacieux",
+    "audio_consistency": "Cohérence audio",
+    "audio_consistency_description": "Des valeurs plus élevées visent un mixage plus stable et un caractère sonore plus homogène",
+    "tab_text_to_music": "Texte en musique",
+    "tab_lyrics_to_music": "Paroles en musique",
+    "random_btn": "Aléatoire",
+    "instrumental_only": "Instrumental uniquement",
+    "lyrics_btn": "Paroles",
+    "clear_btn": "Clear",
+    "music_style_label": "Style musical",
+    "vocal_label": "Vocal",
+    "lyrics_label": "Paroles",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "La génération a expiré",
+      "generation_error_service_action": "Veuillez réessayer dans un instant.",
+      "generation_error_network": "Échec de la connexion réseau",
+      "generation_error_retry_action": "Vérifiez votre saisie et réessayez.",
+      "generation_error_artist_name": "Les noms d'artistes peuvent être rejetés",
+      "generation_error_artist_name_action": "Décrivez le genre, l'ambiance et le son plutôt que de nommer un artiste spécifique.",
+      "generation_error_copyright": "Les paroles protégées par le droit d'auteur peuvent être rejetées",
+      "generation_error_copyright_action": "Utilisez des paroles originales ou réécrivez les paroles avant de générer.",
+      "generation_error_moderation": "Cette demande n'a pas pu être générée",
+      "generation_error_moderation_action": "Modifiez la description et évitez le contenu restreint ou non sécurisé.",
+      "generation_error_service": "Le service musical est temporairement indisponible",
+      "generation_error_audio_failed": "La génération audio a échoué",
+      "generation_error_audio_failed_action": "Essayez une description plus claire avec un style plus simple.",
+      "generation_error_lyrics_empty": "Les paroles sont manquantes ou trop courtes",
+      "generation_error_lyrics_empty_action": "Ajoutez des paroles complètes ou passez en mode Instrumental uniquement.",
+      "generation_error_generic": "La génération musicale a échoué",
+      "copyright_block_title": "Paroles protegees detectees",
+      "copyright_block_desc": "Utilisez des paroles originales ou réécrivez le texte avant de générer. Aucun crédit n'a été facturé.",
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la raccourcir et réessayer.",
+      "style_too_long": "Le style musical est trop long. Veuillez le raccourcir et réessayer.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à 80 caractères.",
+      "generation_error_provider_input": "Le service musical a refusé cette demande.",
+      "generation_error_provider_input_action": "Modifiez le prompt, évitez les noms restreints ou les paroles protégées, puis réessayez.",
+      "generation_error_provider_quota": "Le service musical manque temporairement de capacité.",
+      "generation_error_provider_quota_action": "Vos crédits ont été remboursés. Réessayez plus tard.",
+      "generation_error_rate_limited": "Le service musical est occupé.",
+      "generation_error_rate_limited_action": "Vos crédits ont été remboursés. Patientez un instant puis réessayez.",
+      "generation_error_provider_bad_response": "Le service musical a renvoyé une réponse inattendue.",
+      "generation_error_provider_bad_response_action": "Vos crédits ont été remboursés. Réessayez bientôt."
+    },
+    "generation_progress": {
+      "progress_initializing": "Initialisation de la génération musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Création de votre chef-d'œuvre...",
+      "progress_ready": "Musique générée avec succès !",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Préparation de votre demande...",
+      "music_ready_toast": "Votre musique est prête !",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Styles de production pour Suno V6",
+    "description": "Suno V6 sur Producer AI est conçu pour la production de maquettes professionnelles.",
+    "styles": [
+      {
+        "name": "Hymne Pop",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Musique Cinématique",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Lo-fi Chill",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "EDM Festival",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Folk Acoustique",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Hip-Hop / Trap",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Groove R&B",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Ambient Soundscape",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Comment produire des maquettes avec Suno V6",
+    "subtitle": "Comment ça marche",
+    "description": "Le flux de travail Suno V6 de Producer AI compresse le pipeline de production de maquettes.",
+    "steps": {
+      "upload": {
+        "title": "Étape 1 : décrivez le brief de production",
+        "description": "Rédigez votre brief : « chanson alt-pop avec une production soignée, un mix vocal clair et un mastering prêt pour la radio »."
+      },
+      "style": {
+        "title": "Étape 2 : définissez les paramètres de production",
+        "description": "Ajustez le style vocal, la densité de production et la clarté du mix."
+      },
+      "generate": {
+        "title": "Étape 3 : évaluez et peaufinez",
+        "description": "Générez, évaluez et affinez. Le résultat est prêt pour la maquette."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Usages de production populaires pour Suno V6",
+    "description": "Pour une production de maquettes de qualité professionnelle.",
+    "uses": {
+      "ecommerce": {
+        "title": "Maquettes prêtes pour la radio",
+        "description": "Produisez des maquettes soignées avec des voix claires, un mix équilibré et un arrangement professionnel."
+      },
+      "restoration": {
+        "title": "Pistes de référence pour auteurs-compositeurs",
+        "description": "Créez des pistes de référence professionnelles pour présenter vos chansons à des artistes."
+      },
+      "tryon": {
+        "title": "Test de concept A&R",
+        "description": "Générez plusieurs approches de production et évaluez leur potentiel commercial."
+      },
+      "background": {
+        "title": "Maquettes pour licences de synchronisation",
+        "description": "Produisez des instrumentaux soignés pour les licences de synchronisation et les placements TV."
+      },
+      "text_editing": {
+        "title": "Comparaison des styles de production",
+        "description": "Comparez les approches épurées et les productions complètes."
+      },
+      "avatar": {
+        "title": "Révision de démo en équipe",
+        "description": "Partagez des maquettes soignées avec votre équipe avant l'enregistrement."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Écoutez des maquettes de production Suno V6",
+    "description": "Écoutez des maquettes de qualité professionnelle produites avec Suno V6 sur Producer AI."
+  },
+  "powerful_features": {
+    "title": "Pourquoi les producteurs choisissent Suno V6 sur Producer AI",
+    "description": "Une production de maquettes professionnelle sans le coût d'un studio.",
+    "features": {
+      "advanced_ai": {
+        "title": "Production de maquettes de qualité studio",
+        "description": "Suno V6 produit des maquettes avec une qualité de mix professionnelle et un mastering prêt pour la radio."
+      },
+      "vocal_synthesis": {
+        "title": "Production vocale professionnelle",
+        "description": "Des voix claires et bien mixées, adaptées à la présentation d'une maquette."
+      },
+      "audio_export": {
+        "title": "Itération rapide des maquettes",
+        "description": "Générez rapidement plusieurs approches de production."
+      },
+      "real_time": {
+        "title": "Délais de production accélérés",
+        "description": "Du brief à la maquette en moins d'une minute."
+      },
+      "collaborative": {
+        "title": "Qualité de sortie conforme aux standards du secteur",
+        "description": "Exportez vos maquettes au format WAV, prêtes à être présentées."
+      },
+      "commercial_license": {
+        "title": "Conçu pour les professionnels de l'industrie musicale",
+        "description": "Suno V6 sur Producer AI est pensé pour la production de maquettes professionnelles."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Pipeline de production Suno V6",
+    "title": "Techniques de production avec Suno V6",
+    "description": "De l'idée brute à la maquette professionnelle.",
+    "cta_title": "Produisez votre première maquette",
+    "cta_description": "Décrivez votre brief de production et obtenez une maquette soignée.",
+    "examples": [
+      {
+        "title": "Produire une maquette de présentation",
+        "style": "Production de maquettes",
+        "description": "Produisez une maquette pop prête pour la radio, avec une voix principale claire et un mix soigné."
+      },
+      {
+        "title": "Comparer les approches de production",
+        "style": "Audition de styles",
+        "description": "Générez la même chanson dans deux styles de production et comparez-les."
+      },
+      {
+        "title": "Créer une piste pour licence de synchronisation",
+        "style": "Production pour synchronisation",
+        "description": "Produisez un instrumental cinématographique avec un mix de qualité broadcast."
+      },
+      {
+        "title": "Produire une maquette d'auteur",
+        "style": "Présentation pour auteurs-compositeurs",
+        "description": "Créez une maquette professionnelle qui restitue toute la vision de la chanson."
+      },
+      {
+        "title": "Itération de production rapide",
+        "style": "Livraison rapide",
+        "description": "Générez plusieurs maquettes Suno V6 et choisissez la meilleure direction."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Tarifs simples et transparents",
+    "description": "Choisissez le forfait parfait pour créer une musique IA époustouflante avec le Générateur de musique IA",
+    "countdown": {
+      "title": "Offre limitée se termine dans :",
+      "subtitle": "Ne manquez pas notre plus grande vente !",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s",
+      "limited_offer": "Offre limitée",
+      "black_friday_special": "Seulement {count} places restantes",
+      "save_50_annual": "Obtenez 50 % DE RÉDUCTION sur l'annuel"
+    },
+    "offer_banner": {
+      "badge_limited": "Offre limitée dans le temps",
+      "badge_active": "Active",
+      "title": "Économisez sur les plans annuels",
+      "discount": "50%",
+      "subtitle": "Obtenez votre meilleur prix avec notre réduction annuelle limitée.",
+      "social_proof": "Rejoignez plus de 10 000 utilisateurs qui sont passés à Pro",
+      "rating": "Note de 4,9/5,0",
+      "live": "EN DIRECT",
+      "upgraded_today": "{count}+ mis à niveau aujourd'hui",
+      "pill_no_fees": "Pas de frais de configuration",
+      "pill_cancel": "Annuler à tout moment",
+      "pill_money_back": "Remboursement sous 30 jours",
+      "cta": "Obtenir le plan annuel",
+      "cta_aria": "Passer au plan annuel et faire défiler vers les tarifs"
+    },
+    "payment": {
+      "title_prefix": "Paiement sécurisé avec",
+      "more": "Plus"
+    },
+    "annual_badge": {
+      "title": "Temps limité : Économisez 20% avec la facturation annuelle",
+      "save_tag": "Économisez 20%"
+    },
+    "yearly_credits": "{count} crédits/année",
+    "credit_pack": {
+      "credits": "{count} crédits",
+      "never_expires": "N'expire jamais"
+    },
+    "cancel_anytime": "Annuler à tout moment",
+    "one_time_description": "Paiement au fur et à mesure — achetez des crédits quand vous en avez besoin, les crédits n'expirent jamais",
+    "cancel_support_prefix": "Annuler l'abonnement, veuillez contacter l'adresse email de support :",
+    "custom_price_label": "PRIX PERSONNALISÉ",
+    "credits_per_month": "CRÉDITS PAR MOIS",
+    "credits_per_year": "CRÉDITS PAR ANNÉE",
+    "credits_per_week": "CRÉDITS PAR SEMAINE",
+    "songs_per_month": "CHANSONS PAR MOIS",
+    "songs_per_year": "CHANSONS PAR ANNÉE",
+    "songs_per_week": "CHANSONS PAR SEMAINE",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annuellement",
+        "description": "Économisez 20%",
+        "label": "Économisez 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Mensuellement",
+        "description": "Payez au fur et à mesure"
+      },
+      {
+        "name": "weekly",
+        "title": "Hebdomadairement",
+        "description": "Essayez le service"
+      },
+      {
+        "name": "one-time",
+        "title": "Unique",
+        "description": "Achat unique"
+      }
+    ],
+    "paywall_notice": "Crédits insuffisants. Mettez à niveau maintenant pour continuer — les plans annuels économisent 20%.",
+    "save_50": "Économisez 20%",
+    "plans": [
+      {
+        "title": "Gratuit",
+        "description": "Découvrez la magie de la génération de musique AI",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Plan Pro annuel avec la meilleure valeur",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "1800 crédits par mois",
+          "2400 chansons par mois",
+          "Tous les modèles, outils unifiés à 3 crédits",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléchargement audio (jusqu'à 8 min par piste)",
+          "Suppression vocale (tarification standard)",
+          "Séparateur de pistes (tarification standard)",
+          "Générations privées",
+          "Stockage cloud permanent",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "Support prioritaire par email",
+          "Générations simultanées illimitées",
+          "Plus de fonctionnalités (à venir)"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": "La plupart des fonctionnalités ne coûtent que 3 crédits avec le Pro annuel ; Suppression vocale et Séparateur de pistes utilisent une tarification standard."
+      },
+      {
+        "title": "Lite",
+        "description": "Facturation annuelle avec plus d'avantages",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50 % DE RÉDUCTION",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "300 crédits par mois (400 chansons)",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 365 jours",
+          "Télécharger MP3",
+          "2 générations simultanées"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale",
+          "Suppresseur de voix",
+          "Séparateur de pistes"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": "Économisez 20% avec la facturation annuelle"
+      },
+      {
+        "title": "Gratuit",
+        "description": "Découvrez la magie de la génération de musique AI",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Pour les créateurs et professionnels",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "2500 crédits par mois",
+          "Tous les modèles, tarifs unifiés",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléchargement audio (jusqu'à 8 min par piste)",
+          "Suppresseur de voix",
+          "Séparateur de pistes",
+          "Générations privées",
+          "Stockage cloud de 90 jours",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "Support prioritaire par email",
+          "Générations simultanées illimitées"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Parfait pour les créateurs individuels",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "800 crédits par mois",
+          "80 générations par mois",
+          "160 chansons par mois",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 30 jours",
+          "Télécharger MP3",
+          "2 générations simultanées"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Gratuit",
+        "description": "Découvrez la magie de la génération de musique AI",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Pour les créateurs et professionnels",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "200 crédits par semaine",
+          "Tous les modèles, tarifs unifiés",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Suppresseur de voix",
+          "Séparateur de pistes",
+          "Générations privées",
+          "Stockage cloud pendant 14 jours",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "2 générations simultanées"
+        ],
+        "button_title": "Essayer maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Parfait pour essayer sur une base hebdomadaire",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "75 crédits par semaine",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 2 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 7 jours",
+          "Télécharger MP3",
+          "1 génération simultanée"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale"
+        ],
+        "button_title": "Essayer maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Starter",
+        "description": "Idéal pour un usage occasionnel",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Parfait pour commencer :",
+        "features": [
+          "Pack Démarrage du Générateur de musique IA",
+          "1 000 crédits",
+          "100 générations",
+          "200 chansons",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Growth",
+        "description": "Idéal pour les créateurs professionnels",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Plus populaire",
+        "features_title": "Tout ce qui est dans le forfait Starter, plus :",
+        "features": [
+          "Pack Croissance du Générateur de musique IA",
+          "3 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Professional",
+        "description": "Meilleure valeur pour les entreprises et utilisateurs intensifs",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Growth, plus :",
+        "features": [
+          "Pack Professionnel du Générateur de musique IA",
+          "8 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Business",
+        "description": "Meilleure valeur pour les entreprises et utilisateurs intensifs",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Professional, plus :",
+        "features": [
+          "Pack Business du Générateur de musique IA",
+          "20 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Entreprise",
+        "description": "Valeur maximale pour les équipes",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Business, plus :",
+        "features": [
+          "Pack Entreprise du Générateur de musique IA",
+          "100 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Comment les pros de l'industrie utilisent Suno V6 sur Producer AI",
+    "description": "Des producteurs professionnels partagent leurs workflows de maquettes.",
+    "reviews": [
+      {
+        "name": "Dante Williams",
+        "location": "Producteur",
+        "quote": "Je produis 10 maquettes par semaine avec Suno V6. Les artistes entendent immédiatement la vision."
+      },
+      {
+        "name": "Rachel Park",
+        "location": "Auteure-Compositrice",
+        "quote": "Aujourd'hui, je produis des maquettes professionnelles avec Suno V6 et je ne vais au studio que pour les sessions."
+      },
+      {
+        "name": "Mike Torres",
+        "location": "Directeur A&R",
+        "quote": "Les maquettes Suno V6 m'aident à évaluer les chansons avant d'engager un budget de studio."
+      },
+      {
+        "name": "Zoe Martinez",
+        "location": "Éditeur musical",
+        "quote": "Les labels prennent nos maquettes Suno V6 au sérieux, car la qualité de production est professionnelle."
+      },
+      {
+        "name": "Jake Morrison",
+        "location": "Propriétaire de studio",
+        "quote": "Les artistes apportent des maquettes Suno V6 qui communiquent clairement la vision."
+      },
+      {
+        "name": "Priya Kapoor",
+        "location": "Agent de synchro",
+        "quote": "Je crée des maquettes de qualité broadcast pour des placements sync avec Suno V6."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ Suno V6 sur Producer AI",
+    "description": "Vos questions sur la production de maquettes professionnelles avec Suno V6.",
+    "cta_title": "Prêt à produire votre prochaine maquette ?",
+    "cta_description": "Décrivez votre brief de production et obtenez une maquette professionnelle.",
+    "cta_button": "Créer de la musique maintenant",
+    "stats": {
+      "gardens_designed": "Pistes créées",
+      "cities_served": "Utilisateurs Actifs",
+      "design_time": "Temps moyen de génération"
+    },
+    "questions": [
+      {
+        "question": "Suno V6 peut-il produire des maquettes prêtes pour la radio ?",
+        "answer": "Oui. Avec des prompts orientés production, Suno V6 génère des maquettes d'une qualité de mixage professionnelle."
+      },
+      {
+        "question": "Puis-je essayer gratuitement le générateur de musique IA Suno V6 pour mes maquettes ?",
+        "answer": "Oui. Les nouveaux utilisateurs reçoivent des crédits gratuits pour tester la production de maquettes."
+      },
+      {
+        "question": "En quoi la production de maquettes diffère-t-elle d'une génération classique ?",
+        "answer": "La production de maquettes met l'accent sur la qualité du mixage et la présentation professionnelle."
+      },
+      {
+        "question": "Puis-je présenter des maquettes Suno V6 à des artistes ?",
+        "answer": "Oui. De nombreux auteurs-compositeurs utilisent les maquettes Suno V6 pour leurs pitchs."
+      },
+      {
+        "question": "Dans quel format puis-je exporter les maquettes ?",
+        "answer": "Les maquettes peuvent être exportées au format WAV pour un usage professionnel."
+      },
+      {
+        "question": "Puis-je produire des maquettes instrumentales ?",
+        "answer": "Oui. Les maquettes instrumentales bénéficient de la même qualité professionnelle."
+      },
+      {
+        "question": "En combien de temps puis-je produire une maquette ?",
+        "answer": "La plupart des maquettes sont générées en 30 à 60 secondes."
+      },
+      {
+        "question": "Puis-je utiliser commercialement les maquettes Suno V6 ?",
+        "answer": "Les droits d'utilisation dépendent de votre forfait."
+      },
+      {
+        "question": "Qu'est-ce qui distingue cette page de Producer AI ?",
+        "answer": "Cette page est consacrée à la production de maquettes professionnelles et aux workflows de l'industrie musicale."
+      },
+      {
+        "question": "Puis-je produire des maquettes dans n'importe quel genre ?",
+        "answer": "Oui. Suno V6 produit des maquettes professionnelles dans tous les genres."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Découvrez les images éditées avec Nano Banana",
+    "subtitle": "Découvrez des images IA époustouflantes et les publications des créateurs sur X. Cliquez sur une carte pour voir le tweet original."
+  },
+  "footer": {
+    "brand_description": "Producer AI est un générateur de musique IA pour la production de maquettes professionnelles et des ébauches de chansons prêtes pour la radio.",
+    "copyright": "© 2025 • Producer AI Tous droits réservés.",
+    "privacy_policy": "Politique de confidentialité",
+    "terms_of_service": "Conditions d'utilisation",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "Mes crédits",
+    "left_tip": "Crédits restants : {left_credits}",
+    "no_credits": "Aucun enregistrement de crédit",
+    "recharge": "Recharger",
+    "table": {
+      "trans_no": "Numéro de transaction",
+      "trans_type": "Type",
+      "credits": "Crédits",
+      "updated_at": "Mis à jour le"
+    }
+  },
+  "my_orders": {
+    "title": "Mes commandes",
+    "description": "Consultez votre historique de commandes",
+    "no_orders": "Aucune commande trouvée",
+    "table": {
+      "order_no": "Numéro de commande",
+      "email": "E-mail",
+      "product_name": "Produit",
+      "amount": "Montant",
+      "paid_at": "Payé le"
+    }
+  },
+  "my_images": {
+    "title": "Mes morceaux générés",
+    "no_images": "Aucune chanson créée pour l'instant",
+    "download": "Télécharger",
+    "copy": "Copier",
+    "generation_date": "Généré le",
+    "theme": "Style",
+    "elements": "Détails de la génération",
+    "credits_used": "Crédits utilisés",
+    "status": "Statut"
+  },
+  "blog": {
+    "title": "Blog Suno V6 — Guides de production de maquettes sur Producer AI",
+    "description": "Lisez des guides sur la production de maquettes professionnelles avec Suno V6 sur Producer AI.",
+    "read_more_text": "Lire la suite",
+    "featured_post": "Article à la une",
+    "latest_posts": "Derniers articles",
+    "categories": "Catégories",
+    "tags": "Étiquettes",
+    "share": "Partager l'article",
+    "related_posts": "Articles apparentés"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose a mal tourné",
+    "try_again": "Try Again",
+    "success": "Succès !",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "download": "Télécharger",
+    "upload": "Télécharger",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Avis relatif aux cookies",
+      "description": "Nous utilisons des cookies pour améliorer votre expérience et analyser le trafic du site. Vous pouvez gérer vos préférences à tout moment.",
+      "privacy_link": "Politique de confidentialité",
+      "accept_all": "Accepter tous",
+      "reject_all": "Refuser les optionnels",
+      "settings": "Gérer les cookies",
+      "saved": "✓ Paramètres enregistrés"
+    },
+    "settings": {
+      "title": "Paramètres des cookies",
+      "description": "Gérez vos préférences en matière de cookies. Vous pouvez modifier ces paramètres à tout moment pour contrôler la manière dont nous utilisons les cookies pour améliorer votre expérience.",
+      "necessary": {
+        "title": "Cookies nécessaires",
+        "description": "Ces cookies sont essentiels au fonctionnement basique du site et ne peuvent pas être désactivés.",
+        "always_enabled": "Toujours activés",
+        "purposes": [
+          "Authentification des utilisateurs et gestion des sessions",
+          "Sécurité et protection du site",
+          "Fonctionnalités basiques et navigation sur les pages",
+          "Mémorisation de vos paramètres de préférences"
+        ]
+      },
+      "analytics": {
+        "title": "Cookies analytiques",
+        "description": "Nous aident à comprendre comment le site est utilisé pour améliorer l'expérience utilisateur.",
+        "services": [
+          "Google Analytics : Analyse du trafic du site et du comportement des utilisateurs",
+          "Microsoft Clarity : Analyse de l'expérience utilisateur et des cartes de chaleur des pages",
+          "Plausible Analytics : Statistiques de trafic respectueuses de la vie privée"
+        ],
+        "data_collected": "Données collectées : Vues de page, durée des sessions, cartes de chaleur des clics, informations sur l'appareil (anonymisées)"
+      },
+      "marketing": {
+        "title": "Cookies de marketing",
+        "description": "Utilisés pour afficher des publicités et du contenu marketing pertinents.",
+        "purposes": [
+          "Publicités Google Ads et Facebook",
+          "Publicités de ciblage et recommandations personnalisées",
+          "Mesure et optimisation de l'efficacité des publicités",
+          "Fonctionnalités d'intégration des réseaux sociaux"
+        ],
+        "retention": "Rétention des données : Maximum 365 jours, les utilisateurs peuvent retirer leur consentement à tout moment"
+      },
+      "save_settings": "Enregistrer les paramètres",
+      "reset_all": "Réinitialiser tous les cookies",
+      "info": {
+        "title": "En savoir plus",
+        "points": [
+          "Vos préférences en matière de cookies sont enregistrées dans votre navigateur pendant 365 jours",
+          "Vous pouvez modifier ces paramètres à tout moment ou effacer tous les cookies via les paramètres de votre navigateur",
+          "La désactivation de certains cookies peut affecter certaines fonctionnalités du site",
+          "Si vous avez des questions, veuillez consulter notre {privacyLink} ou contacter notre équipe de support"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Vitrine de maquettes Suno V6 sur Producer AI",
+    "description": "Écoutez des maquettes de qualité professionnelle produites avec Suno V6.",
+    "subtitle": "En vedette par la communauté",
+    "gallery_title": "Galerie de démonstration",
+    "gallery_description": "Explorez d'incroyables créations musicales réalisées par notre communauté avec le Générateur de musique IA",
+    "cta": {
+      "try_now": "Essayer maintenant"
+    },
+    "filters": {
+      "all": "Tous",
+      "portrait": "Portrait",
+      "landscape": "Paysage",
+      "product": "Produit",
+      "creative": "Créatif",
+      "anime": "Anime"
+    },
+    "gallery": {
+      "try_this": "Essayez ceci",
+      "prompt_label": "Demande :",
+      "likes_label": "J'aime",
+      "date_label": "Date"
+    },
+    "load_more": "Charger plus",
+    "ready_section": {
+      "title": "Prêt à créer votre chef-d'œuvre ?",
+      "description": "Rejoignez des milliers de créateurs utilisant le Générateur de musique IA pour transformer l'imagination en réalité",
+      "button": "Commencer à créer"
+    }
+  },
+  "pricing_faq": {
+    "title": "Questions fréquentes",
+    "description": "Obtenez des réponses aux questions fréquentes sur nos offres tarifaires et notre système de crédits",
+    "support": {
+      "title": "D'autres questions ? Nous sommes là pour vous aider",
+      "description": "Vous ne trouvez pas la réponse à votre question ? Notre équipe d'assistance est prête à vous aider."
+    },
+    "questions": [
+      {
+        "question": "Qu'est-ce que les crédits et comment ça fonctionne ?",
+        "answer": "Les crédits sont utilisés lorsque vous générez de la musique ou utilisez les outils pris en charge sur la plateforme. Les crédits d'abonnement se rechargent à chaque cycle de facturation, tandis que les packs de crédits uniques n'expirent pas."
+      },
+      {
+        "question": "Puis-je modifier mon plan à tout moment ?",
+        "answer": "Oui, vous pouvez mettre à niveau ou rétrograder votre plan à tout moment. Les mises à niveau entrent en vigueur immédiatement, tandis que les rétrogradations prennent effet au prochain cycle de facturation. Vos crédits actuels restent disponibles."
+      },
+      {
+        "question": "Les crédits non utilisés sont-ils reportés ?",
+        "answer": "Les crédits des plans mensuels ne sont pas reportés au mois suivant. Les crédits des plans annuels sont valables pour toute la période d'abonnement. Les forfaits de crédits uniques n'expirent jamais. Nous vous recommandons de choisir un plan adapté à vos besoins d'utilisation réels."
+      },
+      {
+        "question": "Quels modes de paiement sont pris en charge ?",
+        "answer": "Nous acceptons les cartes de crédit, les cartes de débit et divers autres moyens de paiement via Stripe. Tous les paiements sont traités de manière sécurisée par nos partenaires de paiement de confiance."
+      },
+      {
+        "question": "Puis-je annuler mon abonnement à tout moment ?",
+        "answer": "Oui, vous pouvez annuler votre abonnement à tout moment. Vous continuerez à bénéficier des avantages de votre plan jusqu'à la fin de votre cycle de facturation actuel. Pour obtenir de l'aide pour l'annulation, veuillez contacter notre équipe de support."
+      },
+      {
+        "question": "Quelle est la différence entre les plans mensuels et annuels ?",
+        "answer": "Les forfaits annuels offrent des économies importantes, jusqu'à 20 % de réduction par rapport à la facturation mensuelle. Les forfaits mensuels vous offrent la flexibilité d'un engagement de mois en mois, tandis que les forfaits annuels sont plus avantageux pour les utilisateurs à long terme."
+      },
+      {
+        "question": "Comment fonctionnent les forfaits de crédits uniques ?",
+        "answer": "Les forfaits de crédits uniques sont parfaits si vous n'avez pas besoin de crédits mensuels réguliers. Vous payez une fois et obtenez des crédits qui n'expirent jamais. Ces options sont idéales pour les utilisateurs occasionnels ou ceux qui veulent essayer notre service sans abonnement."
+      },
+      {
+        "question": "Que se passe-t-il si je manque de crédits ?",
+        "answer": "Si vous manquez de crédits, vous pouvez soit attendre votre prochain cycle de facturation (pour les plans d'abonnement) soit acheter des forfaits de crédits uniques supplémentaires. Vous pouvez également mettre à niveau votre plan pour obtenir plus de crédits mensuels."
+      },
+      {
+        "question": "Y a-t-il des frais cachés ?",
+        "answer": "Non, il n'y a pas de frais cachés. Le prix que vous voyez est exactement ce que vous paierez. Toutes les taxes et frais de traitement sont clairement indiqués lors du paiement avant de finaliser votre achat."
+      },
+      {
+        "question": "Puis-je utiliser commercialement les chansons générées ?",
+        "answer": "Les forfaits payants incluent des droits d'utilisation commerciale, comme décrit dans les conditions du forfait. Consultez la politique en vigueur avant d'utiliser les chansons générées dans des publicités, des travaux pour des clients ou des sorties monétisées."
+      }
+    ]
+  }
+}

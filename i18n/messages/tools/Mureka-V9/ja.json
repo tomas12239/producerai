@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "title": "Mureka V9 | 楽曲・フック・下書き作成に対応したAI音楽生成ツール",
+    "description": "Mureka V9を使って、プロンプトや歌詞をすばやく楽曲に変換。Mureka V9 Musicのワークフローを探求し、Mureka 9.0 Musicの方向性を比較し、Mureka 9 AI Musicのフレージングをテストし、Mureka V9 AI、Mureka V9 Model、Mureka V9 & O3でより良い下書きを作成しましょう。"
+  },
+  "user": {
+    "sign_in": "ログイン",
+    "sign_out": "ログアウト",
+    "credits": "クレジット",
+    "api_keys": "APIキー",
+    "my_orders": "マイオーダー",
+    "user_center": "ユーザーセンター",
+    "admin_system": "管理システム"
+  },
+  "header": {
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "credits_remaining": "{count} クレジット",
+    "add_credits": "クレジットを追加",
+    "showcase": "ショーケース",
+    "free_credits": "無料クレジット",
+    "free_credits_tooltip_title": "無料クレジットを入手",
+    "free_credits_tooltip_desc": "サインインして{count}の無料クレジットを受け取り、Mureka V9で制作を始めましょう。",
+    "get_more_credits_title": "さらにクレジットを入手",
+    "get_more_credits_desc": "新しいトラックを生成し続けるには、料金プランへお進みください",
+    "claim_now": "今すぐ獲得",
+    "get_free_credits": "{count} クレジットを入手",
+    "for_free": "無料"
+  },
+  "creations": {
+    "login_required_title": "最初にログインしてください",
+    "login_required_description": "ログインして自分の楽曲を表示",
+    "login_button": "ログインページへ"
+  },
+  "sidebar": {
+    "upgrade_plan": "プランをアップグレード",
+    "save_discount": "20%オフ",
+    "upgrade_card_title": "プレミアムを利用可能に",
+    "upgrade_card_description": "より多くの生成、ダウンロード、高度な音楽ツールをアンロック",
+    "upgrade_card_discount": "20%オフ",
+    "upgrade_card_button": "今すぐアップグレード",
+    "credits_card_title": "自分のクレジット",
+    "credits_remaining": "残り {count} クレジット",
+    "credits_card_description": "クレジットを追加して、中断なく曲制作を続けましょう",
+    "credits_card_button": "クレジットをさらに追加",
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "tools": "ツール",
+    "flow_music": "producer ai",
+    "email": "メール",
+    "ai_lyrics_generator": "AI歌詞ジェネレーター",
+    "ai_music_extender": "AI音楽延長ツール"
+  },
+  "banner": {
+    "new_user_title": "新規ユーザーは登録後に無料クレジットを受け取れます",
+    "annual_sale_50": "年間プランは20%お得",
+    "claim_now": "今すぐ獲得",
+    "get_more_credits": "クレジットを追加",
+    "limited_offer": "限定オファー",
+    "spots_left": "残り {count} 枠",
+    "get_50_off_annual": "年間プランで20%節約",
+    "get_50_off_now": "年間割引を獲得"
+  },
+  "sign_modal": {
+    "sign_in_title": "ログイン",
+    "sign_in_description": "アカウントにログイン",
+    "bonus_banner": "今すぐログインして無料クレジットを獲得！",
+    "sign_up_title": "新規登録",
+    "sign_up_description": "アカウントを作成",
+    "email_title": "メール",
+    "email_placeholder": "ここにメールアドレスを入力",
+    "password_title": "パスワード",
+    "password_placeholder": "ここにパスワードを入力",
+    "forgot_password": "パスワードをお忘れですか？",
+    "or": "または",
+    "continue": "続ける",
+    "no_account": "アカウントをお持ちでないですか？",
+    "email_sign_in": "メールアドレスでログイン",
+    "google_sign_in": "Googleでログイン",
+    "github_sign_in": "GitHubでログイン",
+    "close_title": "閉じる",
+    "cancel_title": "キャンセル"
+  },
+  "hero": {
+    "title": "Mureka V9 AI音楽生成ツール",
+    "subtitle": "アイデアをすぐに演奏可能な楽曲に変換するAI音楽生成ツール",
+    "description": "Mureka V9は、歌詞の断片、スタイルノート、ラフなフックから完成度の高いトラックへと移行したいクリエイター向けに設計されています。",
+    "button": "Mureka V9で作成開始",
+    "ai_badge": "Mureka V9 AI",
+    "social_users": "デモ、コンテンツ音源、ソングライターのアイデア出しに使用されています",
+    "banner": "サインインして無料クレジットを取得し、最初のMureka V9セッションを始めましょう。"
+  },
+  "upload": {
+    "title": "Mureka V9で音楽を作成",
+    "description": "作りたい曲を説明し、歌詞があれば貼り付けてください。Mureka V9が使える初稿を作成します。",
+    "change": "クリックしてプロンプトを編集",
+    "prompt": "ここに音楽のアイデアを説明してください",
+    "formats": "ボーカル曲、インストゥルメンタル、デモ用の下書きを作成",
+    "style_label": "ミュージックスタイル",
+    "style_placeholder": "ジャンルや雰囲気を選択...",
+    "elements_label": "追加の方向性（任意）",
+    "elements_placeholder": "例：BPM、ボーカルの音色、楽器、構成、ミックスの質感...",
+    "generating": "Mureka V9のトラックを作成中...",
+    "generate_button": "音楽を生成",
+    "result_title": "あなたのMureka V9トラック",
+    "ai_complete": "Mureka V9 完了",
+    "download": "楽曲をダウンロード",
+    "placeholder_title": "生成されたトラックがここに表示されます",
+    "placeholder_text": "プロンプトを入力し、スタイルを選ぶと、ここでMureka V9の結果をプレビューできます。",
+    "sample_title": "Sample Track",
+    "sample_desc": "生成された音声のプレビューがここに表示されます",
+    "sample_tip": "サンプルを再生して、アレンジ、ボーカルのトーン、フックの質を確認",
+    "error_selection": "プロンプトを入力し、音楽スタイルを選択してください",
+    "prompt_label": "プロンプト",
+    "prompt_placeholder": "例：「感情的なポップバラード。親密なヴァース、広がりのあるコーラス、クリアな女性ボーカル、洗練されたモダンミックス」",
+    "smart_expansion": "スマート拡張",
+    "number_of_images_label": "バリエーション数",
+    "seed_label": "シード値",
+    "seed_placeholder": "-1",
+    "image_style_label": "ミュージックスタイル",
+    "image_style_placeholder": "スタイルを選択...",
+    "additional_details_label": "詳細オプション（任意）",
+    "additional_details_placeholder": "例：プロダクションの参考、アレンジのメモ、感情の流れ、音の質感...",
+    "generate_with_gempix": "音楽を生成",
+    "generate_with_ai_editor": "音楽を生成",
+    "generating_text": "トラックを生成中...",
+    "credits_per_gen": "10クレジット",
+    "tab_edit": "チャットで編集",
+    "tab_t2i": "テキストtoミュージックモード",
+    "t2i_coming": "Mureka V9の作成モードは近日追加予定です。",
+    "tips_title": "より良い結果を得るためのヒント：",
+    "tips_specific": "ジャンル、テンポ、構成、ボーカルの方向性を指定",
+    "tips_composition": "イントロ、ヴァース、プリコーラス、ドロップ、ブリッジ、アウトロなどのセクションを説明",
+    "tips_art_styles": "より絞り込んだ結果が必要な場合は、「Mureka 9.0 Music for cinematic pop」や「Mureka V9 Music for melodic house」のようなフレーズを使ってください",
+    "tips_quality": "「anthemic」「wistful」「club-ready」「minimal」などのムードワードを追加",
+    "generated_image_title": "生成されたトラック",
+    "enter_prompt_error": "プロンプトを入力してください",
+    "upload_image_required": "参照ファイルをアップロードしてください",
+    "login_required": "楽曲を作成するにはログインしてください",
+    "progress_start": "AIがプロンプトを解釈しています...",
+    "progress_15s": "完了まで残り15秒…",
+    "progress_40s": "完了まで残り40秒…",
+    "progress_creating": "AIがトラックを制作しています...",
+    "progress_almost": "まもなく完了です。しばらくお待ちください…",
+    "preview_processing_title": "AIが楽曲を調整中...",
+    "preview_processing_desc": "アレンジとミックスを準備しています。しばらくお待ちください...",
+    "preview_processing_tip": "高速生成を実行中",
+    "upload_image_label": "ファイルをアップロード",
+    "upload_image_click_text": "クリックしてアップロード、またはここにファイルをドラッグ",
+    "upload_image_formats": "対応形式は選択したツールにより異なります。最大5MB",
+    "upload_image_alt": "アップロードファイルのプレビュー",
+    "remove_image": "ファイルを削除",
+    "image_uploaded": "アップロード済み：{filename}",
+    "aspect_ratio_label": "形式",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "トラックのダウンロードに成功しました！",
+    "download_failed": "ダウンロードに失敗しました",
+    "max_images": "最大5ファイルまでアップロードできます",
+    "add_image_progress": "ファイルを追加 {count}/5",
+    "generation_success": "トラックの生成に成功しました！",
+    "generation_failed": "音楽の生成に失敗しました",
+    "generation_failed_retry": "音楽の生成に失敗しました。もう一度お試しください",
+    "file_type_error": "対応ファイルを選択してください",
+    "file_size_error": "ファイルサイズは5MBを超えられません",
+    "upload_success": "ファイルのアップロードが完了しました！",
+    "unknown_filename": "不明",
+    "api_errors": {
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "image_required": "画像のアップロードが必要です",
+      "invalid_data_url": "画像データの形式が無効です",
+      "fetch_image_failed": "画像の取得に失敗しました",
+      "no_image_generated": "画像が生成されませんでした",
+      "invalid_response": "レスポンスの構造が不正です",
+      "no_image_found": "応答に画像が見つかりません",
+      "no_image_data": "応答に画像データがありません",
+      "upload_failed": "アップロードに失敗しました",
+      "insufficient_credits": "クレジットが不足しています",
+      "daily_limit_exceeded": "1日の利用上限に達しました",
+      "generation_failed": "作成に失敗しました。もう一度お試しください",
+      "api_key_missing": "APIキーが設定されていません",
+      "webhook_url_missing": "Webhook URLが設定されていません",
+      "no_task_id": "サービスからタスクIDを取得できませんでした",
+      "suno_api_error": "楽曲作成サービスのエラー",
+      "invalid_api_response": "サービスからのレスポンスが不正です。もう一度お試しください",
+      "download_failed": "作成済みファイルのダウンロードに失敗しました",
+      "r2_upload_failed": "ストレージへのアップロードに失敗しました",
+      "missing_generation_id": "作成IDが必要です",
+      "record_not_found": "作成履歴が見つかりません",
+      "query_failed": "作成ステータスの照会に失敗しました",
+      "missing_task_id": "タスクIDが必要です",
+      "unknown_status": "不明なタスクステータス",
+      "webhook_processing_failed": "Webhookコールバックの処理に失敗しました",
+      "unexpected_output_format": "AIモデルからの出力形式が不正です",
+      "replicate_api_error": "Replicate APIのエラー",
+      "unknown_error": "不明なエラーが発生しました",
+      "sign_in_required": "音楽を生成する前にログインしてください",
+      "lyrics_required": "歌詞から音楽には歌詞が必要です",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。{maxLength}文字以内にしてください。",
+      "style_too_long": "音楽スタイルが長すぎます。{maxLength}文字以内にしてください。",
+      "title_too_long": "タイトルが長すぎます。{maxLength}文字以内にしてください。",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "provider_input_rejected": "音楽サービスがこのリクエストを拒否しました。プロンプトを編集してもう一度お試しください。",
+      "provider_insufficient_quota": "音楽サービスの容量が一時的に不足しています。クレジットは返還されました。",
+      "provider_rate_limited": "音楽サービスが混み合っています。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_unavailable": "音楽サービスは一時的に利用できません。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_bad_response": "音楽サービスから予期しない応答が返されました。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_auth_error": "音楽サービスは一時的に利用できません。後ほどお試しください。クレジットは返還されました。",
+      "provider_missing_task": "音楽サービスからタスク ID が返されませんでした。しばらくしてからお試しください。クレジットは返還されました。"
+    },
+    "credits_per_generation": "1回の作成につき10クレジット",
+    "community_guidelines": "プロンプトと歌詞がコミュニティガイドラインおよび利用規約に準拠していることをご確認ください",
+    "paywall_title": "続行するのに十分なクレジットがありません。今すぐアップグレードすると、年間請求で20%お得です。",
+    "paywall_redirecting": "料金ページへ移動しています…",
+    "advanced_options": "詳細オプション",
+    "advanced_options_description": "Mureka V9がプロンプトを解釈する方法を微調整",
+    "song_title": "タイトル",
+    "song_title_placeholder": "任意：トラックに名前を付ける",
+    "music_styles": "ミュージックスタイル",
+    "music_styles_placeholder": "例：ダンスポップ、オルタナティブR&B、トラップ、インディーフォーク...",
+    "vocal_gender": "ボーカル性別",
+    "random": "ランダム",
+    "male": "男性",
+    "female": "女性",
+    "vocal_random": "ランダム",
+    "vocal_male": "男性",
+    "vocal_female": "女性",
+    "exclude_tags": "除外タグ",
+    "exclude_tags_placeholder": "例：合唱、攻撃的なシンセ、ディストーションギター...",
+    "exclude_tags_description": "避けたいサウンドや要素をモデルに伝えます",
+    "style_weight": "スタイルの強さ",
+    "style_weight_description": "値を大きくすると、ジャンルやプロダクションの手がかりがより明確になります",
+    "creativity": "創造性",
+    "creativity_description": "値を大きくすると、より大胆なメロディとアレンジの選択に寄ります",
+    "audio_consistency": "音声の一貫性",
+    "audio_consistency_description": "値を大きくするほど、より安定したミックスと一貫した音響特性を目指します",
+    "tab_text_to_music": "テキストから音楽",
+    "tab_lyrics_to_music": "歌詞から音楽",
+    "random_btn": "ランダム",
+    "instrumental_only": "インストゥルメンタルのみ",
+    "lyrics_btn": "歌詞",
+    "clear_btn": "Clear",
+    "music_style_label": "ミュージックスタイル",
+    "vocal_label": "Vocal",
+    "lyrics_label": "歌詞",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "生成がタイムアウトしました",
+      "generation_error_service_action": "しばらくしてからもう一度お試しください。",
+      "generation_error_network": "ネットワーク接続に失敗しました",
+      "generation_error_retry_action": "入力を確認してもう一度お試しください。",
+      "generation_error_artist_name": "アーティスト名は拒否される可能性があります",
+      "generation_error_artist_name_action": "特定のアーティスト名ではなく、ジャンル、ムード、サウンドを説明してください。",
+      "generation_error_copyright": "著作権のある歌詞は拒否される可能性があります",
+      "generation_error_copyright_action": "オリジナルの歌詞を使用するか、生成前に歌詞を書き換えてください。",
+      "generation_error_moderation": "このリクエストは生成できませんでした",
+      "generation_error_moderation_action": "プロンプトを編集し、制限されたコンテンツや安全でないコンテンツを避けてください。",
+      "generation_error_service": "音楽サービスは一時的に利用できません",
+      "generation_error_audio_failed": "オーディオ生成に失敗しました",
+      "generation_error_audio_failed_action": "よりシンプルなスタイルで明確なプロンプトをお試しください。",
+      "generation_error_lyrics_empty": "歌詞がないか短すぎます",
+      "generation_error_lyrics_empty_action": "完全な歌詞を追加するか、インストゥルメンタルのみに切り替えてください。",
+      "generation_error_generic": "音楽の生成に失敗しました",
+      "copyright_block_title": "著作権のある歌詞を検出しました",
+      "copyright_block_desc": "生成前にオリジナルの歌詞を使用するか、テキストを書き換えてください。クレジットは消費されません。",
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。短くしてからもう一度お試しください。",
+      "style_too_long": "音楽スタイルが長すぎます。短くしてからもう一度お試しください。",
+      "title_too_long": "タイトルが長すぎます。80文字以内にしてください。",
+      "generation_error_provider_input": "音楽サービスがこのリクエストを拒否しました。",
+      "generation_error_provider_input_action": "プロンプトを編集し、制限された名前や著作権のある歌詞を避けてもう一度お試しください。",
+      "generation_error_provider_quota": "音楽サービスの容量が一時的に不足しています。",
+      "generation_error_provider_quota_action": "クレジットは返還されました。後ほどお試しください。",
+      "generation_error_rate_limited": "音楽サービスが混み合っています。",
+      "generation_error_rate_limited_action": "クレジットは返還されました。少し待ってからもう一度お試しください。",
+      "generation_error_provider_bad_response": "音楽サービスから予期しない応答が返されました。",
+      "generation_error_provider_bad_response_action": "クレジットは返還されました。しばらくしてからお試しください。"
+    },
+    "generation_progress": {
+      "progress_initializing": "音楽生成を初期化中...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "あなたの傑作を作成中...",
+      "progress_ready": "音楽の生成に成功しました！",
+      "progress_starting": "Starting...",
+      "progress_preparing": "リクエストを準備中...",
+      "music_ready_toast": "音楽の準備ができました！",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Mureka V9 Music スタイル",
+    "description": "Mureka V9 Musicは、プロンプトがキーワードの羅列ではなく、プロデューサーノートのように書かれているときに最も力を発揮します。",
+    "styles": [
+      {
+        "name": "ダンスポップ",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Cinematic Score",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "トラップソウル",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "メロディックハウス",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Acoustic Folk",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "シンセバラード",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Lo-fi Chill",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "アンビエントテクスチャ",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Mureka 9.0 Musicの仕組み",
+    "subtitle": "使い方",
+    "description": "Mureka 9.0 Musicは、簡潔なブリーフを書き、制作の方向性を導き、複数の出力を比較することで最大の効果を発揮します。",
+    "steps": {
+      "upload": {
+        "title": "ステップ1：ブリーフを書く",
+        "description": "ジャンル、ムード、BPM、ボーカルの特徴から始めるか、歌詞を貼り付けます。プロンプトが実際のセッションノートのように書かれていると、Mureka 9.0 Musicの結果はさらに良くなる傾向があります。"
+      },
+      "style": {
+        "title": "ステップ2：方向性を調整する",
+        "description": "スタイルコントロール、除外タグ、クリエイティブ設定を使用してトーンを導きます。ここでMureka V9 AIとMureka V9 Modelの手がかりが、アレンジと音響特性を絞り込むのに役立ちます。"
+      },
+      "generate": {
+        "title": "ステップ3：生成して比較する",
+        "description": "生成を実行し、聴き比べて、保持するか修正するかを判断します。優れたMureka 9.0 Musicのワークフローとは、完璧なテイクを待つのではなく、最適なバージョンを素早く選ぶことです。"
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Mureka 9 AI Musicの活用例",
+    "description": "Mureka 9 AI Musicは、ソングライターの下書き、コンテンツ制作、迅速なコンセプトテストに役立ちます。",
+    "uses": {
+      "ecommerce": {
+        "title": "ショート動画のサウンドトラック",
+        "description": "広告、リール、商品クリップ向けのタイトな音楽を構築。Mureka 9 AI Musicは、ライブラリ頼りではなくカスタム感のあるキューが欲しい場合に便利です。"
+      },
+      "restoration": {
+        "title": "プロデューサー向け下書き展開",
+        "description": "ラフなトップラインや歌詞スケッチを、より充実したセクションに変換。Mureka V9 Modelのプロンプトは、コーラスが本当に広がるのかを確認したいときに役立ちます。"
+      },
+      "tryon": {
+        "title": "キャンペーン向けカスタムソング",
+        "description": "ブランド化された瞬間、プレゼンテーション、ローンチ、社内ストーリーテリングのために音楽を作成。ストックトラックではあまりにも一般的に感じられる場合に最適です。"
+      },
+      "background": {
+        "title": "ポッドキャストとYouTubeのテーマ",
+        "description": "Mureka V9 Musicは、チャンネルや番組フォーマットにより特化したイントロ、BGM、繰り返し使えるムードを生成できます。"
+      },
+      "text_editing": {
+        "title": "歌詞から楽曲下書きへ",
+        "description": "あなたの言葉を貼り付けて、メロディとアレンジの中でどのように響くかを聴く。Mureka 9 AI Musicは、録音前にフレージングをテストするのに特に便利です。"
+      },
+      "avatar": {
+        "title": "チーム内のクリエイティブ調整",
+        "description": "Mureka V9 & O3を使用してオプションを比較し、より制作コストのかかる段階に進む前にトーンについての合意を得る。"
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Mureka V9 Model デモトラック",
+    "description": "Mureka V9 Modelがジャンルの移行、ボーカルの強調、アレンジの選択をどのように処理するかをプレビュー。"
+  },
+  "powerful_features": {
+    "title": "クリエイターがMureka V9 AIを使う理由",
+    "description": "Mureka V9 AIは、感情的に一貫性があり、迅速にレビューでき、修正に柔軟な出力が必要な場合に役立ちます。",
+    "features": {
+      "advanced_ai": {
+        "title": "プロンプトから楽曲下書き",
+        "description": "プレーンな言葉のアイデアから始めて、完全な音楽スケッチに変換。Mureka V9 AIは、構造、フックの形状、全体的な方向性を素早く把握したい場合に強力です。"
+      },
+      "vocal_synthesis": {
+        "title": "歌詞、ボーカル、感情表現",
+        "description": "Mureka V9 Musicは、書かれた歌詞がメロディやフレージングとどのように調和するかを聴くのに役立ちます。ライターやクリエイターが感情の輪郭をより速くテストする方法を提供します。"
+      },
+      "audio_export": {
+        "title": "比較のために設計",
+        "description": "Mureka 9 AI Musicは、複数の方向性を生成し、比較し、実際にプロジェクトを前進させるバージョンだけを保持することで、さらに価値が高まります。"
+      },
+      "real_time": {
+        "title": "実際のセッションに十分な速さ",
+        "description": "Mureka V9 AIは、単独の実験としてだけでなく、クリエイティブなレビューループ、ソングライターセッション、コンテンツ計画の中で使用するのに十分な速度です。"
+      },
+      "collaborative": {
+        "title": "幅広いスタイル範囲と制御",
+        "description": "Mureka V9 Modelは、ポップ、エレクトロニック、トラップ、アンビエント、シネマティック、ハイブリッドスタイルに対応し、エネルギー、テクスチャ、構造の詳細にも応答します。"
+      },
+      "commercial_license": {
+        "title": "現役クリエイターに便利",
+        "description": "Mureka V9 & O3のスタイル比較は、チームが迅速なリファレンス、明確なオプション、詳細な制作前の実用的なファーストパスを必要とする場合に役立ちます。"
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Mureka ワークフロー",
+    "title": "Mureka V9 & O3のさまざまな使い方",
+    "description": "Mureka V9 & O3は、最初の結果に固執するのではなく、方向性を��較するのに役立ちます。",
+    "cta_title": "最初のMureka V9トラックを始める",
+    "cta_description": "アイデアを書き、トーンを整え、数分で下書きを生成。",
+    "examples": [
+      {
+        "title": "フックアイデアから始める",
+        "style": "クイック下書き",
+        "description": "最初のフック、ムード、トップラインの方向性だけが必要な場合は、短いプロンプトで十分です。Mureka V9 & O3は、全体のブリーフを書き直さずに異なるクリエイティブな角度を比較できるため、ここで役立ちます。"
+      },
+      {
+        "title": "歌詞から構築",
+        "style": "ソングライターワークフロー",
+        "description": "歌詞を貼り付けて、Mureka V9 Musicにメロディ、フレージング、構造を発展させてもらいます。これは、感情の弧が紙の上を超えて生き残るかどうかを確認したいライターに適しています。"
+      },
+      {
+        "title": "ジャンルと緊張感を制御",
+        "style": "詳細なブリーフ",
+        "description": "Mureka 9.0 Musicを使用して、リズム、シンセのテクスチャ、ボーカルの空間、セクションの動きについてより正確な指示を与えます。プロンプトの小さな調整でも、意味のある異なる結果が得られます。"
+      },
+      {
+        "title": "インストゥルメンタルを生成",
+        "style": "コンテンツ利用",
+        "description": "Mureka 9 AI Musicは、歌詞が会話やナレーションと競合する可能性があるイントロ、アンダースコア、ループ可能なコンテンツ音楽にも適しています。"
+      },
+      {
+        "title": "クリエイティブな分岐を比較",
+        "style": "バージョンテスト",
+        "description": "Mureka V9 Modelのガイダンスは、複数のコーラス、アレンジ、トーンの方向性を単独の出力ではなく並べて比較する場合にさらに有用です。"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Mureka V9 Musicの価格",
+    "description": "Mureka V9で音楽を作成、テスト、ダウンロードする頻度に合わせてプランを選択してください。",
+    "countdown": {
+      "title": "期間限定オファー 残り時間：",
+      "subtitle": "最大級のセールをお見逃しなく！",
+      "hours": "時",
+      "minutes": "分",
+      "seconds": "秒",
+      "limited_offer": "限定オファー",
+      "black_friday_special": "残りあと{count}枠",
+      "save_50_annual": "年間プラン50%OFF"
+    },
+    "offer_banner": {
+      "badge_limited": "期間限定オファー",
+      "badge_active": "有効",
+      "title": "年額プランでお得",
+      "discount": "50%",
+      "subtitle": "期間限定の年間割引でベストプライスを確保。",
+      "social_proof": "10,000人以上のユーザーがProにアップグレード",
+      "rating": "評価4.9/5.0",
+      "live": "配信中",
+      "upgraded_today": "本日{count}人以上がアップグレード",
+      "pill_no_fees": "セットアップ料金不要",
+      "pill_cancel": "いつでも解約可能",
+      "pill_money_back": "30日間返金保証",
+      "cta": "年額プランを取得",
+      "cta_aria": "年額プランに切り替えて価格をスクロール"
+    },
+    "payment": {
+      "title_prefix": "以下で安全にお支払い",
+      "more": "もっと見る"
+    },
+    "annual_badge": {
+      "title": "期間限定：年額請求で20%オフ",
+      "save_tag": "20%オフ"
+    },
+    "yearly_credits": "年間{count}クレジット",
+    "credit_pack": {
+      "credits": "{count}クレジット",
+      "never_expires": "有効期限なし"
+    },
+    "cancel_anytime": "いつでも解約可能",
+    "one_time_description": "都度払い——必要なときにクレジットを購入、クレジットは有効期限なし",
+    "cancel_support_prefix": "サブスクリプションを解約するには、サポートメールにお問い合わせください：",
+    "custom_price_label": "カスタム価格",
+    "credits_per_month": "月別クレジット数",
+    "credits_per_year": "年別クレジット数",
+    "credits_per_week": "週別クレジット数",
+    "songs_per_month": "月別生成曲数",
+    "songs_per_year": "年別生成曲数",
+    "songs_per_week": "週別生成曲数",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "年額",
+        "description": "20%オフ",
+        "label": "20%オフ"
+      },
+      {
+        "name": "monthly",
+        "title": "月額",
+        "description": "都度払い"
+      },
+      {
+        "name": "weekly",
+        "title": "週額",
+        "description": "お試し"
+      },
+      {
+        "name": "one-time",
+        "title": "一回限り",
+        "description": "一回限りの購入"
+      }
+    ],
+    "paywall_notice": "クレジットが不足しています。続行するにはアップグレードしてください——年額プランで20%オフになります。",
+    "save_50": "20%オフ",
+    "plans": [
+      {
+        "title": "フリー",
+        "description": "初期費用なしでMureka V9をお試し",
+        "price": "フリー",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "頻繁に作成する方に最適な年間バリュー",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額1800クレジット",
+          "月額2400曲",
+          "全モデル・ツール統一3クレジット価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "音声アップロード（1トラック最大8分）",
+          "ボーカルリムーバー（標準価格）",
+          "ステムスプリッター（標準価格）",
+          "プライベート生成",
+          "永久クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "優先メールサポート",
+          "無制限同時生成",
+          "その他機能（近日公開）"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": "年間Proではほとんどの機能がわずか3クレジット。ボーカルリムーバーとステムスプリッターは標準価格。"
+      },
+      {
+        "title": "ライト",
+        "description": "定期的な利用のための低コスト年間オプション",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50%OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額300クレジット（400曲）",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "プライベート生成",
+          "365日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時2件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス",
+          "ボーカル除去",
+          "ステム分割"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": "年払いで20%お得"
+      },
+      {
+        "title": "フリー",
+        "description": "無料アカウントで作成を開始",
+        "price": "フリー",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "クリエイター、プロデューサー、アクティブなチーム向け",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額2500クレジット",
+          "全モデル・ツール統一価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "音声アップロード（1トラック最大8分）",
+          "ボーカル除去",
+          "ステム分割",
+          "プライベート生成",
+          "90日クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "優先メールサポート",
+          "無制限同時生成"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "ライト",
+        "description": "ソロクリエイター向けのバランスの取れたプラン",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月800クレジット",
+          "月80回生成",
+          "月160曲",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "プライベート生成",
+          "30日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時2件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "フリー",
+        "description": "無料でワークフローをお試し",
+        "price": "フリー",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "アクティブなクリエイター向けの週間アクセス",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "週間200クレジット",
+          "全モデル・ツール統一価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "ボーカル除去",
+          "ステム分割",
+          "プライベート生成",
+          "14日間クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "同時2件生成"
+        ],
+        "button_title": "今すぐお試し",
+        "tip": ""
+      },
+      {
+        "title": "ライト",
+        "description": "軽量な週間オプション",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "含まれる機能：",
+        "features": [
+          "週間75クレジット",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大2分）",
+          "プライベート生成",
+          "7日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時1件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス"
+        ],
+        "button_title": "今すぐお試し",
+        "tip": ""
+      },
+      {
+        "title": "スターターパッケージ",
+        "description": "偶発的な利用に最適",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "始めるのに最適：",
+        "features": [
+          "AI音楽生成ツール スターターパッケージ",
+          "1,000クレジット",
+          "100回生成",
+          "200曲",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "グロースパッケージ",
+        "description": "プロクリエイターに最適",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "最も人気",
+        "features_title": "スタータープランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール グロースパッケージ",
+          "3000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "プロフェッショナルパッケージ",
+        "description": "企業や大量利用者に最もお得なプラン",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "グロースプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール プロフェッショナルパッケージ",
+          "8000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "ビジネスパッケージ",
+        "description": "企業や大量利用者に最もお得なプラン",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "プロフェッショナルプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール ビジネスパッケージ",
+          "20000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "エンタープライズパッケージ",
+        "description": "チームに最大限の価値を提供",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "ビジネスプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール エンタープライズパッケージ",
+          "100000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "クリエイターがMureka V9 Modelで作るもの",
+    "description": "これらは、クリエイターが迅速な下書き、より良いオプション、明確なクリエイティブ判断を必要とするときにMureka V9 Modelに持ち込む典型的なユースケースです。",
+    "reviews": [
+      {
+        "name": "Emma Chen",
+        "location": "独立系ソングライター",
+        "quote": "Mureka V9 Modelは、歌詞の洗練にもっと時間を費やす前に、コーラスに十分な浮遊感があるかどうかを確認するのに役立ちます。"
+      },
+      {
+        "name": "Alex Wang",
+        "location": "音楽教師",
+        "quote": "授業でMureka V9 AIの例を使っています。生徒は複数のバージョンを比較できると、構造や感情をより早く理解できるからです。"
+      },
+      {
+        "name": "Sofia Rodriguez",
+        "location": "コンテンツクリエイター",
+        "quote": "YouTubeの仕事では、Mureka V9 Musicはストックライブラリを探すよりもクリーンなファーストパスを提供してくれます。"
+      },
+      {
+        "name": "Marcus Zhang",
+        "location": "ゲーム開発者",
+        "quote": "Mureka 9.0 Musicは、ゲームシーンに最終的な方向性を決める前に、いくつかのムードを探るのに役立ちます。"
+      },
+      {
+        "name": "Lily Wu",
+        "location": "ポッドキャストプロデューサー",
+        "quote": "Mureka 9 AI Musicのおかげで、借り物に聞こえることなく、自分の番組に合ったイントロサウンドを簡単に見つけられました。"
+      },
+      {
+        "name": "David Kim",
+        "location": "クリエイティブプロデューサー",
+        "quote": "Mureka V9 & O3は、クライアントが同じコンセプトに対して複数の感情的な方向性を求める場合に、役立つ比較ポイントを提供してくれます。"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Mureka V9 AI よくある質��",
+    "description": "Mureka V9 AIに関する最も一般的な質問への回答。プロンプト、歌詞、速度、Mureka V9 Music、Mureka 9.0 Music、Mureka 9 AI Music、Mureka V9 & O3、Mureka V9 Modelでより良い結果を得る方法について。",
+    "cta_title": "最初のトラックを作成する準備はできましたか？",
+    "cta_description": "プロンプト、歌詞シート、またはラフな曲のアイデアから始めて、そこから生成してください。",
+    "cta_button": "今すぐ音楽を作成",
+    "stats": {
+      "gardens_designed": "作成された曲数",
+      "cities_served": "アクティブユーザー",
+      "design_time": "平均生成時間"
+    },
+    "questions": [
+      {
+        "question": "Mureka V9はどのように動作しますか？",
+        "answer": "Mureka V9は、プロンプト、歌詞、スタイルノートを楽曲やインストゥルメンタルに変換します。ブリーフが明確であればあるほど、Mureka V9 Music、Mureka V9 AI、Mureka V9 Modelはあなたの意図に沿った結果を出せます。"
+      },
+      {
+        "question": "Mureka V9 Musicを無料で試せますか？",
+        "answer": "はい。新規ユーザーは無料クレジットを取得して、アップグレード前にMureka V9 Musicをテストできます。より多くの生成、ダウンロード、商用利用が必要な場合は、有料プランが適しています。"
+      },
+      {
+        "question": "使用するのに制作経験は必要ですか？",
+        "answer": "いいえ。初心者はシンプルなプロンプトから始められ、上級ユーザーはアレンジやサウンドデザインの詳細を含むよりタイトなMureka 9.0 MusicやMureka 9 AI Musicのブリーフを書くことができます。"
+      },
+      {
+        "question": "Mureka V9はどのような種類の音楽を作成できますか？",
+        "answer": "Mureka V9は、ポップ、ダンス、トラップ、シネマティック、インディー、アンビエント、アコースティック、ハイブリッドなサウンドに対応しています。Mureka V9 AIは、テンポ、ムード、楽器編成、ボーカルの振る舞いに関するガイダンスにもよく反応します。"
+      },
+      {
+        "question": "トラックの生成にはどのくらい時間がかかりますか？",
+        "answer": "ほとんどの生成は、キューの負荷とリクエストの複雑さにもよりますが、約30～60秒で完了します。これにより、Mureka 9.0 MusicやMureka V9 & O3は迅速な比較セッションに実用的です。"
+      },
+      {
+        "question": "自分の歌詞を楽曲にできますか？",
+        "answer": "はい。歌詞を貼り付け、スタイルガイダンスを追加し、Mureka V9 Musicにボーカル下書きを構築させます。これはライターにとって最も強力なMureka V9 AIのユースケースの一つです。"
+      },
+      {
+        "question": "生成された音楽をプロジェクトで使用できますか？",
+        "answer": "使用権はあなたのプランとそれに関連するプラットフォームの利用規約によって異なります。Mureka V9 Music、Mureka 9 AI Music、Mureka V9 & O3の出力をクライアントワークや収益化されたコンテンツで使用する前に、それらの条件を確認してください。"
+      },
+      {
+        "question": "どのような音質が期待できますか？",
+        "answer": "出力はデモ、コンテンツ利用、迅速なレビューループを目的としています。プロンプトの明瞭さ、スタイルの複雑さ、Mureka V9 Modelのガイド方法が最終的な仕上がりに影響します。"
+      },
+      {
+        "question": "このページは他のAI音楽ツールとどう違いますか？",
+        "answer": "このページは特にMureka V9のワークフロー（歌詞テスト、楽曲下書き、クリエイティブ比較、Mureka V9 AI、Mureka V9 Model、Mureka V9 & O3のスタイルプロンプトを使用した修正）に焦点を当てて書かれています。"
+      },
+      {
+        "question": "ボーカルのないインストゥルメンタルを作成できますか？",
+        "answer": "はい。Mureka V9 AIまたはMureka 9 AI Musicにインストゥルメンタルを希望することを伝え、ムード、テンポ、楽器編成を説明してください。これはイントロ、アンダースコア、コンテンツ用BGMに適しています。"
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "XでのMureka V9 & O3",
+    "subtitle": "Xで素晴らしいAI生成画像とクリエイターの投稿を発見。カードをクリックして元のツイートを表示。"
+  },
+  "footer": {
+    "brand_description": "Song Maker AIは、プロンプト、歌詞、プロダクションノートから曲、デモ、インストゥルメンタルのアイデアを作るAI音楽ジェネレーターです。",
+    "copyright": "© 2025 • Song Maker AI 無断転載を禁じます。All rights reserved.",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "blog": "ブログ"
+  },
+  "my_credits": {
+    "title": "マイクレジット",
+    "left_tip": "残りクレジット: {left_credits}",
+    "no_credits": "クレジットの記録がありません",
+    "recharge": "チャージ",
+    "table": {
+      "trans_no": "取引番号",
+      "trans_type": "種別",
+      "credits": "クレジット",
+      "updated_at": "更新日時"
+    }
+  },
+  "my_orders": {
+    "title": "マイオーダー",
+    "description": "注文履歴を表示",
+    "no_orders": "注文が見つかりません",
+    "table": {
+      "order_no": "注文番号",
+      "email": "メール",
+      "product_name": "プロダクト",
+      "amount": "金額",
+      "paid_at": "決済日時"
+    }
+  },
+  "my_images": {
+    "title": "生成したトラック",
+    "no_images": "まだ楽曲が作成されていません",
+    "download": "ダウンロード",
+    "copy": "コピー",
+    "generation_date": "生成日時",
+    "theme": "スタイル",
+    "elements": "生成詳細",
+    "credits_used": "使用クレジット",
+    "status": "ステータス"
+  },
+  "blog": {
+    "title": "Mureka V9 Music ブログ - プロンプトのヒント、ワークフローアイデア、ソングライティングノート",
+    "description": "Mureka V9 Music、より強力なMureka 9.0 Musicプロンプト、より良いMureka 9 AI Musicワークフロー、Mureka V9 AIとMureka V9 & O3の比較によるMureka V9 Modelのガイド方法に関する実践的なガイドをお読みください。",
+    "read_more_text": "続きを読む",
+    "featured_post": "注目の記事",
+    "latest_posts": "最新の投稿",
+    "categories": "カテゴリー",
+    "tags": "タグ",
+    "share": "記事を共有",
+    "related_posts": "関連記事"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "try_again": "Try Again",
+    "success": "成功！",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "download": "ダウンロード",
+    "upload": "アップロード",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Cookieのお知らせ",
+      "description": "私たちはお客様の体験を向上させ、ウェブサイトのトラフィックを分析するためにクッキーを使用しています。いつでも設定を管理できます。",
+      "privacy_link": "プライバシーポリシー",
+      "accept_all": "すべて許可",
+      "reject_all": "オプションを拒否",
+      "settings": "クッキーを管理",
+      "saved": "✓ 設定を保存しました"
+    },
+    "settings": {
+      "title": "クッキー設定",
+      "description": "クッキーの設定を管理しましょう。私たちがクッキーを使用して体験を向上させる方法を制御するために、いつでもこれらの設定を変更できます。",
+      "necessary": {
+        "title": "必須クッキー",
+        "description": "これらのクッキーはウェブサイトの基本機能に不可欠であり、無効にすることはできません。",
+        "always_enabled": "常に有効",
+        "purposes": [
+          "ユーザー認証とセッション管理",
+          "ウェブサイトのセキュリティと保護",
+          "基本機能とページナビゲーション",
+          "設定の記憶"
+        ]
+      },
+      "analytics": {
+        "title": "分析用クッキー",
+        "description": "ウェブサイトの使用状況を把握し、ユーザー体験を向上させるためにご協力ください。",
+        "services": [
+          "Google Analytics: ウェブサイトのトラフィックとユーザー行動の分析",
+          "Microsoft Clarity: ユーザー体験とページヒートマップの分析",
+          "Plausible Analytics: プライバシーに配慮したトラフィック統計"
+        ],
+        "data_collected": "収集されるデータ: ページビュー、セッション時間、クリックヒートマップ、デバイス情報（匿名化済み）"
+      },
+      "marketing": {
+        "title": "マーケティング用クッキー",
+        "description": "関連する広告やマーケティングコンテンツを表示するために使用されます。",
+        "purposes": [
+          "Google Ads および Facebook 広告",
+          "リターゲティング広告とパーソナライズされた推奨事項",
+          "広告効果の測定と最適化",
+          "ソーシャルメディア連携機能"
+        ],
+        "retention": "データ保持期間: 最大365日、ユーザーはいつでも同意を撤回できます"
+      },
+      "save_settings": "設定を保存",
+      "reset_all": "すべてのクッキーをリセット",
+      "info": {
+        "title": "詳細を見る",
+        "points": [
+          "クッキーの設定はブラウザに365日間保存されます",
+          "いつでもこれらの設定を変更したり、ブラウザの設定からすべてのクッキーを削除したりできます",
+          "特定のクッキーを無効にすると、ウェブサイトの一部機能に影響が出る場合があります",
+          "ご質問がある場合は、{privacyLink}をご確認いただくか、サポートチームにご連絡ください"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Mureka V9 AI ショーケース",
+    "description": "Mureka V9で作成されたトラックを見て、さまざまなプロンプトがジャンル、ムード、アレンジをどのように形作るかを研究しましょう。",
+    "subtitle": "コミュニティ注目",
+    "gallery_title": "ギャラリー",
+    "gallery_description": "Mureka V9で作成されたコミュニティのトラックを探索",
+    "cta": {
+      "try_now": "今すぐお試し"
+    },
+    "filters": {
+      "all": "すべて",
+      "portrait": "ポートレート",
+      "landscape": "風景",
+      "product": "プロダクト",
+      "creative": "クリエイティブ",
+      "anime": "アニメ"
+    },
+    "gallery": {
+      "try_this": "これを試す",
+      "prompt_label": "プロンプト:",
+      "likes_label": "いいね",
+      "date_label": "日付"
+    },
+    "load_more": "さらに読み込む",
+    "ready_section": {
+      "title": "あなたの傑作を作る準備はできましたか？",
+      "description": "Mureka V9トラックを自分で作成し、より強力なブリーフがMureka V9 AI、Mureka V9 & O3、Mureka 9.0 Music、Mureka 9 AI Musicの結果をどのように押し上げるか体験してください。",
+      "button": "作成を始める"
+    }
+  },
+  "pricing_faq": {
+    "title": "よくある質問",
+    "description": "料金プランとクレジットシステムに関するよくある質問の回答をご覧いただけます",
+    "support": {
+      "title": "他にご質問がありますか？お気軽にお問い合わせください",
+      "description": "お探しの回答が見つかりませんか？サポートチームが喜んでお手伝いします。"
+    },
+    "questions": [
+      {
+        "question": "クレジットとは何で、どのように機能しますか？",
+        "answer": "クレジットは、音楽の生成やプラットフォーム上の対応ツールの利用時に消費されます。サブスクリプションのクレジットは請求サイクルごとに補充され、買い切りのクレジットパックは有効期限がありません。"
+      },
+      {
+        "question": "プランはいつでも変更できますか？",
+        "answer": "はい、いつでもプランのアップグレードまたはダウングレードが可能です。アップグレードは即時に適用されますが、ダウングレードは次の請求サイクルから有効になります。現在保有しているクレジットは引き続き利用可能です。"
+      },
+      {
+        "question": "未使用のクレジットは翌月に繰り越されますか？",
+        "answer": "月額プランのクレジットは翌月に繰り越されません。年額プランのクレジットはサブスクリプション期間全体で有効です。一度購入するクレジットパックは期限切れになりません。実際の利用ニーズに基づいてプランを選択することをお勧めします。"
+      },
+      {
+        "question": "対応している支払い方法は何ですか？",
+        "answer": "Stripeを通じてクレジットカード、デビットカード、その他各種のお支払い方法に対応しています。すべてのお支払いは信頼できる決済パートナーを通じて安全に処理されます。"
+      },
+      {
+        "question": "サブスクリプションはいつでも解約できますか？",
+        "answer": "はい、いつでもサブスクリプションを解約できます。現在の請求期間の終了までプランの特典にアクセスし続けることができます。解約に関するサポートが必要な場合は、サポートチームにお問い合わせください。"
+      },
+      {
+        "question": "月額プランと年額プランの違いは何ですか？",
+        "answer": "年間プランは大幅にお得で、月額請求と比べて最大20%割引です。月額プランは毎月の契約で柔軟性を重視し、年間プランは長期的にご利用いただく方により高い価値を提供します。"
+      },
+      {
+        "question": "一度購入するクレジットパックはどのように機能しますか？",
+        "answer": "定期的な月額クレジットが不要な場合、一度購入するクレジットパックは最適です。一度支払うだけで、期限切れしないクレジットを入手できます。これは不定期に利用する方や、サブスクリプションなしでサービスを試したい方に最適です。"
+      },
+      {
+        "question": "クレジットを使い切った場合はどうなりますか？",
+        "answer": "クレジットを使い切った場合、サブスクリプションプランの場合は次の請求サイクルを待つか、追加の一度購入するクレジットパックを購入できます。プランをアップグレードしてより多くの月額クレジットを取得することも可能です。"
+      },
+      {
+        "question": "隠し料金はありますか？",
+        "answer": "いいえ、隠し料金はありません。表示されている価格がそのままお支払いいただく金額です。すべての税額と処理手数料は、購入を完了する前のチェックアウト時に明確に表示されます。"
+      },
+      {
+        "question": "生成した楽曲は商用利用できますか？",
+        "answer": "有料プランには、プラン規約に記載のとおり商用利用権が含まれます。生成した楽曲を広告、クライアントワーク、収益化リリースで使用する前に、最新のポリシーをご確認ください。"
+      }
+    ]
+  }
+}

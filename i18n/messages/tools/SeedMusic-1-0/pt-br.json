@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Planos Anuais Economizam 20%",
+    "claim_now": "Resgatar Agora",
+    "get_50_off_annual": "Economize 20% nos planos anuais",
+    "get_50_off_now": "Aproveite Economias Anuais",
+    "get_more_credits": "Adicionar mais créditos",
+    "limited_offer": "Oferta Limitada",
+    "new_user_title": "Novos usuários recebem créditos gratuitos após o cadastro.",
+    "spots_left": "{count} vagas restantes"
+  },
+  "blog": {
+    "categories": "Categorias",
+    "description": "Leia guias práticos sobre o Mubert Music, melhores prompts para o Gerador de Música com IA Mubert e fluxos de trabalho mais eficazes de Texto para Música com IA Mubert para criadores e editores.",
+    "featured_post": "Artigo em destaque",
+    "latest_posts": "Publicações Recentes",
+    "read_more_text": "Ler Mais",
+    "related_posts": "Artigos relacionados",
+    "share": "Compartilhar Artigo",
+    "tags": "Etiquetas",
+    "title": "Blog do Mubert Music - Dicas de Prompts, Fluxos de Trabalho para Criadores e Ideias de Áudio"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "delete": "Excluir",
+    "download": "Baixar",
+    "edit": "Editar",
+    "error": "Algo deu errado",
+    "filter": "Filtro",
+    "loading": "Carregando...",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "save": "Salvar",
+    "search": "Pesquisar",
+    "sort": "Ordenar",
+    "success": "Sucesso!",
+    "try_again": "Tentar Novamente",
+    "upload": "Enviar",
+    "view": "Visualizar"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Aceitar Todos",
+      "description": "Usamos cookies para melhorar sua experiência e analisar o tráfego do site. Você pode gerenciar suas preferências a qualquer momento.",
+      "privacy_link": "Política de Privacidade",
+      "reject_all": "Recusar (Opcional)",
+      "saved": "✓ Configurações salvas",
+      "settings": "Gerenciar Cookies",
+      "title": "🍪 Aviso de Cookies"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Dados coletados: Visualizações de página, duração da sessão, mapas de calor de cliques, informações do dispositivo (anonimizadas)",
+        "description": "Ajude-nos a entender como o site é usado para melhorar a experiência do usuário.",
+        "services": [
+          "Google Analytics: Análise de tráfego do site e comportamento do usuário",
+          "Microsoft Clarity: Análise de experiência do usuário e mapas de calor da página",
+          "Plausible Analytics: Estatísticas de Tráfego Amigáveis à Privacidade"
+        ],
+        "title": "Cookies de análise"
+      },
+      "description": "Gerencie suas preferências de cookies. Você pode alterar essas configurações a qualquer momento para controlar como usamos os cookies para melhorar sua experiência.",
+      "info": {
+        "points": [
+          "Suas preferências de cookies são salvas no seu navegador por 365 dias",
+          "Você pode alterar essas configurações a qualquer momento ou limpar todos os cookies por meio das configurações do seu navegador.",
+          "Desativar certos cookies pode afetar algumas funcionalidades do site",
+          "Se você tiver alguma dúvida, confira nosso {privacyLink} ou entre em contato com nossa equipe de suporte"
+        ],
+        "title": "Saiba Mais"
+      },
+      "marketing": {
+        "description": "Usado para exibir anúncios e conteúdo de marketing relevantes.",
+        "purposes": [
+          "Anúncios do Google e do Facebook",
+          "Anúncios de retargeting e recomendações personalizadas",
+          "Medição e otimização da eficácia da publicidade",
+          "Recursos de integração com redes sociais"
+        ],
+        "retention": "Retenção de dados: Máximo de 365 dias, os usuários podem retirar o consentimento a qualquer momento",
+        "title": "Cookies de Marketing"
+      },
+      "necessary": {
+        "always_enabled": "Sempre ativado",
+        "description": "Esses cookies são essenciais para o funcionamento básico do site e não podem ser desativados.",
+        "purposes": [
+          "Autenticação de usuário e gerenciamento de sessão",
+          "Segurança e Proteção do Site",
+          "Funcionalidade básica e navegação pelas páginas",
+          "Lembrando suas configurações de preferência"
+        ],
+        "title": "Cookies Necessários"
+      },
+      "reset_all": "Redefinir Todos os Cookies",
+      "save_settings": "Salvar Configurações",
+      "title": "Configurações de Cookies"
+    }
+  },
+  "creations": {
+    "login_button": "Ir para o Login",
+    "login_required_description": "Faça login para ver suas obras musicais",
+    "login_required_title": "Por favor, faça login primeiro"
+  },
+  "faq": {
+    "cta_button": "Crie Música com SeedMusic 1.0",
+    "cta_description": "Escreva um prompt, cole as suas letras e gere a sua primeira canção com IA em segundos.",
+    "cta_title": "Experimente o SeedMusic 1.0 Gratuitamente",
+    "description": "Respostas sobre o SeedMusic 1.0, como usar esse gerador de música com IA e gerador de canções com IA gratuitos, e o que você pode criar.",
+    "questions": [
+      {
+        "answer": "Você pode começar com créditos gratuitos neste site e gerar músicas imediatamente. Planos pagos oferecem mais gerações e recursos extras.",
+        "question": "O SeedMusic 1.0 é gratuito?"
+      },
+      {
+        "answer": "Você pode criar pop, hip hop, lo-fi, rock, eletrônico, cinematográfico, R&B e muito mais — canções com vocais, instrumentais, beats ou música de fundo.",
+        "question": "Que tipo de música posso fazer com o SeedMusic 1.0?"
+      },
+      {
+        "answer": "Sim. Use o modo de canção e escreva um prompt ou cole suas letras. O SeedMusic 1.0 irá gerar uma canção completa com vocais de IA no estilo que você escolher.",
+        "question": "Posso fazer músicas com vocais?"
+      },
+      {
+        "answer": "Sim. Mude para o modo instrumental para criar música de fundo com IA, beats, loops e faixas cinematográficas sem vocais.",
+        "question": "Posso fazer instrumentais e música de fundo?"
+      },
+      {
+        "answer": "A maioria das músicas é gerada em menos de um minuto. Você pode ouvir, baixar, alterar o prompt e tentar novamente imediatamente.",
+        "question": "Quanto tempo leva para gerar uma canção?"
+      },
+      {
+        "answer": "Sim. Você pode baixar suas canções geradas como arquivos de áudio e usá-los em seus projetos.",
+        "question": "Posso baixar as minhas músicas?"
+      },
+      {
+        "answer": "Sim. Músicas feitas com o SeedMusic 1.0 podem ser usadas em vídeos, conteúdos de redes sociais e projetos pessoais. Consulte seu plano para detalhes sobre uso comercial.",
+        "question": "Posso usar a música no YouTube ou no TikTok?"
+      },
+      {
+        "answer": "O uso comercial depende do seu plano e dos termos da licença. Revise a política atual antes de usar músicas em anúncios, trabalhos para clientes ou conteúdos pagos.",
+        "question": "Posso usar o SeedMusic 1.0 em projetos comerciais?"
+      },
+      {
+        "answer": "Inclua o gênero, o clima, o ritmo e o propósito da música. Por exemplo: \"música pop animada com vocais femininos sobre o verão.\"",
+        "question": "Como eu escrevo um bom prompt?"
+      },
+      {
+        "answer": "Não. Basta descrever o que você quer em inglês simples e a IA cuida do resto. Não são necessários instrumentos ou softwares.",
+        "question": "Preciso de habilidades musicais para usá-lo?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Estilos de Música",
+      "design_time": "Geração rápida",
+      "gardens_designed": "Canções Criadas"
+    },
+    "title": "SeedMusic 1.0 FAQ"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "SeedMusic 1.0 é um gerador de música com IA e um gerador de canções com IA gratuitos que transforma prompts de texto e letras em canções com vocais, instrumentais e beats. Crie música online em segundos.",
+    "copyright": "© 2025 • Gerador de Canções com IA Todos os direitos reservados.",
+    "privacy_policy": "Política de Privacidade",
+    "terms_of_service": "Termos de Serviço"
+  },
+  "garden_styles": {
+    "description": "O SeedMusic 1.0 pode gerar músicas e canções em vários gêneros. Escolha um estilo que se encaixe na faixa que você quer criar.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Fluxo Ambiental"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Construção Cinematográfica"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Future Bass"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Deep House"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Lo-fi Calm"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Animado Corporativo"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Pista de fundo para podcasts"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Eletrônica Minimalista"
+      }
+    ],
+    "title": "Estilos Musicais para o SeedMusic 1.0"
+  },
+  "header": {
+    "add_credits": "Adicionar Créditos",
+    "claim_now": "Resgatar Agora",
+    "credits_remaining": "{count} Créditos",
+    "for_free": "De Graça",
+    "free_credits": "Créditos Gratuitos",
+    "free_credits_tooltip_desc": "Entre para resgatar {count} Créditos Gratuitos e comece a criar com Mubert.",
+    "free_credits_tooltip_title": "Ganhar Créditos Grátis",
+    "get_free_credits": "Obtenha {count} créditos",
+    "get_more_credits_desc": "Acesse a página de Preços para continuar gerando novas faixas.",
+    "get_more_credits_title": "Obter Mais Créditos",
+    "home": "Início",
+    "my_creations": "Minhas Criações",
+    "showcase": "Destaque"
+  },
+  "hero": {
+    "ai_badge": "SeedMusic 1.0",
+    "banner": "Faça login para resgatar créditos gratuitos e começar a produzir música com o SeedMusic 1.0.",
+    "button": "Experimente o SeedMusic 1.0 Gratuitamente",
+    "description": "SeedMusic 1.0 é um gerador de música com IA e um gerador de canções com IA gratuitos que transforma suas palavras em música. Digite um prompt, cole algumas letras ou descreva o clima — e obtenha uma faixa completa com vocais e instrumentais em segundos.",
+    "social_users": "usado por criadores de música, compositores e criadores de conteúdo para geração de música com IA",
+    "subtitle": "Crie canções completas, instrumentais, beats e música de fundo a partir de prompts de texto e letras com o SeedMusic 1.0.",
+    "title": "SeedMusic 1.0: Gerador de Música com IA Gratuito Online | Gerador de Canções com IA"
+  },
+  "how_it_works": {
+    "description": "Três passos fáceis para fazer músicas com IA. Nenhuma experiência ou equipamento necessário.",
+    "steps": {
+      "generate": {
+        "description": "Clique em gerar e obtenha uma música completa em segundos. Ouça, baixe ou altere o prompt e tente novamente.",
+        "title": "Crie sua canção"
+      },
+      "style": {
+        "description": "Escolha o modo de canção com vocais ou o modo de batida instrumental. Selecione um gênero e ajuste o clima e o som.",
+        "title": "Escolha seu estilo"
+      },
+      "upload": {
+        "description": "Digite o tipo de música que você deseja — inclua gênero, clima e andamento. Ou cole suas próprias letras para uma canção personalizada.",
+        "title": "Escreva um prompt ou letras"
+      }
+    },
+    "subtitle": "Como funciona",
+    "title": "Como Criar Música com SeedMusic 1.0"
+  },
+  "metadata": {
+    "description": "SeedMusic 1.0 é um gerador de música com IA e um gerador de canções com IA gratuitos. Transforme prompts de texto e letras em canções completas com vocais, instrumentais, beats e música de fundo online.",
+    "title": "SeedMusic 1.0: modelo de música com IA para criar canções"
+  },
+  "music_gallery": {
+    "description": "Ouça o que o SeedMusic 1.0 pode criar — desde músicas com vocais até instrumentais e beats.",
+    "title": "Exemplos de Canções do SeedMusic 1.0"
+  },
+  "my_credits": {
+    "left_tip": "Créditos restantes: {left_credits}",
+    "no_credits": "Nenhum registro de créditos",
+    "recharge": "Recarregar",
+    "table": {
+      "credits": "Créditos",
+      "trans_no": "Número de transação",
+      "trans_type": "Tipo",
+      "updated_at": "Atualizado Em"
+    },
+    "title": "Meus Créditos"
+  },
+  "my_images": {
+    "copy": "Copiar",
+    "credits_used": "Créditos utilizados",
+    "download": "Baixar",
+    "elements": "Detalhes da Geração",
+    "generation_date": "Gerado",
+    "no_images": "Ainda não foram criadas músicas",
+    "status": "Status",
+    "theme": "Estilo",
+    "title": "Minhas Faixas Geradas"
+  },
+  "my_orders": {
+    "description": "Veja seu histórico de pedidos",
+    "no_orders": "Nenhum pedido encontrado",
+    "table": {
+      "amount": "Valor",
+      "email": "E-mail",
+      "order_no": "Número do pedido",
+      "paid_at": "Pago em",
+      "product_name": "Produto"
+    },
+    "title": "Meus Pedidos"
+  },
+  "popular_uses": {
+    "description": "Crie canções, beats, música de fundo e faixas instrumentais a partir de texto ou letras em segundos.",
+    "title": "O Que Você Pode Fazer com o SeedMusic 1.0",
+    "uses": {
+      "avatar": {
+        "description": "Altere o seu prompt e gere novamente. Compare os resultados até que a música soe como você quer.",
+        "title": "Tente Versões Diferentes"
+      },
+      "background": {
+        "description": "Gere faixas de fundo para vídeos, podcasts, YouTube e conteúdos de redes sociais em qualquer gênero.",
+        "title": "Criar música de fundo"
+      },
+      "ecommerce": {
+        "description": "Digite algumas palavras sobre a música que você quer e o SeedMusic 1.0 transforma isso em uma faixa completa com vocais.",
+        "title": "Crie Canções a Partir de Texto"
+      },
+      "restoration": {
+        "description": "Cole as suas próprias letras e obtenha uma música completa com melodia, vocais e produção que combinam com as suas palavras.",
+        "title": "Transforme Letras em Música"
+      },
+      "text_editing": {
+        "description": "Descreva o clima, o gênero e o tempo. A IA cria uma canção personalizada com base na sua descrição.",
+        "title": "Gerar Música a partir de Prompts"
+      },
+      "tryon": {
+        "description": "Crie beats, instrumentais e faixas de ritmo a partir de um prompt simples. Não são necessárias amostras ou loops.",
+        "title": "Criar beats instrumentais"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "Use o SeedMusic 1.0 como um gerador de texto para música com IA gratuito, um gerador de canções com IA a partir de letras e um gerador de batidas com IA, tudo em um só lugar.",
+    "features": {
+      "advanced_ai": {
+        "description": "Descreva a canção, o clima ou o gênero que você deseja. O SeedMusic 1.0 transforma seu texto em uma faixa completa com vocais e melodia.",
+        "title": "Gerador de Texto para Música com IA"
+      },
+      "audio_export": {
+        "description": "Crie canções com vocais de IA em pop, hip hop, R&B, rock e muito mais. Escolha uma voz masculina, feminina ou deixe a IA escolher a voz.",
+        "title": "Gerador de Canções com IA com Vocais"
+      },
+      "collaborative": {
+        "description": "Gere músicas diretamente no seu navegador com créditos gratuitos. Não é necessário baixar ou instalar nada.",
+        "title": "Gerador de Música com IA Gratuito Online"
+      },
+      "commercial_license": {
+        "description": "O uso comercial depende do plano e dos termos da licença. Verifique seu plano antes de publicar canções em vídeos, anúncios ou trabalhos para clientes.",
+        "title": "Uso Comercial"
+      },
+      "real_time": {
+        "description": "Mude para o modo instrumental e crie batidas, música de fundo ou faixas cinematográficas. Não é necessário amostras ou loops.",
+        "title": "Gerador de Beats e Instrumentais com IA"
+      },
+      "vocal_synthesis": {
+        "description": "Cole suas próprias letras e obtenha uma canção completa com vocais de IA que segue suas palavras e combina com o clima que você escolher.",
+        "title": "Gerador de Canções com IA a Partir de Letras"
+      }
+    },
+    "title": "Recursos do SeedMusic 1.0"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Economize 20%",
+      "title": "Tempo limitado: Economize 20% com faturamento anual"
+    },
+    "cancel_anytime": "Cancelar a qualquer momento",
+    "cancel_support_prefix": "Cancelar assinatura, entre em contato com o e-mail de suporte:",
+    "countdown": {
+      "black_friday_special": "Apenas {count} vagas restantes",
+      "hours": "h",
+      "limited_offer": "Oferta Limitada",
+      "minutes": "min",
+      "save_50_annual": "Ganhe 50% de desconto no plano anual",
+      "seconds": "seg",
+      "subtitle": "Não perca a nossa maior promoção!",
+      "title": "Oferta por Tempo Limitado Termina Em:"
+    },
+    "credit_pack": {
+      "credits": "{count} créditos",
+      "never_expires": "Nunca expira"
+    },
+    "credits_per_month": "CRÉDITOS POR MÊS",
+    "credits_per_week": "CRÉDITOS POR SEMANA",
+    "credits_per_year": "CRÉDITOS POR ANO",
+    "custom_price_label": "Preço Personalizado",
+    "description": "Escolha o plano que se adapta à frequência com que você cria, testa e baixa músicas com o Mubert.",
+    "groups": [
+      {
+        "description": "Economize 20%",
+        "label": "Economize 20%",
+        "name": "yearly",
+        "title": "Anualmente"
+      },
+      {
+        "description": "Pague conforme usa",
+        "name": "monthly",
+        "title": "Mensal"
+      },
+      {
+        "description": "Experimente",
+        "name": "weekly",
+        "title": "Semanal"
+      },
+      {
+        "description": "Compra Única",
+        "name": "one-time",
+        "title": "Uma Vez"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Ativo",
+      "badge_limited": "Oferta por Tempo Limitado",
+      "cta": "Obter Plano Anual",
+      "cta_aria": "Mude para o plano anual e role até a seção de preços",
+      "discount": "50%",
+      "live": "AO VIVO",
+      "pill_cancel": "Cancelar a qualquer momento",
+      "pill_money_back": "Reembolso em 30 dias",
+      "pill_no_fees": "Sem taxas de instalação",
+      "rating": "Avaliação de 4,9/5,0",
+      "social_proof": "Junte-se aos mais de 10.000 usuários que atualizaram para o plano Pro",
+      "subtitle": "Garanta o melhor preço com nosso desconto anual por tempo limitado.",
+      "title": "Economize nos Planos Anuais",
+      "upgraded_today": "Mais de {count} atualizaram hoje"
+    },
+    "one_time_description": "Pague conforme usar — compre créditos quando precisar, os créditos nunca expiram",
+    "payment": {
+      "more": "Mais",
+      "title_prefix": "Pague de forma segura com"
+    },
+    "paywall_notice": "Créditos insuficientes. Atualize agora para continuar — os planos anuais economizam 20%.",
+    "plans": [
+      {
+        "button_title": "Começar Agora",
+        "description": "Experimente o Mubert sem pagar nada de antemão",
+        "features": [
+          "10 créditos",
+          "Texto e Letras para Música com IA",
+          "Estender Música",
+          "Fila de geração compartilhada",
+          "Gerações Públicas",
+          "Rolagem de Letras",
+          "Compartilhamento de Música",
+          "Armazenamento em nuvem por 7 dias"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "yearly",
+        "label": "Grátis",
+        "not_included": [
+          "Licença Comercial",
+          "Acesso aos modelos mais recentes",
+          "Enviar música para estender",
+          "Cover de música",
+          "Gerador de Letras de Músicas com IA",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (indisponível)",
+          "Baixar MP3/WAV",
+          "Suporte por E-mail Prioritário"
+        ],
+        "not_included_title": "Não incluído:",
+        "price": "Grátis",
+        "tip": "",
+        "title": "Grátis",
+        "unit": ""
+      },
+      {
+        "button_title": "Inscreva-se agora",
+        "description": "Melhor custo-benefício anual para criadores frequentes",
+        "features": [
+          "1800 créditos por mês",
+          "2400 músicas por mês",
+          "Preço unificado para todos os modelos e ferramentas, com 3 créditos",
+          "Acesso aos modelos mais recentes",
+          "Texto e Letras para Música com IA",
+          "Gerador de Letras de Músicas com IA",
+          "Estender e fazer cover de música",
+          "Enviar música para estender",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (até 8 minutos por faixa)",
+          "Removedor de Vozes (preço padrão)",
+          "Separador de Voz e Instrumentos (preço padrão)",
+          "Gerações Privadas",
+          "Armazenamento em nuvem permanente",
+          "Baixar MP3 e WAV",
+          "Licença Comercial",
+          "Suporte por E-mail Prioritário",
+          "Gerações simultâneas ilimitadas",
+          "Mais recursos (em breve)"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "yearly",
+        "label": "Melhor Custo-Benefício",
+        "price": "$29,99",
+        "tip": "A maioria dos recursos custa apenas 3 créditos com o Plano Anual Pro; o Removedor de Vocais e o Separador de Stems usam preços padrão.",
+        "title": "Pro",
+        "unit": "/mês+"
+      },
+      {
+        "button_title": "Inscreva-se agora",
+        "description": "Uma opção anual com custo reduzido para uso regular",
+        "features": [
+          "300 créditos por mês (400 músicas)",
+          "Acesso aos modelos mais recentes",
+          "Texto e Letras para Música com IA",
+          "Gerador de Letras de Músicas com IA",
+          "Estender e fazer cover de música",
+          "Enviar música para estender",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (até 4 minutos por faixa)",
+          "Gerações Privadas",
+          "Armazenamento em nuvem por 365 dias",
+          "Baixar MP3",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "yearly",
+        "label": "50% DE DESCONTO",
+        "not_included": [
+          "Baixar WAV",
+          "Suporte por E-mail Prioritário",
+          "Licença Comercial",
+          "Removedor de Vozes",
+          "Separador de Stems"
+        ],
+        "not_included_title": "Não incluído:",
+        "price": "R$7,99",
+        "tip": "Economize 20% com faturamento anual",
+        "title": "Lite",
+        "unit": "/mês"
+      },
+      {
+        "button_title": "Começar Agora",
+        "description": "Comece a criar com uma conta gratuita",
+        "features": [
+          "10 créditos",
+          "Texto e Letras para Música com IA",
+          "Estender Música",
+          "Fila de geração compartilhada",
+          "Gerações Públicas",
+          "Rolagem de Letras",
+          "Compartilhamento de Música",
+          "Armazenamento em nuvem por 7 dias"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "monthly",
+        "label": "Grátis",
+        "not_included": [
+          "Licença Comercial",
+          "Acesso aos modelos mais recentes",
+          "Enviar música para estender",
+          "Cover de música",
+          "Gerador de Letras de Músicas com IA",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (indisponível)",
+          "Baixar MP3/WAV",
+          "Suporte por E-mail Prioritário"
+        ],
+        "not_included_title": "Não incluído:",
+        "price": "Grátis",
+        "tip": "",
+        "title": "Grátis",
+        "unit": ""
+      },
+      {
+        "button_title": "Inscreva-se agora",
+        "description": "Para criadores, editores e equipes ativas",
+        "features": [
+          "2500 créditos por mês",
+          "Preço unificado para todos os modelos e ferramentas",
+          "Acesso aos modelos mais recentes",
+          "Texto e Letras para Música com IA",
+          "Gerador de Letras de Músicas com IA",
+          "Estender e fazer cover de música",
+          "Enviar música para estender",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (até 8 minutos por faixa)",
+          "Removedor de Vozes",
+          "Separador de Stems",
+          "Gerações Privadas",
+          "Armazenamento em nuvem por 90 dias",
+          "Baixar MP3 e WAV",
+          "Licença Comercial",
+          "Suporte por E-mail Prioritário",
+          "Gerações simultâneas ilimitadas"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "monthly",
+        "label": "Melhor Custo-Benefício",
+        "price": "$29,90",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/mês+"
+      },
+      {
+        "button_title": "Inscreva-se agora",
+        "description": "Um plano equilibrado para criadores individuais",
+        "features": [
+          "800 créditos por mês",
+          "80 gerações por mês",
+          "160 músicas por mês",
+          "Acesso aos modelos mais recentes",
+          "Texto e Letras para Música com IA",
+          "Gerador de Letras de Músicas com IA",
+          "Estender e fazer cover de música",
+          "Enviar música para estender",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (até 4 minutos por faixa)",
+          "Gerações Privadas",
+          "Armazenamento em nuvem por 30 dias",
+          "Baixar MP3",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "monthly",
+        "not_included": [
+          "Baixar WAV",
+          "Suporte por E-mail Prioritário",
+          "Licença Comercial"
+        ],
+        "not_included_title": "Não incluído:",
+        "price": "$9,90",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/mês"
+      },
+      {
+        "button_title": "Começar Agora",
+        "description": "Teste o fluxo de trabalho gratuitamente",
+        "features": [
+          "10 créditos",
+          "Texto e Letras para Música com IA",
+          "Estender Música",
+          "Fila de geração compartilhada",
+          "Gerações Públicas",
+          "Rolagem de Letras",
+          "Compartilhamento de Música",
+          "Armazenamento em nuvem por 7 dias"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "weekly",
+        "label": "Grátis",
+        "not_included": [
+          "Licença Comercial",
+          "Acesso aos modelos mais recentes",
+          "Enviar música para estender",
+          "Cover de música",
+          "Gerador de Letras de Músicas com IA",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (indisponível)",
+          "Baixar MP3/WAV",
+          "Suporte por E-mail Prioritário"
+        ],
+        "not_included_title": "Não incluído:",
+        "price": "Grátis",
+        "tip": "",
+        "title": "Grátis",
+        "unit": ""
+      },
+      {
+        "button_title": "Experimente Agora",
+        "description": "Acesso semanal para criadores ativos",
+        "features": [
+          "200 créditos por semana",
+          "Preço unificado para todos os modelos e ferramentas",
+          "Acesso aos modelos mais recentes",
+          "Texto e Letras para Música com IA",
+          "Gerador de Letras de Músicas com IA",
+          "Estender e fazer cover de música",
+          "Enviar música para estender",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (até 4 minutos por faixa)",
+          "Removedor de Vozes",
+          "Separador de Stems",
+          "Gerações Privadas",
+          "Armazenamento em nuvem por 14 dias",
+          "Baixar MP3 e WAV",
+          "Licença Comercial",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "weekly",
+        "label": "Melhor Custo-Benefício",
+        "price": "R$7,99",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/semana+"
+      },
+      {
+        "button_title": "Experimente Agora",
+        "description": "Uma opção leve semanal",
+        "features": [
+          "75 créditos por semana",
+          "Acesso aos modelos mais recentes",
+          "Texto e Letras para Música com IA",
+          "Gerador de Letras de Músicas com IA",
+          "Estender e fazer cover de música",
+          "Enviar música para estender",
+          "Adicionar Faixas de Música",
+          "Upload de áudio (até 2 minutos por faixa)",
+          "Gerações Privadas",
+          "Armazenamento em nuvem por 7 dias",
+          "Baixar MP3",
+          "1 geração simultânea"
+        ],
+        "features_title": "O que está incluso:",
+        "group": "weekly",
+        "not_included": [
+          "Baixar WAV",
+          "Suporte por E-mail Prioritário",
+          "Licença Comercial"
+        ],
+        "not_included_title": "Não incluído:",
+        "price": "$2,99",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/semana"
+      },
+      {
+        "button_title": "Compre Agora",
+        "description": "Perfeito para uso ocasional",
+        "features": [
+          "Pacote de Créditos Inicial",
+          "1000 créditos",
+          "100 gerações",
+          "200 músicas",
+          "Crie músicas e instrumentais",
+          "Downloads ilimitados de faixas",
+          "Histórico Permanente de Gerações"
+        ],
+        "features_title": "Perfeito para começar:",
+        "group": "one-time",
+        "price": "$20,00",
+        "tip": "",
+        "title": "Pacote Inicial"
+      },
+      {
+        "button_title": "Compre Agora",
+        "description": "Ideal para criadores profissionais",
+        "features": [
+          "Pacote de créditos de crescimento",
+          "3000 créditos",
+          "Crie músicas e instrumentais",
+          "Downloads ilimitados de faixas",
+          "Histórico Permanente de Gerações"
+        ],
+        "features_title": "Tudo do pacote Inicial, além de:",
+        "group": "one-time",
+        "label": "Mais Popular",
+        "price": "R$50,00",
+        "tip": "",
+        "title": "Pacote Growth"
+      },
+      {
+        "button_title": "Compre Agora",
+        "description": "Melhor custo-benefício para empresas e usuários intensivos",
+        "features": [
+          "Pacote de créditos profissional",
+          "8000 créditos",
+          "Crie músicas e instrumentais",
+          "Downloads ilimitados de faixas",
+          "Histórico Permanente de Gerações",
+          "Licença de Uso Comercial"
+        ],
+        "features_title": "Tudo do pacote de Crescimento, além de:",
+        "group": "one-time",
+        "price": "R$100,00",
+        "tip": "",
+        "title": "Pacote Profissional"
+      },
+      {
+        "button_title": "Compre Agora",
+        "description": "Melhor custo-benefício para empresas e usuários intensivos",
+        "features": [
+          "Pacote de créditos empresariais",
+          "20000 créditos",
+          "Crie músicas e instrumentais",
+          "Downloads ilimitados de faixas",
+          "Histórico Permanente de Gerações",
+          "Licença de Uso Comercial"
+        ],
+        "features_title": "Tudo do Plano Profissional, além de:",
+        "group": "one-time",
+        "price": "R$200,00",
+        "tip": "",
+        "title": "Pacote Empresarial"
+      },
+      {
+        "button_title": "Compre Agora",
+        "description": "Maior valor para equipes",
+        "features": [
+          "Pacote de Créditos Empresariais",
+          "100000 créditos",
+          "Crie músicas e instrumentais",
+          "Downloads ilimitados de faixas",
+          "Histórico Permanente de Gerações",
+          "Licença de Uso Comercial"
+        ],
+        "features_title": "Tudo do pacote Empresarial, além de:",
+        "group": "one-time",
+        "price": "R$800,00",
+        "tip": "",
+        "title": "Pacote Empresarial"
+      }
+    ],
+    "save_50": "Economize 20%",
+    "songs_per_month": "MÚSICAS POR MÊS",
+    "songs_per_week": "MÚSICAS POR SEMANA",
+    "songs_per_year": "MÚSICAS POR ANO",
+    "title": "Preços para o Mubert Music",
+    "yearly_credits": "{count} créditos/ano"
+  },
+  "pricing_faq": {
+    "description": "Obtenha respostas para perguntas comuns sobre nossos planos de preços e sistema de créditos",
+    "questions": [
+      {
+        "answer": "Os créditos são usados quando você gera música ou usa ferramentas compatíveis na plataforma. Os créditos de assinatura são reabastecidos em seu ciclo de cobrança, enquanto os pacotes de créditos únicos nunca expiram. Recomendamos escolher um plano de acordo com suas necessidades reais de uso.",
+        "question": "O que são créditos e como eles funcionam?"
+      },
+      {
+        "answer": "Sim, você pode atualizar ou rebaixar seu plano a qualquer momento. As atualizações entram em vigor imediatamente, enquanto os rebaixamentos entram em vigor no próximo ciclo de faturamento. Seus créditos atuais permanecerão disponíveis.",
+        "question": "Posso alterar meu plano a qualquer momento?"
+      },
+      {
+        "answer": "Os créditos dos planos mensais não são transferidos para o próximo mês. Os créditos dos planos anuais são válidos por todo o período da assinatura. Os pacotes de créditos únicos nunca expiram. Recomendamos escolher um plano de acordo com suas necessidades reais de uso.",
+        "question": "Os créditos não utilizados são transferidos para o próximo mês?"
+      },
+      {
+        "answer": "Apoiamos cartões de crédito, cartões de débito e vários outros métodos de pagamento por meio do Stripe. Todos os pagamentos são processados de forma segura por meio de nossos parceiros de pagamento confiáveis.",
+        "question": "Quais métodos de pagamento são suportados?"
+      },
+      {
+        "answer": "Sim, você pode cancelar sua assinatura a qualquer momento. Você continuará tendo acesso aos benefícios do seu plano até o final do seu ciclo de faturamento atual. Para obter ajuda com o cancelamento, entre em contato com nossa equipe de suporte.",
+        "question": "Posso cancelar minha assinatura a qualquer momento?"
+      },
+      {
+        "answer": "Planos anuais oferecem economia significativa — até 20% de desconto em comparação com a cobrança mensal. Os planos mensais oferecem flexibilidade com compromisso mês a mês, enquanto os planos anuais proporcionam melhor custo-benefício para usuários de longo prazo.",
+        "question": "Qual a diferença entre os planos mensais e anuais?"
+      },
+      {
+        "answer": "Os pacotes de créditos únicos são perfeitos se você não precisa de créditos mensais regulares. Você paga uma vez e recebe créditos que nunca expiram. Esses pacotes são ideais para usuários ocasionais ou quem quer experimentar nosso serviço sem assinatura.",
+        "question": "Como funcionam os pacotes de créditos únicos?"
+      },
+      {
+        "answer": "Se você acabar com os créditos, pode esperar pelo próximo ciclo de cobrança (para planos de assinatura) ou comprar pacotes de créditos adicionais de compra única. Você também pode atualizar seu plano para obter mais créditos mensais.",
+        "question": "O que acontece se eu acabar com os créditos?"
+      },
+      {
+        "answer": "Não, não há taxas ocultas. O preço que você vê é exatamente o que vai pagar. Todos os impostos e taxas de processamento são mostrados claramente durante o checkout antes de concluir sua compra.",
+        "question": "Existem taxas ocultas?"
+      },
+      {
+        "answer": "Planos pagos incluem direitos de uso comercial conforme descrito nos termos do plano. Revise a política atual antes de usar músicas geradas em anúncios, trabalhos para clientes ou lançamentos monetizados.",
+        "question": "Posso usar as canções geradas comercialmente?"
+      }
+    ],
+    "support": {
+      "description": "Não encontrou a resposta que procurava? Nossa equipe de suporte está pronta para ajudá-lo.",
+      "title": "Tem mais dúvidas? Estamos aqui para ajudar"
+    },
+    "title": "Perguntas Frequentes"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Experimente Agora"
+    },
+    "description": "Navegue por canções criadas com o SeedMusic 1.0 e veja o que esse gerador de música com IA e gerador de canções com IA podem fazer.",
+    "filters": {
+      "all": "Todos",
+      "anime": "Anime",
+      "creative": "Criativo",
+      "landscape": "Paisagem",
+      "portrait": "Retrato",
+      "product": "Produto"
+    },
+    "gallery": {
+      "date_label": "Data",
+      "likes_label": "Curtidas",
+      "prompt_label": "Prompt:",
+      "try_this": "Tente Isso"
+    },
+    "gallery_description": "Explore canções e faixas criadas com o SeedMusic 1.0",
+    "gallery_title": "Galeria de exposições",
+    "load_more": "Carregar Mais",
+    "ready_section": {
+      "button": "Crie Música Agora",
+      "description": "Escreva um prompt ou cole algumas letras e deixe o SeedMusic 1.0 transformá-los em uma faixa.",
+      "title": "Pronto para Criar Sua Própria Canção?"
+    },
+    "subtitle": "Destaque da comunidade",
+    "title": "Mostra do SeedMusic 1.0"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "Gerador de Letras de Músicas com IA",
+    "ai_music_extender": "Extensor de Música com IA",
+    "credits_card_button": "Adicionar Mais Créditos",
+    "credits_card_description": "Adicione créditos para continuar criando música sem interrupções",
+    "credits_card_title": "Seus Créditos",
+    "credits_remaining": "{count} Créditos Restantes",
+    "email": "E-mail",
+    "flow_music": "producer ai",
+    "home": "Início",
+    "my_creations": "Minhas Criações",
+    "save_discount": "Economize 20%",
+    "tools": "Ferramentas",
+    "upgrade_card_button": "Atualizar Agora",
+    "upgrade_card_description": "Desbloqueie mais gerações, exportações e ferramentas avançadas de música.",
+    "upgrade_card_discount": "20% DE DESCONTO",
+    "upgrade_card_title": "Desbloquear Premium",
+    "upgrade_plan": "Plano de Atualização"
+  },
+  "sign_modal": {
+    "bonus_banner": "Faça login agora e ganhe créditos gratuitos!",
+    "cancel_title": "Cancelar",
+    "close_title": "Fechar",
+    "continue": "Continuar",
+    "email_placeholder": "Insira seu e-mail aqui",
+    "email_sign_in": "Entrar com Email",
+    "email_title": "E-mail",
+    "forgot_password": "Esqueceu a senha?",
+    "github_sign_in": "Entrar com GitHub",
+    "google_sign_in": "Entrar com Google",
+    "no_account": "Não tem uma conta?",
+    "or": "Ou",
+    "password_placeholder": "Digite sua senha aqui",
+    "password_title": "Senha",
+    "sign_in_description": "Entrar na sua conta",
+    "sign_in_title": "Entrar",
+    "sign_up_description": "Criar uma conta",
+    "sign_up_title": "Cadastre-se"
+  },
+  "testimonials": {
+    "description": "Ouça depoimentos de pessoas que usam o SeedMusic 1.0 como seu gerador de música com IA e gerador de canções com IA de confiança.",
+    "reviews": [
+      {
+        "location": "Compositor",
+        "name": "Mia Torres",
+        "quote": "O SeedMusic 1.0 transformou as minhas letras em uma música completa com vocais em menos de um minuto. É como ter um produtor no seu navegador."
+      },
+      {
+        "location": "Criador de Conteúdo",
+        "name": "Jake Harmon",
+        "quote": "Eu uso o SeedMusic 1.0 para criar música de fundo para meus vídeos do YouTube. Resultados rápidos e a qualidade continua melhorando."
+      },
+      {
+        "location": "Produtor Musical",
+        "name": "Lena Park",
+        "quote": "O recurso de texto para música com IA é impressionante. Eu descrevo um clima e um gênero, e o SeedMusic 1.0 gera algo que eu realmente posso usar."
+      },
+      {
+        "location": "Desenvolvedor de Jogos Indie",
+        "name": "Omar Syed",
+        "quote": "Precisava de faixas instrumentais compatíveis com loop para meu protótipo de jogo. O SeedMusic 1.0 entregou exatamente o que eu descrevi."
+      },
+      {
+        "location": "Podcaster",
+        "name": "Clara Dunn",
+        "quote": "Eu crio músicas de abertura e faixas de fundo para meus episódios de podcast. Rápido, fácil e sem preocupações com direitos autorais."
+      },
+      {
+        "location": "Artista de Hip Hop",
+        "name": "Ryan Xue",
+        "quote": "O SeedMusic 1.0 é o meu gerador de batidas com IA preferido quando preciso de uma instrumental nova para compor. A geração de batidas é sólida."
+      }
+    ],
+    "title": "O que os Usuários Dizem Sobre o SeedMusic 1.0"
+  },
+  "transformations": {
+    "badge": "gerador de música com IA",
+    "cta_description": "Escreva um prompt, escolha um estilo e gere a sua primeira canção com IA em segundos.",
+    "cta_title": "Comece a Criar Música com SeedMusic 1.0",
+    "description": "Veja como diferentes prompts se transformam em canções completas com esse gerador de música com IA.",
+    "examples": [
+      {
+        "description": "\"Canção pop animada sobre viagens de carro no verão com vocais femininos\" — se transforma em uma faixa pop completa com canto.",
+        "style": "Pop com vocais",
+        "title": "Texto para Música Pop"
+      },
+      {
+        "description": "Cole um verso e um refrão que você escreveu — o SeedMusic 1.0 transforma esses trechos em música com melodia e emoção.",
+        "style": "Balada de Piano com vocais",
+        "title": "Letras para Balada"
+      },
+      {
+        "description": "\"Peça orquestral cinematográfica sombria para um trailer\" — gera um instrumental completo com cordas e metais.",
+        "style": "Instrumental Cinematográfico",
+        "title": "Tom para Instrumental"
+      },
+      {
+        "description": "\"Lo-fi hip hop beat with vinyl crackle and soft piano\" — cria uma faixa de batida pronta para usar.",
+        "style": "Beat de hip hop",
+        "title": "Gênero para Beat"
+      },
+      {
+        "description": "\"Música de fundo com IA calma para um vídeo de yoga, sem vocais, loop de 30 minutos\" — gera um instrumental ambiental longo.",
+        "style": "Música de fundo",
+        "title": "Descrição para Fundo"
+      }
+    ],
+    "title": "Veja o SeedMusic 1.0 em Ação"
+  },
+  "upload": {
+    "add_image_progress": "Adicionar Arquivo {count}/5",
+    "additional_details_label": "Detalhes Adicionais (Opcional)",
+    "additional_details_placeholder": "por exemplo: caso de uso para criadores, editar ritmo, densidade ambiente, referências de produção...",
+    "advanced_options": "Opções Avançadas",
+    "advanced_options_description": "Ajuste fino como o SeedMusic 1.0 interpreta seu prompt",
+    "ai_complete": "Geração Concluída",
+    "api_errors": {
+      "api_key_missing": "Chave da API não configurada",
+      "daily_limit_exceeded": "Limite diário excedido",
+      "download_failed": "Falha ao baixar o arquivo gerado",
+      "fetch_image_failed": "Falha ao carregar a imagem",
+      "generation_failed": "Geração falhou, tente novamente",
+      "image_required": "É necessário enviar uma imagem",
+      "insufficient_credits": "Créditos insuficientes",
+      "invalid_api_response": "Resposta inválida do serviço, tente novamente",
+      "invalid_data_url": "Formato de dados de imagem inválido",
+      "invalid_response": "Estrutura de resposta inválida",
+      "lyrics_required": "Letras são obrigatórias para Letra para Música com IA",
+      "missing_generation_id": "ID de Geração é obrigatório",
+      "missing_task_id": "ID da Tarefa é obrigatório",
+      "no_image_data": "Nenhum dado de imagem na resposta",
+      "no_image_found": "Nenhuma imagem encontrada na resposta",
+      "no_image_generated": "Nenhuma imagem gerada",
+      "no_task_id": "Falha ao obter o ID da tarefa do serviço",
+      "prompt_required": "É necessário inserir um prompt para gerar",
+      "prompt_required_in_custom_mode": "Letras são obrigatórias, a menos que a opção Apenas Instrumental esteja ativada.",
+      "prompt_too_long": "O prompt está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+      "provider_auth_error": "O serviço de música retornou uma resposta inesperada. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "provider_bad_response": "O serviço de música está temporariamente indisponível. Tente novamente mais tarde. Seus créditos foram reembolsados.",
+      "provider_input_rejected": "O serviço de música rejeitou essa solicitação. Edite o seu prompt e tente novamente.",
+      "provider_insufficient_quota": "O serviço de música está temporariamente sem capacidade. Os seus créditos foram reembolsados.",
+      "provider_missing_task": "O serviço de música não retornou um ID de tarefa. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "provider_rate_limited": "O serviço de música está ocupado. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "provider_unavailable": "O serviço de música está temporariamente indisponível. Tente novamente em breve. Seus créditos foram reembolsados.",
+      "query_failed": "Falha ao consultar o status da geração",
+      "r2_upload_failed": "Falha ao enviar para o armazenamento",
+      "record_not_found": "Registro de geração não encontrado",
+      "replicate_api_error": "Erro na API Replicate",
+      "sign_in_required": "Por favor, faça login antes de gerar música",
+      "style_too_long": "O estilo musical está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+      "suno_api_error": "Erro no serviço de geração de música",
+      "title_required": "Título é obrigatório para Letra para Música com IA",
+      "title_too_long": "O título está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+      "unexpected_output_format": "Formato de saída inesperado do modelo de IA",
+      "unknown_error": "Ocorreu um erro desconhecido",
+      "unknown_status": "Status da tarefa desconhecido",
+      "upload_failed": "Falha no envio",
+      "webhook_processing_failed": "Falha ao processar o retorno de chamada do webhook",
+      "webhook_url_missing": "URL do Webhook não está configurado"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Formato",
+    "audio_consistency": "Consistência de Áudio",
+    "audio_consistency_description": "Valores mais altos visam uma mix mais estável e um caráter sonoro mais consistente",
+    "change": "Clique para editar seu prompt",
+    "clear_btn": "Limpar",
+    "community_guidelines": "Certifique-se de que seus prompts e letras estejam de acordo com nossas diretrizes da comunidade e termos de serviço.",
+    "creativity": "Criatividade",
+    "creativity_description": "Valores mais altos direcionam a faixa para escolhas melódicas e texturais mais ousadas.",
+    "credits_per_gen": "10 créditos",
+    "credits_per_generation": "10 créditos por geração",
+    "description": "Escreva um prompt, cole as suas letras ou descreva a música que você quer que o SeedMusic 1.0 gere.",
+    "download": "Baixar música",
+    "download_failed": "Falha no download",
+    "download_success": "Faixa baixada com sucesso!",
+    "elements_label": "Direção",
+    "elements_placeholder": "exemplo: sensação vocal, BPM, instrumentos, formato do refrão, ritmo da cena...",
+    "enter_prompt_error": "Por favor, insira um prompt",
+    "error_selection": "Por favor, insira um prompt e escolha um estilo musical",
+    "exclude_tags": "Excluir tags",
+    "exclude_tags_description": "Informe ao modelo quais sons ou elementos evitar",
+    "exclude_tags_placeholder": "ex: vocais, guitarras distorcidas, percussão intensa...",
+    "female": "Feminino",
+    "file_size_error": "O tamanho do arquivo não pode exceder 5MB",
+    "file_type_error": "Selecione um arquivo suportado",
+    "formats": "Gere músicas com vocais, instrumentais, beats, loops e música de fundo com IA",
+    "generate_button": "Gere Música com SeedMusic 1.0",
+    "generate_with_ai_editor": "Gerar Música",
+    "generate_with_gempix": "Gerar Música",
+    "generated_image_title": "Faixa Gerada",
+    "generating": "Criando sua canção...",
+    "generating_text": "Gerando sua faixa...",
+    "generation_errors": {
+      "copyright_block_desc": "Use letras originais ou reescreva o texto antes de gerar. Nenhum crédito foi debitado.",
+      "copyright_block_title": "Letras protegidas por direitos autorais detectadas",
+      "generation_error_artist_name": "Nomes de artistas podem ser rejeitados",
+      "generation_error_artist_name_action": "Descreva o gênero, o tom e o som em vez de nomear um artista específico.",
+      "generation_error_audio_failed": "Falha na geração de áudio",
+      "generation_error_audio_failed_action": "Tente um prompt mais claro com um estilo mais simples.",
+      "generation_error_copyright": "Letras protegidas por direitos autorais podem ser rejeitadas",
+      "generation_error_copyright_action": "Use letras originais ou reescreva as letras antes de gerar.",
+      "generation_error_generic": "Falha na geração de música",
+      "generation_error_lyrics_empty": "Letras ausentes ou muito curtas",
+      "generation_error_lyrics_empty_action": "Adicione letras completas ou mude para apenas instrumental.",
+      "generation_error_moderation": "Esta solicitação não pôde ser gerada",
+      "generation_error_moderation_action": "Edite o prompt e evite conteúdo restrito ou não seguro.",
+      "generation_error_network": "Conexão de rede falhou",
+      "generation_error_provider_bad_response": "O serviço de música retornou uma resposta inesperada.",
+      "generation_error_provider_bad_response_action": "Seus créditos foram reembolsados. Tente novamente em instantes.",
+      "generation_error_provider_input": "O serviço de música rejeitou essa solicitação.",
+      "generation_error_provider_input_action": "Edite o prompt, evite nomes restritos ou letras protegidas por direitos autorais e tente novamente.",
+      "generation_error_provider_quota": "O serviço de música está temporariamente lotado.",
+      "generation_error_provider_quota_action": "Seus créditos foram reembolsados. Tente novamente mais tarde.",
+      "generation_error_rate_limited": "O serviço de música está ocupado.",
+      "generation_error_rate_limited_action": "Seus créditos foram reembolsados. Aguarde um momento e tente novamente.",
+      "generation_error_retry_action": "Verifique a sua entrada e tente novamente.",
+      "generation_error_service": "O serviço de música está temporariamente indisponível",
+      "generation_error_service_action": "Tente novamente em alguns instantes.",
+      "generation_error_timeout": "Geração expirada",
+      "generation_error_title": "Falha na Geração",
+      "new_generation": "Nova Geração",
+      "prompt_required": "É necessário inserir um prompt para gerar",
+      "prompt_required_in_custom_mode": "Letras são obrigatórias, a menos que a opção Apenas Instrumental esteja ativada.",
+      "prompt_too_long": "O prompt é muito longo. Encurte-o e tente novamente.",
+      "style_too_long": "O estilo musical é muito longo. Encurte-o e tente novamente.",
+      "title_required": "Título é obrigatório para Letra para Música com IA",
+      "title_too_long": "O título está muito longo. Por favor, mantenha-o dentro de 80 caracteres.",
+      "try_again": "Tentar Novamente"
+    },
+    "generation_failed": "Falha na geração de música",
+    "generation_failed_retry": "Geração de música falhou, tente novamente",
+    "generation_progress": {
+      "default_music_title": "Música Gerada",
+      "music_ready_toast": "Sua música está pronta!",
+      "progress_almost_done": "Quase pronto...",
+      "progress_composing": "Compondo melodia...",
+      "progress_initializing": "Inicializando a geração de música...",
+      "progress_instruments": "Adicionando instrumentos...",
+      "progress_masterpiece": "Criando sua obra-prima...",
+      "progress_preparing": "Preparando sua solicitação...",
+      "progress_ready": "Música gerada com sucesso!",
+      "progress_starting": "Iniciando..."
+    },
+    "generation_success": "Faixa gerada com sucesso!",
+    "image_style_label": "Estilo Musical",
+    "image_style_placeholder": "Escolha o estilo...",
+    "image_uploaded": "Enviado: {filename}",
+    "instrumental_only": "Apenas Instrumental",
+    "login_required": "Faça login para gerar música",
+    "lyrics_btn": "Letras",
+    "lyrics_label": "Letras",
+    "male": "Masculino",
+    "max_images": "Você pode enviar até 5 arquivos",
+    "music_style_label": "Estilo Musical",
+    "music_styles": "Estilos Musicais",
+    "music_styles_placeholder": "ex: pop, cinematográfico, lo-fi, dance, acústico, ambient...",
+    "number_of_images_label": "Número de variações",
+    "paywall_redirecting": "Redirecionando para a página de preços...",
+    "paywall_title": "Você não tem créditos suficientes para continuar. Atualize agora e economize 20% com o faturamento anual.",
+    "placeholder_text": "Digite um prompt, escolha um estilo e gere sua faixa.",
+    "placeholder_title": "Sua canção aparecerá aqui",
+    "preview_processing_desc": "Aguarde enquanto o arranjo e o mix estão sendo preparados...",
+    "preview_processing_tip": "Geração rápida em andamento",
+    "preview_processing_title": "A IA está aprimorando sua faixa...",
+    "progress_15s": "15 segundos restantes para concluir...",
+    "progress_40s": "40 segundos restantes para concluir...",
+    "progress_almost": "Quase pronto, aguarde...",
+    "progress_creating": "A IA está produzindo sua faixa...",
+    "progress_start": "A IA está interpretando seu prompt...",
+    "prompt": "Descreva a canção que você quer criar...",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "ex: refrão de pop indie animado com vocais quentes, bateria constante e uma introdução curta para vídeo de redes sociais",
+    "random": "Aleatório",
+    "random_btn": "Aleatório",
+    "remove_image": "Remover Arquivo",
+    "result_title": "Sua Faixa",
+    "sample_desc": "Sua canção gerada com IA aparecerá aqui",
+    "sample_tip": "Ouça a faixa e aperfeiçoe seu prompt para obter melhores resultados.",
+    "sample_title": "Faixa Gerada",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Expansão Inteligente",
+    "song_title": "Título",
+    "song_title_placeholder": "Opcional: nomeie sua faixa",
+    "style_label": "Estilo Musical",
+    "style_placeholder": "Escolha um gênero, um clima ou uma direção de produção...",
+    "style_weight": "Peso do Estilo",
+    "style_weight_description": "Valores mais altos tornam as dicas de estilo e as escolhas de produção mais evidentes.",
+    "t2i_coming": "Mais modos de criação chegarão em breve.",
+    "tab_edit": "Editar com Chat",
+    "tab_lyrics_to_music": "Letra para Música com IA",
+    "tab_t2i": "Modo Texto para Música com IA",
+    "tab_text_to_music": "Texto para Música com IA",
+    "tips_art_styles": "Experimente termos como SeedMusic 1.0, seed music 1.0, seed music 1.0 preview, seed music pro ou seed music para descobrir diferentes estilos",
+    "tips_composition": "Descreva se você deseja vocais, instrumentais, um beat ou uma estrutura de música específica",
+    "tips_quality": "Adicione palavras descritivas como \"animado\", \"melancólico\", \"energético\" ou \"sonhador\"",
+    "tips_specific": "Inclua gênero, andamento, clima e o propósito da canção",
+    "tips_title": "Dicas para músicas melhores:",
+    "title": "Crie Música com SeedMusic 1.0",
+    "unknown_filename": "Desconhecido",
+    "upload_image_alt": "Pré-visualização do Arquivo Enviado",
+    "upload_image_click_text": "Clique para enviar ou arraste um arquivo aqui",
+    "upload_image_formats": "Formatos suportados dependem da ferramenta selecionada, máximo 5MB",
+    "upload_image_label": "Enviar Arquivo",
+    "upload_image_required": "Por favor, envie um arquivo de referência",
+    "upload_success": "Arquivo enviado com sucesso!",
+    "vocal_female": "Feminino",
+    "vocal_gender": "Gênero Vocal",
+    "vocal_label": "Vocal",
+    "vocal_male": "Masculino",
+    "vocal_random": "Aleatório"
+  },
+  "user": {
+    "admin_system": "Sistema de Administração",
+    "api_keys": "Chaves de API",
+    "credits": "Créditos",
+    "my_orders": "Meus Pedidos",
+    "sign_in": "Entrar",
+    "sign_out": "Sair",
+    "user_center": "Centro do Usuário"
+  },
+  "x_highlights": {
+    "subtitle": "Veja como criadores falam sobre usar o SeedMusic 1.0 como um gerador de música com IA e um gerador de canções com IA.",
+    "title": "SeedMusic 1.0 no X"
+  }
+}

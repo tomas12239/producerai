@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "title": "Free AI Music Extender — Seamless Flow | producer ai",
+    "description": "Extend your tracks for free with producer ai's seamless AI extender. Upload any audio and get natural continuations that flow perfectly. No sign-up needed."
+  },
+  "user": {
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "credits": "Credits",
+    "api_keys": "API Keys",
+    "my_orders": "My Orders",
+    "user_center": "User Center",
+    "admin_system": "Admin System"
+  },
+  "header": {
+    "home": "Home",
+    "my_creations": "My Creations",
+    "credits_remaining": "{count} Credits",
+    "add_credits": "Add Credits",
+    "showcase": "Showcase",
+    "free_credits": "Free Credits",
+    "free_credits_tooltip_title": "Get free Credits",
+    "free_credits_tooltip_desc": "Sign in to claim {count} free Credits and start extending music with AI.",
+    "get_more_credits_title": "Get more credits",
+    "get_more_credits_desc": "Go to Pricing to keep extending new tracks",
+    "claim_now": "Claim Now",
+    "get_free_credits": "Get {count} credits",
+    "for_free": "For Free"
+  },
+  "sidebar": {
+    "upgrade_plan": "Upgrade Plan",
+    "save_discount": "Save 20%",
+    "upgrade_card_title": "Unlock Premium",
+    "upgrade_card_description": "Unlock more extensions, exports, and advanced music tools",
+    "upgrade_card_discount": "20% OFF",
+    "upgrade_card_button": "Upgrade Now",
+    "credits_card_title": "Your Credits",
+    "credits_remaining": "{count} Credits Remaining",
+    "credits_card_description": "Add credits to keep extending music without interruption",
+    "credits_card_button": "Add More Credits",
+    "home": "Home",
+    "my_creations": "My Creations",
+    "tools": "Tools",
+    "flow_music": "producer ai",
+    "email": "Email",
+    "ai_lyrics_generator": "AI Lyrics Generator",
+    "ai_music_extender": "AI Music Extender"
+  },
+  "hero": {
+    "title": "Free AI Music Extender — Seamless Flow",
+    "subtitle": "Upload any track and extend it naturally",
+    "description": "Upload any audio file for free and let producer ai AI extend your track with new sections that flow naturally from your original — seamless continuations that feel like they were always there."
+  },
+  "upload": {
+    "tab_upload": "Upload Audio",
+    "tab_record": "From My Music",
+    "dropzone_title": "Drag & drop your audio here",
+    "dropzone_desc": "MP3, WAV, or other audio formats (max 2 minutes)",
+    "dropzone_button": "Choose Audio File",
+    "upload_success": "Audio uploaded successfully!",
+    "upload_failed": "Upload failed, please try again",
+    "file_too_large": "File too large. Maximum duration is 2 minutes.",
+    "file_type_error": "Unsupported file format. Use MP3, WAV, or M4A.",
+    "music_name_label": "Music Name",
+    "music_name_placeholder": "e.g. My Extended Track",
+    "music_style_label": "Music Style",
+    "music_style_placeholder": "e.g. uplifting pop with electronic elements",
+    "music_style_random": "Random",
+    "mood_label": "Mood",
+    "mood_auto": "Auto",
+    "mood_energetic": "Energetic",
+    "mood_calm": "Calm",
+    "mood_sad": "Sad",
+    "mood_happy": "Happy",
+    "lyrics_label": "Lyrics / Description",
+    "lyrics_placeholder": "Describe what you want in the extended part...",
+    "lyrics_random": "Random",
+    "instrumental_label": "Instrumental Only",
+    "model_label": "Model",
+    "extend_button": "Extend Music",
+    "extend_button_loading": "Extending...",
+    "advanced_title": "Advanced Settings",
+    "continue_at_label": "Extend From (seconds)",
+    "continue_at_placeholder": "Auto",
+    "style_weight_label": "Style Weight (0-1)",
+    "prompt_tip": "Keep prompts original. Avoid naming real songs or artists, and do not paste existing lyrics.",
+    "credits_per_gen": "10 credits",
+    "vocal_label": "Vocal Gender",
+    "vocal_random": "Random",
+    "vocal_male": "Male",
+    "vocal_female": "Female",
+    "generation_progress": {
+      "title_generating": "Extending Your Track",
+      "title_result": "Your Extended Track",
+      "tracks_generated": "{count, plural, one {# music track generated} other {# music tracks generated}}",
+      "track_name": "Track {number}",
+      "track_description": "AI-generated music {number} of {count}",
+      "download_all": "Download All ({count} files)",
+      "download_track": "Download {title}",
+      "download_success": "Music downloaded successfully!",
+      "download_error": "Download failed, please try again",
+      "progress_initializing": "Initializing music generation...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Creating your masterpiece...",
+      "progress_ready": "Music generated successfully!",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Preparing your request...",
+      "music_ready_toast": "Your music is ready!",
+      "default_music_title": "Generated Music"
+    },
+    "api_errors": {
+      "sign_in_required": "Please sign in before generating music",
+      "lyrics_required": "Lyrics are required for Lyrics to Music",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please keep it within {maxLength} characters.",
+      "style_too_long": "Music style is too long. Please keep it within {maxLength} characters.",
+      "title_too_long": "Title is too long. Please keep it within {maxLength} characters.",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "provider_input_rejected": "The music service rejected this request. Please edit your prompt and try again.",
+      "provider_insufficient_quota": "The music service is temporarily out of capacity. Your credits were refunded.",
+      "provider_rate_limited": "The music service is busy. Please try again soon. Your credits were refunded.",
+      "provider_unavailable": "The music service is temporarily unavailable. Please try again soon. Your credits were refunded.",
+      "provider_bad_response": "The music service returned an unexpected response. Please try again soon. Your credits were refunded.",
+      "provider_auth_error": "The music service is temporarily unavailable. Please try again later. Your credits were refunded.",
+      "provider_missing_task": "The music service did not return a task ID. Please try again soon. Your credits were refunded.",
+      "audio_url_required": "Please upload an audio file first.",
+      "db_record_failed": "The task was created but could not be saved. Credits were refunded. Please try again.",
+      "audio_catalog_match": "This audio matches a released track and cannot be extended due to copyright. Credits refunded."
+    },
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "Generation timed out",
+      "generation_error_service_action": "Please try again in a moment.",
+      "generation_error_network": "Network connection failed",
+      "generation_error_retry_action": "Check your input and try again.",
+      "generation_error_artist_name": "Artist names can be rejected",
+      "generation_error_artist_name_action": "Describe the genre, mood, and sound instead of naming a specific artist.",
+      "generation_error_copyright": "Copyrighted lyrics may be rejected",
+      "generation_error_copyright_action": "Use original lyrics or rewrite the lyrics before generating.",
+      "generation_error_moderation": "This request could not be generated",
+      "generation_error_moderation_action": "Edit the prompt and avoid restricted or unsafe content.",
+      "generation_error_service": "The music service is temporarily unavailable",
+      "generation_error_audio_failed": "Audio generation failed",
+      "generation_error_audio_failed_action": "Try a clearer prompt with a simpler style.",
+      "generation_error_lyrics_empty": "Lyrics are missing or too short",
+      "generation_error_lyrics_empty_action": "Add complete lyrics or switch to Instrumental only.",
+      "generation_error_generic": "Music generation failed",
+      "copyright_block_title": "Copyrighted lyrics detected",
+      "copyright_block_desc": "Use original lyrics or rewrite the text before generating. No credits were charged.",
+      "prompt_required": "Prompt is required for generation",
+      "prompt_required_in_custom_mode": "Lyrics are required unless Instrumental only is enabled.",
+      "title_required": "Title is required for Lyrics to Music",
+      "prompt_too_long": "Prompt is too long. Please shorten it and try again.",
+      "style_too_long": "Music style is too long. Please shorten it and try again.",
+      "title_too_long": "Title is too long. Please keep it within 80 characters.",
+      "generation_error_provider_input": "The music service rejected this request.",
+      "generation_error_provider_input_action": "Edit the prompt, avoid restricted names or copyrighted lyrics, and try again.",
+      "generation_error_provider_quota": "The music service is temporarily out of capacity.",
+      "generation_error_provider_quota_action": "Your credits were refunded. Please try again later.",
+      "generation_error_rate_limited": "The music service is busy.",
+      "generation_error_rate_limited_action": "Your credits were refunded. Please wait a moment and try again.",
+      "generation_error_provider_bad_response": "The music service returned an unexpected response.",
+      "generation_error_provider_bad_response_action": "Your credits were refunded. Please try again shortly."
+    }
+  },
+  "garden_styles": {
+    "title": "Music Extender Styles",
+    "description": "Pick an extension style that flows with your audio.",
+    "styles": [
+      {
+        "name": "Pop Extension",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Rock Expansion",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Electronic Remix",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Orchestral Lift",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Jazz Fusion",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Ambient Drift",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Hip Hop Groove",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Acoustic Warmth",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "How Seamless AI Music Extension Works",
+    "steps": {
+      "upload": {
+        "title": "Upload Your Track",
+        "description": "Start with an MP3, WAV, or M4A file. producer ai's AI studies your track's tempo, key, and structure to create a continuation that flows naturally."
+      },
+      "style": {
+        "title": "Choose the Next Direction",
+        "description": "Pick a style, set the mood, choose vocal preference, and describe what you want the extension to feel like."
+      },
+      "generate": {
+        "title": "Generate Your Seamless Extension",
+        "description": "Let AI extend your track with new material that flows perfectly from your original. Preview, tweak, and download — all for free."
+      }
+    },
+    "description": "Upload a track, set your direction, and let producer ai AI extend your creation naturally — free to start, no friction.",
+    "subtitle": "How It Works"
+  },
+  "popular_uses": {
+    "title": "Ways to Extend Music in Natural Flow for Free",
+    "description": "Creators use producer ai AI to extend songs with seamless continuations that feel natural.",
+    "uses": {
+      "ecommerce": {
+        "title": "Flow from Clips into Full Songs",
+        "description": "Extend a hook or riff into a complete track. The AI builds sections that flow naturally from your original idea."
+      },
+      "restoration": {
+        "title": "Add Naturally Flowing Sections",
+        "description": "Need an intro or bridge? Let AI extend your music with sections that feel like they were always part of the song."
+      },
+      "tryon": {
+        "title": "Remix in Natural Transition",
+        "description": "Upload a track and extend it in a different style. The AI makes the transition seamless and natural."
+      },
+      "background": {
+        "title": "Extend Music Smoothly",
+        "description": "Extend instrumental loops into longer pieces without awkward cuts — smooth flows for videos and podcasts."
+      },
+      "text_editing": {
+        "title": "Develop Drafts into Natural Arrangements",
+        "description": "Upload rough demos and let AI extend them into fuller arrangements that flow naturally."
+      },
+      "avatar": {
+        "title": "Flowing Collaboration",
+        "description": "Extend co-writer demos with AI. Try different directions that all transition smoothly."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "producer ai AI Extender Demo Tracks",
+    "description": "Listen to tracks seamlessly extended with producer ai AI across pop, rock, electronic, and ambient styles."
+  },
+  "powerful_features": {
+    "title": "Why Use producer ai Free AI Music Extender",
+    "description": "Extend short audio into naturally flowing tracks for free — seamless continuations without awkward transitions",
+    "features": {
+      "advanced_ai": {
+        "title": "Natural Flow Analysis",
+        "description": "AI analyzes key, tempo, chord structure, and energy curve to generate extensions that flow naturally from your original piece."
+      },
+      "vocal_synthesis": {
+        "title": "Flow-Consistent Extension",
+        "description": "From pop to ambient, the AI preserves your original genre and feel so the extension flows like one continuous piece of music."
+      },
+      "audio_export": {
+        "title": "Multiple Flowing Versions",
+        "description": "Generate several free extensions from one upload. Compare how each flows from your original and pick the smoothest."
+      },
+      "real_time": {
+        "title": "Fast, Flowing Workflow",
+        "description": "Process your audio quickly and iterate without breaking your creative momentum — most extensions in under 90 seconds."
+      },
+      "collaborative": {
+        "title": "Creative Flow Exploration",
+        "description": "Extend in new directions and discover musical paths that flow naturally from your starting point."
+      },
+      "commercial_license": {
+        "title": "Seamless Output Quality",
+        "description": "Extended tracks maintain professional audio quality suitable for demos, studio work, and flowing content productions."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Free Flow Extender",
+    "title": "Extend Music in Natural Flow for Free",
+    "description": "The producer ai AI extender creates seamless continuations. Here's how creators extend tracks naturally.",
+    "cta_title": "Start Your Seamless Extension Free",
+    "cta_description": "Upload a track and let AI extend your music in natural flow.",
+    "examples": [
+      {
+        "title": "Flow from Hook into Full Song",
+        "style": "Hook to Full Track",
+        "description": "Have a strong riff but no arrangement? AI extends your hook into a complete song that flows naturally."
+      },
+      {
+        "title": "Add Smooth Intros and Outros",
+        "style": "Structural Expansion",
+        "description": "Need a flowing intro or natural outro? AI generates sections that transition seamlessly."
+      },
+      {
+        "title": "Remix with Natural Transitions",
+        "style": "Genre Adaptation",
+        "description": "Upload a track and extend it in a different style with smooth, natural transitions."
+      },
+      {
+        "title": "Create Flowing Ambient Pieces",
+        "style": "Ambient Extension",
+        "description": "Extend instrumental loops into longer pieces that flow smoothly from start to finish."
+      },
+      {
+        "title": "Compare Flow Directions",
+        "style": "Version Exploration",
+        "description": "Generate several free versions and compare how each flows from your original. Pick the smoothest."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Creators Say About producer ai AI Extender",
+    "description": "Musicians share how they create seamless song continuations with producer ai AI for free.",
+    "reviews": [
+      {
+        "name": "David Kim",
+        "location": "Music Producer",
+        "quote": "I had a 15-second guitar riff. producer ai extended it into a full track so smoothly you can't tell where the original ends and the AI begins. Saved me an entire afternoon."
+      },
+      {
+        "name": "Rachel Adams",
+        "location": "Video Creator",
+        "quote": "My video needed background music that flowed naturally. I uploaded a loop and producer ai extended it seamlessly to 2 minutes."
+      },
+      {
+        "name": "Marcus Chen",
+        "location": "Podcast Producer",
+        "quote": "Our intro was too short. Instead of re-recording, I used producer ai to extend it naturally. Sounds like it was always that length."
+      },
+      {
+        "name": "Elena Torres",
+        "location": "Indie Artist",
+        "quote": "I recorded a demo but couldn't figure out the bridge. producer ai suggested three seamless extensions, and one became the final version on my album."
+      },
+      {
+        "name": "James Wilson",
+        "location": "Game Developer",
+        "quote": "Game music needs to flow smoothly at any length. producer ai extends my loops with natural transitions every time."
+      },
+      {
+        "name": "Sofia Martinez",
+        "location": "Freelance Composer",
+        "quote": "Clients want longer versions that sound continuous. I extend with producer ai — seamless results, hours saved per project."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Free AI Music Extender FAQ",
+    "description": "Common questions about seamless music extension with producer ai AI.",
+    "cta_title": "Ready for Seamless Extension Free?",
+    "cta_description": "Upload your track and let AI create seamless continuations. Start with free credits.",
+    "cta_button": "Flow Extend Free",
+    "stats": {
+      "gardens_designed": "seamless extends",
+      "cities_served": "flow creators",
+      "design_time": "seconds per flow"
+    },
+    "questions": [
+      {
+        "question": "How does producer ai create seamless song continuations?",
+        "answer": "Upload a track, and the AI analyzes its key, tempo, and energy curve. It generates new material that flows naturally from your original — no awkward transitions."
+      },
+      {
+        "question": "Is producer ai's extender really free?",
+        "answer": "Yes. Start extending music seamlessly for free with just a few credits — no subscription, no credit card required."
+      },
+      {
+        "question": "What makes producer ai different?",
+        "answer": "producer ai focuses on natural transitions. Every extension is designed to feel like one continuous piece of music, not a loop or splice."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "Most extensions finish in 30 to 90 seconds."
+      },
+      {
+        "question": "What controls do I have?",
+        "answer": "Set the style, mood, vocal preference, and describe what you want. Toggle Instrumental Only for purely instrumental extensions."
+      },
+      {
+        "question": "What file formats are supported?",
+        "answer": "MP3, WAV, and M4A files under 2 minutes."
+      },
+      {
+        "question": "Can I use extended tracks commercially?",
+        "answer": "Usage rights depend on your plan. Check current terms before commercial use."
+      }
+    ]
+  },
+  "footer": {
+    "brand_description": "Free AI Music Extender — extend songs and audio in seamless flow with producer ai AI.",
+    "copyright": "© 2025 • producer ai All rights reserved.",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service",
+    "blog": "Blog"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "try_again": "Try Again",
+    "success": "Success!",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close"
+  }
+}

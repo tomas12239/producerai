@@ -1,0 +1,1262 @@
+{
+    "banner": {
+        "annual_sale_50": "Jahresangebot! Sparen Sie 20 %",
+        "claim_now": "Jetzt einlösen",
+        "get_50_off_annual": "Erhalten Sie 50% Rabatt auf Jahrespläne",
+        "get_50_off_now": "Sparen Sie jetzt 50 %",
+        "get_more_credits": "Mehr Credits erhalten",
+        "limited_offer": "Begrenztes Angebot",
+        "new_user_title": "Neue Benutzer erhalten kostenlose Guthaben bei der Registrierung",
+        "spots_left": "{count} Plätze übrig"
+    },
+    "blog": {
+        "categories": "Kategorien",
+        "description": "Expertenrat zur KI-Musikgenerierung, Prompt-Tipps, kreativen Techniken und den neuesten Trends im Bereich der KI-Musikerstellung.",
+        "featured_post": "Vorgestellter Artikel",
+        "latest_posts": "Neueste Beiträge",
+        "read_more_text": "Mehr lesen",
+        "related_posts": "Verwandte Artikel",
+        "share": "Artikel teilen",
+        "tags": "Tags",
+        "title": "KI-Musikgenerator-Blog – Tipps, Anleitungen und kreative Inspiration"
+    },
+    "common": {
+        "cancel": "Abbrechen",
+        "close": "Schließen",
+        "confirm": "Bestätigen",
+        "delete": "Löschen",
+        "download": "Herunterladen",
+        "edit": "Bearbeiten",
+        "error": "Etwas ist schiefgelaufen",
+        "filter": "Filter",
+        "loading": "Laden...",
+        "next": "Weiter",
+        "previous": "Zurück",
+        "save": "Speichern",
+        "search": "Suchen",
+        "sort": "Sortieren",
+        "success": "Erfolg!",
+        "try_again": "Erneut versuchen",
+        "upload": "Hochladen",
+        "view": "Anzeigen"
+    },
+    "cookie": {
+        "banner": {
+            "accept_all": "Alle akzeptieren",
+            "description": "Wir verwenden Cookies, um deine Erfahrung zu verbessern und den Website-Traffic zu analysieren. Du kannst deine Einstellungen jederzeit verwalten.",
+            "privacy_link": "Datenschutzerklärung",
+            "reject_all": "Optional ablehnen",
+            "saved": "Einstellungen gespeichert",
+            "settings": "Cookies verwalten",
+            "title": "Cookie-Hinweis"
+        },
+        "settings": {
+            "analytics": {
+                "data_collected": "Erfasste Daten: Seitenaufrufe, Sitzungsdauer, Click-Heatmaps, Geräteinformationen (anonymisiert)",
+                "description": "Helfen Sie uns zu verstehen, wie die Website genutzt wird, um die Nutzererfahrung zu verbessern.",
+                "services": [
+                    "Google Analytics: Analyse des Website-Traffics und Nutzerverhaltens",
+                    "Microsoft Clarity: Benutzererfahrung und Seiten-Heatmap-Analyse",
+                    "Plausible Analytics: Datenschutzfreundliche Traffic-Statistiken"
+                ],
+                "title": "Analyse-Cookies"
+            },
+            "description": "Verwalte deine Cookie-Einstellungen. Du kannst diese Einstellungen jederzeit ändern, um zu steuern, wie wir Cookies verwenden, um dein Erlebnis zu verbessern.",
+            "info": {
+                "points": [
+                    "Ihre Cookie-Einstellungen werden 365 Tage lang in Ihrem Browser gespeichert",
+                    "Du kannst diese Einstellungen jederzeit ändern oder alle Cookies über deine Browsereinstellungen löschen",
+                    "Das Deaktivieren bestimmter Cookies kann einige Website-Funktionen beeinträchtigen",
+                    "Wenn Sie Fragen haben, besuchen Sie bitte unseren {privacyLink} oder kontaktieren Sie unser Support-Team."
+                ],
+                "title": "Mehr erfahren"
+            },
+            "marketing": {
+                "description": "Wird verwendet, um relevante Werbung und Marketinginhalte anzuzeigen.",
+                "purposes": [
+                    "Google Ads und Facebook-Werbung",
+                    "Retargeting-Werbung und personalisierte Empfehlungen",
+                    "Messung und Optimierung der Werbewirksamkeit",
+                    "Integration von Social-Media-Funktionen"
+                ],
+                "retention": "Datenspeicherung: Maximal 365 Tage, Nutzer können ihre Zustimmung jederzeit widerrufen",
+                "title": "Marketing-Cookies"
+            },
+            "necessary": {
+                "always_enabled": "Immer aktiviert",
+                "description": "Diese Cookies sind essenziell für die grundlegende Funktionsweise der Website und können nicht deaktiviert werden.",
+                "purposes": [
+                    "Benutzerauthentifizierung und Sitzungsverwaltung",
+                    "Website-Sicherheit und -Schutz",
+                    "Grundlegende Funktionalität und Seitennavigation",
+                    "Deine Einstellungen werden gespeichert"
+                ],
+                "title": "Notwendige Cookies"
+            },
+            "reset_all": "Alle Cookies zurücksetzen",
+            "save_settings": "Einstellungen speichern",
+            "title": "Cookie-Einstellungen"
+        }
+    },
+    "creations": {
+        "login_button": "Zum Login gehen",
+        "login_required_description": "Melden Sie sich an, um Ihre Musikwerke anzuzeigen",
+        "login_required_title": "Bitte zuerst anmelden"
+    },
+    "faq": {
+        "cta_button": "Erstellen Sie mit producer ai AI",
+        "cta_description": "Beginnen Sie mit kostenlosen Guthaben – keine Kreditkarte erforderlich.",
+        "cta_title": "Probieren Sie producer ai AI jetzt aus",
+        "description": "Häufige Fragen zu producer ai AI, wie der KI-Musikgenerator funktioniert, Preise und kommerzielle Nutzung.",
+        "questions": [
+            {
+                "answer": "producer ai ist ein KI-Musikgenerator, der Text oder Songtexte in vollständige Songs umwandelt. Beschreiben Sie das gewünschte Genre, die Stimmung und die Instrumente – die KI erstellt in Sekunden einen professionellen Track mit Gesang.",
+                "question": "Was ist producer ai AI und wie funktioniert es?"
+            },
+            {
+                "answer": "Nein – producer ai AI ist für jedermann entwickelt. Beschreiben Sie einfach die gewünschte Musik in einfacher englischer Sprache, und die KI erstellt den Track. Keine Instrumente, Software oder Vorkenntnisse erforderlich",
+                "question": "Benötige ich musikalische Erfahrung, um producer ai zu nutzen?"
+            },
+            {
+                "answer": "Ja – jeder Song, der mit producer ai erstellt wird, ist lizenzfrei und für die kommerzielle Nutzung auf YouTube, Podcasts, Werbung, Spielen und Streaming-Plattformen freigegeben.",
+                "question": "Kann ich KI-generierte Musik gewerblich nutzen?"
+            },
+            {
+                "answer": "Laden Sie Ihre Lieder im MP3- oder WAV-Format herunter. Alle Tracks sind von hoher Qualität und bereit für die Verwendung in jedem Projekt oder auf jeder Plattform.",
+                "question": "Welche Audioformate kann ich herunterladen?"
+            },
+            {
+                "answer": "producer ai liefert in der Regel einen vollständigen Song in 30–60 Sekunden. Die Generierungszeit kann je nach Komplexität und Nachfrage leicht variieren.",
+                "question": "Wie lange dauert es, ein Lied zu generieren?"
+            },
+            {
+                "answer": "Ja – die kostenlose Stufe von producer ai bietet Ihnen Guthaben, um sofort mit der Erstellung zu beginnen, ohne dass eine Kreditkarte erforderlich ist. Jederzeit upgraden, um weitere Funktionen freizuschalten.",
+                "question": "Gibt es eine kostenlose Version von producer ai?"
+            },
+            {
+                "answer": "producer ai AI unterstützt Pop, Rock, Jazz, Electronic, Lo-Fi, Hip-Hop, Klassik, R&B und mehr. Sie können auch Instrumente, Tempo und Stimmung anpassen.",
+                "question": "Welche Musikstile kann ich mit producer ai AI erstellen?"
+            },
+            {
+                "answer": "Ja – fügen Sie Ihre Songtexte oder Gedichte ein, und producer ai erstellt einen vollständigen Song, der Ihre Worte singt. Wählen Sie das passende Genre und den passenden Stil.",
+                "question": "Kann ich meine eigenen Songtexte hochladen, um einen Song zu erstellen?"
+            },
+            {
+                "answer": "Jede Generierung verbraucht Credits. Kostenlose Nutzer erhalten Credits zum Einstieg, während kostenpflichtige Pläne monatliche oder jährliche Guthaben anbieten. Einmalige Credit-Pakete laufen nie ab.",
+                "question": "Wie viele Lieder kann ich mit meinem Tarif erstellen?"
+            },
+            {
+                "answer": "producer ai kombiniert Geschwindigkeit, Qualität und kommerzielle Rechte. Lieder werden in unter einer Minute generiert, die Ausgabe ist Studioqualität und jeder Track umfasst eine vollständige kommerzielle Lizenz – alles aus einer einfachen Textaufforderung.",
+                "question": "Was unterscheidet producer ai von anderen KI-Musik-Tools?"
+            }
+        ],
+        "stats": {
+            "cities_served": "Zufriedene Musiker",
+            "design_time": "Generierungszeit in Sekunden",
+            "gardens_designed": "KI-Lieder generiert"
+        },
+        "title": "Häufig gestellte Fragen zu producer ai AI"
+    },
+    "featured_tools": {
+        "badge": "Weitere Musik-Tools",
+        "description": "Wechseln Sie zwischen dedizierten Musikmodell-Seiten und vergleichen Sie verschiedene Erstellungsworkflows, ohne zur Startseite zurückzukehren.",
+        "title": "Weitere KI-Musiktools entdecken"
+    },
+    "footer": {
+        "blog": "Blog",
+        "brand_description": "producer ai ist die KI-Musikgenerator-Plattform, die Ihre Ideen in professionelle Songs umwandelt. Erstellen Sie, laden Sie herunter und teilen Sie lizenzfreie Musik mit producer ai AI.",
+        "copyright": "2025 producer ai. Alle Rechte vorbehalten.",
+        "privacy_policy": "Datenschutzerklärung",
+        "terms_of_service": "Nutzungsbedingungen"
+    },
+    "garden_styles": {
+        "description": "Der KI-Musikgenerator bietet vielfältige Musikstile, um atemberaubende KI-Lieder aus Text-Eingabeaufforderungen zu erstellen. Entdecken Sie die Leistungsfähigkeit des KI-Musikgenerators für alle Ihre Anforderungen an KI-Musikgenerierung und kreative Komposition",
+        "styles": [
+            {
+                "image": "/imgs/showcases/1.webp",
+                "name": "Fotorealistisch"
+            },
+            {
+                "image": "/imgs/showcases/2.webp",
+                "name": "Digitale Kunst"
+            },
+            {
+                "image": "/imgs/showcases/3.webp",
+                "name": "Ölgemälde"
+            },
+            {
+                "image": "/imgs/showcases/4.webp",
+                "name": "Anime-Stil"
+            },
+            {
+                "image": "/imgs/showcases/5.webp",
+                "name": "Fantasie-Kunst"
+            },
+            {
+                "image": "/imgs/showcases/6.webp",
+                "name": "Cyberpunk"
+            },
+            {
+                "image": "/imgs/showcases/7.webp",
+                "name": "Aquarell"
+            },
+            {
+                "image": "/imgs/showcases/8.webp",
+                "name": "Abstrakte Kunst"
+            }
+        ],
+        "title": "Stile des KI-Musikgenerators"
+    },
+    "header": {
+        "add_credits": "Guthaben hinzufügen",
+        "claim_now": "Jetzt einlösen",
+        "credits_remaining": "{count} Credits",
+        "for_free": "Kostenlos",
+        "free_credits": "Kostenlose Credits",
+        "free_credits_tooltip_desc": "Melden Sie sich an, um {count} kostenlose Credits einzulösen und den KI-Musikgenerator jetzt auszuprobieren",
+        "free_credits_tooltip_title": "Kostenlose Credits erhalten",
+        "get_free_credits": "Erhalten Sie {count} Credits",
+        "get_more_credits_desc": "Gehen Sie zur Preisseite, um mehr Credits hinzuzufügen",
+        "get_more_credits_title": "Mehr Credits erhalten",
+        "home": "Startseite",
+        "my_creations": "Meine Kreationen",
+        "showcase": "Showcase"
+    },
+    "hero": {
+        "ai_badge": "KI-Musikgenerator",
+        "banner": "Melden Sie sich an, um kostenlose Credits zu erhalten! & Probieren Sie den KI-Musikgenerator, ein neues Tool zur KI-Musikerstellung, aus",
+        "button": "Beginnen Sie mit der Erstellung von Musik mit KI",
+        "description": "Erleben Sie, wie Ihre Vorstellungskraft zum Leben erwacht, während der KI-Musikgenerator Ihre Textbeschreibungen in atemberaubende Lieder verwandelt. Erstellen Sie einzigartige Musik aus einfachen Eingabeaufforderungen in wenigen Sekunden mit unserer fortschrittlichen Generierungsplattform",
+        "social_users": "von über 99 zufriedenen Nutzern • 30+ überprüfte Bewertungen",
+        "subtitle": "KI-Musikgenerierung • Kreative Musikplattform",
+        "title": "Kostenloser Online-KI-Musikgenerator"
+    },
+    "how_it_works": {
+        "description": "Unser kostenloses Online-Tool Musik mit KI erstellen verwandelt Ihre Ideen sofort in vollständige Songs. Keine musikalische Ausbildung erforderlich – beschreiben Sie einfach Ihre Vision und laden Sie Studio-Qualitäts-Tracks herunter.",
+        "steps": {
+            "generate": {
+                "description": "Klicken Sie auf „Generieren“ und beobachten Sie, wie der Musik mit KI erstellen-Tool Ihr Lied in 30–60 Sekunden erstellt. Vorschauen Sie Ihren Track, nehmen Sie bei Bedarf Anpassungen vor und laden Sie ihn dann im hochwertigen MP3-Format herunter – völlig kostenlos zum Start",
+                "title": "Schritt 3: Sofort generieren und herunterladen"
+            },
+            "style": {
+                "description": "Wählen Sie Ihr bevorzugtes Genre, Gesangsstil und Stimmung. Der kostenlose Online-Musik mit KI erstellen-Tool ermöglicht es Ihnen, jeden Aspekt genau anzupassen – von Tempo bis hin zu Instrumenten – und gibt Ihnen die volle kreative Kontrolle über Ihre Musikgenerierung",
+                "title": "Schritt 2: Passen Sie Ihre Musikeinstellungen an"
+            },
+            "upload": {
+                "description": "Geben Sie Ihre Songtexte, Liedbeschreibungen oder Musikstile in Musik mit KI erstellen ein. Ob Sie vollständige Songtexte haben oder nur eine einfache Aufforderung wie „aufmunternde Pop-Lied“ – unser kostenloses Online-Tool versteht Ihre kreative Vision.",
+                "title": "Schritt 1: Geben Sie Ihren Songtext oder Ihre Musikkonzepte ein"
+            }
+        },
+        "subtitle": "So funktioniert es",
+        "title": "3 einfache Schritte, um KI-Musik online zu erstellen"
+    },
+    "metadata": {
+        "description": "Erstellen Sie professionelle KI-Musik in Sekunden mit unserem kostenlosen Online-Tool. Erstellen Sie individuelle Lieder aus Textaufforderungen und Songtexten. KI-gestützte Musikgenerierung mit lizenzfreien Downloads. Beginnen Sie in Sekunden mit der Musikerstellung.",
+        "title": "Kostenloser Online-KI-Song erstellen & Musik-Ersteller-Tool – KI-Musikgenerator"
+    },
+    "music_gallery": {
+        "description": "Hören Sie, was producer ai kostenlose Nutzer erstellen. Diese KI-generierten Tracks zeigen die Bandbreite und Qualität, die Sie erwarten können – von Lo-Fi-Beats bis zu vollständigen Pop-Produktionen.",
+        "title": "producer ai Demos anhören"
+    },
+    "my_credits": {
+        "left_tip": "Verbleibende Credits: {left_credits}",
+        "no_credits": "Keine Kreditaufzeichnungen",
+        "recharge": "Aufladen",
+        "table": {
+            "credits": "Credits",
+            "trans_no": "Transaktionsnummer",
+            "trans_type": "Typ",
+            "updated_at": "Aktualisiert am"
+        },
+        "title": "Mein Guthaben"
+    },
+    "my_images": {
+        "copy": "Kopieren",
+        "credits_used": "Verwendetes Guthaben",
+        "download": "Herunterladen",
+        "elements": "Generierungsdetails",
+        "generation_date": "Generiert",
+        "no_images": "Noch keine KI-Musikgenerator-Lieder erstellt",
+        "status": "Status",
+        "theme": "Stil",
+        "title": "Meine generierten KI-Bilder"
+    },
+    "my_orders": {
+        "description": "Bestellverlauf anzeigen",
+        "no_orders": "Keine Bestellungen gefunden",
+        "table": {
+            "amount": "Betrag",
+            "email": "E-Mail",
+            "order_no": "Bestell-Nr.",
+            "paid_at": "Bezahlt am",
+            "product_name": "Produkt"
+        },
+        "title": "Meine Bestellungen"
+    },
+    "popular_uses": {
+        "description": "Entdecken Sie die häufigsten Möglichkeiten, wie Kreatoren den KI-Musikgenerator nutzen – von der Erstellung von Hintergrundmusik bis zur Erstellung origineller Lieder und der Produktion hochwertiger Tracks online.",
+        "title": "Beliebte Anwendungen des KI-Musikgenerators",
+        "uses": {
+            "avatar": {
+                "description": "Erstellen Sie einzigartige Songs für jeden Zweck. Der KI-Musikgenerator erstellt personalisierte Musiktracks aus einfachen Textbeschreibungen und Stileinstellungen.",
+                "title": "Erstellung von Original-Songs mit dem KI-Musikgenerator"
+            },
+            "background": {
+                "description": "Erstellen Sie sofort Hintergrundmusik mit dem KI-Musikgenerator. Perfekt für YouTube-Videos, Podcasts oder kreative Projekte, die einen Original-Soundtrack benötigen.",
+                "title": "Lizenzfreie Musik mit dem kostenlosen Online-KI-Musikgenerator"
+            },
+            "ecommerce": {
+                "description": "Erstellen Sie professionelle KI-Hintergrundmusik in Sekunden. Der KI-Musikgenerator hilft Content-Erstellern, saubere, lizenzfreie Tracks für Videos und Werbung zu gestalten.",
+                "title": "Hintergrundmusik für Videos mit KI-Musikgenerator"
+            },
+            "restoration": {
+                "description": "Verbessern Sie vorhandene Tracks mit KI-gestützten Tools. Der KI-Musikgenerator hilft Ihnen, die Audioqualität zu verbessern, Instrumente hinzuzufügen und musikalische Arrangements problemlos zu verfeinern",
+                "title": "Musikverbesserung mit dem KI-Musikgenerator"
+            },
+            "text_editing": {
+                "description": "Wandeln Sie Ihre Songtexte nahtlos in vollständige Lieder um. Der KI-Musikgenerator wandelt Text in professionelle Musik-Tracks mit Gesang und Instrumentierung um.",
+                "title": "Konvertierung von Songtexten in Musik mit KI-Musikgenerator"
+            },
+            "tryon": {
+                "description": "Erstellen Sie personalisierte Musiktracks für jedes Projekt. Der KI-Musikgenerator erstellt maßgeschneiderte Kompositionen, die zu Ihrer kreativen Vision und Ihren Stilvorlieben passen",
+                "title": "Maßgeschneiderte Musikerschaffung unterstützt durch den KI-Musikgenerator"
+            }
+        }
+    },
+    "powerful_features": {
+        "description": "Multi-Track-KI-Generierung, Gesangssynthese, Gesang und Musik trennen und vollständige kommerzielle Lizenz – alles, was seriöse Ersteller brauchen, in einer Plattform.",
+        "features": {
+            "advanced_ai": {
+                "description": "producer ai kombiniert Text zu Musik, Songtext-Umwandlung, Track-Verlängerung, KI-Cover und Gesang und Musik trennen in einem einzigen Tool. Erstellen, bearbeiten und exportieren Sie professionelle KI-Lieder aus einem einzigen Arbeitsbereich.",
+                "title": "All-in-One-Plattform für KI-Musikgeneratoren"
+            },
+            "audio_export": {
+                "description": "Laden Sie KI-Tracks als hochauflösende WAV- oder MP3-Dateien mit einzelnen Instrumenten-Stems herunter. Professionelles 44,1kHz-Audio, bereit für Spotify, YouTube und Rundfunk",
+                "title": "Studioqualitäts-Export mit vollständigen Stems"
+            },
+            "collaborative": {
+                "description": "Teilen Sie Ihre producer ai-Kreationen, entdecken Sie trendige KI-Tracks und verbinden Sie sich mit einer globalen Community von KI-Musikproduzenten",
+                "title": "KI-Musik-Community & Track-Entdeckung"
+            },
+            "commercial_license": {
+                "description": "Jeder Track von producer ai umfasst vollständige kommerzielle Rechte. Nutzen Sie ihn auf YouTube, Podcasts, Werbung und Filmen – 100% urheberrechtsfrei ohne zusätzliche Gebühren.",
+                "title": "Lizenzfreie Musik mit voller kommerzieller Lizenz"
+            },
+            "real_time": {
+                "description": "Vollständige Lieder in unter einer Minute. Verlängern Sie Tracks, erstellen Sie Covers und trennen Sie Gesang und Musik in Sekunden – mit einem der schnellsten Musik mit KI erstellen-Tools online.",
+                "title": "Erstellen Sie KI-Lieder in 30 Sekunden"
+            },
+            "vocal_synthesis": {
+                "description": "Natürliche, ausdrucksstarke KI-Gesangsstimmen in mehreren Sprachen und Stilen. Wählen Sie männliche, weibliche oder benutzerdefinierte Gesangstöne mit emotionaler Darstellung – kein Studio-Sänger erforderlich.",
+                "title": "KI-Gesangssynthese & Stimmstudio"
+            }
+        },
+        "title": "producer ai Premium-Funktionen – KI-Musikplattform"
+    },
+    "pricing": {
+        "annual_badge": {
+            "save_tag": "Sparen Sie 20%",
+            "title": "Begrenzte Zeit: Sparen Sie 20% bei jährlicher Abrechnung"
+        },
+        "cancel_anytime": "Jederzeit kündbar",
+        "cancel_support_prefix": "Kündige dein Abonnement, wende dich an den Support per E-Mail:",
+        "countdown": {
+            "black_friday_special": "Nur {count} Plätze übrig",
+            "hours": "Std",
+            "limited_offer": "Begrenztes Angebot",
+            "minutes": "Min",
+            "save_50_annual": "Erhalte 50% Rabatt auf den Jahrestarif",
+            "seconds": "Sek",
+            "subtitle": "Verpassen Sie nicht unser größstes Sonderangebot!",
+            "title": "Begrenztes Angebot endet in:"
+        },
+        "credit_pack": {
+            "credits": "{count} Guthaben",
+            "never_expires": "Läuft nie ab"
+        },
+        "credits_per_month": "GUTHABEN PRO MONAT",
+        "credits_per_week": "GUTHABEN PRO WOCHE",
+        "credits_per_year": "GUTHABEN PRO JAHR",
+        "custom_price_label": "INDIVIDUELLER PREIS",
+        "description": "Wählen Sie den perfekten Plan, um atemberaubende KI-Musik mit dem KI-Musikgenerator zu erstellen",
+        "groups": [
+            {
+                "description": "Sparen Sie 20%",
+                "label": "Sparen Sie 20%",
+                "name": "yearly",
+                "title": "Jährlich"
+            },
+            {
+                "description": "Zahlen nach Verbrauch",
+                "name": "monthly",
+                "title": "Monatlich"
+            },
+            {
+                "description": "Probier es aus",
+                "name": "weekly",
+                "title": "Wöchentlich"
+            },
+            {
+                "description": "Einmaliger Kauf",
+                "name": "one-time",
+                "title": "Einmalig"
+            }
+        ],
+        "offer_banner": {
+            "badge_active": "Aktiv",
+            "badge_limited": "Zeitlich begrenztes Angebot",
+            "cta": "Jährlichen Plan erhalten",
+            "cta_aria": "Wechseln Sie zum Jahresabonnement und scrollen Sie zu den Preisen",
+            "discount": "50 %",
+            "live": "LIVE",
+            "pill_cancel": "Jederzeit kündbar",
+            "pill_money_back": "30-Tage Geld-zurück-Garantie",
+            "pill_no_fees": "Keine Einrichtungsgebühren",
+            "rating": "Bewertung von 4,9/5,0",
+            "social_proof": "Treten 10.000+ Nutzer bei, die auf Pro aufgerüstet haben",
+            "subtitle": "Sichern Sie sich den besten Preis mit unserem zeitlich begrenzten Jahresrabatt.",
+            "title": "Sparen Sie bei jährlichen Plänen",
+            "upgraded_today": "{count}+ heute aufgerüstet"
+        },
+        "one_time_description": "Zahlen Sie nur, was Sie nutzen – kaufen Sie Guthaben bei Bedarf, Guthaben laufen nie ab",
+        "payment": {
+            "more": "Mehr",
+            "title_prefix": "Zahlen Sie sicher und geschützt mit"
+        },
+        "paywall_notice": "Nicht genügend Guthaben. Jetzt upgraden, um fortzufahren – Jahresabonnements sparen 20%.",
+        "plans": [
+            {
+                "button_title": "Loslegen",
+                "description": "Erleben Sie die Magie der KI-Musikgenerierung",
+                "features": [
+                    "10 Credits",
+                    "Text & Songtexte zu Musik mit KI",
+                    "Musik verlängern",
+                    "Gemeinsame Generierungswarteschlange",
+                    "Öffentliche Generierungen",
+                    "Liedtext-Scrolling",
+                    "Musikteilen",
+                    "7-Tages-Cloud-Speicher"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "yearly",
+                "label": "KOSTENLOS",
+                "not_included": [
+                    "Gewerbliche Lizenz",
+                    "Zugriff auf das neueste Modell",
+                    "Musik zum Verlängern hochladen",
+                    "Cover-Song",
+                    "KI-Songtext-Generator",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (nicht verfügbar)",
+                    "MP3/WAV herunterladen",
+                    "Prioritäre E-Mail-Support"
+                ],
+                "not_included_title": "Nicht enthalten:",
+                "price": "Kostenlos",
+                "tip": "",
+                "title": "Kostenlos",
+                "unit": ""
+            },
+            {
+                "button_title": "Jetzt abonnieren",
+                "description": "Jährlicher Pro-Plan mit maximalem Wert",
+                "features": [
+                    "1800 Guthaben pro Monat",
+                    "2400 Songs pro Monat",
+                    "Alle Modelle und Tools vereint – Preis mit 3 Credits",
+                    "Zugriff auf das neueste Modell",
+                    "Text & Songtexte zu Musik mit KI",
+                    "KI-Songtext-Generator",
+                    "Musik mit KI verlängern & Cover-Song",
+                    "Musik zum Verlängern hochladen",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (bis zu 8 Min pro Spur)",
+                    "Stimmenentferner (Standardpreis)",
+                    "Stem-Splitter (Standardpreise)",
+                    "Private Generierungen",
+                    "Dauerhafter Cloud-Speicher",
+                    "MP3 & WAV herunterladen",
+                    "Gewerbliche Lizenz",
+                    "Prioritäre E-Mail-Support",
+                    "Unbegrenzte gleichzeitige Generierungen",
+                    "Weitere Funktionen (in Kürze verfügbar)"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "yearly",
+                "label": "Bester Wert",
+                "price": "29,99 $",
+                "tip": "Die meisten Funktionen kosten nur 3 Credits bei Annual Pro; Vocal Remover & Stem Splitter verwenden Standardpreise.",
+                "title": "Pro",
+                "unit": "/Monat+"
+            },
+            {
+                "button_title": "Jetzt abonnieren",
+                "description": "Jährliche Abrechnung mit mehr Vorteilen",
+                "features": [
+                    "300 Guthaben pro Monat (400 Songs)",
+                    "Zugriff auf das neueste Modell",
+                    "Text & Songtexte zu Musik mit KI",
+                    "KI-Songtext-Generator",
+                    "Musik mit KI verlängern & Cover-Song",
+                    "Musik zum Verlängern hochladen",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (bis zu 4 Min pro Spur)",
+                    "Private Generierungen",
+                    "365-Tages-Cloud-Speicher",
+                    "MP3 herunterladen",
+                    "2 gleichzeitige Generierungen"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "yearly",
+                "label": "50 % RABATT",
+                "not_included": [
+                    "WAV herunterladen",
+                    "Prioritäre E-Mail-Support",
+                    "Gewerbliche Lizenz",
+                    "Stimmenentferner",
+                    "Stem-Splitter"
+                ],
+                "not_included_title": "Nicht enthalten:",
+                "price": "7,99 €",
+                "tip": "Sparen Sie 20 % bei jährlicher Abrechnung",
+                "title": "Lite",
+                "unit": "/Monat"
+            },
+            {
+                "button_title": "Loslegen",
+                "description": "Erleben Sie die Magie der KI-Musikgenerierung",
+                "features": [
+                    "10 Credits",
+                    "Text & Songtexte zu Musik mit KI",
+                    "Musik verlängern",
+                    "Gemeinsame Generierungswarteschlange",
+                    "Öffentliche Generierungen",
+                    "Liedtext-Scrolling",
+                    "Musikteilen",
+                    "7-Tages-Cloud-Speicher"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "monthly",
+                "label": "KOSTENLOS",
+                "not_included": [
+                    "Gewerbliche Lizenz",
+                    "Zugriff auf das neueste Modell",
+                    "Musik zum Verlängern hochladen",
+                    "Cover-Song",
+                    "KI-Songtext-Generator",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (nicht verfügbar)",
+                    "MP3/WAV herunterladen",
+                    "Prioritäre E-Mail-Support"
+                ],
+                "not_included_title": "Nicht enthalten:",
+                "price": "Kostenlos",
+                "tip": "",
+                "title": "Kostenlos",
+                "unit": ""
+            },
+            {
+                "button_title": "Jetzt abonnieren",
+                "description": "Für Kreative und Profis",
+                "features": [
+                    "2500 Guthaben pro Monat",
+                    "Alle Modelle und Tools vereint: Einheitlicher Preis",
+                    "Zugriff auf das neueste Modell",
+                    "Text & Songtexte zu Musik mit KI",
+                    "KI-Songtext-Generator",
+                    "Musik mit KI verlängern & Cover-Song",
+                    "Musik zum Verlängern hochladen",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (bis zu 8 Min pro Spur)",
+                    "Stimmenentferner",
+                    "Stem-Splitter",
+                    "Private Generierungen",
+                    "90-Tages-Cloud-Speicher",
+                    "MP3 & WAV herunterladen",
+                    "Gewerbliche Lizenz",
+                    "Prioritäre E-Mail-Support",
+                    "Unbegrenzte gleichzeitige Generierungen"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "monthly",
+                "label": "Bester Wert",
+                "price": "29,90 $",
+                "tip": "",
+                "title": "Pro",
+                "unit": "/Monat+"
+            },
+            {
+                "button_title": "Jetzt abonnieren",
+                "description": "Perfekt für einzelne Kreative",
+                "features": [
+                    "800 Guthaben pro Monat",
+                    "80 Generierungen pro Monat",
+                    "160 Songs pro Monat",
+                    "Zugriff auf das neueste Modell",
+                    "Text & Songtexte zu Musik mit KI",
+                    "KI-Songtext-Generator",
+                    "Musik mit KI verlängern & Cover-Song",
+                    "Musik zum Verlängern hochladen",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (bis zu 4 Min pro Spur)",
+                    "Private Generierungen",
+                    "30-Tages-Cloud-Speicher",
+                    "MP3 herunterladen",
+                    "2 gleichzeitige Generierungen"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "monthly",
+                "not_included": [
+                    "WAV herunterladen",
+                    "Prioritäre E-Mail-Support",
+                    "Gewerbliche Lizenz"
+                ],
+                "not_included_title": "Nicht enthalten:",
+                "price": "9,90 $",
+                "tip": "",
+                "title": "Lite",
+                "unit": "/Monat"
+            },
+            {
+                "button_title": "Loslegen",
+                "description": "Erleben Sie die Magie der KI-Musikgenerierung",
+                "features": [
+                    "10 Credits",
+                    "Text & Songtexte zu Musik mit KI",
+                    "Musik verlängern",
+                    "Gemeinsame Generierungswarteschlange",
+                    "Öffentliche Generierungen",
+                    "Liedtext-Scrolling",
+                    "Musikteilen",
+                    "7-Tages-Cloud-Speicher"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "weekly",
+                "label": "KOSTENLOS",
+                "not_included": [
+                    "Gewerbliche Lizenz",
+                    "Zugriff auf das neueste Modell",
+                    "Musik zum Verlängern hochladen",
+                    "Cover-Song",
+                    "KI-Songtext-Generator",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (nicht verfügbar)",
+                    "MP3/WAV herunterladen",
+                    "Prioritäre E-Mail-Support"
+                ],
+                "not_included_title": "Nicht enthalten:",
+                "price": "Kostenlos",
+                "tip": "",
+                "title": "Kostenlos",
+                "unit": ""
+            },
+            {
+                "button_title": "Jetzt testen",
+                "description": "Für Kreative und Profis",
+                "features": [
+                    "200 Guthaben pro Woche",
+                    "Alle Modelle und Tools vereint: Einheitlicher Preis",
+                    "Zugriff auf das neueste Modell",
+                    "Text & Songtexte zu Musik mit KI",
+                    "KI-Songtext-Generator",
+                    "Musik mit KI verlängern & Cover-Song",
+                    "Musik zum Verlängern hochladen",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (bis zu 4 Min pro Spur)",
+                    "Stimmenentferner",
+                    "Stem-Splitter",
+                    "Private Generierungen",
+                    "14-Tages-Cloud-Speicher",
+                    "MP3 & WAV herunterladen",
+                    "Gewerbliche Lizenz",
+                    "2 gleichzeitige Generierungen"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "weekly",
+                "label": "Bester Wert",
+                "price": "7,99 €",
+                "tip": "",
+                "title": "Pro",
+                "unit": "/Woche+"
+            },
+            {
+                "button_title": "Jetzt testen",
+                "description": "Perfekt zum wöchentlichen Ausprobieren",
+                "features": [
+                    "75 Guthaben pro Woche",
+                    "Zugriff auf das neueste Modell",
+                    "Text & Songtexte zu Musik mit KI",
+                    "KI-Songtext-Generator",
+                    "Musik mit KI verlängern & Cover-Song",
+                    "Musik zum Verlängern hochladen",
+                    "Musikspuren hinzufügen",
+                    "Audio-Upload (bis zu 2 Min pro Spur)",
+                    "Private Generierungen",
+                    "7-Tages-Cloud-Speicher",
+                    "MP3 herunterladen",
+                    "1 gleichzeitige Generierung"
+                ],
+                "features_title": "Folgendes ist inklusive:",
+                "group": "weekly",
+                "not_included": [
+                    "WAV herunterladen",
+                    "Prioritäre E-Mail-Support",
+                    "Gewerbliche Lizenz"
+                ],
+                "not_included_title": "Nicht enthalten:",
+                "price": "2,99 $",
+                "tip": "",
+                "title": "Lite",
+                "unit": "/Woche"
+            },
+            {
+                "button_title": "Jetzt kaufen",
+                "description": "Perfekt für gelegentliche Nutzung",
+                "features": [
+                    "KI-Musikgenerator Einsteigerpaket",
+                    "1000 Guthaben",
+                    "100 Generierungen",
+                    "200 Songs",
+                    "KI-Musikgenerator Musikgenerierung",
+                    "Unbegrenzte KI-Musik-Downloads",
+                    "Permanenter KI-Musikgenerator – Musikgeschichte"
+                ],
+                "features_title": "Perfekt zum Einstieg:",
+                "group": "one-time",
+                "price": "20,00 $",
+                "tip": "",
+                "title": "Einsteigerpaket"
+            },
+            {
+                "button_title": "Jetzt kaufen",
+                "description": "Ideal für professionelle Kreative",
+                "features": [
+                    "KI-Musikgenerator Wachstumspaket",
+                    "3000 Guthaben",
+                    "KI-Musikgenerator Musikgenerierung",
+                    "Unbegrenzte KI-Musik-Downloads",
+                    "Permanenter KI-Musikgenerator – Musikgeschichte"
+                ],
+                "features_title": "Alles aus dem Einsteigerpaket plus:",
+                "group": "one-time",
+                "label": "Am beliebtesten",
+                "price": "50,00 €",
+                "tip": "",
+                "title": "Wachstumspaket"
+            },
+            {
+                "button_title": "Jetzt kaufen",
+                "description": "Bester Wert für Unternehmen und häufige Nutzer",
+                "features": [
+                    "KI-Musikgenerator Profipaket",
+                    "8000 Guthaben",
+                    "KI-Musikgenerator Musikgenerierung",
+                    "Unbegrenzte KI-Musik-Downloads",
+                    "Permanenter KI-Musikgenerator – Musikgeschichte",
+                    "Gewerbliche Nutzungslizenz"
+                ],
+                "features_title": "Alles aus dem Wachstumspaket plus:",
+                "group": "one-time",
+                "price": "100,00 €",
+                "tip": "",
+                "title": "Professionelles Paket"
+            },
+            {
+                "button_title": "Jetzt kaufen",
+                "description": "Bester Wert für Unternehmen und häufige Nutzer",
+                "features": [
+                    "KI-Musikgenerator Geschäftspaket",
+                    "20.000 Guthaben",
+                    "KI-Musikgenerator Musikgenerierung",
+                    "Unbegrenzte KI-Musik-Downloads",
+                    "Permanenter KI-Musikgenerator – Musikgeschichte",
+                    "Gewerbliche Nutzungslizenz"
+                ],
+                "features_title": "Alles im Profipaket plus:",
+                "group": "one-time",
+                "price": "200,00 €",
+                "tip": "",
+                "title": "Geschäftspaket"
+            },
+            {
+                "button_title": "Jetzt kaufen",
+                "description": "Maximaler Wert für Teams",
+                "features": [
+                    "KI-Musikgenerator Unternehmenspaket",
+                    "100.000 Guthaben",
+                    "KI-Musikgenerator Musikgenerierung",
+                    "Unbegrenzte KI-Musik-Downloads",
+                    "Permanenter KI-Musikgenerator – Musikgeschichte",
+                    "Gewerbliche Nutzungslizenz"
+                ],
+                "features_title": "Alles aus dem Geschäftspaket plus:",
+                "group": "one-time",
+                "price": "800,00 €",
+                "tip": "",
+                "title": "Unternehmenspaket"
+            }
+        ],
+        "save_50": "Sparen Sie 20%",
+        "songs_per_month": "SONGS PRO MONAT",
+        "songs_per_week": "SONGS PRO WOCHE",
+        "songs_per_year": "SONGS PRO JAHR",
+        "title": "Einfache, transparente Preise",
+        "yearly_credits": "{count} Guthaben/Jahr"
+    },
+    "pricing_faq": {
+        "description": "Erhalte Antworten auf häufige Fragen zu unseren Preismusen und dem Credits-System",
+        "questions": [
+            {
+                "answer": "10 Credits erzeugen 1 hochwertiges Bild. Credits werden automatisch am Anfang jedes Abrechnungszyklus aufgefüllt – monatlich für monatliche Pläne, auf einmal für jährliche Pläne. Einmalige Credit-Pakete laufen nie ab.",
+                "question": "Was sind Credits und wie funktionieren sie?"
+            },
+            {
+                "answer": "Ja, du kannst deinen Tarif jederzeit upgraden oder downgraden. Upgrades werden sofort wirksam, während Downgrades erst im nächsten Abrechnungszyklus wirksam werden. Deine vorhandenen Guthaben bleiben erhalten.",
+                "question": "Kann ich meinen Abonnementplan jederzeit ändern?"
+            },
+            {
+                "answer": "Monatliche Plan-Guthaben werden nicht auf den nächsten Monat übertragen. Jährliche Plan-Guthaben sind für die gesamte Abonnementlaufzeit gültig. Einmalige Guthaben-Pakete laufen nie ab. Wir empfehlen, einen Plan entsprechend Ihren tatsächlichen Nutzungsbedürfnissen zu wählen.",
+                "question": "Werden ungenutzte Credits übertragen?"
+            },
+            {
+                "answer": "Wir unterstützen Kreditkarten, Debitkarten und verschiedene weitere Zahlungsmethoden über Stripe. Alle Zahlungen werden sicher über unsere vertrauenswürdigen Zahlungspartner abgewickelt.",
+                "question": "Welche Zahlungsmethoden werden unterstützt?"
+            },
+            {
+                "answer": "Ja, du kannst dein Abonnement jederzeit kündigen. Du behältst den Zugriff auf die Vorteile deines Tarifs bis zum Ende deines aktuellen Abrechnungszeitraums. Wende dich bei Unterstützung bei der Kündigung an unser Support-Team.",
+                "question": "Kann ich mein Abonnement jederzeit kündigen?"
+            },
+            {
+                "answer": "Jährliche Pläne bieten erhebliche Einsparungen – bis zu 20% Rabatt im Vergleich zur monatlichen Abrechnung. Monatliche Pläne bieten Flexibilität bei monatlicher Bindung, während jährliche Pläne bessere Wertigkeit für langfristige Nutzer bieten.",
+                "question": "Was ist der Unterschied zwischen monatlichen und jährlichen Tarifen?"
+            },
+            {
+                "answer": "Einmalige Guthaben-Pakete sind ideal, wenn du keine regelmäßigen monatlichen Guthaben benötigst. Du zahlst einmal und erhältst Guthaben, die nie ablaufen. Diese eignen sich perfekt für gelegentliche Nutzer oder alle, die unseren Service ohne Abonnement testen möchten.",
+                "question": "Wie funktionieren Einmal-Credit-Pakete?"
+            },
+            {
+                "answer": "Wenn du deine Credits aufgebraucht hast, kannst du entweder auf deinen nächsten Abrechnungszyklus warten (für Abonnementpläne) oder zusätzliche Einmal-Credit-Pakete kaufen. Du kannst auch deinen Plan upgraden, um mehr monatliche Credits zu erhalten.",
+                "question": "Was passiert, wenn ich meine Credits aufgebraucht habe?"
+            },
+            {
+                "answer": "Nein, es gibt keine versteckten Gebühren. Der angezeigte Preis ist genau der Betrag, den Sie zahlen werden. Alle Steuern und Bearbeitungsgebühren werden während des Bestellvorgangs vor Abschluss Ihres Kaufs klar angezeigt.",
+                "question": "Gibt es versteckte Gebühren?"
+            },
+            {
+                "answer": "Ja, alle unsere kostenpflichtigen Pläne umfassen kommerzielle Nutzungsrechte. Sie können die KI-generierten Bilder für geschäftliche Zwecke, Marketing, Social Media und andere kommerzielle Anwendungen nutzen. KI-generierte Bilder aus der kostenlosen Testversion können Nutzungsbeschränkungen unterliegen",
+                "question": "Kann ich generierte Bilder gewerblich nutzen?"
+            }
+        ],
+        "support": {
+            "description": "Haben Sie nicht die gesuchte Antwort? Unser Support-Team steht Ihnen gerne zur Verfügung.",
+            "title": "Haben Sie weitere Fragen? Wir helfen gerne weiter"
+        },
+        "title": "Häufig gestellte Fragen"
+    },
+    "showcase": {
+        "cta": {
+            "try_now": "Jetzt testen"
+        },
+        "description": "Entdecken Sie Songs, die unsere Community mit producer ai AI erstellt hat. Lassen Sie sich von Original-Tracks, Covers und Kompositionen inspirieren, die aus einfachen Textaufforderungen erstellt wurden.",
+        "filters": {
+            "all": "Alle",
+            "anime": "Jazz",
+            "creative": "Hip Hop",
+            "landscape": "Elektronik",
+            "portrait": "Pop",
+            "product": "Lo-Fi"
+        },
+        "gallery": {
+            "date_label": "Datum",
+            "likes_label": "Gefällt mir",
+            "prompt_label": "Prompt:",
+            "try_this": "Probier das aus"
+        },
+        "gallery_description": "Original-Songs, die unsere Community mit producer ai AI und producer ai Generator erstellt hat",
+        "gallery_title": "Präsentationsgalerie",
+        "load_more": "Mehr laden",
+        "ready_section": {
+            "button": "Mit der Erstellung beginnen",
+            "description": "Schließen Sie sich Tausende von Kreatoren an, die producer ai nutzen, um Vorstellungen in die Realität umzusetzen",
+            "title": "Bereit, dein Meisterwerk zu erstellen?"
+        },
+        "subtitle": "Community-vorgestellt",
+        "title": "Community-Showcase – producer ai AI-Galerie"
+    },
+    "sidebar": {
+        "ai_lyrics_generator": "KI-Songtext-Generator",
+        "ai_music_extender": "KI-Musikverlängerer",
+        "credits_card_button": "Mehr Credits hinzufügen",
+        "credits_card_description": "Mehr Credits erhalten, um die Erstellung fortzusetzen",
+        "credits_card_title": "Deine Credits",
+        "credits_remaining": "{count} Credits übrig",
+        "email": "E-Mail",
+        "flow_music": "producer ai",
+        "home": "Startseite",
+        "my_creations": "Meine Kreationen",
+        "save_discount": "Sparen Sie 20%",
+        "tools": "Werkzeuge",
+        "upgrade_card_button": "Jetzt upgraden",
+        "upgrade_card_description": "Erhalten Sie unbegrenzten Zugriff auf alle Funktionen",
+        "upgrade_card_discount": "20% RABATT",
+        "upgrade_card_title": "Premium freischalten",
+        "upgrade_plan": "Tarif upgraden"
+    },
+    "sign_modal": {
+        "bonus_banner": "Melden Sie sich jetzt an und erhalten Sie kostenlose Guthaben!",
+        "cancel_title": "Abbrechen",
+        "close_title": "Schließen",
+        "continue": "Weiter",
+        "email_placeholder": "Geben Sie hier Ihre E-Mail-Adresse ein",
+        "email_sign_in": "Mit E-Mail anmelden",
+        "email_title": "E-Mail",
+        "forgot_password": "Passwort vergessen?",
+        "github_sign_in": "Mit GitHub anmelden",
+        "google_sign_in": "Mit Google anmelden",
+        "no_account": "Noch kein Konto?",
+        "or": "Oder",
+        "password_placeholder": "Gib dein Passwort hier ein",
+        "password_title": "Passwort",
+        "sign_in_description": "Melden Sie sich bei Ihrem Konto an",
+        "sign_in_title": "Anmelden",
+        "sign_up_description": "Konto erstellen",
+        "sign_up_title": "Registrieren"
+    },
+    "testimonials": {
+        "description": "Schließen Sie sich Tausenden von Kreativen an, die die producer ai APP verwenden, um Originallieder zu erstellen. Hier ist, was sie zur Qualität, Geschwindigkeit und Einfachheit der KI-Musikgenerierung sagen",
+        "reviews": [
+            {
+                "location": "Video-Ersteller",
+                "name": "Sarah Mitchell",
+                "quote": "Ich war skeptisch gegenüber KI-Musik, aber producer ai hat mich überzeugt. Die Qualität ist professionell und es dauert nur Sekunden. Jetzt verwende ich es für jedes Videoprojekt"
+            },
+            {
+                "location": "Content-Ersteller",
+                "name": "Michael R.",
+                "quote": "Die allein lizenzfreie Lizenz spart mir Stunden bei der Suche nach Hintergrundmusik. Die producer ai APP ist jetzt mein Anlaufpunkt für urheberrechtlich sichere Musik"
+            },
+            {
+                "location": "Podcaster",
+                "name": "Lisa Kim",
+                "quote": "Die KI-generierte Einleitung für meinen Podcast war sofort perfekt. Mein Publikum lobte die neue Musik innerhalb weniger Tage."
+            },
+            {
+                "location": "YouTube-Kreator",
+                "name": "David L.",
+                "quote": "producer ai AI erstellt die passende Stimmung für jedes Video, jedes Mal. Ich mache mir keine Sorgen mehr um die Hintergrundmusik – sie funktioniert einfach."
+            },
+            {
+                "location": "Anfänger-Musiker",
+                "name": "Emma J.",
+                "quote": "Ich habe keine musikalische Ausbildung, aber ich habe Lieder erstellt, auf die ich wirklich stolz bin. Der producer ai Generator macht dies für jedermann möglich."
+            },
+            {
+                "location": "Freelancer-Produzent",
+                "name": "James Thompson",
+                "quote": "Meine Kunden können nicht glauben, dass diese Tracks aus einem Textprompt entstanden sind. Die Ausgabequalität übertrifft professionelle Studios zu einem Bruchteil der Kosten."
+            }
+        ],
+        "title": "Was Nutzer über die producer ai APP sagen"
+    },
+    "transformations": {
+        "badge": "producer ai AI-Plattform",
+        "cta_description": "Beginnen Sie mit der kostenlosen producer ai-Stufe – keine Kreditkarte erforderlich. Entdecken Sie die Funktionen von producer ai AI und upgraden Sie jederzeit.",
+        "cta_title": "Bereit, Ihren ersten KI-Song zu erstellen?",
+        "description": "Sehen Sie, was Sie mit der kostenlosen Stufe von producer ai erstellen können – von der Text-zu-Musik-Generierung bis hin zu KI-Song-Covers und Mehrspur-Produktionen. Jedes Tool ist kostenlos zu starten, angetrieben von producer ai AI.",
+        "examples": [
+            {
+                "cta": "KI-Song kostenlos erstellen",
+                "description": "Beschreiben Sie jede musikalische Idee in einfachen Worten und producer ai AI erstellt einen vollständigen Song mit Gesang und Instrumenten. Geben Sie „energetischen Pop“ oder „kinematisches Orchester“ ein – unser KI-Musikgenerator erstellt Studio-Qualität-Tracks in Sekunden.",
+                "style": "producer ai AI-Generator",
+                "title": "KI-Musikgenerator – Text-to-Song-Ersteller"
+            },
+            {
+                "cta": "Wandeln Sie Songtexte in Lieder um",
+                "description": "Fügen Sie Ihre Songtexte ein, wählen Sie ein Genre und hören Sie, wie Ihre Worte mit natürlicher KI-Stimme und professioneller Instrumentierung gesungen werden. Entwickelt für Songwriter und Dichter, die ihre Texte als Musik zum Leben erwecken möchten.",
+                "style": "producer ai AI-Vokalist",
+                "title": "Songtext-zu-Musik-Konverter – KI-Vokalist"
+            },
+            {
+                "cta": "Track kostenlos verlängern",
+                "description": "producer ai AI verlängert jeden Track intelligent, während die ursprüngliche Melodie und die Produktionsqualität erhalten bleiben. Nahtlos verlängern Sie KI-Lieder oder hochgeladene Audiodateien für Videos, Playlists und mehr.",
+                "style": "producer ai AI-Erweiterung",
+                "title": "Musik mit KI verlängern – Tracks online verlängern"
+            },
+            {
+                "cta": "KI-Cover kostenlos erstellen",
+                "description": "Wandeln Sie jeden Song in einen neuen Stil um – von Pop zu Jazz, Rap zu Rock – oder ändern Sie die Gesangsdarstellung, behalten Sie die ursprüngliche Melodie bei. Erstellen Sie einzigartige Covers für Social Media in wenigen Sekunden",
+                "style": "producer ai AI-Cover",
+                "title": "KI-Cover-Generator – Jeden Song remixen"
+            },
+            {
+                "cta": "Kostenloses Layern von Instrumenten",
+                "description": "Fügen Sie Ihren Tracks mit producer ai AI Drums, Bass, Harmonien oder Orchesterlagen hinzu. Die intelligente Mischmaschine mischt neue Instrumente natürlich in bestehende Lieder ein, ohne komplexe Software.",
+                "style": "producer ai AI-Studio",
+                "title": "Instrumente zur Musik hinzufügen – KI-Schichtwerkzeug"
+            }
+        ],
+        "title": "Entdecken Sie alle KI-Musikfunktionen mit producer ai"
+    },
+    "upload": {
+        "add_image_progress": "Datei hinzufügen {count}/5",
+        "additional_details_label": "Zusätzliche Details (Optional)",
+        "additional_details_placeholder": "z. B. Stimmung, Tempo, Instrumente, Gesangsstil...",
+        "advanced_options": "Erweiterte Optionen",
+        "advanced_options_description": "Passen Sie Ihre Musikgenerierung genau an",
+        "ai_complete": "producer ai AI",
+        "ai_model": "KI-Modell",
+        "api_errors": {
+            "api_key_missing": "API-Schlüssel ist nicht konfiguriert",
+            "daily_limit_exceeded": "Tägliches Limit überschritten",
+            "download_failed": "Herunterladen der generierten Datei fehlgeschlagen",
+            "fetch_image_failed": "Abrufen des Audios fehlgeschlagen",
+            "generation_failed": "Generierung fehlgeschlagen, bitte versuche es erneut",
+            "image_required": "Audiodatei ist erforderlich",
+            "insufficient_credits": "Nicht genügend Guthaben",
+            "invalid_api_response": "Ungültige Antwort vom Dienst, bitte versuche es erneut",
+            "invalid_data_url": "Ungültiges Audio-Datenformat",
+            "invalid_response": "Ungültige Antwortstruktur",
+            "lyrics_required": "Liedtexte sind erforderlich für Text zu Musik mit KI",
+            "missing_generation_id": "Generierungs-ID ist erforderlich",
+            "missing_task_id": "Task-ID ist erforderlich",
+            "no_image_data": "Keine Songdaten in der Antwort gefunden",
+            "no_image_found": "Kein Song in der Antwort gefunden",
+            "no_image_generated": "Kein Lied generiert",
+            "no_task_id": "Abrufen der Aufgaben-ID vom Dienst fehlgeschlagen",
+            "prompt_required": "Prompt ist für die Generierung erforderlich",
+            "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+            "prompt_too_long": "Prompt ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+            "provider_auth_error": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_input_rejected": "Der Musikdienst hat diese Anfrage abgelehnt. Passen Sie Ihre Prompt an und versuchen Sie es erneut.",
+            "provider_insufficient_quota": "Der Musikdienst ist vorübergehend ausgelastet. Ihre Guthaben wurden erstattet.",
+            "provider_missing_task": "Der Musikdienst hat keine Aufgaben-ID zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_rate_limited": "Der Musikdienst ist derzeit ausgelastet. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_unavailable": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "query_failed": "Status der Generierung konnte nicht abgefragt werden",
+            "r2_upload_failed": "Hochladen in den Speicher fehlgeschlagen",
+            "record_not_found": "Generationsdatensatz nicht gefunden",
+            "replicate_api_error": "Replicate API-Fehler",
+            "sign_in_required": "Bitte melden Sie sich an, bevor Sie Musik generieren",
+            "style_too_long": "Musikstil ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+            "suno_api_error": "Fehler bei dem Musikgenerierungsdienst",
+            "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+            "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+            "unexpected_output_format": "Unerwartetes Ausgabeformat vom KI-Modell",
+            "unknown_error": "Ein unbekannter Fehler ist aufgetreten",
+            "unknown_status": "Unbekannter Aufgabenstatus",
+            "upload_failed": "Upload fehlgeschlagen",
+            "webhook_processing_failed": "Webhook-Callback konnte nicht verarbeitet werden",
+            "webhook_url_missing": "Webhook-URL ist nicht konfiguriert"
+        },
+        "artist_name_warning_desc": "Vermeiden Sie die Verwendung spezifischer Künstlernamen – die KI kann diese ablehnen. Versuchen Sie stattdessen, den Stil zu beschreiben (z. B. „aufmunternder Pop“ statt „wie Taylor Swift“).",
+        "artist_name_warning_title": "🎤 Tipp: Künstlername erkannt",
+        "aspect_ratio": {
+            "16_9": "Mittel (60s)",
+            "1_1": "Standard (90er Jahre)",
+            "3_4": "Verlängert (2 Min.)",
+            "4_3": "Voll (3min+)",
+            "9_16": "Kurz (30s)"
+        },
+        "aspect_ratio_label": "Liedlänge",
+        "audio_consistency": "Audiokonstanz",
+        "audio_consistency_description": "Höhere Werte sorgen für eine bessere Audioqualität und Konsistenz",
+        "change": "Klicken Sie, um die Aufforderung zu ändern",
+        "clear_btn": "Klar",
+        "community_guidelines": "Bitte stellen Sie sicher, dass Ihr Inhalt unseren Community-Richtlinien und Nutzungsbedingungen entspricht",
+        "copyright_warning_desc": "Die Verwendung von Original-Songtexten liefert die besten Ergebnisse. Wenn Sie vorhandene Songtexte verwenden, kann die KI diese ablehnen.",
+        "copyright_warning_title": "📝 Tipp: Original-Songtexte empfohlen",
+        "creativity": "Kreativität",
+        "creativity_description": "Höhere Werte erzeugen eher experimentelle und einzigartige Musik",
+        "credits_per_gen": "10 Credits",
+        "credits_per_generation": "10 Guthaben pro Generierung",
+        "description": "Erstellen Sie originelle Lieder von jedem Gerät aus mit der producer ai APP. Geben Sie eine Aufforderung ein, wählen Sie einen Stil aus und lassen Sie producer ai AI den Rest erledigen – professionelle Ergebnisse in Sekunden, egal wo Sie sich befinden.",
+        "download": "Musik herunterladen",
+        "download_failed": "Download fehlgeschlagen",
+        "download_success": "Song erfolgreich heruntergeladen!",
+        "elements_label": "Zusätzliche Details (Optional)",
+        "elements_placeholder": "z. B. Stimmung, Tempo, Instrumente, Gesang...",
+        "enter_prompt_error": "Bitte gib einen Prompt ein",
+        "error_selection": "Bitte geben Sie einen Textprompt ein und wählen Sie einen Musikstil aus",
+        "exclude_tags": "Tags ausschließen",
+        "exclude_tags_description": "Geben Sie musikalische Elemente an, die bei Ihrer Generierung vermieden werden sollen",
+        "exclude_tags_placeholder": "z. B. Schlagzeug, Gitarre, Klavier...",
+        "file_size_error": "Die Größe der Audiodatei darf 10 MB nicht überschreiten",
+        "file_type_error": "Bitte wählen Sie eine Audiodatei aus",
+        "formats": "Herunterladen als MP3 oder WAV – bis zu Studio-Qualität",
+        "generate_button": "Musik generieren",
+        "generate_with_ai_editor": "Erstellen Sie mit producer ai AI",
+        "generate_with_gempix": "Erstellen Sie mit dem producer ai Generator",
+        "generated_image_title": "Generierter Song",
+        "generating": "producer ai AI erstellt Ihr Lied...",
+        "generating_text": "Generieren...",
+        "generation_errors": {
+            "copyright_block_desc": "Verwenden Sie originalen Liedtext oder überarbeiten Sie den Text vor der Generierung. Es wurden keine Guthaben abgebucht.",
+            "copyright_block_title": "Urheberrechtlich geschützte Liedtexte erkannt",
+            "generation_error_artist_name": "Künstlernamen können abgelehnt werden",
+            "generation_error_artist_name_action": "Beschreiben Sie Genre, Stimmung und Sound, anstatt einen bestimmten Künstler zu nennen.",
+            "generation_error_audio_failed": "Audio-Generierung fehlgeschlagen",
+            "generation_error_audio_failed_action": "Versuchen Sie eine klarere Eingabeaufforderung mit einem einfacheren Stil.",
+            "generation_error_copyright": "Urheberrechtlich geschützte Liedtexte können abgelehnt werden",
+            "generation_error_copyright_action": "Nutze die ursprünglichen Songtexte oder überarbeite die Songtexte, bevor du generierst.",
+            "generation_error_generic": "Musik-Generierung fehlgeschlagen",
+            "generation_error_lyrics_empty": "Songtexte fehlen oder sind zu kurz",
+            "generation_error_lyrics_empty_action": "Füge vollständige Songtexte hinzu oder wechsle zum Nur-Instrumental-Modus.",
+            "generation_error_moderation": "Diese Anfrage konnte nicht generiert werden",
+            "generation_error_moderation_action": "Passen Sie Ihre Prompt an und vermeiden Sie eingeschränkte oder unsichere Inhalte.",
+            "generation_error_network": "Netzwerkverbindung fehlgeschlagen",
+            "generation_error_provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben.",
+            "generation_error_provider_bad_response_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es in Kürze erneut.",
+            "generation_error_provider_input": "Der Musikdienst hat diese Anfrage abgelehnt.",
+            "generation_error_provider_input_action": "Passe die Eingabeaufforderung an, vermeide geschützte Namen oder urheberrechtlich geschützte Songtexte und versuche es erneut.",
+            "generation_error_provider_quota": "Der Musikdienst hat vorübergehend keine freien Kapazitäten mehr.",
+            "generation_error_provider_quota_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es später erneut.",
+            "generation_error_rate_limited": "Der Musikdienst ist ausgelastet.",
+            "generation_error_rate_limited_action": "Ihre Guthaben wurden erstattet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+            "generation_error_retry_action": "Überprüfe deine Eingabe und versuche es erneut.",
+            "generation_error_service": "Der Musikdienst ist vorübergehend nicht verfügbar",
+            "generation_error_service_action": "Bitte versuchen Sie es gleich nochmal.",
+            "generation_error_timeout": "Generierung abgelaufen",
+            "generation_error_title": "Generierung fehlgeschlagen",
+            "new_generation": "Neue Generation",
+            "not_charged_description": "Diese Anfrage wurde vor der Generierung abgebrochen, sodass Ihre Guthaben nicht verwendet wurden.",
+            "not_charged_title": "Keine Credits abgerechnet",
+            "prompt_required": "Prompt ist für die Generierung erforderlich",
+            "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+            "prompt_too_long": "Die Eingabeaufforderung ist zu lang. Bitte kürzen Sie sie und versuchen Sie es erneut.",
+            "refunded_description": "Die für diese fehlgeschlagene Generierung verwendeten Guthaben wurden Ihrem Guthaben zurückerstattet.",
+            "refunded_title": "Guthaben erstattet",
+            "style_too_long": "Der Musikstil ist zu lang. Bitte kürzen Sie ihn und versuchen Sie es erneut.",
+            "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+            "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von 80 Zeichen.",
+            "try_again": "Erneut versuchen",
+            "upgrade_cta": "Pläne anzeigen",
+            "upgrade_description": "Sehen Sie sich Tarife mit höheren Limits und mehr Generierungen an, wenn Sie bereit sind.",
+            "upgrade_title": "Brauchen Sie mehr Platz zum Erstellen?"
+        },
+        "generation_failed": "Songgenerierung fehlgeschlagen",
+        "generation_failed_retry": "Songgenerierung fehlgeschlagen, bitte versuchen Sie es erneut",
+        "generation_progress": {
+            "ai_creating": "KI erstellt Ihre einzigartige Musik...",
+            "ai_generated_hq": "KI-generiert • Hohe Qualität",
+            "commercial_use": "Unterstützt MP3-Format, für gewerbliche Nutzung freigegeben",
+            "default_music_title": "Generierte Musik",
+            "download_all": "Alle herunterladen ({count} Dateien)",
+            "download_error": "Herunterladen fehlgeschlagen, bitte versuchen Sie es erneut",
+            "download_music": "Musik herunterladen",
+            "download_success": "Musik wurde erfolgreich heruntergeladen!",
+            "download_track": "{title} herunterladen",
+            "estimated_time": "Ca. {seconds} Sekunden verbleibend",
+            "generate_another": "Nochmal generieren",
+            "music_ready_toast": "Deine Musik ist fertig!",
+            "music_saved": "Ihre Musik wurde gespeichert und kann jederzeit heruntergeladen werden.",
+            "progress_almost_done": "Fast erledigt...",
+            "progress_composing": "Melodie wird komponiert...",
+            "progress_initializing": "Musikgenerierung wird initialisiert...",
+            "progress_instruments": "Instrumente werden hinzugefügt...",
+            "progress_masterpiece": "Ihr Meisterwerk wird erstellt...",
+            "progress_preparing": "Ihre Anfrage wird vorbereitet...",
+            "progress_ready": "Musik wurde erfolgreich generiert!",
+            "progress_starting": "Startet...",
+            "success_title": "Song erfolgreich generiert!",
+            "title_generating": "Generieren...",
+            "title_result": "Generierungsergebnis",
+            "track_description": "KI-generierte Musik {number} von {count}",
+            "track_name": "Track {number}",
+            "tracks_generated": "{count, plural, one {# generierter Musik-Track} other {# generierte Musik-Tracks}}",
+            "upgrade_cta": "Weitere Credits erhalten",
+            "upgrade_description": "Upgraden Sie sich für über 800 Credits und behalten Sie die Erstellung bei, solange Ihre Idee frisch ist",
+            "upgrade_title": "Möchten Sie heute noch mehr Songs erstellen?",
+            "view_progress_right": "Überprüfen Sie den Generierungsfortschritt auf der rechten Seite",
+            "your_music": "Ihre Musik"
+        },
+        "generation_success": "Song erfolgreich generiert!",
+        "image_style_label": "Musikstil",
+        "image_style_placeholder": "Stil auswählen...",
+        "image_uploaded": "Hochgeladen: {filename}",
+        "instrumental": "Instrumental",
+        "instrumental_only": "Nur Instrumental",
+        "login_required": "Bitte melden Sie sich an, um Musik zu erstellen",
+        "lyrics_btn": "Liedtexte",
+        "lyrics_label": "Liedtexte",
+        "lyrics_placeholder": "Geben Sie hier Ihren Songtext ein...",
+        "max_images": "Sie können bis zu 5 Audiodateien hochladen",
+        "model_chirp_auk": "Chirp Auk (5000 Zeichen)",
+        "model_chirp_bluejay": "Chirp Bluejay (Aktuellste Version)",
+        "model_chirp_crow": "Chirp Crow (V5)",
+        "model_chirp_v4": "Chirp V4 (Empfohlen)",
+        "music_style_label": "Musikstil",
+        "music_styles": "Musikstile",
+        "music_styles_placeholder": "z. B. Pop, Rock, Jazz, Electronic...",
+        "number_of_images_label": "Anzahl der Variationen",
+        "paywall_redirecting": "Weiterleitung zur Preise-Seite...",
+        "paywall_title": "Nicht genügend Guthaben. Jetzt upgraden, um fortzufahren – Jahresabonnements sparen 20%.",
+        "placeholder_text": "Geben Sie Ihren Textprompt ein und wählen Sie einen Stil, um Ihren KI-generierten Song hier anzusehen",
+        "placeholder_title": "Ihr vom producer ai Generator erstelltes Lied wird hier angezeigt",
+        "preview_processing_desc": "Bitte warten Sie geduldig, die Komposition läuft...",
+        "preview_processing_tip": "Blitzschnelle Generierung läuft",
+        "preview_processing_title": "KI komponiert Ihre Musik...",
+        "progress_15s": "Noch 15 Sekunden zum Abschließen...",
+        "progress_40s": "Noch 40 Sekunden zum Abschließen...",
+        "progress_almost": "Fast fertig, bitte warten...",
+        "progress_creating": "KI erstellt Ihren Song...",
+        "progress_start": "KI analysiert Ihre Anfrage...",
+        "prompt": "Geben Sie hier Ihre Textaufforderung ein",
+        "prompt_label": "Prompt",
+        "prompt_placeholder": "Beschreiben Sie das Lied, das Sie erstellen möchten... z. B. 'Aufgeregte elektronische Track mit weiblichem Gesang'",
+        "prompt_placeholder_music": "Eine ruhige akustische Gitarrenmelodie mit sanfter Perkussion, perfekt zum Lernen oder Entspannen.",
+        "random": "Zufällig",
+        "random_btn": "Zufällig",
+        "remove_image": "Datei entfernen",
+        "result_title": "Ihr von producer ai AI generiertes Lied",
+        "sample_desc": "Ihr generierter Song wird hier angezeigt",
+        "sample_tip": "Klicken Sie, um die vollständige Vorschau abzuspielen • Wischen Sie, um weitere Tracks zu durchsuchen",
+        "sample_title": "Beispiel-Song",
+        "seed_label": "Seed",
+        "seed_placeholder": "-1",
+        "smart_expansion": "Intelligente Erweiterung",
+        "song_title": "Titel",
+        "song_title_placeholder": "Optional: Songtitel eingeben",
+        "style_label": "Musikstil",
+        "style_placeholder": "Stil auswählen...",
+        "style_weight": "Stilgewicht",
+        "style_weight_description": "Höhere Werte lassen den Stil deutlicher hervortreten",
+        "t2i_coming": "Text zu Musik kommt bald. Bleiben Sie dran!",
+        "tab_edit": "Mit Chat bearbeiten",
+        "tab_lyrics_to_music": "Songtext zu Musik",
+        "tab_t2i": "Text-zu-Musik-Modus",
+        "tab_text_to_music": "Text zu Musik mit KI",
+        "tips_art_styles": "Probieren Sie Stile wie „Pop“, „Jazz“, „Electronic“, „Lo-Fi“ aus",
+        "tips_composition": "Nennen Sie spezifische Instrumente oder Gesangsstile",
+        "tips_quality": "Fügen Sie Details wie „aufmunternd“, „filmisch“, „akustisch“ hinzu, um bessere Ergebnisse zu erzielen",
+        "tips_specific": "Beschreiben Sie die gewünschte Stimmung, das Tempo und das Genre",
+        "tips_title": "Tipps für bessere Ergebnisse:",
+        "title": "producer ai APP – Musik überall erstellen",
+        "unknown_filename": "Unbekannt",
+        "upload_image_alt": "Hochgeladene Audio-Vorschau",
+        "upload_image_click_text": "Klicken Sie, um eine Audiodatei hochzuladen, oder ziehen Sie sie hierher",
+        "upload_image_formats": "Unterstützt MP3- und WAV-Formate, maximal 10 MB",
+        "upload_image_label": "Audio-Referenz hochladen",
+        "upload_image_required": "Bitte laden Sie eine Audio-Referenz hoch",
+        "upload_success": "Datei erfolgreich hochgeladen!",
+        "vocal_female": "Weiblich",
+        "vocal_gender": "Gesangsgender",
+        "vocal_label": "Gesang",
+        "vocal_male": "Männlich",
+        "vocal_random": "Zufällig"
+    },
+    "user": {
+        "admin_system": "Admin-System",
+        "api_keys": "API Keys",
+        "credits": "Credits",
+        "my_orders": "Meine Bestellungen",
+        "sign_in": "Anmelden",
+        "sign_out": "Abmelden",
+        "user_center": "Benutzerzentrum"
+    },
+    "x_highlights": {
+        "subtitle": "Entdecken Sie atemberaubende KI-generierte Bilder und Beiträge von Erstellern auf X. Klicken Sie auf eine Karte, um den ursprünglichen Tweet anzuzeigen.",
+        "title": "Bildbearbeitung mit Nano Banana entdecken"
+    }
+}

@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "title": "Mureka V9 | Générateur de musique IA pour chansons, hooks et maquettes complètes",
+    "description": "Utilisez Mureka V9 pour transformer des prompts et des paroles en chansons rapidement. Découvrez les workflows Mureka V9 Music, comparez les directions Mureka 9.0 Music, testez le phrasé Mureka 9 AI Music et améliorez vos maquettes avec Mureka V9 AI, Mureka V9 Model et Mureka V9 & O3."
+  },
+  "user": {
+    "sign_in": "Se connecter",
+    "sign_out": "Se déconnecter",
+    "credits": "Crédits",
+    "api_keys": "Clés API",
+    "my_orders": "Mes commandes",
+    "user_center": "Espace utilisateur",
+    "admin_system": "Système d'administration"
+  },
+  "header": {
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "credits_remaining": "{count} Crédits",
+    "add_credits": "Ajouter des crédits",
+    "showcase": "Vitrine",
+    "free_credits": "Crédits gratuits",
+    "free_credits_tooltip_title": "Obtenir des crédits gratuits",
+    "free_credits_tooltip_desc": "Connectez-vous pour récupérer {count} crédits gratuits et commencer à créer avec Mureka V9.",
+    "get_more_credits_title": "Obtenir plus de crédits",
+    "get_more_credits_desc": "Accédez à la page Tarifs pour continuer à générer de nouveaux morceaux",
+    "claim_now": "Réclamer maintenant",
+    "get_free_credits": "Obtenir {count} crédits",
+    "for_free": "Gratuitement"
+  },
+  "creations": {
+    "login_required_title": "Veuillez vous connecter d'abord",
+    "login_required_description": "Connectez-vous pour voir vos œuvres musicales",
+    "login_button": "Aller à la connexion"
+  },
+  "sidebar": {
+    "upgrade_plan": "Mettre à niveau le plan",
+    "save_discount": "Économisez 20%",
+    "upgrade_card_title": "Déverrouiller Premium",
+    "upgrade_card_description": "Débloquez plus de générations, de téléchargements et d'outils musicaux avancés",
+    "upgrade_card_discount": "20% DE RABAIS",
+    "upgrade_card_button": "Mettre à niveau maintenant",
+    "credits_card_title": "Vos crédits",
+    "credits_remaining": "{count} Crédits restants",
+    "credits_card_description": "Ajoutez des crédits pour continuer à créer des chansons sans interruption",
+    "credits_card_button": "Ajouter plus de crédits",
+    "home": "Accueil",
+    "my_creations": "Mes créations",
+    "tools": "Outils",
+    "flow_music": "producer ai",
+    "email": "E-mail",
+    "ai_lyrics_generator": "Générateur de paroles IA",
+    "ai_music_extender": "Extension de musique IA"
+  },
+  "banner": {
+    "new_user_title": "Les nouveaux utilisateurs reçoivent des crédits gratuits après leur inscription",
+    "annual_sale_50": "Les abonnements annuels permettent d'économiser 20 %",
+    "claim_now": "Réclamer maintenant",
+    "get_more_credits": "Ajouter des crédits",
+    "limited_offer": "Offre limitée",
+    "spots_left": "{count} places restantes",
+    "get_50_off_annual": "Économisez 20 % avec les abonnements annuels",
+    "get_50_off_now": "Profitez des économies annuelles"
+  },
+  "sign_modal": {
+    "sign_in_title": "Se connecter",
+    "sign_in_description": "Connectez-vous à votre compte",
+    "bonus_banner": "Connectez-vous maintenant et obtenez des crédits gratuits !",
+    "sign_up_title": "S'inscrire",
+    "sign_up_description": "Créer un compte",
+    "email_title": "E-mail",
+    "email_placeholder": "Saisissez votre email ici",
+    "password_title": "Mot de passe",
+    "password_placeholder": "Saisissez votre mot de passe ici",
+    "forgot_password": "Mot de passe oublié ?",
+    "or": "Ou",
+    "continue": "Continuer",
+    "no_account": "Vous n'avez pas de compte ?",
+    "email_sign_in": "Se connecter avec Email",
+    "google_sign_in": "Se connecter avec Google",
+    "github_sign_in": "Se connecter avec GitHub",
+    "close_title": "Fermer",
+    "cancel_title": "Annuler"
+  },
+  "hero": {
+    "title": "Générateur de musique IA Mureka V9",
+    "subtitle": "Un générateur de musique IA pour transformer des idées en chansons jouables rapidement",
+    "description": "Mureka V9 est conçu pour les créateurs qui veulent passer de fragments de paroles, notes de style ou hooks bruts à des morceaux complets.",
+    "button": "Créer avec Mureka V9",
+    "ai_badge": "Mureka V9 IA",
+    "social_users": "utilisé pour les démos, les bandes sonores de contenu et l'idéation des auteurs-compositeurs",
+    "banner": "Connectez-vous pour réclamer des crédits gratuits et commencer votre première session Mureka V9."
+  },
+  "upload": {
+    "title": "Créez de la musique avec Mureka V9",
+    "description": "Décrivez la chanson souhaitée, collez les paroles si vous en avez, et laissez Mureka V9 produire une première version exploitable.",
+    "change": "Cliquez pour modifier votre invite",
+    "prompt": "Décrivez votre idée musicale ici",
+    "formats": "Créez des chansons chantées, des instrumentaux et des maquettes prêtes pour la démo",
+    "style_label": "Style musical",
+    "style_placeholder": "Choisissez un genre ou une ambiance...",
+    "elements_label": "Direction supplémentaire (facultatif)",
+    "elements_placeholder": "ex. : BPM, couleur vocale, instruments, structure, texture du mix...",
+    "generating": "Création de votre morceau Mureka V9...",
+    "generate_button": "Générer la musique",
+    "result_title": "Votre morceau Mureka V9",
+    "ai_complete": "Mureka V9 terminé",
+    "download": "Télécharger la musique",
+    "placeholder_title": "Votre morceau généré apparaîtra ici",
+    "placeholder_text": "Saisissez un prompt, choisissez un style et prévisualisez votre résultat Mureka V9 ici.",
+    "sample_title": "Échantillon de piste",
+    "sample_desc": "L'aperçu audio généré apparaîtra ici",
+    "sample_tip": "Lancez l'extrait pour évaluer l'arrangement, le timbre vocal et la qualité du refrain",
+    "error_selection": "Veuillez saisir un prompt et choisir un style musical",
+    "prompt_label": "Demande",
+    "prompt_placeholder": "ex. : « ballade pop émotionnelle avec couplets intimes, refrain ample, voix féminine claire, mix moderne et brillant »",
+    "smart_expansion": "Extension intelligente",
+    "number_of_images_label": "Nombre de variations",
+    "seed_label": "Graine (Seed)",
+    "seed_placeholder": "-1",
+    "image_style_label": "Style musical",
+    "image_style_placeholder": "Choisissez un style...",
+    "additional_details_label": "Détails supplémentaires (optionnel)",
+    "additional_details_placeholder": "ex. : références de production, notes d'arrangement, arc émotionnel, texture sonore...",
+    "generate_with_gempix": "Générer la musique",
+    "generate_with_ai_editor": "Générer la musique",
+    "generating_text": "Génération de votre morceau en cours...",
+    "credits_per_gen": "10 crédits",
+    "tab_edit": "Modifier avec Chat",
+    "tab_t2i": "Mode Texte vers Musique",
+    "t2i_coming": "D'autres modes de création Mureka V9 arrivent bientôt.",
+    "tips_title": "Conseils pour de meilleurs résultats :",
+    "tips_specific": "Précisez le genre, le tempo, la structure et l'orientation vocale",
+    "tips_composition": "Décrivez des sections comme intro, couplet, pré-refrain, drop, pont ou outro",
+    "tips_art_styles": "Utilisez des formulations comme « Mureka 9.0 Music for cinematic pop » ou « Mureka V9 Music for melodic house » lorsque vous voulez un résultat plus restreint",
+    "tips_quality": "Ajoutez des mots d'ambiance comme « fédérateur », « nostalgique », « taillé pour le club » ou « minimal »",
+    "generated_image_title": "Morceau généré",
+    "enter_prompt_error": "Veuillez saisir une demande",
+    "upload_image_required": "Veuillez téléverser un fichier de référence",
+    "login_required": "Veuillez vous connecter pour générer de la musique",
+    "progress_start": "L'IA interprète votre prompt...",
+    "progress_15s": "15 secondes restantes...",
+    "progress_40s": "40 secondes restantes...",
+    "progress_creating": "L'IA produit votre morceau...",
+    "progress_almost": "Presque terminé, veuillez patienter...",
+    "preview_processing_title": "L'IA peaufine votre chanson...",
+    "preview_processing_desc": "Veuillez patienter pendant la préparation de l'arrangement et du mixage...",
+    "preview_processing_tip": "Génération rapide en cours",
+    "upload_image_label": "Téléverser un fichier",
+    "upload_image_click_text": "Cliquez pour téléverser ou glissez-déposez un fichier ici",
+    "upload_image_formats": "Les formats pris en charge dépendent de l'outil sélectionné, 5 Mo maximum",
+    "upload_image_alt": "Aperçu du fichier téléversé",
+    "remove_image": "Supprimer le fichier",
+    "image_uploaded": "Téléchargé : {filename}",
+    "aspect_ratio_label": "Format",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "Piste téléchargée avec succès !",
+    "download_failed": "Échec du téléchargement",
+    "max_images": "Vous pouvez téléverser jusqu'à 5 fichiers",
+    "add_image_progress": "Ajouter un fichier {count}/5",
+    "generation_success": "Morceau généré avec succès !",
+    "generation_failed": "La génération musicale a échoué",
+    "generation_failed_retry": "Échec de la génération musicale, veuillez réessayer",
+    "file_type_error": "Veuillez sélectionner un fichier pris en charge",
+    "file_size_error": "La taille du fichier ne peut pas dépasser 5 Mo",
+    "upload_success": "Fichier téléchargé avec succès !",
+    "unknown_filename": "Inconnu",
+    "api_errors": {
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "image_required": "Le téléchargement d'une image est requis",
+      "invalid_data_url": "Format de données d'image non valide",
+      "fetch_image_failed": "Échec de la récupération de l'image",
+      "no_image_generated": "Aucune image générée",
+      "invalid_response": "Structure de réponse invalide",
+      "no_image_found": "Aucune image trouvée dans la réponse",
+      "no_image_data": "Aucune donnée d'image dans la réponse",
+      "upload_failed": "Échec du téléchargement",
+      "insufficient_credits": "Crédits insuffisants",
+      "daily_limit_exceeded": "Limite quotidienne dépassée",
+      "generation_failed": "Échec de la génération, veuillez réessayer",
+      "api_key_missing": "Clé API non configurée",
+      "webhook_url_missing": "URL de webhook non configurée",
+      "no_task_id": "Échec de la récupération de l'identifiant de tâche depuis le service",
+      "suno_api_error": "Erreur du service de génération musicale",
+      "invalid_api_response": "Réponse invalide du service, veuillez réessayer",
+      "download_failed": "Échec du téléchargement du fichier généré",
+      "r2_upload_failed": "Échec du téléchargement vers le stockage",
+      "missing_generation_id": "Identifiant de génération obligatoire",
+      "record_not_found": "Enregistrement de génération introuvable",
+      "query_failed": "Échec de la requête du statut de génération",
+      "missing_task_id": "Identifiant de tâche obligatoire",
+      "unknown_status": "Statut de tâche inconnu",
+      "webhook_processing_failed": "Échec du traitement du rappel webhook",
+      "unexpected_output_format": "Format de sortie inattendu du modèle AI",
+      "replicate_api_error": "Erreur de l'API Replicate",
+      "unknown_error": "Une erreur inconnue est survenue",
+      "sign_in_required": "Veuillez vous connecter avant de générer de la musique",
+      "lyrics_required": "Des paroles sont requises pour l'option Paroles en Musique",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la limiter à {maxLength} caractères.",
+      "style_too_long": "Le style musical est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à {maxLength} caractères.",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "provider_input_rejected": "Le service musical a refusé cette demande. Modifiez votre prompt puis réessayez.",
+      "provider_insufficient_quota": "Le service musical manque temporairement de capacité. Vos crédits ont été remboursés.",
+      "provider_rate_limited": "Le service musical est occupé. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_unavailable": "Le service musical est temporairement indisponible. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_bad_response": "Le service musical a renvoyé une réponse inattendue. Réessayez bientôt. Vos crédits ont été remboursés.",
+      "provider_auth_error": "Le service musical est temporairement indisponible. Réessayez plus tard. Vos crédits ont été remboursés.",
+      "provider_missing_task": "Le service musical n’a pas renvoyé d’ID de tâche. Réessayez bientôt. Vos crédits ont été remboursés."
+    },
+    "credits_per_generation": "10 crédits par génération",
+    "community_guidelines": "Veuillez vous assurer que vos prompts et paroles respectent nos règles de la communauté et conditions d'utilisation",
+    "paywall_title": "Vous n'avez pas assez de crédits pour continuer. Passez à un forfait supérieur dès maintenant et économisez 20 % avec la facturation annuelle.",
+    "paywall_redirecting": "Redirection vers les tarifs...",
+    "advanced_options": "Options avancées",
+    "advanced_options_description": "Ajustez finement la façon dont Mureka V9 interprète votre prompt",
+    "song_title": "Titre",
+    "song_title_placeholder": "Facultatif : nommez votre morceau",
+    "music_styles": "Styles musicaux",
+    "music_styles_placeholder": "ex. : dance-pop, alt-R&B, trap, indie folk...",
+    "vocal_gender": "Voix",
+    "random": "Aléatoire",
+    "male": "Masculin",
+    "female": "Féminin",
+    "vocal_random": "Aléatoire",
+    "vocal_male": "Masculin",
+    "vocal_female": "Féminin",
+    "exclude_tags": "Balises à exclure",
+    "exclude_tags_placeholder": "ex. : chœurs, synthés agressifs, guitare saturée...",
+    "exclude_tags_description": "Indiquez au modèle quels sons ou éléments éviter",
+    "style_weight": "Poids du style",
+    "style_weight_description": "Des valeurs plus élevées rendent les repères de genre et de production plus marqués",
+    "creativity": "Créativité",
+    "creativity_description": "Des valeurs plus élevées poussent la chanson vers des choix mélodiques et d'arrangement plus audacieux",
+    "audio_consistency": "Cohérence audio",
+    "audio_consistency_description": "Des valeurs plus élevées visent un mixage plus stable et un caractère sonore plus homogène",
+    "tab_text_to_music": "Texte en musique",
+    "tab_lyrics_to_music": "Paroles en musique",
+    "random_btn": "Aléatoire",
+    "instrumental_only": "Instrumental uniquement",
+    "lyrics_btn": "Paroles",
+    "clear_btn": "Clear",
+    "music_style_label": "Style musical",
+    "vocal_label": "Vocal",
+    "lyrics_label": "Paroles",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "La génération a expiré",
+      "generation_error_service_action": "Veuillez réessayer dans un instant.",
+      "generation_error_network": "Échec de la connexion réseau",
+      "generation_error_retry_action": "Vérifiez votre saisie et réessayez.",
+      "generation_error_artist_name": "Les noms d'artistes peuvent être rejetés",
+      "generation_error_artist_name_action": "Décrivez le genre, l'ambiance et le son plutôt que de nommer un artiste spécifique.",
+      "generation_error_copyright": "Les paroles protégées par le droit d'auteur peuvent être rejetées",
+      "generation_error_copyright_action": "Utilisez des paroles originales ou réécrivez les paroles avant de générer.",
+      "generation_error_moderation": "Cette demande n'a pas pu être générée",
+      "generation_error_moderation_action": "Modifiez la description et évitez le contenu restreint ou non sécurisé.",
+      "generation_error_service": "Le service musical est temporairement indisponible",
+      "generation_error_audio_failed": "La génération audio a échoué",
+      "generation_error_audio_failed_action": "Essayez une description plus claire avec un style plus simple.",
+      "generation_error_lyrics_empty": "Les paroles sont manquantes ou trop courtes",
+      "generation_error_lyrics_empty_action": "Ajoutez des paroles complètes ou passez en mode Instrumental uniquement.",
+      "generation_error_generic": "La génération musicale a échoué",
+      "copyright_block_title": "Paroles protegees detectees",
+      "copyright_block_desc": "Utilisez des paroles originales ou réécrivez le texte avant de générer. Aucun crédit n'a été facturé.",
+      "prompt_required": "La demande est obligatoire pour la génération",
+      "prompt_required_in_custom_mode": "Des paroles sont requises sauf si l'option \"Instrumental uniquement\" est activée.",
+      "title_required": "Un titre est requis pour Paroles en Musique",
+      "prompt_too_long": "La description est trop longue. Veuillez la raccourcir et réessayer.",
+      "style_too_long": "Le style musical est trop long. Veuillez le raccourcir et réessayer.",
+      "title_too_long": "Le titre est trop long. Veuillez le limiter à 80 caractères.",
+      "generation_error_provider_input": "Le service musical a refusé cette demande.",
+      "generation_error_provider_input_action": "Modifiez le prompt, évitez les noms restreints ou les paroles protégées, puis réessayez.",
+      "generation_error_provider_quota": "Le service musical manque temporairement de capacité.",
+      "generation_error_provider_quota_action": "Vos crédits ont été remboursés. Réessayez plus tard.",
+      "generation_error_rate_limited": "Le service musical est occupé.",
+      "generation_error_rate_limited_action": "Vos crédits ont été remboursés. Patientez un instant puis réessayez.",
+      "generation_error_provider_bad_response": "Le service musical a renvoyé une réponse inattendue.",
+      "generation_error_provider_bad_response_action": "Vos crédits ont été remboursés. Réessayez bientôt."
+    },
+    "generation_progress": {
+      "progress_initializing": "Initialisation de la génération musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Création de votre chef-d'œuvre...",
+      "progress_ready": "Musique générée avec succès !",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Préparation de votre demande...",
+      "music_ready_toast": "Votre musique est prête !",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Styles musicaux Mureka V9",
+    "description": "Mureka V9 Music est plus performant lorsque le prompt ressemble à une note de producteur plutôt qu'à une liste de mots-clés.",
+    "styles": [
+      {
+        "name": "Dance Pop",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Musique Cinématique",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Trap Soul",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Melodic House",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Folk Acoustique",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Synth Ballad",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Lo-fi Chill",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Ambient Texture",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Comment fonctionne Mureka 9.0 Music",
+    "subtitle": "Comment ça marche",
+    "description": "Mureka 9.0 Music donne les meilleurs résultats lorsque vous rédigez un brief concis, guidez la direction de production et comparez plusieurs sorties.",
+    "steps": {
+      "upload": {
+        "title": "Étape 1 : Rédigez le brief",
+        "description": "Commencez par le genre, l'ambiance, le BPM et le caractère vocal, ou collez vos paroles. Mureka 9.0 Music a tendance à s'améliorer lorsque votre prompt ressemble à une véritable note de session."
+      },
+      "style": {
+        "title": "Étape 2 : Façonnez la direction",
+        "description": "Utilisez les contrôles de style, les tags exclus et les paramètres créatifs pour guider le ton. C'est là que les indices Mureka V9 AI et Mureka V9 Model deviennent utiles pour resserrer l'arrangement et le caractère sonore."
+      },
+      "generate": {
+        "title": "Étape 3 : Générez et comparez",
+        "description": "Lancez la génération, écoutez, puis conservez ou révisez. Un bon workflow Mureka 9.0 Music consiste à choisir la version la plus forte rapidement plutôt que d'attendre une prise parfaite."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Utilisations populaires de Mureka 9 AI Music",
+    "description": "Mureka 9 AI Music est utile pour les maquettes d'auteurs-compositeurs, la production de contenu et les tests de concepts rapides.",
+    "uses": {
+      "ecommerce": {
+        "title": "Bandes sonores pour vidéos courtes",
+        "description": "Construisez une musique plus ajustée pour les publicités, les reels et les clips produits. Mureka 9 AI Music est utile lorsque vous voulez un morceau qui semble personnalisé plutôt que tiré d'une bibliothèque."
+      },
+      "restoration": {
+        "title": "Développement de maquettes pour producteurs",
+        "description": "Transformez des toplines brutes et des esquisses de paroles en sections plus complètes. Les prompts Mureka V9 Model aident lorsque vous voulez entendre si un refrain s'ouvre vraiment."
+      },
+      "tryon": {
+        "title": "Chansons personnalisées pour campagnes",
+        "description": "Créez de la musique pour des moments de marque, présentations, lancements et storytelling interne où les morceaux libres de droits semblent trop génériques."
+      },
+      "background": {
+        "title": "Thèmes pour podcasts et YouTube",
+        "description": "Mureka V9 Music peut produire des intros, des nappes et des ambiances récurrentes qui semblent plus spécifiques à une chaîne ou un format d'émission."
+      },
+      "text_editing": {
+        "title": "Paroles en maquettes de chansons",
+        "description": "Collez vos mots et écoutez comment ils s'intègrent dans la mélodie et l'arrangement. Mureka 9 AI Music est particulièrement utile pour tester le phrasé avant l'enregistrement."
+      },
+      "avatar": {
+        "title": "Alignement créatif pour les équipes",
+        "description": "Utilisez Mureka V9 & O3 pour comparer les options côte à côte et trouver un accord sur le ton avant de passer à une étape de production plus coûteuse."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Morceaux de démonstration Mureka V9 Model",
+    "description": "Prévisualisez comment Mureka V9 Model gère les changements de genre, l'emphase vocale et les choix d'arrangement."
+  },
+  "powerful_features": {
+    "title": "Pourquoi les créateurs utilisent Mureka V9 AI",
+    "description": "Mureka V9 AI est utile lorsque vous avez besoin d'une sortie qui semble émotionnellement cohérente, rapide à évaluer et suffisamment flexible pour la révision.",
+    "features": {
+      "advanced_ai": {
+        "title": "Du prompt à la maquette de chanson",
+        "description": "Partez d'une idée en langage simple et transformez-la en une esquisse musicale complète. Mureka V9 AI est performant lorsque vous voulez entendre rapidement la structure, la forme du hook et la direction générale."
+      },
+      "vocal_synthesis": {
+        "title": "Paroles, voix et portée émotionnelle",
+        "description": "Mureka V9 Music est utile pour entendre comment des paroles écrites s'intègrent à la mélodie et au phrasé. Il donne aux auteurs et créateurs un moyen plus rapide de tester le contour émotionnel."
+      },
+      "audio_export": {
+        "title": "Conçu pour la comparaison",
+        "description": "Mureka 9 AI Music devient plus précieux lorsque vous générez plusieurs directions, les comparez et ne conservez que les versions qui font vraiment avancer le projet."
+      },
+      "real_time": {
+        "title": "Assez rapide pour des sessions réelles",
+        "description": "Mureka V9 AI est assez rapide pour être utilisé dans des boucles de révision créatives, des sessions d'auteurs-compositeurs et la planification de contenu, et pas seulement comme une expérience en solo."
+      },
+      "collaborative": {
+        "title": "Large gamme de styles avec contrôle",
+        "description": "Mureka V9 Model peut traverser les styles pop, électronique, trap, ambient, cinématique et hybrides tout en répondant aux détails sur l'énergie, la texture et la structure."
+      },
+      "commercial_license": {
+        "title": "Utile pour les créateurs actifs",
+        "description": "La comparaison de style Mureka V9 & O3 est utile lorsque les équipes ont besoin de références rapides, d'options claires et d'un premier passage pratique avant une production plus approfondie."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Workflow Mureka",
+    "title": "Différentes façons d'utiliser Mureka V9 & O3",
+    "description": "Mureka V9 & O3 vous aide à comparer les directions au lieu de vous enfermer dans le premier résultat.",
+    "cta_title": "Commencez votre premier morceau Mureka V9",
+    "cta_description": "Écrivez l'idée, façonnez le ton et générez une maquette en quelques minutes.",
+    "examples": [
+      {
+        "title": "Partez d'une idée de hook",
+        "style": "Maquette rapide",
+        "description": "Un prompt court peut suffire lorsque vous n'avez besoin que d'un premier hook, d'une ambiance ou d'une direction de topline. Mureka V9 & O3 est utile ici car vous pouvez comparer différents angles créatifs sans réécrire tout le brief."
+      },
+      {
+        "title": "Construisez à partir de paroles",
+        "style": "Workflow d'auteur-compositeur",
+        "description": "Collez vos paroles et laissez Mureka V9 Music développer la mélodie, le phrasé et la structure autour d'elles. Cela fonctionne bien pour les auteurs qui veulent entendre si l'arc émotionnel survit au-delà de la page."
+      },
+      {
+        "title": "Contrôlez le genre et la tension",
+        "style": "Briefs détaillés",
+        "description": "Utilisez Mureka 9.0 Music avec des notes plus précises sur le rythme, la texture des synthés, l'espace vocal et le mouvement des sections. De petits ajustements du prompt peuvent produire des résultats sensiblement différents."
+      },
+      {
+        "title": "Générez des instrumentales",
+        "style": "Utilisation de contenu",
+        "description": "Mureka 9 AI Music fonctionne également bien pour les intros, les nappes et la musique de fond adaptée aux boucles, où les paroles concurrenceraient le dialogue ou la voix off."
+      },
+      {
+        "title": "Comparez des branches créatives",
+        "style": "Test de versions",
+        "description": "Les conseils de Mureka V9 Model deviennent plus utiles lorsque vous comparez plusieurs refrains, arrangements ou directions tonales côte à côte au lieu de juger une sortie isolée."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Tarifs pour Mureka V9 Music",
+    "description": "Choisissez la formule qui correspond à votre rythme de création, de test et de téléchargement de musique avec Mureka V9.",
+    "countdown": {
+      "title": "Offre limitée se termine dans :",
+      "subtitle": "Ne manquez pas notre plus grande vente !",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s",
+      "limited_offer": "Offre limitée",
+      "black_friday_special": "Seulement {count} places restantes",
+      "save_50_annual": "Obtenez 50 % DE RÉDUCTION sur l'annuel"
+    },
+    "offer_banner": {
+      "badge_limited": "Offre limitée dans le temps",
+      "badge_active": "Active",
+      "title": "Économisez sur les plans annuels",
+      "discount": "50%",
+      "subtitle": "Obtenez votre meilleur prix avec notre réduction annuelle limitée.",
+      "social_proof": "Rejoignez plus de 10 000 utilisateurs qui sont passés à Pro",
+      "rating": "Note de 4,9/5,0",
+      "live": "EN DIRECT",
+      "upgraded_today": "{count}+ mis à niveau aujourd'hui",
+      "pill_no_fees": "Pas de frais de configuration",
+      "pill_cancel": "Annuler à tout moment",
+      "pill_money_back": "Remboursement sous 30 jours",
+      "cta": "Obtenir le plan annuel",
+      "cta_aria": "Passer au plan annuel et faire défiler vers les tarifs"
+    },
+    "payment": {
+      "title_prefix": "Paiement sécurisé avec",
+      "more": "Plus"
+    },
+    "annual_badge": {
+      "title": "Temps limité : Économisez 20% avec la facturation annuelle",
+      "save_tag": "Économisez 20%"
+    },
+    "yearly_credits": "{count} crédits/année",
+    "credit_pack": {
+      "credits": "{count} crédits",
+      "never_expires": "N'expire jamais"
+    },
+    "cancel_anytime": "Annuler à tout moment",
+    "one_time_description": "Paiement au fur et à mesure — achetez des crédits quand vous en avez besoin, les crédits n'expirent jamais",
+    "cancel_support_prefix": "Annuler l'abonnement, veuillez contacter l'adresse email de support :",
+    "custom_price_label": "PRIX PERSONNALISÉ",
+    "credits_per_month": "CRÉDITS PAR MOIS",
+    "credits_per_year": "CRÉDITS PAR ANNÉE",
+    "credits_per_week": "CRÉDITS PAR SEMAINE",
+    "songs_per_month": "CHANSONS PAR MOIS",
+    "songs_per_year": "CHANSONS PAR ANNÉE",
+    "songs_per_week": "CHANSONS PAR SEMAINE",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annuellement",
+        "description": "Économisez 20%",
+        "label": "Économisez 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Mensuellement",
+        "description": "Payez au fur et à mesure"
+      },
+      {
+        "name": "weekly",
+        "title": "Hebdomadairement",
+        "description": "Essayez le service"
+      },
+      {
+        "name": "one-time",
+        "title": "Unique",
+        "description": "Achat unique"
+      }
+    ],
+    "paywall_notice": "Crédits insuffisants. Mettez à niveau maintenant pour continuer — les plans annuels économisent 20%.",
+    "save_50": "Économisez 20%",
+    "plans": [
+      {
+        "title": "Gratuit",
+        "description": "Essayez Mureka V9 sans frais initiaux",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Meilleur rapport qualité-prix annuel pour les créateurs fréquents",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "1800 crédits par mois",
+          "2400 chansons par mois",
+          "Tous les modèles, outils unifiés à 3 crédits",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléchargement audio (jusqu'à 8 min par piste)",
+          "Suppression vocale (tarification standard)",
+          "Séparateur de pistes (tarification standard)",
+          "Générations privées",
+          "Stockage cloud permanent",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "Support prioritaire par email",
+          "Générations simultanées illimitées",
+          "Plus de fonctionnalités (à venir)"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": "La plupart des fonctionnalités ne coûtent que 3 crédits avec le Pro annuel ; Suppression vocale et Séparateur de pistes utilisent une tarification standard."
+      },
+      {
+        "title": "Lite",
+        "description": "Une option annuelle à moindre coût pour une utilisation régulière",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50 % DE RÉDUCTION",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "300 crédits par mois (400 chansons)",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 365 jours",
+          "Télécharger MP3",
+          "2 générations simultanées"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale",
+          "Suppresseur de voix",
+          "Séparateur de pistes"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": "Économisez 20% avec la facturation annuelle"
+      },
+      {
+        "title": "Gratuit",
+        "description": "Commencez à créer avec un compte gratuit",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Pour les créateurs, producteurs et équipes actives",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "2500 crédits par mois",
+          "Tous les modèles, tarifs unifiés",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléchargement audio (jusqu'à 8 min par piste)",
+          "Suppresseur de voix",
+          "Séparateur de pistes",
+          "Générations privées",
+          "Stockage cloud de 90 jours",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "Support prioritaire par email",
+          "Générations simultanées illimitées"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Un forfait équilibré pour les créateurs solo",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "800 crédits par mois",
+          "80 générations par mois",
+          "160 chansons par mois",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 30 jours",
+          "Télécharger MP3",
+          "2 générations simultanées"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale"
+        ],
+        "button_title": "S'abonner maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Gratuit",
+        "description": "Testez le workflow gratuitement",
+        "price": "Gratuit",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "10 crédits",
+          "Texte et paroles vers musique",
+          "Étendre de la musique",
+          "File d'attente de génération partagée",
+          "Générations publiques",
+          "Défilement des paroles",
+          "Partage de musique",
+          "Stockage cloud pendant 7 jours"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Licence commerciale",
+          "Accès aux derniers modèles",
+          "Téléverser de la musique pour l'étendre",
+          "Reprise de chanson",
+          "Générateur de paroles IA",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (non disponible)",
+          "Télécharger MP3/WAV",
+          "Support prioritaire par email"
+        ],
+        "button_title": "Commencer",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Accès hebdomadaire pour les créateurs actifs",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Meilleure valeur",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "200 crédits par semaine",
+          "Tous les modèles, tarifs unifiés",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 4 min par piste)",
+          "Suppresseur de voix",
+          "Séparateur de pistes",
+          "Générations privées",
+          "Stockage cloud pendant 14 jours",
+          "Télécharger MP3",
+          "Licence commerciale",
+          "2 générations simultanées"
+        ],
+        "button_title": "Essayer maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Une option hebdomadaire légère",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "Ce qui est inclus :",
+        "features": [
+          "75 crédits par semaine",
+          "Accès aux derniers modèles",
+          "Texte et paroles vers musique",
+          "Générateur de paroles IA",
+          "Étendre et reprendre des chansons",
+          "Téléverser de la musique pour l'étendre",
+          "Ajouter des pistes musicales",
+          "Téléversement audio (jusqu'à 2 min par piste)",
+          "Générations privées",
+          "Stockage cloud pendant 7 jours",
+          "Télécharger MP3",
+          "1 génération simultanée"
+        ],
+        "not_included_title": "Non inclus :",
+        "not_included": [
+          "Télécharger WAV",
+          "Support prioritaire par email",
+          "Licence commerciale"
+        ],
+        "button_title": "Essayer maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Starter",
+        "description": "Idéal pour un usage occasionnel",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Parfait pour commencer :",
+        "features": [
+          "Pack Démarrage du Générateur de musique IA",
+          "1 000 crédits",
+          "100 générations",
+          "200 chansons",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Growth",
+        "description": "Idéal pour les créateurs professionnels",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Plus populaire",
+        "features_title": "Tout ce qui est dans le forfait Starter, plus :",
+        "features": [
+          "Pack Croissance du Générateur de musique IA",
+          "3 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Professional",
+        "description": "Meilleure valeur pour les entreprises et utilisateurs intensifs",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Growth, plus :",
+        "features": [
+          "Pack Professionnel du Générateur de musique IA",
+          "8 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Business",
+        "description": "Meilleure valeur pour les entreprises et utilisateurs intensifs",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Professional, plus :",
+        "features": [
+          "Pack Business du Générateur de musique IA",
+          "20 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      },
+      {
+        "title": "Forfait Entreprise",
+        "description": "Valeur maximale pour les équipes",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Tout ce qui est dans le forfait Business, plus :",
+        "features": [
+          "Pack Entreprise du Générateur de musique IA",
+          "100 000 crédits",
+          "Créez des chansons et des instrumentaux",
+          "Téléchargements illimités de musique du Générateur de musique IA",
+          "Historique de génération permanent",
+          "Licence d'utilisation commerciale"
+        ],
+        "button_title": "Acheter maintenant",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Ce que les créateurs font avec Mureka V9 Model",
+    "description": "Voici les types de cas d'utilisation que les créateurs apportent à Mureka V9 Model lorsqu'ils ont besoin de maquettes rapides, d'options plus solides et de décisions créatives plus claires.",
+    "reviews": [
+      {
+        "name": "Emma Chen",
+        "location": "Auteure-compositrice indépendante",
+        "quote": "Mureka V9 Model m'aide à entendre si un refrain a assez d'élan avant que je passe plus de temps à affiner les paroles."
+      },
+      {
+        "name": "Alex Wang",
+        "location": "Professeur de musique",
+        "quote": "J'utilise des exemples Mureka V9 AI en cours car les élèves comprennent plus rapidement la structure et l'émotion lorsqu'ils peuvent comparer plusieurs versions."
+      },
+      {
+        "name": "Sofia Rodriguez",
+        "location": "Créatrice de contenu",
+        "quote": "Pour YouTube, Mureka V9 Music me donne un premier passage plus propre que la recherche dans des bibliothèques de stock."
+      },
+      {
+        "name": "Marcus Zhang",
+        "location": "Développeur de jeux",
+        "quote": "Mureka 9.0 Music m'aide à explorer plusieurs ambiances pour une scène de jeu avant de m'engager dans une direction finale."
+      },
+      {
+        "name": "Lily Wu",
+        "location": "Productrice de Podcasts",
+        "quote": "Mureka 9 AI Music a facilité la recherche d'un son d'intro qui correspond réellement à mon émission au lieu de paraître emprunté."
+      },
+      {
+        "name": "David Kim",
+        "location": "Producteur créatif",
+        "quote": "Mureka V9 & O3 nous donne des points de comparaison utiles lorsqu'un client veut plusieurs directions émotionnelles pour le même concept."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ Mureka V9 AI",
+    "description": "Réponses aux questions les plus courantes sur Mureka V9 AI, y compris les prompts, les paroles, la vitesse et comment obtenir de meilleurs résultats avec Mureka V9 Music, Mureka 9.0 Music, Mureka 9 AI Music, Mureka V9 & O3 et Mureka V9 Model.",
+    "cta_title": "Prêt à construire votre première piste ?",
+    "cta_description": "Commencez avec un prompt, une feuille de paroles ou une idée de chanson brute et générez à partir de là.",
+    "cta_button": "Créer de la musique maintenant",
+    "stats": {
+      "gardens_designed": "Pistes créées",
+      "cities_served": "Utilisateurs Actifs",
+      "design_time": "Temps moyen de génération"
+    },
+    "questions": [
+      {
+        "question": "Comment fonctionne Mureka V9 ?",
+        "answer": "Mureka V9 transforme les prompts, les paroles et les notes de style en chansons ou instrumentales. Plus votre brief est clair, mieux Mureka V9 Music, Mureka V9 AI et Mureka V9 Model peuvent suivre votre intention."
+      },
+      {
+        "question": "Puis-je essayer Mureka V9 Music gratuitement ?",
+        "answer": "Oui. Les nouveaux utilisateurs peuvent réclamer des crédits gratuits et tester Mureka V9 Music avant de passer à une formule payante. Les formules payantes sont meilleures si vous avez besoin de plus de générations, de téléchargements ou d'une utilisation commerciale."
+      },
+      {
+        "question": "Ai-je besoin d'expérience en production pour l'utiliser ?",
+        "answer": "Non. Les débutants peuvent commencer avec des prompts simples, tandis que les utilisateurs avancés peuvent rédiger des briefs Mureka 9.0 Music ou Mureka 9 AI Music plus précis avec des détails d'arrangement et de conception sonore."
+      },
+      {
+        "question": "Quels types de musique Mureka V9 peut-il créer ?",
+        "answer": "Mureka V9 peut gérer la pop, la dance, le trap, le cinématique, l'indie, l'ambient, l'acoustique et les sons hybrides. Mureka V9 AI répond également bien aux indications sur le tempo, l'ambiance, l'instrumentation et le comportement vocal."
+      },
+      {
+        "question": "Combien de temps faut-il pour générer une piste ?",
+        "answer": "La plupart des générations se terminent en environ 30 à 60 secondes, selon la charge de la file d'attente et la complexité de la demande. Cela rend Mureka 9.0 Music et Mureka V9 & O3 pratiques pour des sessions de comparaison rapides."
+      },
+      {
+        "question": "Puis-je transformer mes propres paroles en chanson ?",
+        "answer": "Oui. Collez vos paroles, ajoutez des directives de style et laissez Mureka V9 Music construire une maquette vocale autour d'elles. C'est l'un des cas d'utilisation les plus forts de Mureka V9 AI pour les auteurs."
+      },
+      {
+        "question": "Puis-je utiliser la musique générée dans mes projets ?",
+        "answer": "Les droits d'utilisation dépendent de votre formule et des conditions de la plateforme qui y sont attachées. Examinez ces conditions avant d'utiliser les sorties de Mureka V9 Music, Mureka 9 AI Music ou Mureka V9 & O3 dans un travail client ou un contenu monétisé."
+      },
+      {
+        "question": "À quelle qualité audio dois-je m'attendre ?",
+        "answer": "La sortie est destinée aux démos, à l'utilisation de contenu et aux cycles de révision rapides. La clarté du prompt, la complexité du style et la façon dont vous guidez Mureka V9 Model influencent toutes le niveau de finition final."
+      },
+      {
+        "question": "Qu'est-ce qui rend cette page différente des autres outils de musique IA ?",
+        "answer": "Cette page est spécifiquement rédigée autour des workflows Mureka V9 : test de paroles, création de maquettes, comparaison créative et révision en utilisant Mureka V9 AI, Mureka V9 Model et les prompts de style Mureka V9 & O3."
+      },
+      {
+        "question": "Puis-je créer des instrumentaux sans voix ?",
+        "answer": "Oui. Dites à Mureka V9 AI ou Mureka 9 AI Music que vous voulez une instrumentale et décrivez l'ambiance, le rythme et l'instrumentation. Cela fonctionne bien pour les intros, les nappes et les musiques de fond."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Mureka V9 & O3 sur X",
+    "subtitle": "Découvrez des images IA époustouflantes et les publications des créateurs sur X. Cliquez sur une carte pour voir le tweet original."
+  },
+  "footer": {
+    "brand_description": "Song Maker AI est un générateur de musique par IA pour créer des chansons, des maquettes et des idées instrumentales à partir de prompts, de paroles et de notes de production.",
+    "copyright": "© 2025 • Song Maker AI Tous droits réservés.",
+    "privacy_policy": "Politique de confidentialité",
+    "terms_of_service": "Conditions d'utilisation",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "Mes crédits",
+    "left_tip": "Crédits restants : {left_credits}",
+    "no_credits": "Aucun enregistrement de crédit",
+    "recharge": "Recharger",
+    "table": {
+      "trans_no": "Numéro de transaction",
+      "trans_type": "Type",
+      "credits": "Crédits",
+      "updated_at": "Mis à jour le"
+    }
+  },
+  "my_orders": {
+    "title": "Mes commandes",
+    "description": "Consultez votre historique de commandes",
+    "no_orders": "Aucune commande trouvée",
+    "table": {
+      "order_no": "Numéro de commande",
+      "email": "E-mail",
+      "product_name": "Produit",
+      "amount": "Montant",
+      "paid_at": "Payé le"
+    }
+  },
+  "my_images": {
+    "title": "Mes morceaux générés",
+    "no_images": "Aucune chanson créée pour l'instant",
+    "download": "Télécharger",
+    "copy": "Copier",
+    "generation_date": "Généré le",
+    "theme": "Style",
+    "elements": "Détails de la génération",
+    "credits_used": "Crédits utilisés",
+    "status": "Statut"
+  },
+  "blog": {
+    "title": "Blog Mureka V9 Music - Astuces de prompt, idées de workflow et notes d'écriture de chansons",
+    "description": "Lisez des guides pratiques sur Mureka V9 Music, des prompts Mureka 9.0 Music plus efficaces, de meilleurs workflows Mureka 9 AI Music et comment guider Mureka V9 Model avec Mureka V9 AI et les comparaisons Mureka V9 & O3.",
+    "read_more_text": "Lire la suite",
+    "featured_post": "Article à la une",
+    "latest_posts": "Derniers articles",
+    "categories": "Catégories",
+    "tags": "Étiquettes",
+    "share": "Partager l'article",
+    "related_posts": "Articles apparentés"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose a mal tourné",
+    "try_again": "Try Again",
+    "success": "Succès !",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "download": "Télécharger",
+    "upload": "Télécharger",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Avis relatif aux cookies",
+      "description": "Nous utilisons des cookies pour améliorer votre expérience et analyser le trafic du site. Vous pouvez gérer vos préférences à tout moment.",
+      "privacy_link": "Politique de confidentialité",
+      "accept_all": "Accepter tous",
+      "reject_all": "Refuser les optionnels",
+      "settings": "Gérer les cookies",
+      "saved": "✓ Paramètres enregistrés"
+    },
+    "settings": {
+      "title": "Paramètres des cookies",
+      "description": "Gérez vos préférences en matière de cookies. Vous pouvez modifier ces paramètres à tout moment pour contrôler la manière dont nous utilisons les cookies pour améliorer votre expérience.",
+      "necessary": {
+        "title": "Cookies nécessaires",
+        "description": "Ces cookies sont essentiels au fonctionnement basique du site et ne peuvent pas être désactivés.",
+        "always_enabled": "Toujours activés",
+        "purposes": [
+          "Authentification des utilisateurs et gestion des sessions",
+          "Sécurité et protection du site",
+          "Fonctionnalités basiques et navigation sur les pages",
+          "Mémorisation de vos paramètres de préférences"
+        ]
+      },
+      "analytics": {
+        "title": "Cookies analytiques",
+        "description": "Nous aident à comprendre comment le site est utilisé pour améliorer l'expérience utilisateur.",
+        "services": [
+          "Google Analytics : Analyse du trafic du site et du comportement des utilisateurs",
+          "Microsoft Clarity : Analyse de l'expérience utilisateur et des cartes de chaleur des pages",
+          "Plausible Analytics : Statistiques de trafic respectueuses de la vie privée"
+        ],
+        "data_collected": "Données collectées : Vues de page, durée des sessions, cartes de chaleur des clics, informations sur l'appareil (anonymisées)"
+      },
+      "marketing": {
+        "title": "Cookies de marketing",
+        "description": "Utilisés pour afficher des publicités et du contenu marketing pertinents.",
+        "purposes": [
+          "Publicités Google Ads et Facebook",
+          "Publicités de ciblage et recommandations personnalisées",
+          "Mesure et optimisation de l'efficacité des publicités",
+          "Fonctionnalités d'intégration des réseaux sociaux"
+        ],
+        "retention": "Rétention des données : Maximum 365 jours, les utilisateurs peuvent retirer leur consentement à tout moment"
+      },
+      "save_settings": "Enregistrer les paramètres",
+      "reset_all": "Réinitialiser tous les cookies",
+      "info": {
+        "title": "En savoir plus",
+        "points": [
+          "Vos préférences en matière de cookies sont enregistrées dans votre navigateur pendant 365 jours",
+          "Vous pouvez modifier ces paramètres à tout moment ou effacer tous les cookies via les paramètres de votre navigateur",
+          "La désactivation de certains cookies peut affecter certaines fonctionnalités du site",
+          "Si vous avez des questions, veuillez consulter notre {privacyLink} ou contacter notre équipe de support"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Galerie Mureka V9 AI",
+    "description": "Parcourez les morceaux créés avec Mureka V9 et étudiez comment différents prompts façonnent le genre, l'ambiance et l'arrangement.",
+    "subtitle": "En vedette par la communauté",
+    "gallery_title": "Galerie de démonstration",
+    "gallery_description": "Explorez les morceaux créés par la communauté avec Mureka V9",
+    "cta": {
+      "try_now": "Essayer maintenant"
+    },
+    "filters": {
+      "all": "Tous",
+      "portrait": "Portrait",
+      "landscape": "Paysage",
+      "product": "Produit",
+      "creative": "Créatif",
+      "anime": "Anime"
+    },
+    "gallery": {
+      "try_this": "Essayez ceci",
+      "prompt_label": "Demande :",
+      "likes_label": "J'aime",
+      "date_label": "Date"
+    },
+    "load_more": "Charger plus",
+    "ready_section": {
+      "title": "Prêt à créer votre chef-d'œuvre ?",
+      "description": "Commencez votre propre morceau Mureka V9 et voyez jusqu'où un brief plus fort peut pousser le résultat avec Mureka V9 AI, Mureka V9 & O3, Mureka 9.0 Music et Mureka 9 AI Music.",
+      "button": "Commencer à créer"
+    }
+  },
+  "pricing_faq": {
+    "title": "Questions fréquentes",
+    "description": "Obtenez des réponses aux questions fréquentes sur nos offres tarifaires et notre système de crédits",
+    "support": {
+      "title": "D'autres questions ? Nous sommes là pour vous aider",
+      "description": "Vous ne trouvez pas la réponse à votre question ? Notre équipe d'assistance est prête à vous aider."
+    },
+    "questions": [
+      {
+        "question": "Qu'est-ce que les crédits et comment ça fonctionne ?",
+        "answer": "Les crédits sont utilisés lorsque vous générez de la musique ou utilisez les outils pris en charge sur la plateforme. Les crédits d'abonnement se rechargent à chaque cycle de facturation, tandis que les packs de crédits uniques n'expirent pas."
+      },
+      {
+        "question": "Puis-je modifier mon plan à tout moment ?",
+        "answer": "Oui, vous pouvez mettre à niveau ou rétrograder votre plan à tout moment. Les mises à niveau entrent en vigueur immédiatement, tandis que les rétrogradations prennent effet au prochain cycle de facturation. Vos crédits actuels restent disponibles."
+      },
+      {
+        "question": "Les crédits non utilisés sont-ils reportés ?",
+        "answer": "Les crédits des plans mensuels ne sont pas reportés au mois suivant. Les crédits des plans annuels sont valables pour toute la période d'abonnement. Les forfaits de crédits uniques n'expirent jamais. Nous vous recommandons de choisir un plan adapté à vos besoins d'utilisation réels."
+      },
+      {
+        "question": "Quels modes de paiement sont pris en charge ?",
+        "answer": "Nous acceptons les cartes de crédit, les cartes de débit et divers autres moyens de paiement via Stripe. Tous les paiements sont traités de manière sécurisée par nos partenaires de paiement de confiance."
+      },
+      {
+        "question": "Puis-je annuler mon abonnement à tout moment ?",
+        "answer": "Oui, vous pouvez annuler votre abonnement à tout moment. Vous continuerez à bénéficier des avantages de votre plan jusqu'à la fin de votre cycle de facturation actuel. Pour obtenir de l'aide pour l'annulation, veuillez contacter notre équipe de support."
+      },
+      {
+        "question": "Quelle est la différence entre les plans mensuels et annuels ?",
+        "answer": "Les forfaits annuels offrent des économies importantes, jusqu'à 20 % de réduction par rapport à la facturation mensuelle. Les forfaits mensuels vous offrent la flexibilité d'un engagement de mois en mois, tandis que les forfaits annuels sont plus avantageux pour les utilisateurs à long terme."
+      },
+      {
+        "question": "Comment fonctionnent les forfaits de crédits uniques ?",
+        "answer": "Les forfaits de crédits uniques sont parfaits si vous n'avez pas besoin de crédits mensuels réguliers. Vous payez une fois et obtenez des crédits qui n'expirent jamais. Ces options sont idéales pour les utilisateurs occasionnels ou ceux qui veulent essayer notre service sans abonnement."
+      },
+      {
+        "question": "Que se passe-t-il si je manque de crédits ?",
+        "answer": "Si vous manquez de crédits, vous pouvez soit attendre votre prochain cycle de facturation (pour les plans d'abonnement) soit acheter des forfaits de crédits uniques supplémentaires. Vous pouvez également mettre à niveau votre plan pour obtenir plus de crédits mensuels."
+      },
+      {
+        "question": "Y a-t-il des frais cachés ?",
+        "answer": "Non, il n'y a pas de frais cachés. Le prix que vous voyez est exactement ce que vous paierez. Toutes les taxes et frais de traitement sont clairement indiqués lors du paiement avant de finaliser votre achat."
+      },
+      {
+        "question": "Puis-je utiliser commercialement les chansons générées ?",
+        "answer": "Les forfaits payants incluent des droits d'utilisation commerciale, comme décrit dans les conditions du forfait. Consultez la politique en vigueur avant d'utiliser les chansons générées dans des publicités, des travaux pour des clients ou des sorties monétisées."
+      }
+    ]
+  }
+}

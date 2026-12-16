@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "title": "Mubert AI Music 生成ツール（テキストから音楽を生成）",
+    "description": "Mubertを使って、プロンプトから背景トラック、クリエイター向けサウンドトラック、素早い音楽ラフを作成。Mubert Musicのワークフローを体験し、Mubert AI Music 生成ツールで構築、Mubert AI Text to Musicで数分で作成。"
+  },
+  "user": {
+    "sign_in": "ログイン",
+    "sign_out": "ログアウト",
+    "credits": "クレジット",
+    "api_keys": "APIキー",
+    "my_orders": "マイオーダー",
+    "user_center": "ユーザーセンター",
+    "admin_system": "管理システム"
+  },
+  "header": {
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "credits_remaining": "{count} クレジット",
+    "add_credits": "クレジットを追加",
+    "showcase": "ショーケース",
+    "free_credits": "無料クレジット",
+    "free_credits_tooltip_title": "無料クレジットを入手",
+    "free_credits_tooltip_desc": "サインインして無料の{count}クレジットを受け取り、Mubertで制作を始めましょう。",
+    "get_more_credits_title": "さらにクレジットを入手",
+    "get_more_credits_desc": "新しいトラックを生成し続けるには、料金プランへお進みください",
+    "claim_now": "今すぐ獲得",
+    "get_free_credits": "{count} クレジットを入手",
+    "for_free": "無料"
+  },
+  "creations": {
+    "login_required_title": "最初にログインしてください",
+    "login_required_description": "ログインして自分の楽曲を表示",
+    "login_button": "ログインページへ"
+  },
+  "sidebar": {
+    "upgrade_plan": "プランをアップグレード",
+    "save_discount": "20%オフ",
+    "upgrade_card_title": "プレミアムを利用可能に",
+    "upgrade_card_description": "より多くの生成、エクスポート、高度な音楽ツールを解放",
+    "upgrade_card_discount": "20%オフ",
+    "upgrade_card_button": "今すぐアップグレード",
+    "credits_card_title": "自分のクレジット",
+    "credits_remaining": "残り {count} クレジット",
+    "credits_card_description": "クレジットを追加して、途切れることなく音楽制作を続けましょう",
+    "credits_card_button": "クレジットをさらに追加",
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "tools": "ツール",
+    "flow_music": "producer ai",
+    "email": "メール",
+    "ai_lyrics_generator": "AI歌詞ジェネレーター",
+    "ai_music_extender": "AI音楽延長ツール"
+  },
+  "banner": {
+    "new_user_title": "新規ユーザーは登録後に無料クレジットを受け取れます",
+    "annual_sale_50": "年間プランは20%お得",
+    "claim_now": "今すぐ獲得",
+    "get_more_credits": "クレジットを追加",
+    "limited_offer": "限定オファー",
+    "spots_left": "残り {count} 枠",
+    "get_50_off_annual": "年間プランで20%節約",
+    "get_50_off_now": "年間割引を獲得"
+  },
+  "sign_modal": {
+    "sign_in_title": "ログイン",
+    "sign_in_description": "アカウントにログイン",
+    "bonus_banner": "今すぐログインして無料クレジットを獲得！",
+    "sign_up_title": "新規登録",
+    "sign_up_description": "アカウントを作成",
+    "email_title": "メール",
+    "email_placeholder": "ここにメールアドレスを入力",
+    "password_title": "パスワード",
+    "password_placeholder": "ここにパスワードを入力",
+    "forgot_password": "パスワードをお忘れですか？",
+    "or": "または",
+    "continue": "続ける",
+    "no_account": "アカウントをお持ちでないですか？",
+    "email_sign_in": "メールアドレスでログイン",
+    "google_sign_in": "Googleでログイン",
+    "github_sign_in": "GitHubでログイン",
+    "close_title": "閉じる",
+    "cancel_title": "キャンセル"
+  },
+  "hero": {
+    "title": "Mubert AI Music 生成ツール",
+    "subtitle": "クリエイター、アプリ、動画、サウンドトラックアイデアのためのAI生成��楽ワークフロー",
+    "description": "Mubertは、プロンプトからすぐに使える結果を得たいときに役立ちます。",
+    "button": "Mubertで作成",
+    "ai_badge": "Mubert Music",
+    "social_users": "背景トラック、クリエイター編集、素早い音声アイデア出しに利用",
+    "banner": "サインインして無料クレジットを獲得し、最初のMubert生成を始めましょう。"
+  },
+  "upload": {
+    "title": "Mubertで音楽を制作",
+    "description": "必要な音楽を説明し、スタイルを選ぶと、Mubertがブリーフを再生可能な結果に仕上げます。",
+    "change": "クリックしてプロンプトを編集",
+    "prompt": "ここに音楽のアイデアを説明してください",
+    "formats": "BGMトラック、ボーカルのドラフト、インストゥルメンタルのアイデアを制作",
+    "style_label": "ミュージックスタイル",
+    "style_placeholder": "ジャンルや雰囲気を選択...",
+    "elements_label": "追加の方向性（任意）",
+    "elements_placeholder": "例：BPM、エネルギー、編成、テンポ感、感情の起伏...",
+    "generating": "Mubertのトラックを制作中...",
+    "generate_button": "音楽を生成",
+    "result_title": "あなたのMubertトラック",
+    "ai_complete": "Mubert 完成",
+    "download": "楽曲をダウンロード",
+    "placeholder_title": "生成されたトラックがここに表示されます",
+    "placeholder_text": "プロンプトを入力し、スタイルを選ぶと、ここでMubertの結果をプレビューできます。",
+    "sample_title": "Sample Track",
+    "sample_desc": "生成された音声のプレビューがここに表示されます",
+    "sample_tip": "サンプルを再生して、テンポ感、雰囲気、アレンジを確認",
+    "error_selection": "プロンプトを入力し、音楽スタイルを選択してください",
+    "prompt_label": "プロンプト",
+    "prompt_placeholder": "例：『温かいシンセ、躍動感、クリーンなドロップを備えた、旅行Vlog向けの高揚感のある電子BGM』",
+    "smart_expansion": "スマート拡張",
+    "number_of_images_label": "バリエーション数",
+    "seed_label": "シード値",
+    "seed_placeholder": "-1",
+    "image_style_label": "ミュージックスタイル",
+    "image_style_placeholder": "スタイルを選択...",
+    "additional_details_label": "詳細オプション（任意）",
+    "additional_details_placeholder": "例：クリエイターの用途、リズムの編集、アンビエントの密度、プロダクションの参考...",
+    "generate_with_gempix": "音楽を生成",
+    "generate_with_ai_editor": "音楽を生成",
+    "generating_text": "トラックを生成中...",
+    "credits_per_gen": "10クレジット",
+    "tab_edit": "チャットで編集",
+    "tab_t2i": "テキストtoミュージックモード",
+    "t2i_coming": "Mubertの作成モードは近日追加予定です。",
+    "tips_title": "より良い結果を得るためのヒント：",
+    "tips_specific": "ジャンル、テンポ、エネルギー、用途を指定",
+    "tips_composition": "イントロ、ループ、トランジション、ドロップ、アンビエントベッドのどれが必要かを説明",
+    "tips_art_styles": "より絞り込んだ結果が必要な場合は、「Mubert AI Text to Music for cinematic ambient」や「Mubert Music for short-form ads」のようなフレーズを使ってください",
+    "tips_quality": "「airy」「driving」「hopeful」「minimal」などのムードワードを追加",
+    "generated_image_title": "生成されたトラック",
+    "enter_prompt_error": "プロンプトを入力してください",
+    "upload_image_required": "参照ファイルをアップロードしてください",
+    "login_required": "楽曲を作成するにはログインしてください",
+    "progress_start": "AIがプロンプトを解釈しています...",
+    "progress_15s": "完了まで残り15秒…",
+    "progress_40s": "完了まで残り40秒…",
+    "progress_creating": "AIがトラックを制作しています...",
+    "progress_almost": "まもなく完了です。しばらくお待ちください…",
+    "preview_processing_title": "AIがトラックを調整しています...",
+    "preview_processing_desc": "アレンジとミックスを準備しています。しばらくお待ちください...",
+    "preview_processing_tip": "高速生成を実行中",
+    "upload_image_label": "ファイルをアップロード",
+    "upload_image_click_text": "クリックしてアップロード、またはここにファイルをドラッグ",
+    "upload_image_formats": "対応形式は選択したツールにより異なります。最大5MB",
+    "upload_image_alt": "アップロードファイルのプレビュー",
+    "remove_image": "ファイルを削除",
+    "image_uploaded": "アップロード済み：{filename}",
+    "aspect_ratio_label": "形式",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "トラックのダウンロードに成功しました！",
+    "download_failed": "ダウンロードに失敗しました",
+    "max_images": "最大5ファイルまでアップロードできます",
+    "add_image_progress": "ファイルを追加 {count}/5",
+    "generation_success": "トラックの生成に成功しました！",
+    "generation_failed": "音楽の生成に失敗しました",
+    "generation_failed_retry": "音楽の生成に失敗しました。もう一度お試しください",
+    "file_type_error": "対応ファイルを選択してください",
+    "file_size_error": "ファイルサイズは5MBを超えられません",
+    "upload_success": "ファイルのアップロードが完了しました！",
+    "unknown_filename": "不明",
+    "api_errors": {
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "image_required": "画像のアップロードが必要です",
+      "invalid_data_url": "画像データの形式が無効です",
+      "fetch_image_failed": "画像の取得に失敗しました",
+      "no_image_generated": "画像が生成されませんでした",
+      "invalid_response": "レスポンスの構造が不正です",
+      "no_image_found": "応答に画像が見つかりません",
+      "no_image_data": "応答に画像データがありません",
+      "upload_failed": "アップロードに失敗しました",
+      "insufficient_credits": "クレジットが不足しています",
+      "daily_limit_exceeded": "1日の利用上限に達しました",
+      "generation_failed": "作成に失敗しました。もう一度お試しください",
+      "api_key_missing": "APIキーが設定されていません",
+      "webhook_url_missing": "Webhook URLが設定されていません",
+      "no_task_id": "サービスからタスクIDを取得できませんでした",
+      "suno_api_error": "楽曲作成サービスのエラー",
+      "invalid_api_response": "サービスからのレスポンスが不正です。もう一度お試しください",
+      "download_failed": "作成済みファイルのダウンロードに失敗しました",
+      "r2_upload_failed": "ストレージへのアップロードに失敗しました",
+      "missing_generation_id": "作成IDが必要です",
+      "record_not_found": "作成履歴が見つかりません",
+      "query_failed": "作成ステータスの照会に失敗しました",
+      "missing_task_id": "タスクIDが必要です",
+      "unknown_status": "不明なタスクステータス",
+      "webhook_processing_failed": "Webhookコールバックの処理に失敗しました",
+      "unexpected_output_format": "AIモデルからの出力形式が不正です",
+      "replicate_api_error": "Replicate APIのエラー",
+      "unknown_error": "不明なエラーが発生しました",
+      "sign_in_required": "音楽を生成する前にログインしてください",
+      "lyrics_required": "歌詞から音楽には歌詞が必要です",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。{maxLength}文字以内にしてください。",
+      "style_too_long": "音楽スタイルが長すぎます。{maxLength}文字以内にしてください。",
+      "title_too_long": "タイトルが長すぎます。{maxLength}文字以内にしてください。",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "provider_input_rejected": "音楽サービスがこのリクエストを拒否しました。プロンプトを編集してもう一度お試しください。",
+      "provider_insufficient_quota": "音楽サービスの容量が一時的に不足しています。クレジットは返還されました。",
+      "provider_rate_limited": "音楽サービスが混み合っています。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_unavailable": "音楽サービスは一時的に利用できません。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_bad_response": "音楽サービスから予期しない応答が返されました。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_auth_error": "音楽サービスは一時的に利用できません。後ほどお試しください。クレジットは返還されました。",
+      "provider_missing_task": "音楽サービスからタスク ID が返されませんでした。しばらくしてからお試しください。クレジットは返還されました。"
+    },
+    "credits_per_generation": "1回の作成につき10クレジット",
+    "community_guidelines": "プロンプトと歌詞がコミュニティガイドラインおよび利用規約に準拠していることをご確認ください",
+    "paywall_title": "続行するのに十分なクレジットがありません。今すぐアップグレードすると、年間請求で20%お得です。",
+    "paywall_redirecting": "料金ページへ移動しています…",
+    "advanced_options": "詳細オプション",
+    "advanced_options_description": "Mubertがプロンプトを解釈する方法を微調整",
+    "song_title": "タイトル",
+    "song_title_placeholder": "任意：トラックに名前を付ける",
+    "music_styles": "ミュージックスタイル",
+    "music_styles_placeholder": "例：チルエレクトロニック、アンビエント、シネマティック、フューチャーベース...",
+    "vocal_gender": "ボーカル性別",
+    "random": "ランダム",
+    "male": "男性",
+    "female": "女性",
+    "vocal_random": "ランダム",
+    "vocal_male": "男性",
+    "vocal_female": "女性",
+    "exclude_tags": "除外タグ",
+    "exclude_tags_placeholder": "例：ボーカル、ディストーションギター、重厚なパーカッション...",
+    "exclude_tags_description": "避けたいサウンドや要素をモデルに伝えます",
+    "style_weight": "スタイルの強さ",
+    "style_weight_description": "値を高くすると、スタイルのヒントやプロダクションの選択がより明確になります",
+    "creativity": "創造性",
+    "creativity_description": "値を高くすると、より大胆なメロディと質感の選択に寄ります",
+    "audio_consistency": "音声の一貫性",
+    "audio_consistency_description": "値を大きくするほど、より安定したミックスと一貫した音響特性を目指します",
+    "tab_text_to_music": "テキストから音楽",
+    "tab_lyrics_to_music": "歌詞から音楽",
+    "random_btn": "ランダム",
+    "instrumental_only": "インストゥルメンタルのみ",
+    "lyrics_btn": "歌詞",
+    "clear_btn": "Clear",
+    "music_style_label": "ミュージックスタイル",
+    "vocal_label": "Vocal",
+    "lyrics_label": "歌詞",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "生成がタイムアウトしました",
+      "generation_error_service_action": "しばらくしてからもう一度お試しください。",
+      "generation_error_network": "ネットワーク接続に失敗しました",
+      "generation_error_retry_action": "入力を確認してもう一度お試しください。",
+      "generation_error_artist_name": "アーティスト名は拒否される可能性があります",
+      "generation_error_artist_name_action": "特定のアーティスト名ではなく、ジャンル、ムード、サウンドを説明してください。",
+      "generation_error_copyright": "著作権のある歌詞は拒否される可能性があります",
+      "generation_error_copyright_action": "オリジナルの歌詞を使用するか、生成前に歌詞を書き換えてください。",
+      "generation_error_moderation": "このリクエストは生成できませんでした",
+      "generation_error_moderation_action": "プロンプトを編集し、制限されたコンテンツや安全でないコンテンツを避けてください。",
+      "generation_error_service": "音楽サービスは一時的に利用できません",
+      "generation_error_audio_failed": "オーディオ生成に失敗しました",
+      "generation_error_audio_failed_action": "よりシンプルなスタイルで明確なプロンプトをお試しください。",
+      "generation_error_lyrics_empty": "歌詞がないか短すぎます",
+      "generation_error_lyrics_empty_action": "完全な歌詞を追加するか、インストゥルメンタルのみに切り替えてください。",
+      "generation_error_generic": "音楽の生成に失敗しました",
+      "copyright_block_title": "著作権のある歌詞を検出しました",
+      "copyright_block_desc": "生成前にオリジナルの歌詞を使用するか、テキストを書き換えてください。クレジットは消費されません。",
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。短くしてからもう一度お試しください。",
+      "style_too_long": "音楽スタイルが長すぎます。短くしてからもう一度お試しください。",
+      "title_too_long": "タイトルが長すぎます。80文字以内にしてください。",
+      "generation_error_provider_input": "音楽サービスがこのリクエストを拒否しました。",
+      "generation_error_provider_input_action": "プロンプトを編集し、制限された名前や著作権のある歌詞を避けてもう一度お試しください。",
+      "generation_error_provider_quota": "音楽サービスの容量が一時的に不足しています。",
+      "generation_error_provider_quota_action": "クレジットは返還されました。後ほどお試しください。",
+      "generation_error_rate_limited": "音楽サービスが混み合っています。",
+      "generation_error_rate_limited_action": "クレジットは返還されました。少し待ってからもう一度お試しください。",
+      "generation_error_provider_bad_response": "音楽サービスから予期しない応答が返されました。",
+      "generation_error_provider_bad_response_action": "クレジットは返還されました。しばらくしてからお試しください。"
+    },
+    "generation_progress": {
+      "progress_initializing": "音楽生成を初期化中...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "あなたの傑作を作成中...",
+      "progress_ready": "音楽の生成に成功しました！",
+      "progress_starting": "Starting...",
+      "progress_preparing": "リクエストを準備中...",
+      "music_ready_toast": "音楽の準備ができました！",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Mubert Musicスタイル",
+    "description": "Mubert Musicは、クリエイター向けのサウンドトラック、雰囲気重視のインストゥルメンタル、ループに適した編集キューのために特に優れています。",
+    "styles": [
+      {
+        "name": "アンビエントフロー",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "シネマティックビルド",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "フューチャーベース",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "ディープハウス",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "ローファイカーム",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "コーポレートアップビート",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "ポッドキャストベッド",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "ミニマルエレクトロニカ",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Mubert AI Music 生成ツールの仕組み",
+    "subtitle": "使い方",
+    "description": "Mubert AI Music 生成ツールは、プロンプトがサウンドと使用目的の両方を記述している場合に最適に機能します。",
+    "steps": {
+      "upload": {
+        "title": "ステップ1：使用目的のプロンプトを書く",
+        "description": "ジャンル、エネルギー、テンポ、音楽の使用場所から始めます。Mubert AI Text to Musicは、プロンプトが孤立したタグの寄せ集めではなく、実際のブリーフのように聞こえるときにより良く応答します。"
+      },
+      "style": {
+        "title": "ステップ2：サウンドを形作る",
+        "description": "スタイル、除外設定、クリエイティブ設定を選択して結果を導きます。ここでMubert Musicがより正確になり、Mubert AI Music 生成ツールのワークフローが汎用的ではなく実用的に感じられるようになります。"
+      },
+      "generate": {
+        "title": "ステップ3：生成してコンテキストでテスト",
+        "description": "トラックを生成し、聞き返して、編集、スクリプト、コンセプトに対してテストします。Mubert AI Text to Musicは、いくつかのバージョンを比較して最適なものを残すことで、はるかに効果的になります。"
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Mubert AI Text to Musicのよくある使い方",
+    "description": "Mubert AI Text to Musicは、ストックライブラリーを何時間も検索することなく、明確な背景音楽の方向性を必要とするクリエイターに特に役立ちます。",
+    "uses": {
+      "ecommerce": {
+        "title": "広告やリール用の背景音楽",
+        "description": "メッセージから注意をそらすことなくビジュアルをサポートする短尺音楽を作成。Mubert Musicはこの種のクリエイターワークフローに強く適合します。"
+      },
+      "restoration": {
+        "title": "編集用の高速ムードテスト",
+        "description": "Mubert AI Music 生成ツールを使用して、同じキューの明るい、暗い、落ち着いた、よりエネルギッシュなバージョンをエクスポート前に比較します。"
+      },
+      "tryon": {
+        "title": "ブランドコンテンツ用のカスタム音楽",
+        "description": "間違ったテンポや感情の高まりを持つ汎用的なトラックで妥協する代わりに、キャンペーンのトーンに近いものを作成します。"
+      },
+      "background": {
+        "title": "ポッドキャストベッドとYouTubeテーマ",
+        "description": "Mubert AI Text to Musicは、イントロ、アンダースコア、繰り返しテーマ、低 distraction の背景キューに適しています。"
+      },
+      "text_editing": {
+        "title": "プロンプトベースのサウンドトラックアイデア",
+        "description": "シーン、リズム、感情的なトーンを言葉で記述し、Mubert Musicを使用してそのコンセプトがどのように聞こえるかを確認します。"
+      },
+      "avatar": {
+        "title": "チームとアプリ向けの音声コンセプト",
+        "description": "Mubert AI Music 生成ツールは、プロダクトチーム、マーケター、アプリ開発者が異なる音響方向を迅速にテストする必要がある場合に役立ちます。"
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Mubert Musicデモトラック",
+    "description": "Mubert Musicで作成されたアンビエント、クリエイター、ポッドキャスト、ブランドコンテンツのユースケースの例を��く。"
+  },
+  "powerful_features": {
+    "title": "クリエイターがMubert AI Music 生成ツールを使う理由",
+    "description": "Mubert AI Music 生成ツールの価値はスピードだけではありません。",
+    "features": {
+      "advanced_ai": {
+        "title": "プロンプトからトラックへのワークフロー",
+        "description": "Mubertは短い説明を、タイミング、ムード、シーン適合性のテストにすぐに使える音楽に変換します。"
+      },
+      "vocal_synthesis": {
+        "title": "背景と動きに最適化",
+        "description": "Mubert Musicは、ビジュアル、会話、ナレーションのテンポをサポートし、邪魔になりすぎないトラックが必要な場合に特に役立ちます。"
+      },
+      "audio_export": {
+        "title": "高速比較用に設計",
+        "description": "強力なMubert AI Music 生成ツールワークフローは、いくつかの方向性を生成し、比較し、プロジェクトに合ったキューのみを残すことを可能にします。"
+      },
+      "real_time": {
+        "title": "ライブレビューに十分な速さ",
+        "description": "Mubert Musicは、編集がロックされた後だけでなく、クリエイティブレビュー、チャンネル計画、ラフカットテスト中に使用するのに十分な速さです。"
+      },
+      "collaborative": {
+        "title": "クリエイター形式に柔軟に対応",
+        "description": "ポッドキャストベッドやチュートリアルループからブランドコンテンツ、アプリのサウンドデザインまで、Mubert AI Text to Musicは様々な制作コンテキストに適応します。"
+      },
+      "commercial_license": {
+        "title": "実験を超えて有用",
+        "description": "Mubert Musicは、出力が好奇心を超えて実際のクリエイター、マーケティング、プロダクトワークフローの一部になり得る場合に価値があります。"
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Mubertワークフロー",
+    "title": "Mubert AI Text to Musicのさまざまな使い方",
+    "description": "Mubert AI Text to Musicは、ムード重視のプロンプト、編集駆動のサウンドトラック、より機能的な背景音楽のブリーフに適しています。",
+    "cta_title": "最初のMubertトラックを始める",
+    "cta_description": "使用目的を書き、トーンを設定し、数分でドラフトを生成。",
+    "examples": [
+      {
+        "title": "シーンプロンプトから始める",
+        "style": "クイックドラフティング",
+        "description": "トラックのムードと目的地が分かっていれば、それだけで有用な最初のバージョンが得られることがよくあります。Mubert AI Text to Musicは、プロンプトが音楽の用途を述べているときに最も効果的です。ジャンルだけではありません。"
+      },
+      {
+        "title": "動きに合わせて音楽を構築",
+        "style": "編集ワークフロー",
+        "description": "トラベル編集、プロダクトリール、チュートリアル、ビジュアル解説など、テンポがジャンルと同じくらい重要な場合にMubert Musicを使用します。"
+      },
+      {
+        "title": "エネルギーと雰囲気を制御",
+        "style": "プロンプトの精度",
+        "description": "Mubert AI Music 生成ツールは、上昇、緊張、パルス、ドロップの配置に関するより良い指示で劇的に変化します。プロンプトの小さな変更で、キューが編集にずっと適合するようになります。"
+      },
+      {
+        "title": "ユーティリティトラックを生成",
+        "style": "クリエイター���ポート",
+        "description": "Mubert Musicは、ループ、会話の背後、カットの下でのエネルギー保持、セクションの接続など、機能的な音楽にも役立ちます。"
+      },
+      {
+        "title": "複数の方向性を素早くテスト",
+        "style": "バージョン比較",
+        "description": "Mubert AI Text to Musicは、複数のバリエーションを生成し、最初の結果を無理に適合させるのではなく、プロジェクトに最も自然に感じられるものを選択すると、はるかに有用になります。"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Mubert Musicの料金",
+    "description": "Mubertで音楽を作成、テスト、ダウンロードする頻度に合わせてプランを選択してください。",
+    "countdown": {
+      "title": "期間限定オファー 残り時間：",
+      "subtitle": "最大級のセールをお見逃しなく！",
+      "hours": "時",
+      "minutes": "分",
+      "seconds": "秒",
+      "limited_offer": "限定オファー",
+      "black_friday_special": "残りあと{count}枠",
+      "save_50_annual": "年間プラン50%OFF"
+    },
+    "offer_banner": {
+      "badge_limited": "期間限定オファー",
+      "badge_active": "有効",
+      "title": "年額プランでお得",
+      "discount": "50%",
+      "subtitle": "期間限定の年間割引でベストプライスを確保。",
+      "social_proof": "10,000人以上のユーザーがProにアップグレード",
+      "rating": "評価4.9/5.0",
+      "live": "配信中",
+      "upgraded_today": "本日{count}人以上がアップグレード",
+      "pill_no_fees": "セットアップ料金不要",
+      "pill_cancel": "いつでも解約可能",
+      "pill_money_back": "30日間返金保証",
+      "cta": "年額プランを取得",
+      "cta_aria": "年額プランに切り替えて価格をスクロール"
+    },
+    "payment": {
+      "title_prefix": "以下で安全にお支払い",
+      "more": "もっと見る"
+    },
+    "annual_badge": {
+      "title": "期間限定：年額請求で20%オフ",
+      "save_tag": "20%オフ"
+    },
+    "yearly_credits": "年間{count}クレジット",
+    "credit_pack": {
+      "credits": "{count}クレジット",
+      "never_expires": "有効期限なし"
+    },
+    "cancel_anytime": "いつでも解約可能",
+    "one_time_description": "都度払い——必要なときにクレジットを購入、クレジットは有効期限なし",
+    "cancel_support_prefix": "サブスクリプションを解約するには、サポートメールにお問い合わせください：",
+    "custom_price_label": "カスタム価格",
+    "credits_per_month": "月別クレジット数",
+    "credits_per_year": "年別クレジット数",
+    "credits_per_week": "週別クレジット数",
+    "songs_per_month": "月別生成曲数",
+    "songs_per_year": "年別生成曲数",
+    "songs_per_week": "週別生成曲数",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "年額",
+        "description": "20%オフ",
+        "label": "20%オフ"
+      },
+      {
+        "name": "monthly",
+        "title": "月額",
+        "description": "都度払い"
+      },
+      {
+        "name": "weekly",
+        "title": "週額",
+        "description": "お試し"
+      },
+      {
+        "name": "one-time",
+        "title": "一回限り",
+        "description": "一回限りの購入"
+      }
+    ],
+    "paywall_notice": "クレジットが不足しています。続行するにはアップグレードしてください——年額プランで20%オフになります。",
+    "save_50": "20%オフ",
+    "plans": [
+      {
+        "title": "フリー",
+        "description": "初期費用なしでMubertをお試し",
+        "price": "フリー",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "頻繁に作成する方に最適な年間バリュー",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額1800クレジット",
+          "月額2400曲",
+          "全モデル・ツール統一3クレジット価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "音声アップロード（1トラック最大8分）",
+          "ボーカルリムーバー（標準価格）",
+          "ステムスプリッター（標準価格）",
+          "プライベート生成",
+          "永久クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "優先メールサポート",
+          "無制限同時生成",
+          "その他機能（近日公開）"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": "年間Proではほとんどの機能がわずか3クレジット。ボーカルリムーバーとステムスプリッターは標準価格。"
+      },
+      {
+        "title": "ライト",
+        "description": "定期的な利用のための低コスト年間オプション",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50%OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額300クレジット（400曲）",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "プライベート生成",
+          "365日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時2件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス",
+          "ボーカル除去",
+          "ステム分割"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": "年払いで20%お得"
+      },
+      {
+        "title": "フリー",
+        "description": "無料アカウントで作成を開始",
+        "price": "フリー",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "クリエイター、編集者、アクティブなチーム向け",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月額2500クレジット",
+          "全モデル・ツール統一価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "音声アップロード（1トラック最大8分）",
+          "ボーカル除去",
+          "ステム分割",
+          "プライベート生成",
+          "90日クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "優先メールサポート",
+          "無制限同時生成"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "ライト",
+        "description": "ソロクリエイター向けのバランスの取れたプラン",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "含まれる機能：",
+        "features": [
+          "月800クレジット",
+          "月80回生成",
+          "月160曲",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "プライベート生成",
+          "30日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時2件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "フリー",
+        "description": "無料でワークフローをお試し",
+        "price": "フリー",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "含まれる機能：",
+        "features": [
+          "10クレジット",
+          "テキスト & 歌詞to音楽",
+          "音楽を拡張",
+          "共有生成キュー",
+          "公開生成",
+          "歌詞スクロール",
+          "音楽共有",
+          "7日間クラウドストレージ"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "商業利用ライセンス",
+          "最新モデルへのアクセス",
+          "拡張用の音楽アップロード",
+          "カバーソング",
+          "AI歌詞ジェネレーター",
+          "音楽トラックを追加",
+          "オーディオアップロード（利用不可）",
+          "MP3/WAVをダウンロード",
+          "優先メールサポート"
+        ],
+        "button_title": "始める",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "アクティブなクリエイター向けの週間アクセス",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "最もお得",
+        "features_title": "含まれる機能：",
+        "features": [
+          "週間200クレジット",
+          "全モデル・ツール統一価格",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大4分）",
+          "ボーカル除去",
+          "ステム分割",
+          "プライベート生成",
+          "14日間クラウドストレージ",
+          "MP3ダウンロード",
+          "商業利用ライセンス",
+          "同時2件生成"
+        ],
+        "button_title": "今すぐお試し",
+        "tip": ""
+      },
+      {
+        "title": "ライト",
+        "description": "軽量な週間オプション",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "含まれる機能：",
+        "features": [
+          "週間75クレジット",
+          "最新モデルへのアクセス",
+          "テキスト & 歌詞to音楽",
+          "AI歌詞ジェネレーター",
+          "トラック拡張 & カバーソング",
+          "拡張用の音楽アップロード",
+          "音楽トラックを追加",
+          "オーディオアップロード（1トラックあたり最大2分）",
+          "プライベート生成",
+          "7日間クラウドストレージ",
+          "MP3ダウンロード",
+          "同時1件生成"
+        ],
+        "not_included_title": "含まれない機能：",
+        "not_included": [
+          "WAVダウンロード",
+          "優先メールサポート",
+          "商業利用ライセンス"
+        ],
+        "button_title": "今すぐお試し",
+        "tip": ""
+      },
+      {
+        "title": "スターターパッケージ",
+        "description": "偶発的な利用に最適",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "始めるのに最適：",
+        "features": [
+          "AI音楽生成ツール スターターパッケージ",
+          "1,000クレジット",
+          "100回生成",
+          "200曲",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "グロースパッケージ",
+        "description": "プロクリエイターに最適",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "最も人気",
+        "features_title": "スタータープランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール グロースパッケージ",
+          "3000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "プロフェッショナルパッケージ",
+        "description": "企業や大量利用者に最もお得なプラン",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "グロースプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール プロフェッショナルパッケージ",
+          "8000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "ビジネスパッケージ",
+        "description": "企業や大量利用者に最もお得なプラン",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "プロフェッショナルプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール ビジネスパッケージ",
+          "20000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      },
+      {
+        "title": "エンタープライズパッケージ",
+        "description": "チームに最大限の価値を提供",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "ビジネスプランの内容に加えて：",
+        "features": [
+          "AI音楽生成ツール エンタープライズパッケージ",
+          "100000クレジット",
+          "曲とインストゥルメンタルを作成",
+          "AI音楽生成ツール 無制限音楽ダウンロード",
+          "生成履歴の永久保存",
+          "商用利用ライセンス"
+        ],
+        "button_title": "今すぐ購入",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "クリエイターがMubert AI Music 生成ツールで作るもの",
+    "description": "これらは、速度、適合性、実用的なサウンドトラックオプションが必要なときにクリエイターがMubert AI Music 生成ツールに持ち込むワークフローの例です。",
+    "reviews": [
+      {
+        "name": "Emma Chen",
+        "location": "ビデオ編集者",
+        "quote": "Mubert AI Music 生成ツールは、カットをまだ形作っている段階で音楽の方向性をテストするのに役立ちます。後で多くの時間を節約できます。"
+      },
+      {
+        "name": "Alex Wang",
+        "location": "音楽教師",
+        "quote": "Mubert Musicは授業でデモンストレーションしやすく、生徒はプロンプトの詳細が雰囲気やテンポをどう変えるかを聞き取れます。"
+      },
+      {
+        "name": "Sofia Rodriguez",
+        "location": "コンテンツクリエイター",
+        "quote": "YouTube作業では、Mubert AI Text to Musicが各エピソードのトーンに合った背景トラックへのより速い経路を提供します。"
+      },
+      {
+        "name": "Marcus Zhang",
+        "location": "ゲーム開発者",
+        "quote": "Mubert AI Music 生成ツールを使用して、最終シーンに何を入れるかを決める前に、複数のゲームプレイムードをテストしています。"
+      },
+      {
+        "name": "Lily Wu",
+        "location": "ポッドキャストプロデューサー",
+        "quote": "Mubert Musicのおかげで、ポッドキャストの繰り返し使えるイントロサウンドを無限の検索なしで見つけられました。"
+      },
+      {
+        "name": "David Kim",
+        "location": "ブランドマーケター",
+        "quote": "Mubert AI Text to Musicは、キ���ンペーンがいくつかのトーンオプションを必要とし、迅速に決定しなければならない場合に役立ちます。"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Mubert AI テキストtoミュージックFAQ",
+    "description": "Mubertに関する最も一般的な質問への回答。プロンプト、速度、クリエイターのユースケース、Mubert MusicとMubert AI Music 生成ツールワークフローでより良い結果を得る方法など。",
+    "cta_title": "最初のトラックを作成する準備はできましたか？",
+    "cta_description": "プロンプト、クリエイターのユースケース、またはラフなサウンドトラックのブリーフから始めて、そこから生成します。",
+    "cta_button": "今すぐ音楽を作成",
+    "stats": {
+      "gardens_designed": "作成された曲数",
+      "cities_served": "アクティブユーザー",
+      "design_time": "平均生成時間"
+    },
+    "questions": [
+      {
+        "question": "Mubertはどのように動作しますか？",
+        "answer": "Mubertはプロンプトを、クリエイター編集、ポッドキャスト、サウンドトラックテスト、背景音声に使用できる音楽に変換します。プロンプトが機能とムードについて明確であるほど、Mubert Musicはブリーフに適合しやすくなります。"
+      },
+      {
+        "question": "Mubert Musicを無料で試せますか？",
+        "answer": "はい。新規ユーザーは無料クレジットを請求してMubert Musicをテストできます。より多くの生成、ダウンロード、商用利用が必要な場合は有料プランが適しています。"
+      },
+      {
+        "question": "音楽制作の経験は必要ですか？",
+        "answer": "いいえ。Mubert AI Music 生成ツールは初心者でも使いやすいですが、経験豊富なクリエイターや編集者による詳細なプロンプトにも応えます。"
+      },
+      {
+        "question": "Mubertはどのような種類の音楽を作成できますか？",
+        "answer": "Mubertは、アンビエント、エレクトロニック、シネマティック、アップビート、ミニマル、コーポレート、ムード特化型の音楽を、いくつかのクリエイター向けユースケースにわたって生成できます。"
+      },
+      {
+        "question": "トラックの生成にはどのくらい時間がかかりますか？",
+        "answer": "ほとんどの生成は、キューの状態とリクエストの複雑さに応じて、約30〜60秒で完了します。これにより、Mubert AI Text to Musicは編集や計画中の迅速な比較に実用的です。"
+      },
+      {
+        "question": "Mubertは主に歌用ですか、背景トラック用ですか？",
+        "answer": "Mubertは、背景トラック、雰囲気、クリエイター編集、ユーティリティ音楽に特に強みがあります。Mubert AI Music 生成ツールはより幅広いドラフティングもサポートしますが、サウンドトラックスタイルのユースケースが最も自然に感じられることが多いです。"
+      },
+      {
+        "question": "生成された音楽をプロジェクトで使用できますか？",
+        "answer": "使用権はプランと現在のプラットフォームの利用規約によります。Mubert MusicまたはMubert AI Text to Musicの出力をクライアントワーク、広告、収益化コンテンツで使用する前に、それらの条件を確認してください。"
+      },
+      {
+        "question": "どのような音質が期待できますか？",
+        "answer": "出力は、クリエイターワークフロー、高速レビューループ、背景音声使用を意図しています。プロンプトの品質、スタイルの複雑さ、ユ���スケースの明確さが結果に影響します。"
+      },
+      {
+        "question": "このページは他のAI音楽ツールとどう違いますか？",
+        "answer": "このページはMubertのユースケースに特化して書かれています：クリエイター向けサウンドトラック、背景音楽、プロンプトベースのシーン指示、実用的なMubert AI Text to Musicワークフロー。"
+      },
+      {
+        "question": "ボーカルのないインストゥルメンタルを作成できますか？",
+        "answer": "はい。Mubert Musicはインストゥルメンタルのプロンプトに適しており、特にテンポ、雰囲気、編集コンテキストを記述した場合に効果的です。"
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "XでのMubert Music",
+    "subtitle": "クリエイターがプロンプト、背景トラック、AI音楽ワークフローの実験についてどのように話しているかを見る。"
+  },
+  "footer": {
+    "brand_description": "Song Maker AIは、実用的なクリエイターのワークフローを中心に、プロンプト、サウンドトラック、デモ、BGM制作のためのAI生成音楽プラットフォームです。",
+    "copyright": "© 2025 • Song Maker AI 無断転載を禁じます。All rights reserved.",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "blog": "ブログ"
+  },
+  "my_credits": {
+    "title": "マイクレジット",
+    "left_tip": "残りクレジット: {left_credits}",
+    "no_credits": "クレジットの記録がありません",
+    "recharge": "チャージ",
+    "table": {
+      "trans_no": "取引番号",
+      "trans_type": "種別",
+      "credits": "クレジット",
+      "updated_at": "更新日時"
+    }
+  },
+  "my_orders": {
+    "title": "マイオーダー",
+    "description": "注文履歴を表示",
+    "no_orders": "注文が見つかりません",
+    "table": {
+      "order_no": "注文番号",
+      "email": "メール",
+      "product_name": "プロダクト",
+      "amount": "金額",
+      "paid_at": "決済日時"
+    }
+  },
+  "my_images": {
+    "title": "生成したトラック",
+    "no_images": "まだ楽曲が作成されていません",
+    "download": "ダウンロード",
+    "copy": "コピー",
+    "generation_date": "生成日時",
+    "theme": "スタイル",
+    "elements": "生成詳細",
+    "credits_used": "使用クレジット",
+    "status": "ステータス"
+  },
+  "blog": {
+    "title": "Mubert Musicブログ - プロンプトのヒント、クリエイターワークフロー、音声アイデア",
+    "description": "Mubert Music、より良いMubert AI Music 生成ツールプロンプト、クリエイターと編集者のためのより強力なMubert AI Text to Musicワークフローに関する実践ガイドを読む。",
+    "read_more_text": "続きを読む",
+    "featured_post": "注目の記事",
+    "latest_posts": "最新の投稿",
+    "categories": "カテゴリー",
+    "tags": "タグ",
+    "share": "記事を共有",
+    "related_posts": "関連記事"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "try_again": "Try Again",
+    "success": "成功！",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "download": "ダウンロード",
+    "upload": "アップロード",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Cookieのお知らせ",
+      "description": "私たちはお客様の体験を向上させ、ウェブサイトのトラフィックを分析するためにクッキーを使用しています。いつでも設定を管理できます。",
+      "privacy_link": "プライバシーポリシー",
+      "accept_all": "すべて許可",
+      "reject_all": "オプションを拒否",
+      "settings": "クッキーを管理",
+      "saved": "✓ 設定を保存しました"
+    },
+    "settings": {
+      "title": "クッキー設定",
+      "description": "クッキーの設定を管理しましょう。私たちがクッキーを使用して体験を向上させる方法を制御するために、いつでもこれらの設定を変更できます。",
+      "necessary": {
+        "title": "必須クッキー",
+        "description": "これらのクッキーはウェブサイトの基本機能に不可欠であり、無効にすることはできません。",
+        "always_enabled": "常に有効",
+        "purposes": [
+          "ユーザー認証とセッション管理",
+          "ウェブサイトのセキュリティと保護",
+          "基本機能とページナビゲーション",
+          "設定の記憶"
+        ]
+      },
+      "analytics": {
+        "title": "分析用クッキー",
+        "description": "ウェブサイトの使用状況を把握し、ユーザー体験を向上させるためにご協力ください。",
+        "services": [
+          "Google Analytics: ウェブサイトのトラフィックとユーザー行動の分析",
+          "Microsoft Clarity: ユーザー体験とページヒートマップの分析",
+          "Plausible Analytics: プライバシーに配慮したトラフィック統計"
+        ],
+        "data_collected": "収集されるデータ: ページビュー、セッション時間、クリックヒートマップ、デバイス情報（匿名化済み）"
+      },
+      "marketing": {
+        "title": "マーケティング用クッキー",
+        "description": "関連する広告やマーケティングコンテンツを表示するために使用されます。",
+        "purposes": [
+          "Google Ads および Facebook 広告",
+          "リターゲティング広告とパーソナライズされた推奨事項",
+          "広告効果の測定と最適化",
+          "ソーシャルメディア連携機能"
+        ],
+        "retention": "データ保持期間: 最大365日、ユーザーはいつでも同意を撤回できます"
+      },
+      "save_settings": "設定を保存",
+      "reset_all": "すべてのクッキーをリセット",
+      "info": {
+        "title": "詳細を見る",
+        "points": [
+          "クッキーの設定はブラウザに365日間保存されます",
+          "いつでもこれらの設定を変更したり、ブラウザの設定からすべてのクッキーを削除したりできます",
+          "特定のクッキーを無効にすると、ウェブサイトの一部機能に影響が出る場合があります",
+          "ご質問がある場合は、{privacyLink}をご確認いただくか、サポートチームにご連絡ください"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Mubert AI Music 生成ツールショーケース",
+    "description": "Mubertで作成されたトラックを閲覧し、さまざまなプロンプトがジャンル、動き、雰囲気をどのように形作るかを学びましょう。",
+    "subtitle": "コミュニティ注目",
+    "gallery_title": "ギャラリー",
+    "gallery_description": "Mubertで作成されたコミュニティ制作のトラックを探索",
+    "cta": {
+      "try_now": "今すぐお試し"
+    },
+    "filters": {
+      "all": "すべて",
+      "portrait": "ポートレート",
+      "landscape": "風景",
+      "product": "プロダクト",
+      "creative": "クリエイティブ",
+      "anime": "アニメ"
+    },
+    "gallery": {
+      "try_this": "これを試す",
+      "prompt_label": "プロンプト:",
+      "likes_label": "いいね",
+      "date_label": "日付"
+    },
+    "load_more": "さらに読み込む",
+    "ready_section": {
+      "title": "あなたの傑作を作る準備はできましたか？",
+      "description": "独自のMubertトラックを開始し、より強力なプロンプトが動画、ポッドキャスト、プロダクトワークフローの結果をどこまで押し上げるかを見てみましょう。",
+      "button": "作成を始める"
+    }
+  },
+  "pricing_faq": {
+    "title": "よくある質問",
+    "description": "料金プランとクレジットシステムに関するよくある質問の回答をご覧いただけます",
+    "support": {
+      "title": "他にご質問がありますか？お気軽にお問い合わせください",
+      "description": "お探しの回答が見つかりませんか？サポートチームが喜んでお手伝いします。"
+    },
+    "questions": [
+      {
+        "question": "クレジットとは何で、どのように機能しますか？",
+        "answer": "クレジットは、音楽の生成やプラットフォーム上の対応ツールの利用時に消費されます。サブスクリプションのクレジットは請求サイクルごとに補充され、買い切りのクレジットパックは有効期限がありません。"
+      },
+      {
+        "question": "プランはいつでも変更できますか？",
+        "answer": "はい、いつでもプランのアップグレードまたはダウングレードが可能です。アップグレードは即時に適用されますが、ダウングレードは次の請求サイクルから有効になります。現在保有しているクレジットは引き続き利用可能です。"
+      },
+      {
+        "question": "未使用のクレジットは翌月に繰り越されますか？",
+        "answer": "月額プランのクレジットは翌月に繰り越されません。年額プランのクレジットはサブスクリプション期間全体で有効です。一度購入するクレジットパックは期限切れになりません。実際の利用ニーズに基づいてプランを選択することをお勧めします。"
+      },
+      {
+        "question": "対応している支払い方法は何ですか？",
+        "answer": "Stripeを通じてクレジットカード、デビットカード、その他各種のお支払い方法に対応しています。すべてのお支払いは信頼できる決済パートナーを通じて安全に処理されます。"
+      },
+      {
+        "question": "サブスクリプションはいつでも解約できますか？",
+        "answer": "はい、いつでもサブスクリプションを解約できます。現在の請求期間の終了までプランの特典にアクセスし続けることができます。解約に関するサポートが必要な場合は、サポートチームにお問い合わせください。"
+      },
+      {
+        "question": "月額プランと年額プランの違いは何ですか？",
+        "answer": "年間プランは大幅にお得で、月額請求と比べて最大20%割引です。月額プランは毎月の契約で柔軟性を重視し、年間プランは長期的にご利用いただく方により高い価値を提供します。"
+      },
+      {
+        "question": "一度購入するクレジットパックはどのように機能しますか？",
+        "answer": "定期的な月額クレジットが不要な場合、一度購入するクレジットパックは最適です。一度支払うだけで、期限切れしないクレジットを入手できます。これは不定期に利用する方や、サブスクリプションなしでサービスを試したい方に最適です。"
+      },
+      {
+        "question": "クレジットを使い切った場合はどうなりますか？",
+        "answer": "クレジットを使い切った場合、サブスクリプションプランの場合は次の請求サイクルを待つか、追加の一度購入するクレジットパックを購入できます。プランをアップグレードしてより多くの月額クレジットを取得することも可能です。"
+      },
+      {
+        "question": "隠し料金はありますか？",
+        "answer": "いいえ、隠し料金はありません。表示されている価格がそのままお支払いいただく金額です。すべての税額と処理手数料は、購入を完了する前のチェックアウト時に明確に表示されます。"
+      },
+      {
+        "question": "生成した楽曲は商用利用できますか？",
+        "answer": "有料プランには、プラン規約に記載のとおり商用利用権が含まれます。生成した楽曲を広告、クライアントワーク、収益化リリースで使用する前に、最新のポリシーをご確認ください。"
+      }
+    ]
+  }
+}

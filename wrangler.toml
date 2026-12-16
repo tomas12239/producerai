@@ -1,0 +1,167 @@
+tail_consumers = [{ service = "site-health-center" }]
+name = "producerai"
+
+main = ".open-next/worker.js"
+
+compatibility_date = "2025-03-01"
+
+compatibility_flags = ["nodejs_compat", "global_fetch_strictly_public"]
+
+[assets]
+binding = "ASSETS"
+directory = ".open-next/assets"
+
+[[r2_buckets]]
+binding = "NEXT_INC_CACHE_R2_BUCKET"
+bucket_name = "producerai"
+
+[[r2_buckets]]
+binding = "MEDIA_R2_BUCKET"
+bucket_name = "producerai"
+
+# Worker 自引用，OpenNext 需要（与 CI/生产部署名一致，CI 会覆盖 name 为 producerai-worker-prod）
+[[services]]
+binding = "WORKER_SELF_REFERENCE"
+service = "producerai-worker-prod"
+
+# KV namespace（若需要验证码等可绑定）
+# [[kv_namespaces]]
+# binding = "VERIFICATION_CODES"
+# id = ""
+
+[observability]
+enabled = true
+
+[env.production]
+tail_consumers = [{ service = "site-health-center" }]
+name = "producerai-worker-prod"
+
+[[env.production.r2_buckets]]
+binding = "NEXT_INC_CACHE_R2_BUCKET"
+bucket_name = "producerai"
+
+[[env.production.r2_buckets]]
+binding = "MEDIA_R2_BUCKET"
+bucket_name = "producerai"
+
+[[env.production.services]]
+binding = "WORKER_SELF_REFERENCE"
+service = "producerai-worker-prod"
+
+# vars 不会从顶层继承，必须在 production 环境显式声明（见 Cloudflare Wrangler 文档）
+[env.production.vars]
+NEXT_PUBLIC_PAYPAL_ENABLED = "false"
+NEXT_PUBLIC_ANYWAY_ENABLED = "true"
+ANYWAY_CHECKOUT_ENABLED = "true"
+ANYWAY_ORG_ID = "ORG26ZTHH6U5EANHW"
+ANYWAY_SITE_SLUG = "producerai-art"
+ANYWAY_MERCHANT_API_BASE_URL = "https://merchant-api-prod.anyway.sh"
+ANYWAY_WEBHOOK_SIGNING_KEY_URL = "https://api.anyway.sh/v1/webhooks/signing-key"
+ANYWAY_PRODUCT_MAP = '{"pro_weekly":{"productId":"PRD26ATPFIEAC50LF","pricingId":"PRC263MAM8T7U97DZ","amount":799,"credits":200,"interval":"week"},"lite_weekly":{"productId":"PRD26EF92KTQ1LRGH","pricingId":"PRC261KD94TIHOR0Q","amount":299,"credits":75,"interval":"week"},"pro_monthly":{"productId":"PRD26DVS5R95MD9DU","pricingId":"PRC260QP9YYZGBR76","amount":2990,"credits":3000,"interval":"month"},"pro_yearly":{"productId":"PRD26IZKFQDSR4A6A","pricingId":"PRC26UAU34M9A4YW9","amount":28680,"credits":36000,"interval":"year"},"lite_yearly":{"productId":"PRD26C7LI0A9U9ZET","pricingId":"PRC265LXIF8DOS515","amount":14280,"credits":12000,"interval":"year"},"growth_pack":{"productId":"PRD26APV4L17PKWYX","pricingId":"PRC26010JDUIBJ1P8","amount":5000,"credits":3000,"interval":"one-time"},"professional_pack":{"productId":"PRD26BLPSVUEBNWAT","pricingId":"PRC26Q3B9LOOL4XDJ","amount":10000,"credits":8000,"interval":"one-time"},"business_pack":{"productId":"PRD26EQY1J41BGZKJ","pricingId":"PRC2673GKF5V3GYC7","amount":20000,"credits":20000,"interval":"one-time"},"enterprise_pack":{"productId":"PRD26I3G5HCNEHA2C","pricingId":"PRC26BLLTE3WMU3LK","amount":80000,"credits":100000,"interval":"one-time"}}'
+# 生产环境域名：https://www.producerai.art
+# 变量来源：docs/1.md（Stripe 3 项使用生产环境 live，不随 1.md 更新）
+
+NODE_ENV = "production"
+AUTH_TRUST_HOST = "true"
+DB_TABLE_PREFIX = "producerai_"
+PAYMENT_PROJECT_SLUG = "producerai"
+
+# Waffo Pancake production credentials
+WAFFO_MERCHANT_ID = "MER_4Z4bjtdkXy3Mc5EhbuPYgl"
+WAFFO_PRIVATE_KEY = "<REDACTED_SET_IN_ENV>"
+
+NEXT_PUBLIC_WEB_URL = "https://www.producerai.art"
+NEXT_PUBLIC_BASE_URL = "https://www.producerai.art"
+NEXT_PUBLIC_PROJECT_NAME = "producer ai"
+NEXT_PUBLIC_APP_URL = "https://www.producerai.art"
+
+SUPABASE_URL = "https://cpivfosgtrdxrgwqpzgc.supabase.co"
+SUPABASE_ANON_KEY = "<REDACTED_SET_IN_ENV>"
+SUPABASE_SERVICE_ROLE_KEY = "<REDACTED_SET_IN_ENV>"
+
+AUTH_SECRET = "<REDACTED_SET_IN_ENV>"
+AUTH_GOOGLE_ID = "<REDACTED_SET_IN_ENV>"
+AUTH_GOOGLE_SECRET = "<REDACTED_SET_IN_ENV>"
+NEXT_PUBLIC_AUTH_GOOGLE_ID = "<REDACTED_SET_IN_ENV>"
+NEXT_PUBLIC_AUTH_GOOGLE_ENABLED = "true"
+NEXT_PUBLIC_AUTH_GOOGLE_ONE_TAP_ENABLED = "false"
+
+AUTH_GITHUB_ID = ""
+AUTH_GITHUB_SECRET = ""
+NEXT_PUBLIC_AUTH_GITHUB_ENABLED = "false"
+
+NEXT_PUBLIC_GOOGLE_ANALYTICS_ID = "G-1T0KQPM7BJ"
+NEXT_PUBLIC_MICROSOFT_ANALYTICS_ID = "x7nszeqo6q"
+NEXT_PUBLIC_OPENPANEL_CLIENT_ID = ""
+
+# Stripe 生产环境 3 个变量：使用 live 密钥，不随 docs/1.md 更新
+STRIPE_PUBLIC_KEY = "<REDACTED_SET_IN_ENV>"
+STRIPE_PRIVATE_KEY = "<REDACTED_SET_IN_ENV>"
+STRIPE_WEBHOOK_SECRET = "<REDACTED_SET_IN_ENV>"
+
+# PayPal production config
+PAYPAL_CLIENT_ID = "ATBM8vZwci9pR9fgvtqt7BtA72jEd2za8koLi90k9smJehyAOMLScD7TUlb7pJKy_X_9EKQa6UgmFXVm"
+PAYPAL_CLIENT_SECRET = "<REDACTED_SET_IN_ENV>"
+PAYPAL_MODE = "live"
+# Configure this per website in PayPal Developer Dashboard: https://your-domain.com/api/paypal/webhook
+PAYPAL_WEBHOOK_ID = "<REDACTED_SET_IN_ENV>"
+
+NEXT_PUBLIC_PAY_SUCCESS_URL = "https://www.producerai.art"
+NEXT_PUBLIC_PAY_FAIL_URL = "https://www.producerai.art/pricing"
+NEXT_PUBLIC_PAY_CANCEL_URL = "https://www.producerai.art/pricing"
+
+NEXT_PUBLIC_LOCALE_DETECTION = "false"
+ADMIN_EMAILS = ""
+NEXT_PUBLIC_DEFAULT_THEME = "light"
+NEXT_PUBLIC_SHOW_PARTNER_LINKS = "true"
+
+STORAGE_ENDPOINT = "https://c76c1a69aa4e68ddb89dc54727978334.r2.cloudflarestorage.com"
+STORAGE_REGION = "auto"
+STORAGE_ACCESS_KEY = "<REDACTED_SET_IN_ENV>"
+STORAGE_SECRET_KEY = "<REDACTED_SET_IN_ENV>"
+STORAGE_BUCKET = "producerai"
+STORAGE_DOMAIN = "https://pub-60cf1355e31c4abdadef7a5bc6ed27c8.r2.dev"
+
+GOOGLE_API_KEY = "<REDACTED_GOOGLE_API_KEY>"
+GEMINI_API_KEY = "<REDACTED_SET_IN_ENV>"
+REPLICATE_API_TOKEN = "<REDACTED_SET_IN_ENV>"
+NEXT_PUBLIC_USE_PRICING_MODAL = "true"
+
+KIE_API_KEY = "<REDACTED_SET_IN_ENV>"
+KIE_API_BASE_URL = "https://kieai.erweima.ai"
+KIE_WEBHOOK_URL = "https://www.producerai.art/api/kie-webhook"
+RUNWARE_API_KEY = "<REDACTED_SET_IN_ENV>"
+RUNWARE_API_BASE_URL = "https://api.runware.ai"
+RUNWARE_MUSIC_MODEL = "runware:ace-step@v1.5-xl-turbo"
+RUNWARE_MUSIC_DURATION_SECONDS = "180"
+RUNWARE_MUSIC_WEBHOOK_URL = "https://www.producerai.art/api/runware-music-webhook"
+RUNWARE_WEBHOOK_SECRET = "<REDACTED_HEX_64>"
+KIE_TASK_WEBHOOK_BASE_URL = "https://www.producerai.art"
+
+NEXTAUTH_URL = "https://www.producerai.art"
+AUTH_URL = "https://www.producerai.art"
+
+[env.staging]
+name = "producerai-worker-staging"
+
+[[env.staging.r2_buckets]]
+binding = "NEXT_INC_CACHE_R2_BUCKET"
+bucket_name = "producerai"
+
+[[env.staging.r2_buckets]]
+binding = "MEDIA_R2_BUCKET"
+bucket_name = "producerai"
+
+[[env.staging.services]]
+binding = "WORKER_SELF_REFERENCE"
+service = "producerai-worker-staging"
+
+[vars]
+NEXT_PUBLIC_PAYPAL_ENABLED = "false"
+NEXT_PUBLIC_ANYWAY_ENABLED = "true"
+ANYWAY_CHECKOUT_ENABLED = "true"
+ANYWAY_ORG_ID = "ORG26ZTHH6U5EANHW"
+ANYWAY_SITE_SLUG = "producerai-art"
+ANYWAY_MERCHANT_API_BASE_URL = "https://merchant-api-prod.anyway.sh"
+ANYWAY_WEBHOOK_SIGNING_KEY_URL = "https://api.anyway.sh/v1/webhooks/signing-key"
+ANYWAY_PRODUCT_MAP = '{"pro_weekly":{"productId":"PRD26ATPFIEAC50LF","pricingId":"PRC263MAM8T7U97DZ","amount":799,"credits":200,"interval":"week"},"lite_weekly":{"productId":"PRD26EF92KTQ1LRGH","pricingId":"PRC261KD94TIHOR0Q","amount":299,"credits":75,"interval":"week"},"pro_monthly":{"productId":"PRD26DVS5R95MD9DU","pricingId":"PRC260QP9YYZGBR76","amount":2990,"credits":3000,"interval":"month"},"pro_yearly":{"productId":"PRD26IZKFQDSR4A6A","pricingId":"PRC26UAU34M9A4YW9","amount":28680,"credits":36000,"interval":"year"},"lite_yearly":{"productId":"PRD26C7LI0A9U9ZET","pricingId":"PRC265LXIF8DOS515","amount":14280,"credits":12000,"interval":"year"},"growth_pack":{"productId":"PRD26APV4L17PKWYX","pricingId":"PRC26010JDUIBJ1P8","amount":5000,"credits":3000,"interval":"one-time"},"professional_pack":{"productId":"PRD26BLPSVUEBNWAT","pricingId":"PRC26Q3B9LOOL4XDJ","amount":10000,"credits":8000,"interval":"one-time"},"business_pack":{"productId":"PRD26EQY1J41BGZKJ","pricingId":"PRC2673GKF5V3GYC7","amount":20000,"credits":20000,"interval":"one-time"},"enterprise_pack":{"productId":"PRD26I3G5HCNEHA2C","pricingId":"PRC26BLLTE3WMU3LK","amount":80000,"credits":100000,"interval":"one-time"}}'

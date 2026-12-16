@@ -1,0 +1,629 @@
+{
+  "template": "shipany-template-one",
+  "theme": "licht",
+  "header": {
+    "brand": {
+      "title": "Producer AI",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI - AI-muziek en producer-tag generator online gratis"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Functies",
+          "url": "/#feature",
+          "icon": "HiOutlineSparkles"
+        },
+        {
+          "title": "Showcase",
+          "url": "/showcase",
+          "icon": "RiGalleryLine"
+        },
+        {
+          "title": "Prijzen",
+          "url": "/pricing",
+          "icon": "MdPayment"
+        },
+        {
+          "title": "Tools",
+          "url": "/",
+          "icon": "RiSparklingLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Producer AI Free - AI-muziek en producer-tag platform",
+    "highlight_text": "AI-muziek en -tags",
+    "description": "Verander je woorden in originele nummers of aangepaste producer-tags met de gratis versie van Producer AI. Typ een zin, kies een genre en laat AI de rest doen — geen vaardigheden nodig, geen software, alleen je verbeelding.<br/>Professionele kwaliteit producer-muziek in enkele seconden.",
+    "announcement": {
+      "label": "Gratis",
+      "title": "Maak nu gratis AI-muziek en -tags",
+      "url": "/pricing"
+    },
+    "tip": "Geen vaardigheden nodig — Producer AI AI creëert geweldige liedjes en producer-tags uit tekst.",
+    "buttons": [
+      {
+        "title": "Begin met het maken van muziek en tags met AI",
+        "icon": "RiSparklingFill",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "standaard"
+      },
+      {
+        "title": "Bekijk Producer AI AI-voorbeelden",
+        "icon": "RiEyeLine",
+        "url": "/#showcase",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "Aangedreven door geavanceerde AI-muziek en tag-technologie",
+    "items": [
+      {
+        "title": "Neuronale Netwerken",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "Neuronale Netwerken"
+        }
+      },
+      {
+        "title": "Diepgaand Leren",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "Diepgaand Leren"
+        }
+      },
+      {
+        "title": "Audio Synthese",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "Audio Synthese"
+        }
+      },
+      {
+        "title": "Stijloverdracht",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "Stijloverdracht"
+        }
+      },
+      {
+        "title": "AI-verwerking",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "AI-verwerking"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "Introductie",
+    "title": "Google Producer AI - AI-muziek en producer-tag generator online",
+    "label": "Waarom Producer AI",
+    "description": "Sla het studiobezoek over. Producer AI Generator gebruikt geavanceerde AI om originele producer-muziek en aangepaste producer-tags van tekst of songteksten in enkele seconden te maken. Of je nu achtergrondmuziek, een demotrack, een volledig nummer met zang of een aangepaste producer-tag nodig hebt — het werkt met een enkele prompt, geen ervaring vereist.",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "items": [
+      {
+        "title": "Directe AI-resultaten",
+        "description": "Voer een prompt in en zie hoe Producer AI Generator in enkele seconden een professioneel nummer of producer-tag met zang en instrumenten maakt.",
+        "icon": "RiTimeLine"
+      },
+      {
+        "title": "Geavanceerde AI-generatie",
+        "description": "AI-aangedreven muziekcompositie en producer tag-generatie met coherente structuur, nauwkeurige genreaanduiding en professionele mixkwaliteit.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "Professionele kwaliteit output",
+        "description": "Nummers en producer-tags van hoge kwaliteit geschikt voor creatievelingen, podcasts, video's en commercieel gebruik — allemaal rechtenvrije muziek.",
+        "icon": "RiAwardLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Bekijk de magie van Producer AI AI-muziek en -tags",
+    "label": "Voorbeelden van AI-muziek en tags",
+    "description": "Echte nummers en producer-tags gemaakt met Producer AI AI in enkele seconden. Van lo-fi beats tot volledige pop-producties en aangepaste audiotags — luister naar wat AI-muziekgeneratie klinkt.",
+    "items": [
+      {
+        "title": "Tekstprompt voor compleet nummer",
+        "description": "Verander eenvoudige tekstbeschrijvingen in professionele nummers of producer-tags met behulp van Producer AI AI.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "Professionele track met songteksten",
+        "description": "Verander je songteksten in een compleet nummer met zang en instrumentatie via Producer AI Generator.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "AI-productie voor elk genre",
+        "description": "Maak nummers en producer-tags in pop, rock, jazz, electronic of elke gewenste stijl, keer op keer met consistente kwaliteit.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "gebruik",
+    "title": "Producer AI Maker - Maak liedjes en producer-tags in 4 stappen",
+    "description": "Professionele muziek en producer tags in enkele minuten met Producer AI Maker:",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "image_position": "links",
+    "text_align": "centreren",
+    "items": [
+      {
+        "title": "1. Voer uw tekstprompt in",
+        "description": "Beschrijf het nummer of de producer-tag die je wilt — vermeld genre, sfeer, tempo en stijl. Producer AI Maker regelt de rest.",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "2. Kies je muziekstijl",
+        "description": "Kies uit pop, rock, jazz, electronic, lo-fi, hip hop en nog veel meer. Elke stijl is afgesteld voor professionele resultaten.",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "3. Pas uw geluid aan",
+        "description": "Stel tempo, zangstijl, instrumenten en sfeer precies in. Producer AI Maker geeft je creatieve controle over elk nummer.",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "4. Genereer en download",
+        "description": "Maak je nummer in enkele seconden en download MP3 of WAV. Rechtenvrij, commercieel geschikt, geen vermelding vereist.",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "functie",
+    "title": "Wat maakt Google Producer AI speciaal voor muziek en tags?",
+    "description": "Google Producer AI combineert geavanceerde AI met een intuïtieve interface. Genereer originele nummers en producer tags van tekst, pas elk aspect aan en download professionele audio — allemaal op één plek.",
+    "items": [
+      {
+        "title": "Generatie van tekst naar muziek met AI",
+        "description": "Genereer complete liedjes op basis van tekstbeschrijvingen met een coherente structuur, zang en professionele mix.",
+        "icon": "RiChatSmile2Line"
+      },
+      {
+        "title": "Meerdere muziekgenres",
+        "description": "Kies uit pop, rock, jazz, electronic, lo-fi, hip hop, klassiek en meer — elk geoptimaliseerd voor kwaliteit.",
+        "icon": "RiCameraLine"
+      },
+      {
+        "title": "Volledige creatieve controle",
+        "description": "Pas tempo, zangstijl, instrumenten en sfeer aan. Verfijn elk nummer om overeen te komen met je creatieve visie.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "Hoogwaardige audio",
+        "description": "Download studio-kwaliteit MP3 en WAV-bestanden klaar voor YouTube, podcasts, advertenties en commerciële projecten.",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "Batchgewijs genereren",
+        "description": "Maak meerdere varianties van een nummer tegelijk om snel verschillende stijlen en arrangementen te verkennen.",
+        "icon": "RiStackLine"
+      },
+      {
+        "title": "Bliksnelle AI-verwerking",
+        "description": "Geavanceerde AI levert complete liedjes in 30-60 seconden — geen wachttijd, geen ingewikkelde installatie, alleen resultaten.",
+        "icon": "RiFlashlightLine"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Producer AI Music - AI-stijlen voor nummers en producer tags",
+    "description": "Blader door de reeks muziekstijlen die beschikbaar zijn in Producer AI APP. Kies je genre en creëer originele nummers en producer tags met consistente kwaliteit elke keer.",
+    "items": [
+      {
+        "title": "Pop",
+        "description": "Aanstekelijke melodieën en verfijnde productie voor mainstream-nummers",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/7.png"
+        }
+      },
+      {
+        "title": "Electronisch",
+        "description": "Synthesizer-aangedreven nummers met dynamische beats en texturen",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/5.png"
+        }
+      },
+      {
+        "title": "Lo-Fi",
+        "description": "Chill, relaxte beats met warme analoge productie",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/1.png"
+        }
+      },
+      {
+        "title": "Jazz",
+        "description": "Soebele improvisatie met rijke harmonische arrangementen",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/2.png"
+        }
+      },
+      {
+        "title": "Rock",
+        "description": "Energetische gitaaraangedreven nummers met krachtige dynamiek",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/3.png"
+        }
+      },
+      {
+        "title": "Hip Hop",
+        "description": "Rythmische beats met moderne productie en groove",
+        "url": "/#showcase",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/4.png"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "statistieken",
+    "label": "Statistieken",
+    "title": "Producer AI Free - Vertrouwd door makers over de hele wereld",
+    "description": "Word lid van duizenden makers die dagelijks Producer AI AI gebruiken voor snelle, hoogwaardige muziek en producer tag-generatie.",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "Nummers gemaakt",
+        "label": "100k+",
+        "description": "En verder tellen"
+      },
+      {
+        "title": "Beschikbare genres",
+        "label": "50+",
+        "description": "Zorgvuldig geselecteerde opties"
+      },
+      {
+        "title": "Generatietijd",
+        "label": "Seconden",
+        "description": "Per Nummer"
+      }
+    ]
+  },
+  "pricing": {
+    "name": "prijzen",
+    "label": "Prijzen",
+    "title": "Producer AI Free - Begin vandaag nog met het maken van muziek en tags",
+    "description": "Begin met gratis tegoeden van Producer AI — geen creditcard nodig. Genereer nummers en producer-tags, en upgrade op elk moment om meer functies en commerciële licenties te ontgrendelen.",
+    "groups": [],
+    "items": [
+      {
+        "title": "Gratis proefperiode",
+        "description": "Probeer Producer AI Generator gratis.",
+        "features_title": "Omvat",
+        "features": [
+          "10 gratis tegoeden",
+          "Basisstijlen",
+          "Voorbeeld & download",
+          "E-mailondersteuning",
+          "Geen creditcard vereist"
+        ],
+        "interval": "eenmalig",
+        "amount": 0,
+        "cn_amount": 0,
+        "currency": "USD",
+        "price": "Gratis",
+        "original_price": "",
+        "unit": "",
+        "is_featured": true,
+        "tip": "Perfect om aan de slag te gaan!",
+        "button": {
+          "title": "Start Gratis",
+          "url": "/#pricing",
+          "icon": "RiSparklingFill"
+        },
+        "product_id": "free-trial",
+        "product_name": "Gratis proefversie van Producer AI",
+        "credits": 10,
+        "valid_months": 1
+      },
+      {
+        "title": "Pro",
+        "description": "Ontgrendel professionele functies.",
+        "label": "Populair",
+        "features_title": "Alles in Free, plus",
+        "features": [
+          "Onbeperkte Producer AI AI-generaties",
+          "Geavanceerde AI-generatiehulpmiddelen",
+          "Batchvariaties",
+          "Prioritaire ondersteuning",
+          "Exporteren naar WAV/MP3"
+        ],
+        "interval": "eenmalig",
+        "amount": 4900,
+        "cn_amount": 29900,
+        "currency": "USD",
+        "price": "$49",
+        "original_price": "$99",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "De meeste makers kiezen dit!",
+        "button": {
+          "title": "Upgrade naar Pro",
+          "url": "/#pricing",
+          "icon": "RiVipCrownLine"
+        },
+        "product_id": "pro",
+        "product_name": "Producer AI Pro",
+        "credits": 1000,
+        "valid_months": 12
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "getuigenis",
+    "label": "Getuigenis",
+    "title": "Wat makers zeggen over Producer AI Muziek en Tags",
+    "description": "Luister naar makers die muziek en producer-tags maken met Producer AI — elke keer snel, eenvoudig en professioneel.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Sarah Williams",
+        "label": "Inhoudscreator, Portland",
+        "description": "Producer AI heeft mijn ruwe ideeën omgetoverd tot gepolijste nummers in seconden. Professionele resultaten zonder extra gereedschap.",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "Michael Rodriguez",
+        "label": "Digitale ontwerper, NYC",
+        "description": "Als freelance creatief helpt Producer AI AI me uren te besparen op achtergrondmuziek en demotracks.",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "Lisa Chen",
+        "label": "Marketing Specialist",
+        "description": "Producer AI Generator is geweldig. Ik kan snel meerdere songstijlen creëren voor verschillende campagnes.",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "David Thompson",
+        "label": "Eigenaar van een klein bedrijf",
+        "description": "Zelfs zonder muziekachtergrond krijg ik geweldige tracks. Producer AI is ongelooflijk eenvoudig te gebruiken.",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "Emma Martinez",
+        "label": "Social Media Manager",
+        "description": "Perfect voor snelle sociale content. Ik genereer muziek onderweg met Producer AI APP.",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "Robert Johnson",
+        "label": "Creatief Directeur",
+        "description": "Eindelijk een AI-muziektool die consistente kwaliteit en commerciële rechten levert — Producer AI AI.",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "veelgestelde vragen",
+    "label": "Veelgestelde vragen",
+    "title": "Veelgestelde vragen over Google Producer AI-muziek en producer-tags",
+    "description": "Nog een vraag? Neem contact met ons op via e-mail of chat. Google Producer AI-ondersteuning is hier om je te helpen.",
+    "items": [
+      {
+        "title": "Hoe genereert Google Producer AI nummers en tags?",
+        "description": "Google Producer AI gebruikt geavanceerde AI om uw tekst of songteksten te analyseren en een compleet nummer met zang, instrumenten en mix te produceren — of een aangepaste producer tag in enkele seconden."
+      },
+      {
+        "title": "Heb ik muziekervaring nodig om Producer AI te gebruiken?",
+        "description": "Nee, zeker niet. Producer AI Generator is gemaakt voor iedereen. Beschrijf gewoon de muziek of producer-tag die je wilt in plain English."
+      },
+      {
+        "title": "Wat is een producer-tag en kan ik er een maken met AI?",
+        "description": "Een producer tag is een korte audio-watermerk die producers gebruiken om hun beats te branden. De producer tag AI-tool op Producer AI stelt je in staat om aangepaste tags van tekst te maken — typ je naam, kies een stem en download in enkele seconden."
+      },
+      {
+        "title": "Welke genres ondersteunt Producer AI AI?",
+        "description": "Pop, rock, jazz, electronic, lo-fi, hip hop, klassiek, R&B en meer — met nieuwe stijlen die regelmatig worden toegevoegd."
+      },
+      {
+        "title": "Hoe snel is Producer AI Generator?",
+        "description": "De meeste nummers worden binnen 30 tot 60 seconden gegenereerd, klaar om te downloaden en te gebruiken. Producer-tags worden al na enkele seconden gegenereerd."
+      },
+      {
+        "title": "Kan ik de instrumenten en het tempo besturen?",
+        "description": "Ja. Gebruik prompts en geavanceerde instellingen om de instrumenten, tempo, zangstijl en sfeer op te geven voor zowel nummers als producer-tags."
+      },
+      {
+        "title": "Kan ik liedjes wijzigen na generatie?",
+        "description": "Absoluut. Hergenereer met verschillende aanwijzingen, verleng tracks, voeg instrumenten toe of maak covers met de producer tag generator — allemaal binnen hetzelfde platform."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Klaar om te creëren met Producer AI AI Muziek en Tags?",
+    "description": "Probeer Producer AI AI gratis. Voer je tekstprompt in en hoor je nummer of producer-tag in enkele seconden. Word lid van de duizenden die originele muziek maken met Producer AI Generator.",
+    "buttons": [
+      {
+        "title": "Maak gratis AI-muziek en -tags",
+        "url": "/#upload-section",
+        "target": "_self",
+        "icon": "RiSparklingFill"
+      },
+      {
+        "title": "Bekijk meer voorbeelden",
+        "url": "/#garden-styles",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "showcase_page": {
+    "name": "showcase_page",
+    "title": "Tentoonstellingsgalerij",
+    "subtitle": "Uitgelicht door de Gemeenschap",
+    "description": "Ontdek nummers en producer tags die door onze community zijn gemaakt met Producer AI AI",
+    "cta": {
+      "try_now": "Genereer Nu"
+    },
+    "filters": {
+      "all": "Alles",
+      "portrait": "Pop",
+      "landscape": "Electronisch",
+      "product": "Lo-Fi",
+      "creative": "Hip Hop",
+      "anime": "Jazz"
+    },
+    "gallery": {
+      "try_this": "Probeer Dit",
+      "prompt_label": "Prompt:",
+      "likes_label": "Vind ik leuk",
+      "date_label": "Datum"
+    },
+    "load_more": "Meer laden",
+    "ready_section": {
+      "title": "Klaar om uw meesterwerk te creëren?",
+      "description": "Word lid van duizenden makers die Producer AI-muziek- en tag-tools gebruiken om hun verbeelding om te zetten in werkelijkheid.",
+      "button": "Genereer je eerste nummer of tag"
+    },
+    "examples": [
+      {
+        "title": "Opzwepende poptrack",
+        "description": "Energetisch popnummer met een aanstekelijke melodie",
+        "category": "Pop",
+        "prompt": "Een opzwepend popnummer met vrouwelijke zang en een krachtige beat",
+        "likes": 324,
+        "date": "2025-08-15",
+        "image": "/imgs/useshowcases/1.webp"
+      },
+      {
+        "title": "Chill Lo-Fi Beat",
+        "description": "Ontspannen lo-fi instrumentale track",
+        "category": "Electronisch",
+        "prompt": "Een chill lo-fi beat met warme vinyl knal en zacht piano",
+        "likes": 256,
+        "date": "2025-08-14",
+        "image": "/imgs/useshowcases/2.webp"
+      },
+      {
+        "title": "Filmische soundtrack",
+        "description": "Orkestrale filmscore compositie",
+        "category": "Creatief",
+        "prompt": "Filmisch orkeststuk met strijkers en koper, heldere sfeer",
+        "likes": 189,
+        "date": "2025-08-13",
+        "image": "/imgs/useshowcases/3.webp"
+      },
+      {
+        "title": "Electronic Dance Track",
+        "description": "Hoge-energie EDM-productie",
+        "category": "Creatief",
+        "prompt": "Hoge-energiele elektronische dance track met synth-bas en drop",
+        "likes": 412,
+        "date": "2025-08-12",
+        "image": "/imgs/useshowcases/4.webp"
+      },
+      {
+        "title": "Soepele jazzcompositie",
+        "description": "Diepgaande jazz met saxofoon",
+        "category": "Jazz",
+        "prompt": "Soepel jazzstuk met saxofoonmelodie en loopende bas",
+        "likes": 298,
+        "date": "2025-08-11",
+        "image": "/imgs/useshowcases/5.webp"
+      },
+      {
+        "title": "Akoestische ballade",
+        "description": "Emotionele akoestische gitaarnummer",
+        "category": "Pop",
+        "prompt": "Emotionele akoestische ballad met zachte gitaar en zachte zang",
+        "likes": 367,
+        "date": "2025-08-10",
+        "image": "/imgs/useshowcases/6.webp"
+      }
+    ]
+  },
+  "footer": {
+    "name": "Voettekst",
+    "brand": {
+      "title": "Producer AI",
+      "description": "Producer AI maakt originele nummers en producer-tags van tekst of songteksten met AI. Rechtenvrij, van professionele kwaliteit en geen ervaring vereist.",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI"
+      },
+      "url": "/"
+    },
+    "copyright": "2025 Producer AI. Alle rechten voorbehouden.",
+    "nav": {
+      "items": []
+    },
+    "social": {
+      "items": []
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacyverklaring",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Algemene voorwaarden",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,430 @@
+{
+    "common": {
+        "cancel": "Abbrechen",
+        "close": "Schließen",
+        "confirm": "Bestätigen",
+        "delete": "Löschen",
+        "download": "Herunterladen",
+        "edit": "Bearbeiten",
+        "error": "Etwas ist schiefgelaufen",
+        "filter": "Filter",
+        "loading": "Laden...",
+        "next": "Weiter",
+        "previous": "Zurück",
+        "save": "Speichern",
+        "search": "Suchen",
+        "sort": "Sortieren",
+        "success": "Erfolg!",
+        "try_again": "Erneut versuchen",
+        "upload": "Hochladen",
+        "view": "Anzeigen"
+    },
+    "faq": {
+        "cta_button": "Kostenlose Flow-Erweiterung",
+        "cta_description": "Laden Sie Ihren Track hoch und lassen Sie die KI nahtlose Fortsetzungen erstellen. Beginnen Sie mit kostenlosen Credits.",
+        "cta_title": "Bereit für die kostenlose nahtlose Erweiterung?",
+        "description": "Häufig gestellte Fragen zur nahtlosen Musikverlängerung mit producer ai KI.",
+        "questions": [
+            {
+                "answer": "Laden Sie einen Track hoch, und die KI analysiert Tonart, Tempo und Energiekurve. Sie erstellt neues Material, das nahtlos aus Ihrem Original hervorgeht – keine peinlichen Übergänge.",
+                "question": "Wie erstellt producer ai nahtlose Songfortsetzungen?"
+            },
+            {
+                "answer": "Ja. Beginnen Sie kostenlos mit der nahtlosen Musikverlängerung – nur wenige Credits erforderlich, kein Abonnement, keine Kreditkarte nötig.",
+                "question": "Ist der producer ai Verlängerer wirklich kostenlos?"
+            },
+            {
+                "answer": "producer ai konzentriert sich auf natürliche Übergänge. Jede Verlängerung ist so gestaltet, dass sie wie ein durchgehendes Musikstück wirkt, nicht wie eine Schleife oder ein Zusammenschnitt.",
+                "question": "Was unterscheidet producer ai?"
+            },
+            {
+                "answer": "Die meisten Erweiterungen sind nach 30 bis 90 Sekunden abgeschlossen.",
+                "question": "Wie lange dauert es?"
+            },
+            {
+                "answer": "Legen Sie Stil, Stimmung und Gesangspräferenz fest und beschreiben Sie, was Sie möchten. Schalten Sie „Nur Instrumental“ um, um ausschließlich instrumentale Erweiterungen zu erstellen.",
+                "question": "Welche Einstellungen habe ich?"
+            },
+            {
+                "answer": "MP3-, WAV- und M4A-Dateien unter 2 Minuten Länge.",
+                "question": "Welche Dateiformate werden unterstützt?"
+            },
+            {
+                "answer": "Die Nutzungsrechte hängen von Ihrem Tarif ab. Prüfen Sie die aktuellen Bedingungen vor der kommerziellen Nutzung.",
+                "question": "Kann ich erweiterte Tracks kommerziell nutzen?"
+            }
+        ],
+        "stats": {
+            "cities_served": "Flow-Ersteller",
+            "design_time": "Sekunden pro Erweiterung",
+            "gardens_designed": "nahtlose Verlängerungen"
+        },
+        "title": "FAQ zum kostenlosen KI-Musikverlängerer"
+    },
+    "footer": {
+        "blog": "Blog",
+        "brand_description": "Kostenloser Musikverlängerer – Verlängern Sie Songs und Audiodateien mit nahtlosem Fluss mit producer ai KI.",
+        "copyright": "© 2025 • producer ai Alle Rechte vorbehalten.",
+        "privacy_policy": "Datenschutzerklärung",
+        "terms_of_service": "Nutzungsbedingungen"
+    },
+    "garden_styles": {
+        "description": "Wählen Sie einen Verlängerungsstil, der nahtlos zu Ihrem Audio passt.",
+        "styles": [
+            {
+                "image": "/imgs/showcases/1.webp",
+                "name": "Pop-Erweiterung"
+            },
+            {
+                "image": "/imgs/showcases/2.webp",
+                "name": "Rock-Erweiterung"
+            },
+            {
+                "image": "/imgs/showcases/3.webp",
+                "name": "Elektronischer Remix"
+            },
+            {
+                "image": "/imgs/showcases/4.webp",
+                "name": "Orchesterschub"
+            },
+            {
+                "image": "/imgs/showcases/5.webp",
+                "name": "Jazz Fusion"
+            },
+            {
+                "image": "/imgs/showcases/6.webp",
+                "name": "Ambient Drift"
+            },
+            {
+                "image": "/imgs/showcases/7.webp",
+                "name": "Hip-Hop-Groove"
+            },
+            {
+                "image": "/imgs/showcases/8.webp",
+                "name": "Akustische Wärme"
+            }
+        ],
+        "title": "Musikverlängerer-Stile"
+    },
+    "header": {
+        "add_credits": "Guthaben hinzufügen",
+        "claim_now": "Jetzt einlösen",
+        "credits_remaining": "{count} Credits",
+        "for_free": "Kostenlos",
+        "free_credits": "Kostenlose Credits",
+        "free_credits_tooltip_desc": "Melden Sie sich an, um {count} kostenlose Credits zu erhalten und die Musikverlängerung mit KI zu beginnen.",
+        "free_credits_tooltip_title": "Kostenlose Credits erhalten",
+        "get_free_credits": "Erhalten Sie {count} Credits",
+        "get_more_credits_desc": "Zu Preisen gehen, um weiterhin neue Tracks zu verlängern",
+        "get_more_credits_title": "Mehr Credits erhalten",
+        "home": "Startseite",
+        "my_creations": "Meine Kreationen",
+        "showcase": "Showcase"
+    },
+    "hero": {
+        "description": "Laden Sie beliebige Audiodateien kostenlos hoch und lassen Sie producer ai Ihren Track mit neuen Abschnitten erweitern, die natürlich von Ihrem Original ausgehen – nahtlose Fortsetzungen, die so wirken, als wären sie schon immer da gewesen.",
+        "subtitle": "Laden Sie jeden Track hoch und verlängern Sie ihn auf natürliche Weise.",
+        "title": "Kostenloser Musik mit KI verlängern – Nahtloser Fluss"
+    },
+    "how_it_works": {
+        "description": "Lade einen Track hoch, lege die Richtung fest und lass producer ai deine Kreation auf natürliche Weise verlängern – kostenlos loslegen, ohne Hürden.",
+        "steps": {
+            "generate": {
+                "description": "Lassen Sie KI Ihren Track mit neuem Material verlängern, das nahtlos aus Ihrem Original hervorgeht. Vorschauen, Anpassen und Herunterladen – alles kostenlos.",
+                "title": "Deine nahtlose Verlängerung erstellen"
+            },
+            "style": {
+                "description": "Wählen Sie einen Stil, legen Sie die Stimmung fest, wählen Sie Ihre Stimmpräferenz und beschreiben Sie, wie die Erweiterung wirken soll.",
+                "title": "Wählen Sie die nächste Richtung"
+            },
+            "upload": {
+                "description": "Beginnen Sie mit einer MP3-, WAV- oder M4A-Datei. Die KI von producer ai analysiert Tempo, Tonart und Struktur Ihres Tracks, um eine natürlich fließende Fortsetzung zu erstellen.",
+                "title": "Lade deinen Track hoch"
+            }
+        },
+        "subtitle": "So funktioniert es",
+        "title": "So funktioniert die nahtlose KI-Musikverlängerung"
+    },
+    "metadata": {
+        "description": "Erweitern Sie Ihre Tracks kostenlos mit der nahtlosen KI-Erweiterung von producer ai. Laden Sie beliebige Audiodateien hoch und erhalten Sie natürliche Fortsetzungen, die perfekt fließen. Keine Anmeldung erforderlich.",
+        "title": "Kostenloser Musik mit KI verlängern – Nahtloser Fluss | producer ai"
+    },
+    "music_gallery": {
+        "description": "Hören Sie sich Tracks an, die mit producer ai KI nahtlos in den Stilen Pop, Rock, Elektronik und Ambiente verlängert wurden.",
+        "title": "Demo-Tracks für die producer ai KI-Erweiterung"
+    },
+    "popular_uses": {
+        "description": "Kreative nutzen producer ai KI, um Songs mit nahtlosen Fortsetzungen zu verlängern, die sich natürlich anfühlen.",
+        "title": "Möglichkeiten, Musik kostenlos auf natürliche, fließende Weise zu verlängern",
+        "uses": {
+            "avatar": {
+                "description": "Erweitere Demotracks von Mitautoren mit KI. Probieren Sie verschiedene Richtungen aus, die alle fließend übergehen.",
+                "title": "Fließende Zusammenarbeit"
+            },
+            "background": {
+                "description": "Verlängern Sie instrumentale Loops zu längeren Stücken ohne unangenehme Schnitte – fließende Passagen perfekt für Videos und Podcasts.",
+                "title": "Musik nahtlos verlängern"
+            },
+            "ecommerce": {
+                "description": "Verlängere einen Refrain oder Riff zu einem vollständigen Track. Die KI erstellt Abschnitte, die natürlich von deiner ursprünglichen Idee ausgehend fließen.",
+                "title": "Fließen Sie von Clips zu vollständigen Songs"
+            },
+            "restoration": {
+                "description": "Brauchen Sie eine Einleitung oder eine Brücke? Lassen Sie Ihre Musik mit KI verlängern um Abschnitte, die sich so anfühlen, als wären sie immer Teil des Songs gewesen.",
+                "title": "Fügen Sie natürlich fließende Abschnitte hinzu"
+            },
+            "text_editing": {
+                "description": "Lade rohe Demos hoch und lass die KI sie zu vollständigeren Arrangements verlängern, die natürlich fließen.",
+                "title": "Wandeln Sie Entwürfe in natürliche Arrangements um"
+            },
+            "tryon": {
+                "description": "Laden Sie einen Track hoch und verlängern Sie ihn in einem anderen Stil. Die KI sorgt für einen nahtlosen und natürlichen Übergang.",
+                "title": "Remix mit natürlichem Übergang"
+            }
+        }
+    },
+    "powerful_features": {
+        "description": "Verlängern Sie kurze Audiodateien kostenlos zu natürlich fließenden Tracks – nahtlose Fortsetzungen ohne peinliche Übergänge.",
+        "features": {
+            "advanced_ai": {
+                "description": "Die KI analysiert Tonart, Tempo, Akkordstruktur und Energiekurve, um Erweiterungen zu erstellen, die nahtlos aus Ihrem ursprünglichen Musikstück hervorgehen.",
+                "title": "Natürliche Fließanalyse"
+            },
+            "audio_export": {
+                "description": "Erzeuge mehrere kostenlose Verlängerungen aus einem einzigen Upload. Vergleiche, wie jede Version vom Original ausgehend fließt und wähle die flüssigste aus.",
+                "title": "Mehrere fließende Versionen"
+            },
+            "collaborative": {
+                "description": "Verlängern Sie in neue Richtungen und entdecken Sie musikalische Wege, die nahtlos von Ihrem Ausgangspunkt ausgehen.",
+                "title": "Kreative Flow-Erkundung"
+            },
+            "commercial_license": {
+                "description": "Verlängerte Tracks behalten professionelle Audioqualität, die sich für Demos, Studioarbeiten und fließende Content-Produktionen eignet.",
+                "title": "Nahtlose Ausgabequalität"
+            },
+            "real_time": {
+                "description": "Verarbeiten Sie Ihre Audiodateien schnell und iterieren Sie, ohne Ihre kreative Dynamik zu unterbrechen – die meisten Erweiterungen dauern weniger als 90 Sekunden.",
+                "title": "Schneller, fließender Arbeitsablauf"
+            },
+            "vocal_synthesis": {
+                "description": "Von Pop bis Ambient behält die KI Ihren ursprünglichen Stil und Ihre Ausgangsstimmung bei, sodass die Verlängerung wie ein durchgängiges Musikstück wirkt.",
+                "title": "Flussgerechte Erweiterung"
+            }
+        },
+        "title": "Warum den kostenlosen Musikverlängerer von producer ai nutzen?"
+    },
+    "sidebar": {
+        "ai_lyrics_generator": "KI-Songtext-Generator",
+        "ai_music_extender": "KI-Musikverlängerer",
+        "credits_card_button": "Mehr Credits hinzufügen",
+        "credits_card_description": "Fügen Sie Credits hinzu, um die Musikverlängerung ohne Unterbrechung fortzusetzen",
+        "credits_card_title": "Deine Credits",
+        "credits_remaining": "{count} Credits übrig",
+        "email": "E-Mail",
+        "flow_music": "producer ai",
+        "home": "Startseite",
+        "my_creations": "Meine Kreationen",
+        "save_discount": "Sparen Sie 20%",
+        "tools": "Werkzeuge",
+        "upgrade_card_button": "Jetzt upgraden",
+        "upgrade_card_description": "Schalte weitere Verlängerungen, Exporte und fortgeschrittene Musikwerkzeuge frei",
+        "upgrade_card_discount": "20% RABATT",
+        "upgrade_card_title": "Premium freischalten",
+        "upgrade_plan": "Tarif upgraden"
+    },
+    "testimonials": {
+        "description": "Musiker teilen, wie sie kostenlos nahtlose Song-Fortsetzungen mit producer ai erstellen.",
+        "reviews": [
+            {
+                "location": "Musikproduzent",
+                "name": "David Kim",
+                "quote": "Ich hatte einen 15 Sekunden langen Gitarrenriff. producer ai hat ihn so nahtlos zu einem vollständigen Track verlängert, dass man nicht erkennen kann, wo das Original endet und die KI beginnt. Hat mir einen ganzen Nachmittag gerettet."
+            },
+            {
+                "location": "Video-Ersteller",
+                "name": "Rachel Adams",
+                "quote": "Mein Video benötigte natürlich fließende Hintergrundmusik. Ich habe einen Loop hochgeladen und producer ai hat ihn nahtlos auf 2 Minuten verlängert."
+            },
+            {
+                "location": "Podcast-Produzent",
+                "name": "Marcus Chen",
+                "quote": "Unsere Einleitung war zu kurz. Statt neu aufzunehmen, habe ich producer ai verwendet, um sie auf natürliche Weise zu verlängern. Es klingt, als wäre sie immer diese Länge gewesen."
+            },
+            {
+                "location": "Unabhängiger Künstler",
+                "name": "Elena Torres",
+                "quote": "Ich habe eine Demo aufgenommen, wusste aber nicht, wie die Bridge gestaltet werden soll. producer ai schlug drei nahtlose Erweiterungen vor – eine davon wurde die endgültige Version auf meinem Album."
+            },
+            {
+                "location": "Spielentwickler",
+                "name": "James Wilson",
+                "quote": "Spielmusik muss in jeder Länge flüssig fließen. producer ai verlängert meine Schleifen immer mit natürlichen Übergängen."
+            },
+            {
+                "location": "Freelance Komponist",
+                "name": "Sofia Martinez",
+                "quote": "Kunden wollen längere Versionen, die wie eine durchgehende Einheit klingen. Ich nutze producer ai für die Verlängerung – nahtlose Ergebnisse, pro Projekt Stunden gespart."
+            }
+        ],
+        "title": "Was Ersteller über den producer ai AI Extender sagen"
+    },
+    "transformations": {
+        "badge": "Kostenlose Nahtlose Musikverlängerung",
+        "cta_description": "Laden Sie einen Track hoch und lassen Sie die KI Ihre Musik mit natürlichem Flow erweitern.",
+        "cta_title": "Starten Sie Ihre kostenlose nahtlose Erweiterung",
+        "description": "Der producer ai Musikverlängerer erstellt nahtlose Fortsetzungen. Hier erfahren Sie, wie Kreatoren Tracks auf natürliche Weise verlängern.",
+        "examples": [
+            {
+                "description": "Haben Sie einen starken Riff, aber keine Arrangements? Die KI erweitert Ihren Hook zu einem vollständigen Song, der natürlich fließt.",
+                "style": "Hook zu vollständigem Track",
+                "title": "Fließen Sie von Hook zu einem vollständigen Song"
+            },
+            {
+                "description": "Brauchen Sie eine fließende Einleitung oder eine natürliche Abschlusssequenz? Die KI erstellt Abschnitte, die nahtlos übergehen.",
+                "style": "Strukturelle Erweiterung",
+                "title": "Füge sanfte Ein- und Ausgänge hinzu"
+            },
+            {
+                "description": "Laden Sie einen Track hoch und verlängern Sie ihn in einem anderen Stil – mit fließenden, natürlichen Übergängen.",
+                "style": "Genre-Anpassung",
+                "title": "Remix mit natürlichen Übergängen"
+            },
+            {
+                "description": "Verlängere instrumentelle Schleifen zu längeren Stücken, die von Anfang bis Ende flüssig fließen.",
+                "style": "Ambiente-Erweiterung",
+                "title": "Fließende Ambient-Stücke erstellen"
+            },
+            {
+                "description": "Erzeuge mehrere kostenlose Versionen und vergleiche, wie jede vom Original ausgehend fließt. Wähle die flüssigste aus.",
+                "style": "Versionserkundung",
+                "title": "Fließrichtungen vergleichen"
+            }
+        ],
+        "title": "Kostenlos Musik in natürlichem Flow verlängern"
+    },
+    "upload": {
+        "advanced_title": "Erweiterte Einstellungen",
+        "api_errors": {
+            "audio_catalog_match": "Diese Audiodatei stimmt mit einem veröffentlichten Track überein und kann aufgrund von Urheberrechtsbestimmungen nicht verlängert werden. Credits wurden erstattet.",
+            "audio_url_required": "Bitte laden Sie zuerst eine Audiodatei hoch.",
+            "db_record_failed": "Die Aufgabe wurde erstellt, konnte aber nicht gespeichert werden. Ihre Credits wurden erstattet. Bitte versuchen Sie es erneut.",
+            "lyrics_required": "Liedtexte sind erforderlich für Text zu Musik mit KI",
+            "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+            "prompt_too_long": "Prompt ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+            "provider_auth_error": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_input_rejected": "Der Musikdienst hat diese Anfrage abgelehnt. Passen Sie Ihre Prompt an und versuchen Sie es erneut.",
+            "provider_insufficient_quota": "Der Musikdienst ist vorübergehend ausgelastet. Ihre Guthaben wurden erstattet.",
+            "provider_missing_task": "Der Musikdienst hat keine Aufgaben-ID zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_rate_limited": "Der Musikdienst ist derzeit ausgelastet. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "provider_unavailable": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+            "sign_in_required": "Bitte melden Sie sich an, bevor Sie Musik generieren",
+            "style_too_long": "Musikstil ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+            "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+            "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen."
+        },
+        "continue_at_label": "Erweitern ab (Sekunden)",
+        "continue_at_placeholder": "Automatisch",
+        "credits_per_gen": "10 Credits",
+        "dropzone_button": "Audiodatei auswählen",
+        "dropzone_desc": "MP3, WAV oder andere Audioformate (maximal 2 Minuten)",
+        "dropzone_title": "Ziehen Sie Ihre Audiodatei hierher",
+        "extend_button": "Musik verlängern",
+        "extend_button_loading": "Verlängern...",
+        "file_too_large": "Datei zu groß. Maximale Dauer beträgt 2 Minuten.",
+        "file_type_error": "Nicht unterstütztes Dateiformat. Nutzen Sie MP3, WAV oder M4A.",
+        "generation_errors": {
+            "copyright_block_desc": "Verwenden Sie originalen Liedtext oder überarbeiten Sie den Text vor der Generierung. Es wurden keine Guthaben abgebucht.",
+            "copyright_block_title": "Urheberrechtlich geschützte Liedtexte erkannt",
+            "generation_error_artist_name": "Künstlernamen können abgelehnt werden",
+            "generation_error_artist_name_action": "Beschreiben Sie Genre, Stimmung und Sound, anstatt einen bestimmten Künstler zu nennen.",
+            "generation_error_audio_failed": "Audio-Generierung fehlgeschlagen",
+            "generation_error_audio_failed_action": "Versuchen Sie eine klarere Eingabeaufforderung mit einem einfacheren Stil.",
+            "generation_error_copyright": "Urheberrechtlich geschützte Liedtexte können abgelehnt werden",
+            "generation_error_copyright_action": "Nutze die ursprünglichen Songtexte oder überarbeite die Songtexte, bevor du generierst.",
+            "generation_error_generic": "Musik-Generierung fehlgeschlagen",
+            "generation_error_lyrics_empty": "Songtexte fehlen oder sind zu kurz",
+            "generation_error_lyrics_empty_action": "Füge vollständige Songtexte hinzu oder wechsle zum Nur-Instrumental-Modus.",
+            "generation_error_moderation": "Diese Anfrage konnte nicht generiert werden",
+            "generation_error_moderation_action": "Passen Sie Ihre Prompt an und vermeiden Sie eingeschränkte oder unsichere Inhalte.",
+            "generation_error_network": "Netzwerkverbindung fehlgeschlagen",
+            "generation_error_provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben.",
+            "generation_error_provider_bad_response_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es in Kürze erneut.",
+            "generation_error_provider_input": "Der Musikdienst hat diese Anfrage abgelehnt.",
+            "generation_error_provider_input_action": "Passe die Eingabeaufforderung an, vermeide geschützte Namen oder urheberrechtlich geschützte Songtexte und versuche es erneut.",
+            "generation_error_provider_quota": "Der Musikdienst hat vorübergehend keine freien Kapazitäten mehr.",
+            "generation_error_provider_quota_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es später erneut.",
+            "generation_error_rate_limited": "Der Musikdienst ist ausgelastet.",
+            "generation_error_rate_limited_action": "Ihre Guthaben wurden erstattet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+            "generation_error_retry_action": "Überprüfe deine Eingabe und versuche es erneut.",
+            "generation_error_service": "Der Musikdienst ist vorübergehend nicht verfügbar",
+            "generation_error_service_action": "Bitte versuchen Sie es gleich nochmal.",
+            "generation_error_timeout": "Generierung abgelaufen",
+            "generation_error_title": "Generierung fehlgeschlagen",
+            "new_generation": "Neue Generation",
+            "prompt_required": "Prompt ist für die Generierung erforderlich",
+            "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+            "prompt_too_long": "Die Eingabeaufforderung ist zu lang. Bitte kürzen Sie sie und versuchen Sie es erneut.",
+            "style_too_long": "Der Musikstil ist zu lang. Bitte kürzen Sie ihn und versuchen Sie es erneut.",
+            "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+            "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von 80 Zeichen.",
+            "try_again": "Erneut versuchen"
+        },
+        "generation_progress": {
+            "default_music_title": "Generierte Musik",
+            "download_all": "Alle herunterladen ({count} Dateien)",
+            "download_error": "Herunterladen fehlgeschlagen, bitte versuchen Sie es erneut",
+            "download_success": "Musik wurde erfolgreich heruntergeladen!",
+            "download_track": "{title} herunterladen",
+            "music_ready_toast": "Deine Musik ist fertig!",
+            "progress_almost_done": "Fast erledigt...",
+            "progress_composing": "Melodie wird komponiert...",
+            "progress_initializing": "Musikgenerierung wird initialisiert...",
+            "progress_instruments": "Instrumente werden hinzugefügt...",
+            "progress_masterpiece": "Ihr Meisterwerk wird erstellt...",
+            "progress_preparing": "Ihre Anfrage wird vorbereitet...",
+            "progress_ready": "Musik wurde erfolgreich generiert!",
+            "progress_starting": "Startet...",
+            "title_generating": "Deinen Track verlängern",
+            "title_result": "Ihr erweiterter Track",
+            "track_description": "KI-generierte Musik {number} von {count}",
+            "track_name": "Track {number}",
+            "tracks_generated": "{count, plural, one {# generierter Musik-Track} other {# generierte Musik-Tracks}}"
+        },
+        "instrumental_label": "Nur Instrumental",
+        "lyrics_label": "Songtext / Beschreibung",
+        "lyrics_placeholder": "Beschreiben Sie, was Sie im erweiterten Abschnitt wünschen...",
+        "lyrics_random": "Zufällig",
+        "model_label": "Modell",
+        "mood_auto": "Automatisch",
+        "mood_calm": "Beruhigend",
+        "mood_energetic": "Energetisch",
+        "mood_happy": "Fröhlich",
+        "mood_label": "Stimmung",
+        "mood_sad": "Traurig",
+        "music_name_label": "Musikname",
+        "music_name_placeholder": "z. B. Mein verlängerter Track",
+        "music_style_label": "Musikstil",
+        "music_style_placeholder": "z. B. aufmunternden Pop mit elektronischen Elementen",
+        "music_style_random": "Zufällig",
+        "prompt_tip": "Behalten Sie die Eingaben unverändert. Vermeiden Sie die Nennung echter Songs oder Künstler und fügen Sie keine vorhandenen Liedtexte ein.",
+        "style_weight_label": "Stilgewicht (0-1)",
+        "tab_record": "Aus meiner Musik",
+        "tab_upload": "Audiodatei hochladen",
+        "upload_failed": "Hochladen fehlgeschlagen, bitte versuchen Sie es erneut",
+        "upload_success": "Audio wurde erfolgreich hochgeladen!",
+        "vocal_female": "Weiblich",
+        "vocal_label": "Gesangsgender",
+        "vocal_male": "Männlich",
+        "vocal_random": "Zufällig"
+    },
+    "user": {
+        "admin_system": "Admin-System",
+        "api_keys": "API Keys",
+        "credits": "Credits",
+        "my_orders": "Meine Bestellungen",
+        "sign_in": "Anmelden",
+        "sign_out": "Abmelden",
+        "user_center": "Benutzerzentrum"
+    }
+}

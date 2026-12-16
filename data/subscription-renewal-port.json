@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "projectSlug": "producerai",
+  "siteUrl": "https://www.producerai.art",
+  "schema": "public",
+  "tablePrefix": "producerai_",
+  "tables": {
+    "orders": "producerai_orders",
+    "credits": "producerai_credits",
+    "webhookEvents": "producerai_payment_webhook_events"
+  },
+  "rpcs": {
+    "fulfillRenewal": "producerai_fulfill_subscription_renewal",
+    "recordInitialPayment": "producerai_record_subscription_initial_payment"
+  },
+  "routes": {
+    "stripe": "app/api/stripe-notify/route.ts",
+    "paypal": "app/api/paypal/webhook/route.ts",
+    "checkout": "app/api/checkout/route.ts"
+  },
+  "models": {
+    "db": "models/db.ts",
+    "order": "models/order.ts",
+    "credit": "models/credit.ts"
+  }
+}

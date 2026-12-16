@@ -1,0 +1,271 @@
+{
+  "slug": "commercial-license",
+  "route": "/commercial-license",
+  "ogImage": "/og-commercial-license.jpg",
+  "metaTitle": "Producer AI Commercial Use & Music Licensing Guide 2026",
+  "metaDescription": "Verify Producer AI commercial use rules before publishing. Compare Free vs paid subscriptions and credit packs for YouTube monetization, client work, and rights.",
+  "eyebrow": "Licensing & Rights Transparency · Updated December 2026",
+  "h1": "Producer AI Commercial Use & Rights",
+  "heroLead": "Plain-English commercial licensing rules for every Producer AI plan—verify YouTube monetization, client usage, and cancellation rights before you publish.",
+  "trustBadges": [
+    "Paid Plans Include Commercial License",
+    "Perpetual Post-Cancel Rights",
+    "Proportional Unused-Credit Refunds",
+    "Transparent Platform Disclosure"
+  ],
+  "matrixSection": {
+    "heading": "Plan-by-Plan Matrix for Producer AI Commercial Use",
+    "intro": "Every paid tier on Producer AI includes royalty-free commercial usage rights, private generation mode, and MP3 downloads. Only the Free evaluation tier is restricted to personal testing.",
+    "rows": [
+      {
+        "tier": "Free Tier (10 starter credits)",
+        "commercial": "No (personal evaluation only)",
+        "youtube": "No monetization",
+        "download": "No",
+        "privateMode": "Public only",
+        "storage": "7 days"
+      },
+      {
+        "tier": "Lite Plan (Monthly $9.90 · 800 cr / Annual $11.90/mo · 1,000 cr/mo)",
+        "commercial": "Yes — Royalty-free commercial license",
+        "youtube": "Yes (monetized channels & podcasts)",
+        "download": "Yes (MP3)",
+        "privateMode": "Private",
+        "storage": "30d Monthly / 365d Annual"
+      },
+      {
+        "tier": "Pro Plan (Monthly $29.90 / Annual $23.90/mo · 3,000 cr/mo)",
+        "commercial": "Yes — Royalty-free commercial license",
+        "youtube": "Yes (monetized channels, ads & client work)",
+        "download": "Yes (MP3)",
+        "privateMode": "Private",
+        "storage": "60d Monthly / 365d Annual"
+      },
+      {
+        "tier": "One-Time Credit Packs ($20 – $800 · Never Expire)",
+        "commercial": "Yes — Royalty-free commercial license",
+        "youtube": "Yes (all commercial publishing)",
+        "download": "Yes (MP3)",
+        "privateMode": "Private",
+        "storage": "Permanent history"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "src": "/imgs/pages/commercial-license-tier-chart.webp",
+      "alt": "Timeline showing tracks generated on an active paid tier keep commercial rights forever even after canceling",
+      "caption": "Perpetual Track Rights — Valid even after subscription cancellation"
+    },
+    {
+      "src": "/imgs/pages/commercial-license-channels.webp",
+      "alt": "Six commercial distribution channels cleared under Producer AI paid plans",
+      "caption": "Six Cleared Outlets — Video, podcasts, ads, streams, and games"
+    },
+    {
+      "src": "/imgs/pages/commercial-license-boundaries.webp",
+      "alt": "Side-by-side diagram contrasting platform commercial license permission with statutory copyright authorship",
+      "caption": "Clear Legal Scope — License rights vs. statutory copyright filing"
+    }
+  ],
+  "splitIntro": {
+    "heading": "Why Clear Royalty Free AI Music Licensing Matters Before Publishing",
+    "lead": "Ambiguous pricing cards create real business risk when agencies, sponsors, or platforms ask for proof of rights.",
+    "paragraphs": [
+      "Creators comparing any royalty free ai music generator need plain answers before sending an invoice or enabling channel ads. Ambiguous pricing badges leave agencies and sponsors guessing about what a free vs paid license actually authorizes.",
+      "Two practical legal questions come up most often: whether you retain commercial rights after canceling a monthly plan, and how ai music copyright registration works alongside platform usage permission.",
+      "This guide unifies our Pricing cards, Terms of Service, and Refund Policy into one clear reference so you can monetize ai music on youtube, score podcasts, or deliver client edits with full transparency."
+    ],
+    "statsTitle": "Key Licensing Facts",
+    "stats": [
+      { "label": "Commercial Tiers", "value": "Lite, Pro & All Credit Packs" },
+      { "label": "Royalty Owed to Us", "value": "0% (Royalty-free)" },
+      { "label": "Post-Cancel Validity", "value": "Permanent for paid tracks" },
+      { "label": "Unused Credit Refund", "value": "Proportional per policy" }
+    ]
+  },
+  "stepsSection": {
+    "heading": "How Producer AI Commercial Use Works in 3 Steps",
+    "intro": "Follow these three compliance steps so every published track has a clean audit trail.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Generate Under an Active Paid Plan or Credit Pack",
+        "detail": "Rights attach at generation time. Activate Lite, Pro, or purchase one of our one-time credit packs before generating any track intended for revenue or client work."
+      },
+      {
+        "num": "02",
+        "title": "Download Your MP3 & Keep Billing Proof",
+        "detail": "Save the exported MP3 file locally and keep your order confirmation from My Orders—this verifies the track was created during an active paid window."
+      },
+      {
+        "num": "03",
+        "title": "Publish Worldwide Without Ongoing Royalties",
+        "detail": "Release your audio across monetized YouTube channels, podcasts, ads, apps, and indie games without paying per-view or per-impression royalties back to Producer AI."
+      }
+    ]
+  },
+  "checklistSection": {
+    "heading": "Six Cleared Channels Under Producer AI Commercial Rights",
+    "intro": "Paid subscription plans and one-time credit packs authorize commercial distribution across all six everyday creator channels.",
+    "items": [
+      {
+        "title": "YouTube Monetization & Shorts",
+        "detail": "Monetize long-form channels, AdSense videos, Shorts, and sponsored brand segments with copyright free ai music for youtube."
+      },
+      {
+        "title": "Podcast Background Music & Intros",
+        "detail": "Score episode intros, mid-roll transitions, and sponsor reads across Spotify, Apple Podcasts, and video feeds."
+      },
+      {
+        "title": "Client Video Deliverables & Ads",
+        "detail": "Deliver agency edits, social campaign spots, and product explainers with a clear commercial music license."
+      },
+      {
+        "title": "Indie Game Soundtracks & Apps",
+        "detail": "Embed custom background loops and menu themes inside commercial mobile apps, web games, and Steam releases."
+      },
+      {
+        "title": "Beat Tags & Creator Audio Branding",
+        "detail": "Use paid producer tags across BeatStars leases, Twitch livestreams, and branded studio previews."
+      },
+      {
+        "title": "Streaming & Independent Releases",
+        "detail": "Distribute original songs and human-authored vocal tracks subject to your distributor's standard AI disclosure guidelines."
+      }
+    ]
+  },
+  "scopeSection": {
+    "heading": "Permitted Commercial Music License Scope vs. Hard Restrictions",
+    "intro": "We publish both sides plainly so creators and legal reviewers know exactly what is permitted and what stays restricted.",
+    "inScopeTitle": "Permitted Under Paid Tiers",
+    "inScope": [
+      "Worldwide royalty-free commercial publishing across YouTube, TikTok, Instagram, podcasts, ads, and client work.",
+      "Private generation mode so unreleased client demos stay hidden from public galleries.",
+      "Permanent retention of commercial rights for tracks generated while paid, even after you cancel.",
+      "Use of custom human-written lyrics alongside AI instrumentation via Lyrics to Music mode."
+    ],
+    "outScopeTitle": "Hard Boundaries & Restrictions",
+    "outScope": [
+      "Non-exclusive license: generative audio models can produce similar motifs from similar prompts, so exclusivity is not guaranteed.",
+      "License is not automatic copyright registration: U.S. Copyright Office guidance requires meaningful human authorship beyond a prompt.",
+      "Do not upload copyrighted third-party recordings into audio-reference or extend flows without owning permission.",
+      "Unauthorized voice cloning or deceptive impersonation of real recording artists is strictly prohibited."
+    ]
+  },
+  "personasSection": {
+    "heading": "Real Creators Relying on Producer AI Commercial Use Daily",
+    "items": [
+      {
+        "badge": "Creative Agency",
+        "role": "Boutique Social Ad Producer",
+        "scenario": "Needs fast original music beds for 12 paid client reels per month and must document rights in client handover packets.",
+        "outcome": "Generates all tracks under Pro Annual ($23.90/mo) with Private mode enabled and attaches order receipts to client folders.",
+        "takeaway": "Passed brand legal checks without purchasing expensive per-seat sync licenses."
+      },
+      {
+        "badge": "Indie Developer",
+        "role": "Solo Game Studio Founder",
+        "scenario": "Building a commercial puzzle game on a tight budget and cannot commit to recurring monthly audio bills during development gaps.",
+        "outcome": "Bought a single $50 one-time credit pack whose credits never expire and scored 14 level themes over eight months.",
+        "takeaway": "Saved hundreds in unused subscription fees while securing full commercial rights."
+      },
+      {
+        "badge": "YouTube Network",
+        "role": "Multi-Channel Video Operations Lead",
+        "scenario": "Manages three monetized commentary channels and wants transparent ai music monetization rules before scaling output.",
+        "outcome": "Standardized editors on paid tiers only, banned Free-tier audio from uploads, and documented non-Content-ID usage.",
+        "takeaway": "Eliminated licensing confusion across freelance editors worldwide."
+      }
+    ]
+  },
+  "reviewsSection": {
+    "heading": "What Legal-Minded Creators Value About Our Rights Policy",
+    "intro": "Why agencies, game developers, and YouTubers prefer explicit written rules over vague '100% copyright free' slogans.",
+    "items": [
+      {
+        "name": "Claire D.",
+        "role": "Agency Post-Production Lead",
+        "tag": "Client Deliverables",
+        "quote": "Having the free vs paid license table and post-cancel retention written out clearly saved an hour of back-and-forth with our client's compliance reviewer."
+      },
+      {
+        "name": "Owen P.",
+        "role": "Indie Game Developer",
+        "tag": "One-Time Packs",
+        "quote": "Knowing that one-time credit packs include the same commercial license as subscriptions—and never expire—made budgeting our indie game soundtrack straightforward."
+      },
+      {
+        "name": "Nadia S.",
+        "role": "Podcast Network Producer",
+        "tag": "Podcast Licensing",
+        "quote": "Most sites hide whether copyright free ai music actually allows statutory registration. Being upfront about human authorship and non-exclusivity builds genuine trust."
+      }
+    ]
+  },
+  "disclosureSection": {
+    "heading": "Platform Independence, Underlying APIs & Copyright Free AI Music Boundaries",
+    "paragraphs": [
+      "Producer AI (www.producerai.art) is an independently developed and operated web platform. It is not affiliated with, endorsed by, sponsored by, or operated by Google, Google Labs (producer.ai), or Suno.",
+      "As documented in our Terms of Service and Refund Policy, generation requests are routed through third-party AI music providers—including Suno-compatible and Runware ACE-Step APIs—with proportional refunds available for unused credits."
+    ]
+  },
+  "faqSection": {
+    "heading": "Producer AI Commercial Use FAQ: Cancellation, Monetization & Refunds",
+    "items": [
+      {
+        "q": "Can I monetize ai music on youtube, TikTok, or podcasts with Producer AI?",
+        "a": "Yes, as long as the track was generated while you held an active Lite or Pro subscription or paid using a one-time Credit Pack. Tracks created on the Free tier are limited to personal evaluation."
+      },
+      {
+        "q": "Do I keep commercial rights after canceling my subscription?",
+        "a": "Yes. Commercial usage rights granted for tracks created during an active paid billing period remain valid permanently after cancellation. New tracks created after reverting to the Free tier are non-commercial."
+      },
+      {
+        "q": "Does a paid commercial license automatically grant ai music copyright registration?",
+        "a": "No. A commercial license from Producer AI grants royalty-free permission to publish and monetize under our Terms of Service. Statutory copyright registration depends on jurisdiction—for example, U.S. Copyright Office rules require substantial human authorship beyond entering a prompt."
+      },
+      {
+        "q": "Do one-time credit packs include the exact same commercial rights as monthly plans?",
+        "a": "Yes. Every paid one-time Credit Pack ($20 Starter through $800 Enterprise) includes royalty-free commercial use, MP3 downloads, private history, and credits that never expire."
+      },
+      {
+        "q": "Can I request a refund if I have unused credits remaining?",
+        "a": "Yes. Rather than an unconditional blanket promise, Producer AI provides proportional refunds for unused credits in accordance with our published Refund Policy."
+      },
+      {
+        "q": "Does Producer AI offer lossless WAV or separated stems under commercial plans?",
+        "a": "Not at this time. Paid plans export downloadable stereo MP3 files. If your mastering workflow strictly requires lossless WAV stems, check our honest Producer AI vs Suno comparison."
+      }
+    ]
+  },
+  "relatedTools": [
+    {
+      "badge": "YouTube Guide",
+      "title": "AI Music for YouTube Videos",
+      "description": "See prompt blueprints and playable MP3 samples built for monetized channels.",
+      "href": "/use-cases/youtube-music",
+      "cta": "Explore YouTube Music →"
+    },
+    {
+      "badge": "Beatmaker Tool",
+      "title": "AI Producer Tag Generator",
+      "description": "Generate custom beat tags and DJ drops backed by paid commercial clearance.",
+      "href": "/tools/producer-tag-generator",
+      "cta": "Open Producer Tag Studio →"
+    },
+    {
+      "badge": "Comparison",
+      "title": "Producer AI vs Suno (2026)",
+      "description": "Compare credit packs, export formats, and licensing differences transparently.",
+      "href": "/guides/producer-ai-vs-suno",
+      "cta": "Compare Platforms →"
+    }
+  ],
+  "notice": {
+    "title": "Official Legal References",
+    "body": "This guide summarizes our commercial licensing framework in plain English. For full binding terms, privacy data handling, and proportional refund eligibility, always refer to our published Terms of Service, Privacy Policy, and Refund Policy.",
+    "ctaLabel": "Read Terms of Service",
+    "ctaHref": "/terms-of-service"
+  }
+}

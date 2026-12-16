@@ -1,0 +1,1205 @@
+{
+  "banner": {
+    "annual_sale_50": "Los planes anuales ahorran un 20%",
+    "claim_now": "Reclamar ahora",
+    "get_50_off_annual": "Ahorra un 20% en los planes anuales",
+    "get_50_off_now": "Aprovecha el ahorro anual",
+    "get_more_credits": "Agregar más créditos",
+    "limited_offer": "Oferta limitada",
+    "new_user_title": "Los nuevos usuarios reciben créditos gratuitos después de registrarse.",
+    "spots_left": "{count} plazas restantes"
+  },
+  "blog": {
+    "categories": "Categorías",
+    "description": "Lee las guías para crear música con Fadr AI dirigidas a creadores de música, creadores de contenido y productores.",
+    "featured_post": "Artículo destacado",
+    "latest_posts": "Publicaciones recientes",
+    "read_more_text": "Leer más",
+    "related_posts": "Artículos relacionados",
+    "share": "Compartilhar Artigo",
+    "tags": "Etiquetas",
+    "title": "Blog de Fadr AI — Guías para crear música con IA"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
+    "download": "Descargar",
+    "edit": "Editar",
+    "error": "Algo salió mal",
+    "filter": "Filtro",
+    "loading": "Cargando...",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "save": "Guardar",
+    "search": "Buscar",
+    "sort": "Ordenar",
+    "success": "¡Éxito!",
+    "try_again": "Intentar de nuevo",
+    "upload": "Subir",
+    "view": "Ver"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Aceptar Todas",
+      "description": "Utilizamos cookies para mejorar tu experiencia y analizar el tráfico del sitio web. Puedes gestionar tus preferencias en cualquier momento.",
+      "privacy_link": "Política de Privacidad",
+      "reject_all": "Rechazar (opcional)",
+      "saved": "✓ Configuración guardada",
+      "settings": "Gestionar cookies",
+      "title": "🍪 Aviso de cookies"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Datos recopilados: Vistas de página, duración de la sesión, mapas de calor de clics, información del dispositivo (anonimizada)",
+        "description": "Ayúdanos a entender cómo se usa el sitio web para mejorar la experiencia del usuario.",
+        "services": [
+          "Google Analytics: Análisis del tráfico web y el comportamiento del usuario",
+          "Microsoft Clarity: Análisis de experiencia de usuario y mapas de calor de la página",
+          "Plausible Analytics: Estadísticas de tráfico amigables con la privacidad"
+        ],
+        "title": "Cookies de análisis"
+      },
+      "description": "Gestiona tus preferencias de galletas. Puedes cambiar esta configuración en cualquier momento para controlar cómo usamos las galletas para mejorar tu experiencia.",
+      "info": {
+        "points": [
+          "Tus preferencias de cookies se guardan en tu navegador durante 365 días",
+          "Puedes cambiar esta configuración en cualquier momento o borrar todas las cookies a través de la configuración de tu navegador",
+          "Desactivar ciertas galletas puede afectar la funcionalidad del sitio web",
+          "Si tienes alguna pregunta, consulta nuestro {privacyLink} o contacta a nuestro equipo de soporte"
+        ],
+        "title": "Saber Más"
+      },
+      "marketing": {
+        "description": "Se usa para mostrar anuncios relevantes y contenido de marketing.",
+        "purposes": [
+          "Publicidad de Google Ads y Facebook",
+          "Anuncios de retargeting y recomendaciones personalizadas",
+          "Medición y optimización de la efectividad de la publicidad",
+          "Características de integración con redes sociales"
+        ],
+        "retention": "Retención de datos: Máximo 365 días, los usuarios pueden retirar su consentimiento en cualquier momento",
+        "title": "Cookies de marketing"
+      },
+      "necessary": {
+        "always_enabled": "Siempre habilitado",
+        "description": "Estas galletas son esenciales para la funcionalidad básica del sitio web y no se pueden desactivar.",
+        "purposes": [
+          "Autenticación de usuario y gestión de sesiones",
+          "Seguridad y protección del sitio web",
+          "Funcionalidad básica y navegación por la página",
+          "Recordando tus configuraciones de preferencia"
+        ],
+        "title": "Galletas Necesarias"
+      },
+      "reset_all": "Restablecer Todas las Galletas",
+      "save_settings": "Guardar configuración",
+      "title": "Configuración de cookies"
+    }
+  },
+  "creations": {
+    "login_button": "Ir a Iniciar sesión",
+    "login_required_description": "Inicia sesión para ver tus obras musicales",
+    "login_required_title": "Por favor, inicia sesión primero"
+  },
+  "faq": {
+    "cta_button": "Crea con Fadr AI",
+    "cta_description": "Describe tu idea de beat y obtén una pista en segundos.",
+    "cta_title": "Prueba Fadr AI en Producer AI",
+    "description": "Preguntas frecuentes sobre la creación de beats, pistas instrumentales y pistas musicales con Fadr AI.",
+    "questions": [
+      {
+        "answer": "Fadr AI genera pistas de música a partir de descripciones de texto. Describe el género, el estilo y la atmósfera que quieres.",
+        "question": "¿Qué es Fadr AI?"
+      },
+      {
+        "answer": "Sí. Describe el tipo de música que quieres: género, estado de ánimo y estilo, y Fadr AI genera una pista reproducible a partir de tu descripción.",
+        "question": "¿Puedo crear canciones con Fadr AI?"
+      },
+      {
+        "answer": "Sí. Fadr AI crea pistas instrumentales para vídeos, juegos, proyectos de contenido y producción musical a partir de indicaciones de texto.",
+        "question": "¿Puede generar instrumentales?"
+      },
+      {
+        "answer": "Los nuevos usuarios reciben créditos gratuitos para probar la generación de música con Fadr AI. Los planes pagos desbloquean más generaciones y descargas.",
+        "question": "¿Es Fadr AI gratuito?"
+      },
+      {
+        "answer": "Describe el género, el estado de ánimo y el estilo. Por ejemplo: 'una pista pop animada con piano y batería, con una sensación energética'.",
+        "question": "¿Cómo describo mi idea de música?"
+      },
+      {
+        "answer": "Fadr AI genera pistas musicales adecuadas para proyectos de contenido, demostraciones y trabajo creativo. La calidad mejora con los prompts más detallados.",
+        "question": "¿Qué calidad de audio puedo esperar?"
+      },
+      {
+        "answer": "Fadr AI es un creador de música con IA versátil que genera pistas a partir de texto — diseñado para creadores que quieren ideas musicales rápidas sin necesidad de instrumentos ni muestras.",
+        "question": "¿En qué se diferencia Fadr AI de otras herramientas de música?"
+      },
+      {
+        "answer": "El uso comercial depende de tu plan y los términos de la licencia. Revisa la política actual antes de publicar.",
+        "question": "¿Puedo usar las pistas de forma comercial?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Usuarios activos",
+      "design_time": "Tiempo promedio de generación",
+      "gardens_designed": "Canciones creadas"
+    },
+    "title": "Preguntas frecuentes sobre el creador de música con Fadr AI"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "Producer AI es una plataforma de música con IA que ofrece generación de texto a música con IA, música de fondo con IA, creación de canciones y herramientas para crear música con IA para creadores.",
+    "copyright": "© 2025 • Producer AI Todos los derechos reservados.",
+    "privacy_policy": "Política de Privacidad",
+    "terms_of_service": "Términos del Servicio"
+  },
+  "garden_styles": {
+    "description": "Fadr AI genera música de todos los géneros a partir de indicaciones de texto. Estos ejemplos muestran la gama de estilos que puedes crear.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Pop alegre"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Energía Electrónica"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Calma Acústica"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Hip Hop Groove"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Espacio Ambiental"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Impulso Rock"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "R&B Suave"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Lo-Fi Chill"
+      }
+    ],
+    "title": "Estilos musicales para Fadr AI"
+  },
+  "header": {
+    "add_credits": "Agregar Créditos",
+    "claim_now": "Reclamar ahora",
+    "credits_remaining": "{count} Créditos",
+    "for_free": "De forma gratuita",
+    "free_credits": "Créditos gratuitos",
+    "free_credits_tooltip_desc": "Inicia sesión para reclamar {count} Créditos gratuitos y empezar a crear con Fadr AI.",
+    "free_credits_tooltip_title": "Obtener Créditos gratuitos",
+    "get_free_credits": "Obtén {count} créditos",
+    "get_more_credits_desc": "Ve a la sección de Precios para agregar más créditos para generar nuevas pistas musicales",
+    "get_more_credits_title": "Obtener más créditos",
+    "home": "Inicio",
+    "my_creations": "Mis creaciones",
+    "showcase": "Vitrina"
+  },
+  "hero": {
+    "ai_badge": "Fadr AI",
+    "banner": "Inicia sesión para reclamar créditos gratuitos y crear música con Fadr AI en Producer AI.",
+    "button": "Crea con Fadr AI",
+    "description": "Fadr AI genera pistas musicales a partir de descripciones de texto. Una herramienta gratuita para crear música con IA para creadores que buscan ideas musicales rápidas.",
+    "social_users": "utilizado por creadores de música, creadores de contenido y productores",
+    "subtitle": "Crea música a partir de indicaciones de texto: canciones, pistas instrumentales e ideas",
+    "title": "Fadr AI: Creador de música con IA gratuito en línea"
+  },
+  "how_it_works": {
+    "description": "Fadr AI convierte descripciones de texto en pistas musicales. Describe el género, el estilo y la atmósfera que quieras — no necesitas instrumentos ni muestras.",
+    "steps": {
+      "generate": {
+        "description": "Obtén tu pista musical. Descárgala para tu proyecto o ajusta la indicación y vuelve a generarla.",
+        "title": "Generar y descargar"
+      },
+      "style": {
+        "description": "Ajusta los ajustes de creatividad y estilo para guiar cómo Fadr AI interpreta tu indicación.",
+        "title": "Ajusta la dirección creativa"
+      },
+      "upload": {
+        "description": "Describe el género, el estado de ánimo y el estilo que quieras. Ejemplo: 'una pista pop animada con piano y batería, con una sensación energética'.",
+        "title": "Escribe tu indicación musical"
+      }
+    },
+    "subtitle": "Cómo funciona",
+    "title": "Cómo crear música con Fadr AI"
+  },
+  "metadata": {
+    "description": "Usa Fadr AI para separar voz e instrumentos y remezclar música con IA sin perder la estructura de la canción.",
+    "title": "Fadr AI: separar voz e instrumentos y remezclar música con IA"
+  },
+  "music_gallery": {
+    "description": "Escucha beats, pistas instrumentales y pistas musicales creadas con Fadr AI a partir de descripciones de texto.",
+    "title": "Escucha muestras de música de Fadr AI"
+  },
+  "my_credits": {
+    "left_tip": "Créditos Restantes: {left_credits}",
+    "no_credits": "Sin registros de créditos",
+    "recharge": "Recargar",
+    "table": {
+      "credits": "Créditos",
+      "trans_no": "Número de transacción",
+      "trans_type": "Tipo",
+      "updated_at": "Actualizado el"
+    },
+    "title": "Mis Créditos"
+  },
+  "my_images": {
+    "copy": "Copiar",
+    "credits_used": "Créditos utilizados",
+    "download": "Descargar",
+    "elements": "Detalles de la generación",
+    "generation_date": "Generado",
+    "no_images": "Aún no se han creado canciones",
+    "status": "Estado",
+    "theme": "Estilo",
+    "title": "Mis pistas generadas"
+  },
+  "my_orders": {
+    "description": "Ver tu historial de pedidos",
+    "no_orders": "No se encontraron pedidos",
+    "table": {
+      "amount": "Monto",
+      "email": "Correo electrónico",
+      "order_no": "Número de pedido",
+      "paid_at": "Pagado en",
+      "product_name": "Producto"
+    },
+    "title": "Mis pedidos"
+  },
+  "popular_uses": {
+    "description": "Fadr AI ayuda a los creadores a generar pistas musicales a partir de descripciones de texto: canciones, instrumentales e ideas.",
+    "title": "Ideas musicales a partir de indicaciones de texto",
+    "uses": {
+      "avatar": {
+        "description": "Convierte los brief creativos por escrito en referencias de audio para que el equipo escuche la dirección antes de la producción.",
+        "title": "De la brief creativa a la pista musical"
+      },
+      "background": {
+        "description": "Crea borradores de música rápidamente para lluvia de ideas, referencias de proyectos o creación de contenido.",
+        "title": "Borrados musicales rápidos"
+      },
+      "ecommerce": {
+        "description": "Describe la música que quieras en palabras: género, estado de ánimo, estilo — y obtén una pista reproducible al instante.",
+        "title": "Música a partir de indicaciones de texto"
+      },
+      "restoration": {
+        "description": "Convierte una descripción de texto en una idea de canción para demos, presentaciones o exploración creativa.",
+        "title": "Borrador de ideas de canciones"
+      },
+      "text_editing": {
+        "description": "Describe el género, el tempo y la instrumentación en tu indicación para adaptar el resultado a lo que quieras.",
+        "title": "Control flexible de prompts"
+      },
+      "tryon": {
+        "description": "Describe una idea y escúchala en diferentes géneros para encontrar la dirección musical correcta.",
+        "title": "Prueba de estilo y género"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "Fadr AI te ayuda a crear beats, pistas instrumentales y pistas musicales a partir de descripciones de texto: solo describe lo que quieras escuchar.",
+    "features": {
+      "advanced_ai": {
+        "description": "Describe el beat o la pista instrumental que quieras en palabras sencillas. Fadr AI convierte tu descripción en una pista reproducible.",
+        "title": "Generación de música a partir de texto"
+      },
+      "audio_export": {
+        "description": "Establece el género, los BPM y la instrumentación en tu indicación para obtener resultados que se ajusten a tu dirección creativa.",
+        "title": "Control de estilo y tempo"
+      },
+      "collaborative": {
+        "description": "Descarga tus beats e instrumentales para usarlos en DAWs, edición de videos, proyectos de contenido y trabajo creativo.",
+        "title": "Descargas de pistas para proyectos"
+      },
+      "commercial_license": {
+        "description": "Ajusta qué tan cerca Fadr AI sigue tu prompt: desde una interpretación estricta hasta una exploración más creativa.",
+        "title": "Control de creatividad de los prompts"
+      },
+      "real_time": {
+        "description": "Genera múltiples ideas de beat en segundos. Compara diferentes estilos y elige el que funcione.",
+        "title": "Borrador musical rápido"
+      },
+      "vocal_synthesis": {
+        "description": "Genera instrumentales completos para videos, juegos y proyectos de contenido a partir de prompts sencillos.",
+        "title": "Creación de Pistas Instrumentales"
+      }
+    },
+    "title": "¿Por qué usar Fadr AI para la Creación de Música?"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Ahorra un 20%",
+      "title": "Tiempo limitado: Ahorra un 20% con la facturación anual"
+    },
+    "cancel_anytime": "Cancelar en cualquier momento",
+    "cancel_support_prefix": "Cancelar la suscripción, por favor contacta al correo de soporte:",
+    "countdown": {
+      "black_friday_special": "Solo quedan {count} plazas",
+      "hours": "horas",
+      "limited_offer": "Oferta limitada",
+      "minutes": "min",
+      "save_50_annual": "Obtén un 50% de descuento en la suscripción anual",
+      "seconds": "segundos",
+      "subtitle": "No te pierdas nuestra venta más grande!",
+      "title": "Oferta por tiempo limitado finaliza en:"
+    },
+    "credit_pack": {
+      "credits": "{count} créditos",
+      "never_expires": "Nunca expira"
+    },
+    "credits_per_month": "CRÉDITOS POR MES",
+    "credits_per_week": "CRÉDITOS POR SEMANA",
+    "credits_per_year": "CRÉDITOS POR AÑO",
+    "custom_price_label": "PRECIO PERSONALIZADO",
+    "description": "Elige un plan que se adapte a la frecuencia con la que creas y compartes canciones generadas con IA.",
+    "groups": [
+      {
+        "description": "Ahorra un 20%",
+        "label": "Ahorra un 20%",
+        "name": "yearly",
+        "title": "Anualmente"
+      },
+      {
+        "description": "Pago por uso",
+        "name": "monthly",
+        "title": "Mensual"
+      },
+      {
+        "description": "Pruébalo",
+        "name": "weekly",
+        "title": "Semanal"
+      },
+      {
+        "description": "Compra única",
+        "name": "one-time",
+        "title": "Una Vez"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Activo",
+      "badge_limited": "Oferta por tiempo limitado",
+      "cta": "Obtener Plan Anual",
+      "cta_aria": "Cambia al plan anual y desplázate hasta la sección de precios",
+      "discount": "50%",
+      "live": "EN VIVO",
+      "pill_cancel": "Cancelar en cualquier momento",
+      "pill_money_back": "Devolución de dinero en 30 días",
+      "pill_no_fees": "Sin tarifas de configuración",
+      "rating": "Calificación de 4.9/5.0",
+      "social_proof": "Únete a los más de 10.000 usuarios que se actualizaron a Pro",
+      "subtitle": "Asegura el mejor precio con nuestro descuento anual por tiempo limitado.",
+      "title": "Ahorra en Planes Anuales",
+      "upgraded_today": "{count}+ se han actualizado hoy"
+    },
+    "one_time_description": "Paga a medida que usas: compra créditos cuando lo necesites, los créditos nunca expiran",
+    "payment": {
+      "more": "Más",
+      "title_prefix": "Paga de forma segura con"
+    },
+    "paywall_notice": "Créditos insuficientes. Actualiza ahora para continuar — los planes anuales ahorran un 20%.",
+    "plans": [
+      {
+        "button_title": "Comenzar",
+        "description": "Experimenta la magia de la generación de música con IA",
+        "features": [
+          "10 créditos",
+          "Texto y letras a música con IA",
+          "Extender Música",
+          "Cola de generación compartida",
+          "Generaciones públicas",
+          "Desplazamiento de letras",
+          "Compartir música",
+          "Almacenamiento en nube de 7 días"
+        ],
+        "features_title": "Incluye:",
+        "group": "yearly",
+        "label": "GRATIS",
+        "not_included": [
+          "Licencia comercial",
+          "Acceso al último modelo",
+          "Sube música para extenderla",
+          "Canción cover",
+          "Generador de letras de canciones con IA",
+          "Agregar pistas de música",
+          "Carga de audio (no disponible)",
+          "Descargar MP3/WAV",
+          "Soporte prioritario por correo electrónico"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "Gratuito",
+        "tip": "",
+        "title": "Gratuito",
+        "unit": ""
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Plan Pro Anual con acceso completo",
+        "features": [
+          "1800 créditos por mes",
+          "2400 canciones por mes",
+          "Todos los modelos y herramientas con un precio unificado de 3 créditos",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 8 minutos por pista)",
+          "Eliminador de voces (precio estándar)",
+          "Separador de pistas (precio estándar)",
+          "Generaciones privadas",
+          "Almacenamiento en nube permanente",
+          "Descargar MP3 y WAV",
+          "Licencia comercial",
+          "Soporte prioritario por correo electrónico",
+          "Gerações simultâneas ilimitadas",
+          "Más funciones (próximamente)"
+        ],
+        "features_title": "Incluye:",
+        "group": "yearly",
+        "label": "Mejor valor",
+        "price": "$29.99",
+        "tip": "La mayoría de las funciones solo cuestan 3 créditos con el Plan Pro Anual; El Eliminador de Voces y el Stem Splitter usan precios estándar.",
+        "title": "Pro",
+        "unit": "/mes+"
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Facturación anual con más beneficios",
+        "features": [
+          "300 créditos por mes (400 canciones)",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 4 minutos por pista)",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 365 días",
+          "Descargar MP3",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "Incluye:",
+        "group": "yearly",
+        "label": "50% DESCUENTO",
+        "not_included": [
+          "Descargar WAV",
+          "Soporte prioritario por correo electrónico",
+          "Licencia comercial",
+          "Eliminador de voces",
+          "Separador de pistas"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "$7.99",
+        "tip": "Ahorra un 20% con la facturación anual",
+        "title": "Lite",
+        "unit": "/mes"
+      },
+      {
+        "button_title": "Comenzar",
+        "description": "Experimenta la magia de la generación de música con IA",
+        "features": [
+          "10 créditos",
+          "Texto y letras a música con IA",
+          "Extender Música",
+          "Cola de generación compartida",
+          "Generaciones públicas",
+          "Desplazamiento de letras",
+          "Compartir música",
+          "Almacenamiento en nube de 7 días"
+        ],
+        "features_title": "Incluye:",
+        "group": "monthly",
+        "label": "GRATIS",
+        "not_included": [
+          "Licencia comercial",
+          "Acceso al último modelo",
+          "Sube música para extenderla",
+          "Canción cover",
+          "Generador de letras de canciones con IA",
+          "Agregar pistas de música",
+          "Carga de audio (no disponible)",
+          "Descargar MP3/WAV",
+          "Soporte prioritario por correo electrónico"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "Gratuito",
+        "tip": "",
+        "title": "Gratuito",
+        "unit": ""
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Para creadores y profesionales",
+        "features": [
+          "2500 créditos por mes",
+          "Todos los modelos y herramientas con precio unificado",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 8 minutos por pista)",
+          "Eliminador de voces",
+          "Separador de pistas",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 90 días",
+          "Descargar MP3 y WAV",
+          "Licencia comercial",
+          "Soporte prioritario por correo electrónico",
+          "Gerações simultâneas ilimitadas"
+        ],
+        "features_title": "Incluye:",
+        "group": "monthly",
+        "label": "Mejor valor",
+        "price": "$29.90",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/mes+"
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Perfecto para creadores individuales",
+        "features": [
+          "800 créditos por mes",
+          "80 generaciones por mes",
+          "160 canciones por mes",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 4 minutos por pista)",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 30 días",
+          "Descargar MP3",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "Incluye:",
+        "group": "monthly",
+        "not_included": [
+          "Descargar WAV",
+          "Soporte prioritario por correo electrónico",
+          "Licencia comercial"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "$9.90",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/mes"
+      },
+      {
+        "button_title": "Comenzar",
+        "description": "Experimenta la magia de la generación de música con IA",
+        "features": [
+          "10 créditos",
+          "Texto y letras a música con IA",
+          "Extender Música",
+          "Cola de generación compartida",
+          "Generaciones públicas",
+          "Desplazamiento de letras",
+          "Compartir música",
+          "Almacenamiento en nube de 7 días"
+        ],
+        "features_title": "Incluye:",
+        "group": "weekly",
+        "label": "GRATIS",
+        "not_included": [
+          "Licencia comercial",
+          "Acceso al último modelo",
+          "Sube música para extenderla",
+          "Canción cover",
+          "Generador de letras de canciones con IA",
+          "Agregar pistas de música",
+          "Carga de audio (no disponible)",
+          "Descargar MP3/WAV",
+          "Soporte prioritario por correo electrónico"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "Gratuito",
+        "tip": "",
+        "title": "Gratuito",
+        "unit": ""
+      },
+      {
+        "button_title": "Prueba ahora",
+        "description": "Para creadores y profesionales",
+        "features": [
+          "200 créditos por semana",
+          "Todos los modelos y herramientas con precio unificado",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 4 minutos por pista)",
+          "Eliminador de voces",
+          "Separador de pistas",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 14 días",
+          "Descargar MP3 y WAV",
+          "Licencia comercial",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "Incluye:",
+        "group": "weekly",
+        "label": "Mejor valor",
+        "price": "$7.99",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/semana+"
+      },
+      {
+        "button_title": "Prueba ahora",
+        "description": "Perfecto para probar semanalmente",
+        "features": [
+          "75 créditos por semana",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 2 minutos por pista)",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 7 días",
+          "Descargar MP3",
+          "1 geração simultânea"
+        ],
+        "features_title": "Incluye:",
+        "group": "weekly",
+        "not_included": [
+          "Descargar WAV",
+          "Soporte prioritario por correo electrónico",
+          "Licencia comercial"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "$2.99",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/semana"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Ideal para uso ocasional",
+        "features": [
+          "Paquete de créditos inicial",
+          "1000 créditos",
+          "100 generaciones",
+          "200 canciones",
+          "Crea pistas y bocetos musicales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente"
+        ],
+        "features_title": "Perfecto para empezar:",
+        "group": "one-time",
+        "price": "$20.00",
+        "tip": "",
+        "title": "Paquete Inicial"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Ideal para creadores profesionales",
+        "features": [
+          "Paquete de créditos de crecimiento",
+          "3000 créditos",
+          "Crea pistas y bocetos musicales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente"
+        ],
+        "features_title": "Todo lo incluido en el paquete Inicial, además:",
+        "group": "one-time",
+        "label": "Más populares",
+        "price": "$50.00",
+        "tip": "",
+        "title": "Paquete de Crecimiento"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Mejor relación calidad-precio para empresas y usuarios frecuentes",
+        "features": [
+          "Paquete de créditos profesional",
+          "8000 créditos",
+          "Crea pistas y bocetos musicales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente",
+          "Licencia de uso comercial"
+        ],
+        "features_title": "Todo lo incluido en el paquete de Crecimiento, además:",
+        "group": "one-time",
+        "price": "$100.00",
+        "tip": "",
+        "title": "Paquete Profesional"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Mejor relación calidad-precio para empresas y usuarios frecuentes",
+        "features": [
+          "Paquete de créditos empresariales",
+          "20000 créditos",
+          "Crea pistas y bocetos musicales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente",
+          "Licencia de uso comercial"
+        ],
+        "features_title": "Todo lo incluido en el plan Profesional, además:",
+        "group": "one-time",
+        "price": "$200.00",
+        "tip": "",
+        "title": "Paquete Empresarial"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Valor máximo para equipos",
+        "features": [
+          "Paquete de créditos empresarial",
+          "100000 créditos",
+          "Crea pistas y bocetos musicales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente",
+          "Licencia de uso comercial"
+        ],
+        "features_title": "Todo lo incluido en el paquete Empresarial, además:",
+        "group": "one-time",
+        "price": "$800.00",
+        "tip": "",
+        "title": "Paquete Empresarial"
+      }
+    ],
+    "save_50": "Ahorra un 20%",
+    "songs_per_month": "CANCIONES POR MES",
+    "songs_per_week": "CANCIONES POR SEMANA",
+    "songs_per_year": "CANCIONES POR AÑO",
+    "title": "Precios de Fadr AI",
+    "yearly_credits": "{count} créditos/año"
+  },
+  "pricing_faq": {
+    "description": "Obtén respuestas a las preguntas frecuentes sobre nuestros planes de precios y el sistema de créditos",
+    "questions": [
+      {
+        "answer": "Los créditos se usan cuando generas música o usas herramientas compatibles en la plataforma. Los créditos de suscripción se renuevan en su ciclo de facturación, mientras que los paquetes únicos no caducan.",
+        "question": "¿Qué son los créditos y cómo funcionan?"
+      },
+      {
+        "answer": "Sí, puedes actualizar o degradar tu plan en cualquier momento. Las actualizaciones entran en vigor de inmediato, mientras que las degradaciones lo harán en el próximo ciclo de facturación. Tus créditos actuales seguirán disponibles.",
+        "question": "Posso alterar meu plano a qualquer momento?"
+      },
+      {
+        "answer": "Los créditos de los planes mensuales no se acumulan para el mes siguiente. Los créditos de los planes anuales son válidos durante todo el período de suscripción. Los paquetes de créditos únicos nunca caducan. Recomendamos elegir un plan según tus necesidades de uso reales.",
+        "question": "¿Se acumulan los créditos no utilizados?"
+      },
+      {
+        "answer": "Aceptamos tarjetas de crédito, tarjetas de débito y varios métodos de pago adicionales a través de Stripe. Todos los pagos se procesan de forma segura mediante nuestros partners de pago de confianza.",
+        "question": "¿Qué métodos de pago son compatibles?"
+      },
+      {
+        "answer": "Sí, puedes cancelar tu suscripción en cualquier momento. Seguirás teniendo acceso a los beneficios de tu plan hasta el final de tu período de facturación actual. Para obtener ayuda con la cancelación, contacta a nuestro equipo de soporte.",
+        "question": "¿Puedo cancelar mi suscripción en cualquier momento?"
+      },
+      {
+        "answer": "Los planes anuales ofrecen un ahorro significativo: hasta un 20% menos en comparación con la facturación mensual. Los planes mensuales te dan flexibilidad con un compromiso mes a mes, mientras que los planes anuales ofrecen un mejor valor para los usuarios a largo plazo.",
+        "question": "¿Cuál es la diferencia entre los planes mensuales y anuales?"
+      },
+      {
+        "answer": "Los paquetes de créditos de pago único son perfectos si no necesitas créditos mensuales regulares. Pagas una sola vez y obtienes créditos que nunca expiran. Son ideales para usuarios ocasionales o quienes quieren probar nuestro servicio sin suscripción.",
+        "question": "¿Cómo funcionan los paquetes de créditos únicos?"
+      },
+      {
+        "answer": "Si te quedas sin créditos, puedes esperar tu próximo ciclo de facturación (para planes de suscripción) o comprar paquetes de créditos únicos adicionales. También puedes actualizar tu plan para obtener más créditos mensuales.",
+        "question": "¿Qué pasa si me quedo sin créditos?"
+      },
+      {
+        "answer": "No, no hay tarifas ocultas. El precio que ves es exactamente lo que pagarás. Todos los impuestos y tarifas de procesamiento se muestran claramente durante el pago antes de completar tu compra.",
+        "question": "¿Hay tarifas ocultas?"
+      },
+      {
+        "answer": "Los planes pagos incluyen derechos de uso comercial como se describe en los términos del plan. Revisa la política actual antes de usar las canciones generadas en anuncios, trabajos para clientes o lanzamientos monetizados.",
+        "question": "¿Puedo usar las canciones generadas con fines comerciales?"
+      }
+    ],
+    "support": {
+      "description": "¿No encuentras la respuesta que buscas? Nuestro equipo de soporte está listo para ayudarte.",
+      "title": "¿Tienes más preguntas? Estamos aquí para ayudarte"
+    },
+    "title": "Perguntas Frequentes"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Prueba ahora"
+    },
+    "description": "Navega por las pistas de música creadas con Fadr AI a partir de descripciones de texto.",
+    "filters": {
+      "all": "Todas",
+      "anime": "Anime",
+      "creative": "Creativo",
+      "landscape": "Paisaje",
+      "portrait": "Retrato",
+      "product": "Producto"
+    },
+    "gallery": {
+      "date_label": "Data",
+      "likes_label": "Me gusta",
+      "prompt_label": "Prompt:",
+      "try_this": "Prueba esto"
+    },
+    "gallery_description": "Explora las pistas de la comunidad creadas con Fadr AI a partir de descripciones de texto.",
+    "gallery_title": "Galería de Muestras",
+    "load_more": "Cargar más",
+    "ready_section": {
+      "button": "Comenzar a crear",
+      "description": "Describe tu idea musical y crea una pista con Fadr AI.",
+      "title": "¿Listo para crear tu pista musical?"
+    },
+    "subtitle": "Destacado en la comunidad",
+    "title": "Muestras de Fadr AI"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "Generador de letras de canciones con IA",
+    "ai_music_extender": "Extensor de música con IA",
+    "credits_card_button": "Agregar más créditos",
+    "credits_card_description": "Agrega créditos para seguir explorando nuevas ideas musicales.",
+    "credits_card_title": "Tus créditos",
+    "credits_remaining": "{count} créditos restantes",
+    "email": "Correo electrónico",
+    "flow_music": "producer ai",
+    "home": "Inicio",
+    "my_creations": "Mis creaciones",
+    "save_discount": "Ahorra un 20%",
+    "tools": "Herramientas",
+    "upgrade_card_button": "Actualizar ahora",
+    "upgrade_card_description": "Desbloquea más generaciones, exportaciones y herramientas musicales avanzadas.",
+    "upgrade_card_discount": "20% DESCUENTO",
+    "upgrade_card_title": "Desbloquear Premium",
+    "upgrade_plan": "Actualizar Plan"
+  },
+  "sign_modal": {
+    "bonus_banner": "Inicia sesión ahora y obtén créditos gratuitos!",
+    "cancel_title": "Cancelar",
+    "close_title": "Cerrar",
+    "continue": "Continuar",
+    "email_placeholder": "Ingresa tu correo electrónico aquí",
+    "email_sign_in": "Iniciar sesión con correo electrónico",
+    "email_title": "Correo electrónico",
+    "forgot_password": "¿Olvidaste tu contraseña?",
+    "github_sign_in": "Iniciar sesión con GitHub",
+    "google_sign_in": "Iniciar sesión con Google",
+    "no_account": "¿No tienes una cuenta?",
+    "or": "O",
+    "password_placeholder": "Ingresa tu contraseña aquí",
+    "password_title": "Contraseña",
+    "sign_in_description": "Inicia sesión en tu cuenta",
+    "sign_in_title": "Iniciar Sesión",
+    "sign_up_description": "Crear una cuenta",
+    "sign_up_title": "Regístrate"
+  },
+  "testimonials": {
+    "description": "Los creadores de música y los creadores de contenido usan Fadr AI para generar pistas a partir de descripciones de texto.",
+    "reviews": [
+      {
+        "location": "Productor musical",
+        "name": "DJ Kaito",
+        "quote": "Fadr AI me ayuda a convertir ideas de texto en pistas de música rápidamente. Es útil cuando necesito un punto de partida para la producción musical."
+      },
+      {
+        "location": "Creador de Contenido",
+        "name": "Rosa Martinez",
+        "quote": "Describo el estado de ánimo y el estilo que necesito para mis videos, y Fadr AI genera una pista que se adapta."
+      },
+      {
+        "location": "Compositor",
+        "name": "Chris Hwang",
+        "quote": "Fadr AI me ofrece borradores instrumentales a partir de indicaciones de texto que puedo desarrollar en canciones completas."
+      },
+      {
+        "location": "Profesor de música",
+        "name": "Tina Brooks",
+        "quote": "Mis estudiantes usan Fadr AI para escuchar cómo las descripciones de texto se convierten en música. Esto hace que la teoría musical sea más práctica."
+      },
+      {
+        "location": "Creador de beats",
+        "name": "Marcus Webb",
+        "quote": "Uso Fadr AI para generar ideas de pistas rápidamente y modificar los prompts hasta que la dirección sea la correcta."
+      },
+      {
+        "location": "Productor",
+        "name": "Lena Ford",
+        "quote": "Producer AI facilita comparar Fadr AI con otras herramientas de música en la misma plataforma."
+      }
+    ],
+    "title": "Cómo usan los creadores de música con Fadr AI"
+  },
+  "transformations": {
+    "badge": "Flujo de trabajo musical de Fadr AI",
+    "cta_description": "Describe tu idea musical y obtén una pista en segundos.",
+    "cta_title": "Empieza tu primera indicación musical",
+    "description": "Fadr AI genera pistas musicales a partir de descripciones de texto: canciones, instrumentales e ideas creativas.",
+    "examples": [
+      {
+        "description": "Describe la música que quieres — género, estado de ánimo, estilo — y Fadr AI genera una pista reproducible.",
+        "style": "Creación de Música",
+        "title": "Indicación de Texto a Pista Musical"
+      },
+      {
+        "description": "Genera instrumentales para vídeos de YouTube, contenido de redes sociales y proyectos creativos.",
+        "style": "Creación de contenido",
+        "title": "Instrumental para Proyectos"
+      },
+      {
+        "description": "Describe una idea y genera versiones en diferentes géneros para comparar qué dirección es la mejor.",
+        "style": "Exploración creativa",
+        "title": "Prueba de estilo y género"
+      },
+      {
+        "description": "Crea borradores de música rápidamente como punto de partida para la composición de canciones, presentaciones o referencias de proyectos.",
+        "style": "Creación Rápida",
+        "title": "Creación rápida de demos"
+      },
+      {
+        "description": "Convierte un brief creativo por escrito en una referencia de audio para que el equipo escuche la dirección antes de la producción.",
+        "style": "Flujo de trabajo en equipo.",
+        "title": "De la brief creativa a la pista musical"
+      }
+    ],
+    "title": "De la indicación de texto a la pista finalizada"
+  },
+  "upload": {
+    "add_image_progress": "Agregar archivo {count}/5",
+    "additional_details_label": "Detalles Adicionales (Opcional)",
+    "additional_details_placeholder": "por ejemplo: escena, compás, profundidad sonora, ritmo, énfasis en los instrumentos...",
+    "advanced_options": "Opciones avanzadas",
+    "advanced_options_description": "Ajusta cómo Fadr AI interpreta tu indicación con la configuración avanzada.",
+    "ai_complete": "Fadr AI Complete",
+    "api_errors": {
+      "api_key_missing": "La clave API no está configurada",
+      "daily_limit_exceeded": "Límite diario superado",
+      "download_failed": "No se pudo descargar el archivo generado",
+      "fetch_image_failed": "No se pudo cargar la imagen",
+      "generation_failed": "La generación falló, inténtalo de nuevo",
+      "image_required": "Es necesario subir una imagen",
+      "insufficient_credits": "Créditos insuficientes",
+      "invalid_api_response": "Respuesta inválida del servicio, por favor intenta nuevamente",
+      "invalid_data_url": "Formato de datos de imagen no válido",
+      "invalid_response": "Estructura de respuesta inválida",
+      "lyrics_required": "Se necesitan letras para la función Letra a Canción con IA",
+      "missing_generation_id": "Se requiere el ID de generación",
+      "missing_task_id": "Se requiere el ID de la tarea",
+      "no_image_data": "No hay datos de imagen en la respuesta",
+      "no_image_found": "No se encontró imagen en la respuesta",
+      "no_image_generated": "No se generó ninguna imagen",
+      "no_task_id": "No se pudo obtener el ID de tarea del servicio",
+      "prompt_required": "Es necesario un prompt para generar",
+      "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+      "prompt_too_long": "El prompt es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "provider_auth_error": "El servicio de música no está disponible temporalmente. Por favor, inténtalo más tarde. Tus créditos han sido reembolsados.",
+      "provider_bad_response": "El servicio de música devolvió una respuesta inesperada. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_input_rejected": "El servicio de música ha rechazado esta solicitud. Edita tu prompt e inténtalo de nuevo.",
+      "provider_insufficient_quota": "El servicio de música está temporalmente saturado. Tus créditos han sido reembolsados.",
+      "provider_missing_task": "El servicio de música no devolvió un ID de tarea. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_rate_limited": "El servicio de música está saturado. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_unavailable": "El servicio de música no está disponible temporalmente. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "query_failed": "No se pudo consultar el estado de la generación",
+      "r2_upload_failed": "No se pudo subir al almacenamiento",
+      "record_not_found": "No se encontró el registro de generación",
+      "replicate_api_error": "Error de la API de Replicate",
+      "sign_in_required": "Por favor, inicia sesión antes de generar música",
+      "style_too_long": "El estilo musical es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "suno_api_error": "Error en el servicio de generación de música",
+      "title_required": "Se necesita un título para la función Letra a Canción con IA",
+      "title_too_long": "El título es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "unexpected_output_format": "Formato de salida inesperado del modelo de IA",
+      "unknown_error": "Ocurrió un error desconocido",
+      "unknown_status": "Estado de tarea desconocido",
+      "upload_failed": "La subida falló",
+      "webhook_processing_failed": "No se pudo procesar la devolución de llamada del webhook",
+      "webhook_url_missing": "La URL del webhook no está configurada"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Formato",
+    "audio_consistency": "Consistencia de Audio",
+    "audio_consistency_description": "Valores más altos buscan un tono, textura y coherencia de mezcla más estables",
+    "change": "Haz clic para revisar tu prompt",
+    "clear_btn": "Limpiar",
+    "community_guidelines": "Asegúrate de que tus indicaciones y letras cumplan con nuestras directrices de la comunidad y nuestros términos de servicio.",
+    "creativity": "Creatividad",
+    "creativity_description": "Valores más altos impulsan al modelo hacia elecciones musicales más aventureras",
+    "credits_per_gen": "10 créditos",
+    "credits_per_generation": "10 créditos por generación",
+    "description": "Describe el estado de ánimo, el género, la dirección vocal o el caso de uso, y luego genera un borrador de música con IA centrado con Fadr AI.",
+    "download": "Descargar Música",
+    "download_failed": "Error en la descarga",
+    "download_success": "¡Pista descargada correctamente!",
+    "elements_label": "Orientación adicional (opcional)",
+    "elements_placeholder": "por ejemplo: ambiente, tempo, textura sonora, instrumentos, escena...",
+    "enter_prompt_error": "Por favor, ingresa una indicación",
+    "error_selection": "Por favor, ingresa un prompt y elige la dirección musical",
+    "exclude_tags": "Excluir etiquetas",
+    "exclude_tags_description": "Especifica los sonidos o motivos que quieres que el modelo evite.",
+    "exclude_tags_placeholder": "ej.: tambores agresivos, bajo distorsionado, coro...",
+    "female": "Femenino",
+    "file_size_error": "El tamaño de archivo no puede superar los 5MB",
+    "file_type_error": "Por favor selecciona un archivo compatible",
+    "formats": "Genera pistas instrumentales e ideas de canciones orientadas al estado de ánimo en segundos",
+    "generate_button": "Genera con Fadr AI",
+    "generate_with_ai_editor": "Generar música",
+    "generate_with_gempix": "Generar música",
+    "generated_image_title": "Pista generada",
+    "generating": "Fadr AI está creando tu idea de música...",
+    "generating_text": "Generando tu pista...",
+    "generation_errors": {
+      "copyright_block_desc": "Usa letras originales o reescribe el texto antes de generar. No se han debitado créditos.",
+      "copyright_block_title": "Detectadas letras con derechos de autor",
+      "generation_error_artist_name": "Los nombres de artistas pueden ser rechazados",
+      "generation_error_artist_name_action": "Describe el género, el estado de ánimo y el sonido en lugar de nombrar a un artista específico.",
+      "generation_error_audio_failed": "La generación de audio falló",
+      "generation_error_audio_failed_action": "Prueba un prompt más claro con un estilo más simple.",
+      "generation_error_copyright": "Las letras con derechos de autor pueden ser rechazadas",
+      "generation_error_copyright_action": "Usa letras originales o reescribe las letras antes de generar la pista.",
+      "generation_error_generic": "La generación de música falló",
+      "generation_error_lyrics_empty": "Las letras faltan o son demasiado cortas",
+      "generation_error_lyrics_empty_action": "Agrega letras completas o cambia al modo solo instrumental.",
+      "generation_error_moderation": "No se pudo generar esta solicitud",
+      "generation_error_moderation_action": "Edita el prompt y evita contenido restringido o inseguro.",
+      "generation_error_network": "Fallo en la conexión de red",
+      "generation_error_provider_bad_response": "El servicio de música devolvió una respuesta inesperada.",
+      "generation_error_provider_bad_response_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo en breve.",
+      "generation_error_provider_input": "El servicio de música rechazó esta solicitud.",
+      "generation_error_provider_input_action": "Edita tu prompt, evita nombres restringidos o letras con derechos de autor, e inténtalo de nuevo.",
+      "generation_error_provider_quota": "El servicio de música está temporalmente saturado.",
+      "generation_error_provider_quota_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo más tarde.",
+      "generation_error_rate_limited": "El servicio de música está ocupado.",
+      "generation_error_rate_limited_action": "Tus créditos han sido reembolsados. Espera un momento e inténtalo de nuevo.",
+      "generation_error_retry_action": "Revisa tu entrada e inténtalo de nuevo.",
+      "generation_error_service": "El servicio de música está temporalmente no disponible",
+      "generation_error_service_action": "Por favor, inténtalo de nuevo en un momento.",
+      "generation_error_timeout": "Tiempo de generación agotado",
+      "generation_error_title": "Generación fallida",
+      "new_generation": "Nueva generación",
+      "prompt_required": "Es necesario un prompt para generar",
+      "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+      "prompt_too_long": "El prompt es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+      "style_too_long": "El estilo musical es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+      "title_required": "Se necesita un título para la función Letra a Canción con IA",
+      "title_too_long": "El título es muy largo. Por favor, manténlo dentro de 80 caracteres.",
+      "try_again": "Intentar de nuevo"
+    },
+    "generation_failed": "La generación de música falló",
+    "generation_failed_retry": "La generación de música falló, inténtalo de nuevo",
+    "generation_progress": {
+      "default_music_title": "Música generada",
+      "music_ready_toast": "¡Tu música está lista!",
+      "progress_almost_done": "Casi terminado...",
+      "progress_composing": "Componiendo melodía...",
+      "progress_initializing": "Inicializando la generación de música...",
+      "progress_instruments": "Agregando instrumentos...",
+      "progress_masterpiece": "Creando tu obra maestra...",
+      "progress_preparing": "Preparando tu solicitud...",
+      "progress_ready": "¡Música generada con éxito!",
+      "progress_starting": "Iniciando..."
+    },
+    "generation_success": "¡Pista generada correctamente!",
+    "image_style_label": "Dirección musical",
+    "image_style_placeholder": "Elige estilo...",
+    "image_uploaded": "Cargado: {filename}",
+    "instrumental_only": "Solo instrumental",
+    "login_required": "Por favor, inicia sesión para generar música",
+    "lyrics_btn": "Letras",
+    "lyrics_label": "Letras",
+    "male": "Masculino",
+    "max_images": "Puedes subir hasta 5 archivos",
+    "music_style_label": "Estilo Musical",
+    "music_styles": "Estilos musicales",
+    "music_styles_placeholder": "p. ej., ambiental, cinematográfico, synthwave, neoclásico...",
+    "number_of_images_label": "Número de Variaciones",
+    "paywall_redirecting": "Redirigiendo a precios...",
+    "paywall_title": "No tienes suficientes créditos para continuar. Actualiza ahora y ahorra un 20% con la facturación anual.",
+    "placeholder_text": "Ingresa un prompt para previsualizar cómo Fadr AI puede dar forma a tu próxima idea de pista musical.",
+    "placeholder_title": "El resultado de tu Fadr AI aparecerá aquí",
+    "preview_processing_desc": "Por favor, espera mientras se preparan el arreglo y las capas sonoras...",
+    "preview_processing_tip": "Generación rápida en curso",
+    "preview_processing_title": "La IA está refinando tu música...",
+    "progress_15s": "Quedan 15 segundos para completar...",
+    "progress_40s": "Quedan 40 segundos para completar...",
+    "progress_almost": "Casi terminado, por favor espera...",
+    "progress_creating": "La IA está dando forma a tu pista musical...",
+    "progress_start": "La IA está interpretando tu idea musical...",
+    "prompt": "Ingresa tu indicación musical aquí",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "por ejemplo: 'electrónica ambiental luminosa con pads espaciosos, pulsos sutiles y una progresión emocional lenta'",
+    "random": "Aleatorio",
+    "random_btn": "Aleatorio",
+    "remove_image": "Eliminar archivo",
+    "result_title": "Tu borrador musical de Fadr AI",
+    "sample_desc": "La vista previa de audio de tu Fadr AI aparecerá aquí",
+    "sample_tip": "Reproduce la vista previa para comprobar la energía, el dinamismo y la textura",
+    "sample_title": "Pista de muestra",
+    "seed_label": "Semilla",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Expansión Inteligente",
+    "song_title": "Título",
+    "song_title_placeholder": "Opcional: nombra tu pista",
+    "style_label": "Dirección musical",
+    "style_placeholder": "Elige un género, textura o ambiente musical...",
+    "style_weight": "Peso del estilo",
+    "style_weight_description": "Los valores más altos hacen que la dirección elegida sea más evidente en el resultado.",
+    "t2i_coming": "Próximamente llegarán más modos de creación de Fadr AI.",
+    "tab_edit": "Editar con Chat",
+    "tab_lyrics_to_music": "Letra a música con IA",
+    "tab_t2i": "Modo Texto a Música con IA",
+    "tab_text_to_music": "Texto a música con IA",
+    "tips_art_styles": "Usa descriptores musicales como \"ambiental\", \"cinematográfico\", \"glitchy\" o \"electrónico orgánico\"",
+    "tips_composition": "Menciona si quieres un bucle, una construcción, un drop o una progresión evolutiva.",
+    "tips_quality": "Agrega lenguaje de escena como \"conducción nocturna\", \"meditativo\" o \"documental científico\"",
+    "tips_specific": "Describe la textura, el ritmo y la dinámica emocional",
+    "tips_title": "Consejos para obtener mejores resultados:",
+    "title": "Crea ideas musicales con Fadr AI",
+    "unknown_filename": "Desconocido",
+    "upload_image_alt": "Vista previa del archivo subido",
+    "upload_image_click_text": "Haz clic para subir o arrastra un archivo aquí",
+    "upload_image_formats": "Los formatos admitidos dependen de la herramienta seleccionada, máximo 5MB",
+    "upload_image_label": "Subir archivo",
+    "upload_image_required": "Por favor, sube un archivo de referencia",
+    "upload_success": "¡Archivo subido correctamente!",
+    "vocal_female": "Femenino",
+    "vocal_gender": "Género Vocal",
+    "vocal_label": "Voz",
+    "vocal_male": "Masculino",
+    "vocal_random": "Aleatorio"
+  },
+  "user": {
+    "admin_system": "Sistema de Administración",
+    "api_keys": "Claves de API",
+    "credits": "Créditos",
+    "my_orders": "Mis pedidos",
+    "sign_in": "Iniciar Sesión",
+    "sign_out": "Cerrar sesión",
+    "user_center": "Centro de usuario"
+  },
+  "x_highlights": {
+    "subtitle": "Ver cómo los creadores hablan sobre los flujos de trabajo de música con IA en X.",
+    "title": "Destacados de Creadores en X"
+  }
+}

@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Los planes anuales ahorran un 20%",
+    "claim_now": "Reclamar ahora",
+    "get_50_off_annual": "Ahorra un 20% en los planes anuales",
+    "get_50_off_now": "Aprovecha el ahorro anual",
+    "get_more_credits": "Agregar más créditos",
+    "limited_offer": "Oferta limitada",
+    "new_user_title": "Los nuevos usuarios reciben créditos gratuitos después de registrarse.",
+    "spots_left": "{count} plazas restantes"
+  },
+  "blog": {
+    "categories": "Categorías",
+    "description": "Lee guías prácticas sobre AIVA Music, mejores indicaciones para AIVA AI y flujos de trabajo más eficaces para el generador de música con IA AIVA AI para creadores, compositores y editores.",
+    "featured_post": "Artículo destacado",
+    "latest_posts": "Publicaciones recientes",
+    "read_more_text": "Leer más",
+    "related_posts": "Artículos relacionados",
+    "share": "Compartilhar Artigo",
+    "tags": "Etiquetas",
+    "title": "Blog de AIVA AI - Consejos para indicaciones, flujos de trabajo de composición e ideas musicales"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
+    "download": "Descargar",
+    "edit": "Editar",
+    "error": "Algo salió mal",
+    "filter": "Filtro",
+    "loading": "Cargando...",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "save": "Guardar",
+    "search": "Buscar",
+    "sort": "Ordenar",
+    "success": "¡Éxito!",
+    "try_again": "Intentar de nuevo",
+    "upload": "Subir",
+    "view": "Ver"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Aceptar Todas",
+      "description": "Utilizamos cookies para mejorar tu experiencia y analizar el tráfico del sitio web. Puedes gestionar tus preferencias en cualquier momento.",
+      "privacy_link": "Política de Privacidad",
+      "reject_all": "Rechazar (opcional)",
+      "saved": "✓ Configuración guardada",
+      "settings": "Gestionar cookies",
+      "title": "🍪 Aviso de cookies"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Datos recopilados: Vistas de página, duración de la sesión, mapas de calor de clics, información del dispositivo (anonimizada)",
+        "description": "Ayúdanos a entender cómo se usa el sitio web para mejorar la experiencia del usuario.",
+        "services": [
+          "Google Analytics: Análisis del tráfico web y el comportamiento del usuario",
+          "Microsoft Clarity: Análisis de experiencia de usuario y mapas de calor de la página",
+          "Plausible Analytics: Estadísticas de tráfico amigables con la privacidad"
+        ],
+        "title": "Cookies de análisis"
+      },
+      "description": "Gestiona tus preferencias de galletas. Puedes cambiar esta configuración en cualquier momento para controlar cómo usamos las galletas para mejorar tu experiencia.",
+      "info": {
+        "points": [
+          "Tus preferencias de cookies se guardan en tu navegador durante 365 días",
+          "Puedes cambiar esta configuración en cualquier momento o borrar todas las cookies a través de la configuración de tu navegador",
+          "Desactivar ciertas galletas puede afectar la funcionalidad del sitio web",
+          "Si tienes alguna pregunta, consulta nuestro {privacyLink} o contacta a nuestro equipo de soporte"
+        ],
+        "title": "Saber Más"
+      },
+      "marketing": {
+        "description": "Se usa para mostrar anuncios relevantes y contenido de marketing.",
+        "purposes": [
+          "Publicidad de Google Ads y Facebook",
+          "Anuncios de retargeting y recomendaciones personalizadas",
+          "Medición y optimización de la efectividad de la publicidad",
+          "Características de integración con redes sociales"
+        ],
+        "retention": "Retención de datos: Máximo 365 días, los usuarios pueden retirar su consentimiento en cualquier momento",
+        "title": "Cookies de marketing"
+      },
+      "necessary": {
+        "always_enabled": "Siempre habilitado",
+        "description": "Estas galletas son esenciales para la funcionalidad básica del sitio web y no se pueden desactivar.",
+        "purposes": [
+          "Autenticación de usuario y gestión de sesiones",
+          "Seguridad y protección del sitio web",
+          "Funcionalidad básica y navegación por la página",
+          "Recordando tus configuraciones de preferencia"
+        ],
+        "title": "Galletas Necesarias"
+      },
+      "reset_all": "Restablecer Todas las Galletas",
+      "save_settings": "Guardar configuración",
+      "title": "Configuración de cookies"
+    }
+  },
+  "creations": {
+    "login_button": "Ir a Iniciar sesión",
+    "login_required_description": "Inicia sesión para ver tus obras musicales",
+    "login_required_title": "Por favor, inicia sesión primero"
+  },
+  "faq": {
+    "cta_button": "Crear Música Ahora",
+    "cta_description": "Comienza con una escena, una descripción de pista o una idea de composición y genera desde ahí.",
+    "cta_title": "¿Listo para crear tu primera pista?",
+    "description": "Respuestas a las preguntas más comunes sobre AIVA Music, incluyendo indicaciones, estructura, velocidad y cómo obtener mejores resultados con AIVA AI y un flujo de trabajo del generador de música con IA AIVA AI.",
+    "questions": [
+      {
+        "answer": "AIVA Music convierte las indicaciones de composición, las notas de estado de ánimo y los resúmenes basados en escenas en pistas reproducibles. Cuanto más clara sea tu intención, mejor podrá AIVA AI dar forma a una trayectoria musical utilizable.",
+        "question": "¿Cómo funciona AIVA Music?"
+      },
+      {
+        "answer": "Sí. Los nuevos usuarios pueden reclamar créditos gratuitos y probar AIVA AI antes de actualizar. Los planes de pago son mejores si necesitas más generaciones, descargas o uso comercial.",
+        "question": "¿Puedo probar AIVA AI de forma gratuita?"
+      },
+      {
+        "answer": "No. AIVA Music funciona para principiantes, pero un generador de música con IA AIVA AI se vuelve más útil cuando la indicación incluye notas más claras sobre el movimiento, la instrumentación y la forma emocional.",
+        "question": "¿Necesito experiencia en composición?"
+      },
+      {
+        "answer": "AIVA Music puede generar pistas orquestrales, ambientales, de estilo de tráiler, con piano principal y pistas de acompañamiento emocional, además de otros estilos centrados en la composición.",
+        "question": "¿Qué tipos de música puede crear AIVA Music?"
+      },
+      {
+        "answer": "La mayoría de las generaciones se completan en aproximadamente 30 a 60 segundos, dependiendo de la carga de la cola y la complejidad de la solicitud. Esto hace que AIVA AI sea útil para revisiones rápidas de composición y pruebas de escenas.",
+        "question": "¿Cuánto tarda en generar una pista?"
+      },
+      {
+        "answer": "AIVA Music es especialmente efectivo para trabajos de estilo de partitura, instrumentales y centrados en la atmósfera. Un generador de música con IA AIVA funciona de forma más natural cuando la indicación se basa en el estado de ánimo, la narración o la composición, en lugar de en una estructura de canción centrada en las letras.",
+        "question": "¿Es AIVA Music mejor para partituras que para canciones?"
+      },
+      {
+        "answer": "Los derechos de uso dependen de tu plan y los términos actuales de la plataforma. Revisa esos términos antes de usar las salidas de AIVA Music o AIVA AI en trabajo para clientes, anuncios o contenido monetizado.",
+        "question": "¿Puedo usar la música generada en mis proyectos?"
+      },
+      {
+        "answer": "El resultado está destinado para borradores de partituras, flujos de trabajo de creadores y ciclos de revisión rápida. La claridad de la indicación, la complejidad de la arreglación y la calidad de la revisión afectan el resultado.",
+        "question": "¿Qué calidad de audio puedo esperar?"
+      },
+      {
+        "answer": "Esta página se centra específicamente en los casos de uso de AIVA Music: composición similar a partituras, solicitudes basadas en escenas, estructura emocional y flujos de trabajo prácticos de generador de música con IA AIVA Music.",
+        "question": "¿Qué hace que esta página sea diferente de otras herramientas de música con IA?"
+      },
+      {
+        "answer": "Sí. AIVA AI es particularmente adecuado para indicaciones instrumentales en las que te importa el estado de ánimo, el ritmo, la orquestación y el soporte narrativo.",
+        "question": "¿Puedo crear pistas instrumentales sin voces?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Usuarios activos",
+      "design_time": "Tiempo promedio de generación",
+      "gardens_designed": "Canciones creadas"
+    },
+    "title": "Preguntas frecuentes sobre el generador de música con IA AIVA AI"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "Creador de Canciones con IA es una plataforma de música generada por IA para bandas sonoras, temas, demos e instrumentales creada alrededor de flujos de trabajo de composición prácticos.",
+    "copyright": "© 2025 • Song Maker AI Todos los derechos reservados.",
+    "privacy_policy": "Política de Privacidad",
+    "terms_of_service": "Términos del Servicio"
+  },
+  "garden_styles": {
+    "description": "AIVA AI es especialmente útil para la creación de bandas sonoras, temas emocionales y indicaciones de composición.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Narración con Piano"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Tensión de tráiler"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Deriva Ambiental"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Refuerzo Orquestal"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Ambiente de Cámara"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Banda sonora de fantasía"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Pulso mínimo"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Subrayado emocional"
+      }
+    ],
+    "title": "Estilos de AIVA AI"
+  },
+  "header": {
+    "add_credits": "Agregar Créditos",
+    "claim_now": "Reclamar ahora",
+    "credits_remaining": "{count} Créditos",
+    "for_free": "De forma gratuita",
+    "free_credits": "Créditos gratuitos",
+    "free_credits_tooltip_desc": "Inicia sesión para reclamar {count} créditos gratuitos y empezar a crear con AIVA Music.",
+    "free_credits_tooltip_title": "Obtener Créditos gratuitos",
+    "get_free_credits": "Obtén {count} créditos",
+    "get_more_credits_desc": "Ir a Precios para seguir generando nuevas pistas",
+    "get_more_credits_title": "Obtener más créditos",
+    "home": "Inicio",
+    "my_creations": "Mis creaciones",
+    "showcase": "Vitrina"
+  },
+  "hero": {
+    "ai_badge": "AIVA AI",
+    "banner": "Inicia sesión para reclamar créditos gratuitos y empezar tu primera generación de música con AIVA Music.",
+    "button": "Crea con AIVA Music",
+    "description": "AIVA Music es útil cuando quieres pasar de un estado de ánimo, una escena o un concepto a un borrador musical más estructurado.",
+    "social_users": "utilizado para bandas sonoras, temas, tráilers y trabajos de borrador estructurados",
+    "subtitle": "Un generador de música con IA para ideas cinematográficas, temas y composiciones estructuradas",
+    "title": "Generador de música con IA AIVA Music"
+  },
+  "how_it_works": {
+    "description": "Un generador de música con IA AIVA AI funciona mejor cuando la indicación explica la historia, el movimiento y la elevación emocional de la pista.",
+    "steps": {
+      "generate": {
+        "description": "Genera una versión, escucha el arco musical, luego refina la indicación o exporta la mejor toma. AIVA AI se vuelve más útil cuando comparas múltiples direcciones musicales en lugar de juzgar un solo renderizado aislado.",
+        "title": "Paso 3: Generar y revisar"
+      },
+      "style": {
+        "description": "Usa la configuración de estilo y exclusión para guiar la instrumentación, la intensidad y la textura. Aquí es donde AIVA Music se vuelve más específico y donde el flujo de trabajo de un generador de música con IA AIVA AI empieza a dar sus frutos.",
+        "title": "Paso 2: Dar forma al arreglo musical"
+      },
+      "upload": {
+        "description": "Describe el tono, el ritmo y el papel de la música. AIVA AI funciona mejor cuando la indicación se parece a una nota de composición, no solo a una lista de géneros.",
+        "title": "Paso 1: Crear el resumen de la escena"
+      }
+    },
+    "subtitle": "Cómo funciona",
+    "title": "Cómo funciona el generador de música con IA AIVA AI"
+  },
+  "metadata": {
+    "description": "Usa AIVA Music para crear temas cinematográficos, piezas ambientales y composiciones estructuradas a partir de indicaciones. Explora los flujos de trabajo de AIVA AI y genera pistas con un generador de música con IA AIVA AI diseñado para la generación rápida de ideas musicales.",
+    "title": "AIVA Music: crear banda sonora con IA"
+  },
+  "music_gallery": {
+    "description": "Escucha ejemplos creados con AIVA Music en estilos de piano, ambiente, cinematográfico y orquestal.",
+    "title": "Pistas de demostración de AIVA AI Music Generator"
+  },
+  "my_credits": {
+    "left_tip": "Créditos Restantes: {left_credits}",
+    "no_credits": "Sin registros de créditos",
+    "recharge": "Recargar",
+    "table": {
+      "credits": "Créditos",
+      "trans_no": "Número de transacción",
+      "trans_type": "Tipo",
+      "updated_at": "Actualizado el"
+    },
+    "title": "Mis Créditos"
+  },
+  "my_images": {
+    "copy": "Copiar",
+    "credits_used": "Créditos utilizados",
+    "download": "Descargar",
+    "elements": "Detalles de la generación",
+    "generation_date": "Generado",
+    "no_images": "Aún no se han creado canciones",
+    "status": "Estado",
+    "theme": "Estilo",
+    "title": "Mis pistas generadas"
+  },
+  "my_orders": {
+    "description": "Ver tu historial de pedidos",
+    "no_orders": "No se encontraron pedidos",
+    "table": {
+      "amount": "Monto",
+      "email": "Correo electrónico",
+      "order_no": "Número de pedido",
+      "paid_at": "Pagado en",
+      "product_name": "Producto"
+    },
+    "title": "Mis pedidos"
+  },
+  "popular_uses": {
+    "description": "AIVA AI está muy adaptado a los creadores que piensan en términos de escenas, estado de ánimo y estructura.",
+    "title": "Usos populares de AIVA AI",
+    "uses": {
+      "avatar": {
+        "description": "Un generador de música con IA AIVA Music puede ayudar a directores, editores o equipos de marketing a alinear el tono antes de que comience la producción más profunda.",
+        "title": "Dirección Creativa para Equipos"
+      },
+      "background": {
+        "description": "AIVA AI es útil para intros reflexivas, transiciones de escenas y apoyo emocional sin distracciones bajo la voz o la narración.",
+        "title": "Trabajo para Podcasts, Documentales y Acompañamientos Musicales"
+      },
+      "ecommerce": {
+        "description": "Crea música que parezca guiada por el estado de ánimo y el movimiento, en lugar de repetir pistas prediseñadas. AIVA AI puede ayudar a dar forma a una dirección de banda sonora más deliberada.",
+        "title": "Música cinematográfica para contenido visual"
+      },
+      "restoration": {
+        "description": "Usa un generador de música con IA AIVA AI para comparar varios temas, versiones o arcos emocionales antes de elegir uno para desarrollarlo más a fondo.",
+        "title": "Prueba y Variación de Temas"
+      },
+      "text_editing": {
+        "description": "Describe la escena y el ritmo emocional con palabras, luego deja que AIVA Music convierta eso en un borrador musical más estructurado.",
+        "title": "Borradores de composición basados en indicaciones"
+      },
+      "tryon": {
+        "description": "AIVA Music funciona bien cuando un proyecto necesita un contorno emocional más personalizado del que puede ofrecer un audio de fondo genérico.",
+        "title": "Composiciones Personalizadas para Narrativa"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "El valor de un generador de música con IA AIVA AI es su capacidad para convertir la historia, el estado de ánimo y la intención del arreglo musical en un borrador que puedas evaluar realmente.",
+    "features": {
+      "advanced_ai": {
+        "description": "AIVA Music puede convertir un breve resumen de composición en una pista que puedes evaluar por su trama, tensión y adecuación emocional.",
+        "title": "Flujo de trabajo de indicación a composición"
+      },
+      "audio_export": {
+        "description": "Un generador de música con IA AIVA se vuelve más útil cuando comparas varias direcciones dramáticas o armónicas, en lugar de obligar a una sola indicación a cumplir con todo.",
+        "title": "Diseñado para pruebas de variación"
+      },
+      "collaborative": {
+        "description": "AIVA AI puede apoyar la redacción de bandas sonoras, tráilers, ambientes, composiciones orquestales y con piano, donde el tiempo y el ritmo emocional son importantes.",
+        "title": "Ideal para Casos de Uso Similares a Partituras"
+      },
+      "commercial_license": {
+        "description": "AIVA Music es relevante cuando el resultado puede pasar de la exploración a una edición real, un concepto de proyecto o una referencia de banda sonora en uso.",
+        "title": "Útil más allá de experimentos"
+      },
+      "real_time": {
+        "description": "AIVA Music es lo suficientemente rápido para usarlo mientras planificas escenas, pruebas de introducciones o revisas ediciones de borradores, en lugar de solo después de que todo el concepto esté cerrado.",
+        "title": "Rápido suficiente para ciclos de revisión reales"
+      },
+      "vocal_synthesis": {
+        "description": "AIVA AI funciona especialmente bien para piezas instrumentales, ambientes cinematográficos y composiciones donde la atmósfera es más importante que la interpretación lírica.",
+        "title": "Creado para Temas y Atmósfera"
+      }
+    },
+    "title": "Por qué los creadores usan el generador de música con IA AIVA AI"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Ahorra un 20%",
+      "title": "Tiempo limitado: Ahorra un 20% con la facturación anual"
+    },
+    "cancel_anytime": "Cancelar en cualquier momento",
+    "cancel_support_prefix": "Cancelar la suscripción, por favor contacta al correo de soporte:",
+    "countdown": {
+      "black_friday_special": "Solo quedan {count} plazas",
+      "hours": "horas",
+      "limited_offer": "Oferta limitada",
+      "minutes": "min",
+      "save_50_annual": "Obtén un 50% de descuento en la suscripción anual",
+      "seconds": "segundos",
+      "subtitle": "No te pierdas nuestra venta más grande!",
+      "title": "Oferta por tiempo limitado finaliza en:"
+    },
+    "credit_pack": {
+      "credits": "{count} créditos",
+      "never_expires": "Nunca expira"
+    },
+    "credits_per_month": "CRÉDITOS POR MES",
+    "credits_per_week": "CRÉDITOS POR SEMANA",
+    "credits_per_year": "CRÉDITOS POR AÑO",
+    "custom_price_label": "PRECIO PERSONALIZADO",
+    "description": "Elige el plan que se adapte a la frecuencia con la que creas, pruebas y descargas música con AIVA Music.",
+    "groups": [
+      {
+        "description": "Ahorra un 20%",
+        "label": "Ahorra un 20%",
+        "name": "yearly",
+        "title": "Anualmente"
+      },
+      {
+        "description": "Pago por uso",
+        "name": "monthly",
+        "title": "Mensual"
+      },
+      {
+        "description": "Pruébalo",
+        "name": "weekly",
+        "title": "Semanal"
+      },
+      {
+        "description": "Compra única",
+        "name": "one-time",
+        "title": "Una Vez"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Activo",
+      "badge_limited": "Oferta por tiempo limitado",
+      "cta": "Obtener Plan Anual",
+      "cta_aria": "Cambia al plan anual y desplázate hasta la sección de precios",
+      "discount": "50%",
+      "live": "EN VIVO",
+      "pill_cancel": "Cancelar en cualquier momento",
+      "pill_money_back": "Devolución de dinero en 30 días",
+      "pill_no_fees": "Sin tarifas de configuración",
+      "rating": "Calificación de 4.9/5.0",
+      "social_proof": "Únete a los más de 10.000 usuarios que se actualizaron a Pro",
+      "subtitle": "Asegura el mejor precio con nuestro descuento anual por tiempo limitado.",
+      "title": "Ahorra en Planes Anuales",
+      "upgraded_today": "{count}+ se han actualizado hoy"
+    },
+    "one_time_description": "Paga a medida que usas: compra créditos cuando lo necesites, los créditos nunca expiran",
+    "payment": {
+      "more": "Más",
+      "title_prefix": "Paga de forma segura con"
+    },
+    "paywall_notice": "Créditos insuficientes. Actualiza ahora para continuar — los planes anuales ahorran un 20%.",
+    "plans": [
+      {
+        "button_title": "Comenzar",
+        "description": "Prueba AIVA Music sin costo inicial",
+        "features": [
+          "10 créditos",
+          "Texto y letras a música con IA",
+          "Extender Música",
+          "Cola de generación compartida",
+          "Generaciones públicas",
+          "Desplazamiento de letras",
+          "Compartir música",
+          "Almacenamiento en nube de 7 días"
+        ],
+        "features_title": "Incluye:",
+        "group": "yearly",
+        "label": "GRATIS",
+        "not_included": [
+          "Licencia comercial",
+          "Acceso al último modelo",
+          "Sube música para extenderla",
+          "Canción cover",
+          "Generador de letras de canciones con IA",
+          "Agregar pistas de música",
+          "Carga de audio (no disponible)",
+          "Descargar MP3/WAV",
+          "Soporte prioritario por correo electrónico"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "Gratuito",
+        "tip": "",
+        "title": "Gratuito",
+        "unit": ""
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Mejor valor anual para creadores frecuentes",
+        "features": [
+          "1800 créditos por mes",
+          "2400 canciones por mes",
+          "Todos los modelos y herramientas con un precio unificado de 3 créditos",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 8 minutos por pista)",
+          "Eliminador de voces (precio estándar)",
+          "Separador de pistas (precio estándar)",
+          "Generaciones privadas",
+          "Almacenamiento en nube permanente",
+          "Descargar MP3 y WAV",
+          "Licencia comercial",
+          "Soporte prioritario por correo electrónico",
+          "Gerações simultâneas ilimitadas",
+          "Más funciones (próximamente)"
+        ],
+        "features_title": "Incluye:",
+        "group": "yearly",
+        "label": "Mejor valor",
+        "price": "$29.99",
+        "tip": "La mayoría de las funciones solo cuestan 3 créditos con el Plan Pro Anual; El Eliminador de Voces y el Stem Splitter usan precios estándar.",
+        "title": "Pro",
+        "unit": "/mes+"
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Una opción anual de menor costo para uso regular",
+        "features": [
+          "300 créditos por mes (400 canciones)",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 4 minutos por pista)",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 365 días",
+          "Descargar MP3",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "Incluye:",
+        "group": "yearly",
+        "label": "50% DESCUENTO",
+        "not_included": [
+          "Descargar WAV",
+          "Soporte prioritario por correo electrónico",
+          "Licencia comercial",
+          "Eliminador de voces",
+          "Separador de pistas"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "$7.99",
+        "tip": "Ahorra un 20% con la facturación anual",
+        "title": "Lite",
+        "unit": "/mes"
+      },
+      {
+        "button_title": "Comenzar",
+        "description": "Comienza a crear con una cuenta gratuita",
+        "features": [
+          "10 créditos",
+          "Texto y letras a música con IA",
+          "Extender Música",
+          "Cola de generación compartida",
+          "Generaciones públicas",
+          "Desplazamiento de letras",
+          "Compartir música",
+          "Almacenamiento en nube de 7 días"
+        ],
+        "features_title": "Incluye:",
+        "group": "monthly",
+        "label": "GRATIS",
+        "not_included": [
+          "Licencia comercial",
+          "Acceso al último modelo",
+          "Sube música para extenderla",
+          "Canción cover",
+          "Generador de letras de canciones con IA",
+          "Agregar pistas de música",
+          "Carga de audio (no disponible)",
+          "Descargar MP3/WAV",
+          "Soporte prioritario por correo electrónico"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "Gratuito",
+        "tip": "",
+        "title": "Gratuito",
+        "unit": ""
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Para creadores, compositores y equipos activos",
+        "features": [
+          "2500 créditos por mes",
+          "Todos los modelos y herramientas con precio unificado",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 8 minutos por pista)",
+          "Eliminador de voces",
+          "Separador de pistas",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 90 días",
+          "Descargar MP3 y WAV",
+          "Licencia comercial",
+          "Soporte prioritario por correo electrónico",
+          "Gerações simultâneas ilimitadas"
+        ],
+        "features_title": "Incluye:",
+        "group": "monthly",
+        "label": "Mejor valor",
+        "price": "$29.90",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/mes+"
+      },
+      {
+        "button_title": "Suscríbete ahora",
+        "description": "Un plan equilibrado para creadores individuales",
+        "features": [
+          "800 créditos por mes",
+          "80 generaciones por mes",
+          "160 canciones por mes",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 4 minutos por pista)",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 30 días",
+          "Descargar MP3",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "Incluye:",
+        "group": "monthly",
+        "not_included": [
+          "Descargar WAV",
+          "Soporte prioritario por correo electrónico",
+          "Licencia comercial"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "$9.90",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/mes"
+      },
+      {
+        "button_title": "Comenzar",
+        "description": "Prueba el flujo de trabajo de forma gratuita",
+        "features": [
+          "10 créditos",
+          "Texto y letras a música con IA",
+          "Extender Música",
+          "Cola de generación compartida",
+          "Generaciones públicas",
+          "Desplazamiento de letras",
+          "Compartir música",
+          "Almacenamiento en nube de 7 días"
+        ],
+        "features_title": "Incluye:",
+        "group": "weekly",
+        "label": "GRATIS",
+        "not_included": [
+          "Licencia comercial",
+          "Acceso al último modelo",
+          "Sube música para extenderla",
+          "Canción cover",
+          "Generador de letras de canciones con IA",
+          "Agregar pistas de música",
+          "Carga de audio (no disponible)",
+          "Descargar MP3/WAV",
+          "Soporte prioritario por correo electrónico"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "Gratuito",
+        "tip": "",
+        "title": "Gratuito",
+        "unit": ""
+      },
+      {
+        "button_title": "Prueba ahora",
+        "description": "Acceso semanal para creadores activos",
+        "features": [
+          "200 créditos por semana",
+          "Todos los modelos y herramientas con precio unificado",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 4 minutos por pista)",
+          "Eliminador de voces",
+          "Separador de pistas",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 14 días",
+          "Descargar MP3 y WAV",
+          "Licencia comercial",
+          "2 gerações simultâneas"
+        ],
+        "features_title": "Incluye:",
+        "group": "weekly",
+        "label": "Mejor valor",
+        "price": "$7.99",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/semana+"
+      },
+      {
+        "button_title": "Prueba ahora",
+        "description": "Una opción semanal ligera",
+        "features": [
+          "75 créditos por semana",
+          "Acceso al último modelo",
+          "Texto y letras a música con IA",
+          "Generador de letras de canciones con IA",
+          "Extender y cover de canción",
+          "Sube música para extenderla",
+          "Agregar pistas de música",
+          "Carga de audio (hasta 2 minutos por pista)",
+          "Generaciones privadas",
+          "Almacenamiento en nube de 7 días",
+          "Descargar MP3",
+          "1 geração simultânea"
+        ],
+        "features_title": "Incluye:",
+        "group": "weekly",
+        "not_included": [
+          "Descargar WAV",
+          "Soporte prioritario por correo electrónico",
+          "Licencia comercial"
+        ],
+        "not_included_title": "No incluye:",
+        "price": "$2.99",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/semana"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Ideal para uso ocasional",
+        "features": [
+          "Paquete de créditos inicial",
+          "1000 créditos",
+          "100 generaciones",
+          "200 canciones",
+          "Crear canciones e instrumentales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente"
+        ],
+        "features_title": "Perfecto para empezar:",
+        "group": "one-time",
+        "price": "$20.00",
+        "tip": "",
+        "title": "Paquete Inicial"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Ideal para creadores profesionales",
+        "features": [
+          "Paquete de créditos de crecimiento",
+          "3000 créditos",
+          "Crear canciones e instrumentales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente"
+        ],
+        "features_title": "Todo lo incluido en el paquete Inicial, además:",
+        "group": "one-time",
+        "label": "Más populares",
+        "price": "$50.00",
+        "tip": "",
+        "title": "Paquete de Crecimiento"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Mejor relación calidad-precio para empresas y usuarios frecuentes",
+        "features": [
+          "Paquete de créditos profesional",
+          "8000 créditos",
+          "Crear canciones e instrumentales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente",
+          "Licencia de uso comercial"
+        ],
+        "features_title": "Todo lo incluido en el paquete de Crecimiento, además:",
+        "group": "one-time",
+        "price": "$100.00",
+        "tip": "",
+        "title": "Paquete Profesional"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Mejor relación calidad-precio para empresas y usuarios frecuentes",
+        "features": [
+          "Paquete de créditos empresariales",
+          "20000 créditos",
+          "Crear canciones e instrumentales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente",
+          "Licencia de uso comercial"
+        ],
+        "features_title": "Todo lo incluido en el plan Profesional, además:",
+        "group": "one-time",
+        "price": "$200.00",
+        "tip": "",
+        "title": "Paquete Empresarial"
+      },
+      {
+        "button_title": "Compra ahora",
+        "description": "Valor máximo para equipos",
+        "features": [
+          "Paquete de créditos empresarial",
+          "100000 créditos",
+          "Crear canciones e instrumentales",
+          "Descargas ilimitadas de pistas",
+          "Historial de generaciones permanente",
+          "Licencia de uso comercial"
+        ],
+        "features_title": "Todo lo incluido en el paquete Empresarial, además:",
+        "group": "one-time",
+        "price": "$800.00",
+        "tip": "",
+        "title": "Paquete Empresarial"
+      }
+    ],
+    "save_50": "Ahorra un 20%",
+    "songs_per_month": "CANCIONES POR MES",
+    "songs_per_week": "CANCIONES POR SEMANA",
+    "songs_per_year": "CANCIONES POR AÑO",
+    "title": "Precios para el generador de música con IA AIVA Music",
+    "yearly_credits": "{count} créditos/año"
+  },
+  "pricing_faq": {
+    "description": "Obtén respuestas a las preguntas frecuentes sobre nuestros planes de precios y el sistema de créditos",
+    "questions": [
+      {
+        "answer": "Los créditos se usan cuando generas música o usas herramientas admitidas en la plataforma. Los créditos de suscripción se recargan en su ciclo de facturación, mientras que los paquetes de créditos únicos no expiran.",
+        "question": "¿Qué son los créditos y cómo funcionan?"
+      },
+      {
+        "answer": "Sí, puedes actualizar o degradar tu plan en cualquier momento. Las actualizaciones entran en vigor de inmediato, mientras que las degradaciones lo harán en el próximo ciclo de facturación. Tus créditos actuales seguirán disponibles.",
+        "question": "Posso alterar meu plano a qualquer momento?"
+      },
+      {
+        "answer": "Los créditos de los planes mensuales no se acumulan para el mes siguiente. Los créditos de los planes anuales son válidos durante todo el período de suscripción. Los paquetes de créditos únicos nunca caducan. Recomendamos elegir un plan según tus necesidades de uso reales.",
+        "question": "¿Se acumulan los créditos no utilizados?"
+      },
+      {
+        "answer": "Aceptamos tarjetas de crédito, tarjetas de débito y varios métodos de pago adicionales a través de Stripe. Todos los pagos se procesan de forma segura mediante nuestros partners de pago de confianza.",
+        "question": "¿Qué métodos de pago son compatibles?"
+      },
+      {
+        "answer": "Sí, puedes cancelar tu suscripción en cualquier momento. Seguirás teniendo acceso a los beneficios de tu plan hasta el final de tu período de facturación actual. Para obtener ayuda con la cancelación, contacta a nuestro equipo de soporte.",
+        "question": "¿Puedo cancelar mi suscripción en cualquier momento?"
+      },
+      {
+        "answer": "Los planes anuales ofrecen un ahorro significativo: hasta un 20% menos en comparación con la facturación mensual. Los planes mensuales te dan flexibilidad con un compromiso mes a mes, mientras que los planes anuales ofrecen un mejor valor para los usuarios a largo plazo.",
+        "question": "¿Cuál es la diferencia entre los planes mensuales y anuales?"
+      },
+      {
+        "answer": "Los paquetes de créditos de pago único son perfectos si no necesitas créditos mensuales regulares. Pagas una sola vez y obtienes créditos que nunca expiran. Son ideales para usuarios ocasionales o quienes quieren probar nuestro servicio sin suscripción.",
+        "question": "¿Cómo funcionan los paquetes de créditos únicos?"
+      },
+      {
+        "answer": "Si te quedas sin créditos, puedes esperar tu próximo ciclo de facturación (para planes de suscripción) o comprar paquetes de créditos únicos adicionales. También puedes actualizar tu plan para obtener más créditos mensuales.",
+        "question": "¿Qué pasa si me quedo sin créditos?"
+      },
+      {
+        "answer": "No, no hay tarifas ocultas. El precio que ves es exactamente lo que pagarás. Todos los impuestos y tarifas de procesamiento se muestran claramente durante el pago antes de completar tu compra.",
+        "question": "¿Hay tarifas ocultas?"
+      },
+      {
+        "answer": "Los planes pagos incluyen derechos de uso comercial como se describe en los términos del plan. Revisa la política actual antes de usar las canciones generadas en anuncios, trabajos para clientes o lanzamientos monetizados.",
+        "question": "¿Puedo usar las canciones generadas con fines comerciales?"
+      }
+    ],
+    "support": {
+      "description": "¿No encuentras la respuesta que buscas? Nuestro equipo de soporte está listo para ayudarte.",
+      "title": "¿Tienes más preguntas? Estamos aquí para ayudarte"
+    },
+    "title": "Perguntas Frequentes"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Prueba ahora"
+    },
+    "description": "Navega por las pistas creadas con AIVA Music y estudia cómo las diferentes indicaciones dan forma a la armonía, la tensión y la atmósfera.",
+    "filters": {
+      "all": "Todas",
+      "anime": "Anime",
+      "creative": "Creativo",
+      "landscape": "Paisaje",
+      "portrait": "Retrato",
+      "product": "Producto"
+    },
+    "gallery": {
+      "date_label": "Data",
+      "likes_label": "Me gusta",
+      "prompt_label": "Prompt:",
+      "try_this": "Prueba esto"
+    },
+    "gallery_description": "Explora las pistas creadas por la comunidad con AIVA Music",
+    "gallery_title": "Galería de Muestras",
+    "load_more": "Cargar más",
+    "ready_section": {
+      "button": "Comenzar a crear",
+      "description": "Crea tu propia pista de AIVA Music y verás hasta qué punto un esquema de composición más sólido puede mejorar el resultado.",
+      "title": "¿Listo para crear tu obra maestra?"
+    },
+    "subtitle": "Destacado en la comunidad",
+    "title": "Muestra del generador de música con IA AIVA AI"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "Generador de letras de canciones con IA",
+    "ai_music_extender": "Extensor de música con IA",
+    "credits_card_button": "Agregar más créditos",
+    "credits_card_description": "Agrega créditos para seguir creando música sin interrupciones",
+    "credits_card_title": "Tus créditos",
+    "credits_remaining": "{count} créditos restantes",
+    "email": "Correo electrónico",
+    "flow_music": "producer ai",
+    "home": "Inicio",
+    "my_creations": "Mis creaciones",
+    "save_discount": "Ahorra un 20%",
+    "tools": "Herramientas",
+    "upgrade_card_button": "Actualizar ahora",
+    "upgrade_card_description": "Desbloquea más generaciones, exportaciones y herramientas musicales avanzadas.",
+    "upgrade_card_discount": "20% DESCUENTO",
+    "upgrade_card_title": "Desbloquear Premium",
+    "upgrade_plan": "Actualizar Plan"
+  },
+  "sign_modal": {
+    "bonus_banner": "Inicia sesión ahora y obtén créditos gratuitos!",
+    "cancel_title": "Cancelar",
+    "close_title": "Cerrar",
+    "continue": "Continuar",
+    "email_placeholder": "Ingresa tu correo electrónico aquí",
+    "email_sign_in": "Iniciar sesión con correo electrónico",
+    "email_title": "Correo electrónico",
+    "forgot_password": "¿Olvidaste tu contraseña?",
+    "github_sign_in": "Iniciar sesión con GitHub",
+    "google_sign_in": "Iniciar sesión con Google",
+    "no_account": "¿No tienes una cuenta?",
+    "or": "O",
+    "password_placeholder": "Ingresa tu contraseña aquí",
+    "password_title": "Contraseña",
+    "sign_in_description": "Inicia sesión en tu cuenta",
+    "sign_in_title": "Iniciar Sesión",
+    "sign_up_description": "Crear una cuenta",
+    "sign_up_title": "Regístrate"
+  },
+  "testimonials": {
+    "description": "Estos son los tipos de flujos de trabajo de composición y puntuación musical que los creadores usan en AIVA AI cuando necesitan velocidad, estructura y opciones musicales prácticas.",
+    "reviews": [
+      {
+        "location": "Director independiente",
+        "name": "Emma Chen",
+        "quote": "AIVA AI me ayudó a probar varias versiones emocionales de la misma escena antes de elegir la dirección final de la partitura."
+      },
+      {
+        "location": "Profesor de música",
+        "name": "Alex Wang",
+        "quote": "AIVA Music es útil en la enseñanza porque los alumnos pueden escuchar cómo el ritmo y la armonía cambian la interpretación emocional de una escena."
+      },
+      {
+        "location": "Creador de Contenido",
+        "name": "Sofía Rodríguez",
+        "quote": "Para trabajos de video narrativo, el generador de música con IA AIVA AI me da un primer borrador más pulido que las bibliotecas de música de fondo genéricas."
+      },
+      {
+        "location": "Desarrollador de videojuegos",
+        "name": "Marcus Zhang",
+        "quote": "Yo uso AIVA AI para explorar el estado de ánimo de los videojuegos, porque me permite comparar la tensión, la calma y el desenlace sin perder todo un día."
+      },
+      {
+        "location": "Productor de podcasts",
+        "name": "Lily Wu",
+        "quote": "AIVA Music me ayudó a crear un sonido de introducción más elegante para mi podcast documental sin complicar el flujo de trabajo."
+      },
+      {
+        "location": "Estratega Creativo",
+        "name": "David Kim",
+        "quote": "Un generador de música con IA AIVA AI es útil cuando una campaña necesita varias opciones orientadas al estado de ánimo antes de pasar a la producción final."
+      }
+    ],
+    "title": "Qué crean los creadores con AIVA AI"
+  },
+  "transformations": {
+    "badge": "Flujo de Trabajo de AIVA",
+    "cta_description": "Escribe la escena, define la emoción y genera un borrador en minutos.",
+    "cta_title": "Comienza tu primera pista de AIVA Music",
+    "description": "AIVA AI es útil para la escritura basada en escenas, bocetos de composición y solicitudes de bandas sonoras más intencionales.",
+    "examples": [
+      {
+        "description": "Si puedes describir el propósito emocional de la indicación musical, a menudo es suficiente para obtener una primera versión útil. AIVA AI funciona especialmente bien cuando la solicitud tiene un papel narrativo o visual claro.",
+        "style": "Borrado Rápido",
+        "title": "Empieza con una indicación de escena"
+      },
+      {
+        "description": "Usa AIVA Music para introducciones, transiciones emocionales y secciones reflexivas donde la estructura y la moderación importan más que el impacto fuerte.",
+        "style": "Trabajo de Temas",
+        "title": "Crear subrayado emocional"
+      },
+      {
+        "description": "Un generador de música con IA AIVA AI se vuelve más útil cuando la indicación explica dónde la música debe crecer, pausarse, florecer o resolverse, en lugar de solo nombrar un estilo.",
+        "style": "Precisión de la Indicación",
+        "title": "Control de tensión y liberación"
+      },
+      {
+        "description": "AIVA Music se puede usar para pistas de tráilers, apoyo para documentales, ambiente para aplicaciones y otras funciones similares a bandas sonoras donde la pista debe servir a la escena.",
+        "style": "Soporte para proyectos",
+        "title": "Generar partituras utilitarias"
+      },
+      {
+        "description": "AIVA AI se vuelve más práctico cuando generas varias versiones y eliges la pista que se adapte mejor al propósito dramático en lugar de quedarte con el primer borrador.",
+        "style": "Revisión de Versiones",
+        "title": "Comparar Rutas de Composición"
+      }
+    ],
+    "title": "Diferentes Formas de Usar AIVA AI"
+  },
+  "upload": {
+    "add_image_progress": "Agregar archivo {count}/5",
+    "additional_details_label": "Detalles Adicionales (Opcional)",
+    "additional_details_placeholder": "p. ej., referencias de escena, notas de instrumentación, forma dinámica, textura sónica...",
+    "advanced_options": "Opciones avanzadas",
+    "advanced_options_description": "Ajustar cómo AIVA Music interpreta tu indicación",
+    "ai_complete": "AIVA Music Complete",
+    "api_errors": {
+      "api_key_missing": "La clave API no está configurada",
+      "daily_limit_exceeded": "Límite diario superado",
+      "download_failed": "No se pudo descargar el archivo generado",
+      "fetch_image_failed": "No se pudo cargar la imagen",
+      "generation_failed": "La generación falló, inténtalo de nuevo",
+      "image_required": "Es necesario subir una imagen",
+      "insufficient_credits": "Créditos insuficientes",
+      "invalid_api_response": "Respuesta inválida del servicio, por favor intenta nuevamente",
+      "invalid_data_url": "Formato de datos de imagen no válido",
+      "invalid_response": "Estructura de respuesta inválida",
+      "lyrics_required": "Se necesitan letras para la función Letra a Canción con IA",
+      "missing_generation_id": "Se requiere el ID de generación",
+      "missing_task_id": "Se requiere el ID de la tarea",
+      "no_image_data": "No hay datos de imagen en la respuesta",
+      "no_image_found": "No se encontró imagen en la respuesta",
+      "no_image_generated": "No se generó ninguna imagen",
+      "no_task_id": "No se pudo obtener el ID de tarea del servicio",
+      "prompt_required": "Es necesario un prompt para generar",
+      "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+      "prompt_too_long": "El prompt es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "provider_auth_error": "El servicio de música no está disponible temporalmente. Por favor, inténtalo más tarde. Tus créditos han sido reembolsados.",
+      "provider_bad_response": "El servicio de música devolvió una respuesta inesperada. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_input_rejected": "El servicio de música ha rechazado esta solicitud. Edita tu prompt e inténtalo de nuevo.",
+      "provider_insufficient_quota": "El servicio de música está temporalmente saturado. Tus créditos han sido reembolsados.",
+      "provider_missing_task": "El servicio de música no devolvió un ID de tarea. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_rate_limited": "El servicio de música está saturado. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_unavailable": "El servicio de música no está disponible temporalmente. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "query_failed": "No se pudo consultar el estado de la generación",
+      "r2_upload_failed": "No se pudo subir al almacenamiento",
+      "record_not_found": "No se encontró el registro de generación",
+      "replicate_api_error": "Error de la API de Replicate",
+      "sign_in_required": "Por favor, inicia sesión antes de generar música",
+      "style_too_long": "El estilo musical es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "suno_api_error": "Error en el servicio de generación de música",
+      "title_required": "Se necesita un título para la función Letra a Canción con IA",
+      "title_too_long": "El título es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "unexpected_output_format": "Formato de salida inesperado del modelo de IA",
+      "unknown_error": "Ocurrió un error desconocido",
+      "unknown_status": "Estado de tarea desconocido",
+      "upload_failed": "La subida falló",
+      "webhook_processing_failed": "No se pudo procesar la devolución de llamada del webhook",
+      "webhook_url_missing": "La URL del webhook no está configurada"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Formato",
+    "audio_consistency": "Consistencia de Audio",
+    "audio_consistency_description": "Valores más altos buscan una mezcla más estable y un carácter sonoro más consistente",
+    "change": "Haz clic para editar tu indicación",
+    "clear_btn": "Limpiar",
+    "community_guidelines": "Asegúrate de que tus indicaciones y letras cumplan con nuestras directrices de la comunidad y términos de servicio",
+    "creativity": "Creatividad",
+    "creativity_description": "Los valores más altos orientan la composición hacia elecciones melódicas y dinámicas más audaces",
+    "credits_per_gen": "10 créditos",
+    "credits_per_generation": "10 créditos por generación",
+    "description": "Describe la escena, el tono o el objetivo de la composición, luego deja que AIVA Music cree un borrador reproducible.",
+    "download": "Descargar Música",
+    "download_failed": "Error en la descarga",
+    "download_success": "¡Pista descargada correctamente!",
+    "elements_label": "Dirección adicional (opcional)",
+    "elements_placeholder": "Por ejemplo: tempo, instrumentación, color orquestal, curva de tensión, trama emocional...",
+    "enter_prompt_error": "Por favor, ingresa una indicación",
+    "error_selection": "Por favor, ingresa una indicación y elige un estilo musical",
+    "exclude_tags": "Excluir etiquetas",
+    "exclude_tags_description": "Indica al modelo qué sonidos o elementos debes evitar",
+    "exclude_tags_placeholder": "p. ej., coro, percusión agresiva, sintetizadores distorsionados...",
+    "female": "Femenino",
+    "file_size_error": "El tamaño de archivo no puede superar los 5MB",
+    "file_type_error": "Por favor selecciona un archivo compatible",
+    "formats": "Crea temas cinematográficos, pistas de fondo y borradores de composición",
+    "generate_button": "Generar música",
+    "generate_with_ai_editor": "Generar música",
+    "generate_with_gempix": "Generar música",
+    "generated_image_title": "Pista generada",
+    "generating": "Creando tu pista de AIVA Music...",
+    "generating_text": "Generando tu pista...",
+    "generation_errors": {
+      "copyright_block_desc": "Usa letras originales o reescribe el texto antes de generar. No se han debitado créditos.",
+      "copyright_block_title": "Detectadas letras con derechos de autor",
+      "generation_error_artist_name": "Los nombres de artistas pueden ser rechazados",
+      "generation_error_artist_name_action": "Describe el género, el estado de ánimo y el sonido en lugar de nombrar a un artista específico.",
+      "generation_error_audio_failed": "La generación de audio falló",
+      "generation_error_audio_failed_action": "Prueba un prompt más claro con un estilo más simple.",
+      "generation_error_copyright": "Las letras con derechos de autor pueden ser rechazadas",
+      "generation_error_copyright_action": "Usa letras originales o reescribe las letras antes de generar la pista.",
+      "generation_error_generic": "La generación de música falló",
+      "generation_error_lyrics_empty": "Las letras faltan o son demasiado cortas",
+      "generation_error_lyrics_empty_action": "Agrega letras completas o cambia al modo solo instrumental.",
+      "generation_error_moderation": "No se pudo generar esta solicitud",
+      "generation_error_moderation_action": "Edita el prompt y evita contenido restringido o inseguro.",
+      "generation_error_network": "Fallo en la conexión de red",
+      "generation_error_provider_bad_response": "El servicio de música devolvió una respuesta inesperada.",
+      "generation_error_provider_bad_response_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo en breve.",
+      "generation_error_provider_input": "El servicio de música rechazó esta solicitud.",
+      "generation_error_provider_input_action": "Edita tu prompt, evita nombres restringidos o letras con derechos de autor, e inténtalo de nuevo.",
+      "generation_error_provider_quota": "El servicio de música está temporalmente saturado.",
+      "generation_error_provider_quota_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo más tarde.",
+      "generation_error_rate_limited": "El servicio de música está ocupado.",
+      "generation_error_rate_limited_action": "Tus créditos han sido reembolsados. Espera un momento e inténtalo de nuevo.",
+      "generation_error_retry_action": "Revisa tu entrada e inténtalo de nuevo.",
+      "generation_error_service": "El servicio de música está temporalmente no disponible",
+      "generation_error_service_action": "Por favor, inténtalo de nuevo en un momento.",
+      "generation_error_timeout": "Tiempo de generación agotado",
+      "generation_error_title": "Generación fallida",
+      "new_generation": "Nueva generación",
+      "prompt_required": "Es necesario un prompt para generar",
+      "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+      "prompt_too_long": "El prompt es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+      "style_too_long": "El estilo musical es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+      "title_required": "Se necesita un título para la función Letra a Canción con IA",
+      "title_too_long": "El título es muy largo. Por favor, manténlo dentro de 80 caracteres.",
+      "try_again": "Intentar de nuevo"
+    },
+    "generation_failed": "La generación de música falló",
+    "generation_failed_retry": "La generación de música falló, inténtalo de nuevo",
+    "generation_progress": {
+      "default_music_title": "Música generada",
+      "music_ready_toast": "¡Tu música está lista!",
+      "progress_almost_done": "Casi terminado...",
+      "progress_composing": "Componiendo melodía...",
+      "progress_initializing": "Inicializando la generación de música...",
+      "progress_instruments": "Agregando instrumentos...",
+      "progress_masterpiece": "Creando tu obra maestra...",
+      "progress_preparing": "Preparando tu solicitud...",
+      "progress_ready": "¡Música generada con éxito!",
+      "progress_starting": "Iniciando..."
+    },
+    "generation_success": "¡Pista generada correctamente!",
+    "image_style_label": "Estilo Musical",
+    "image_style_placeholder": "Elige estilo...",
+    "image_uploaded": "Cargado: {filename}",
+    "instrumental_only": "Solo instrumental",
+    "login_required": "Por favor, inicia sesión para generar música",
+    "lyrics_btn": "Letras",
+    "lyrics_label": "Letras",
+    "male": "Masculino",
+    "max_images": "Puedes subir hasta 5 archivos",
+    "music_style_label": "Estilo Musical",
+    "music_styles": "Estilos musicales",
+    "music_styles_placeholder": "p. ej., orquestal, ambiental, con piano principal, tráiler, de cámara...",
+    "number_of_images_label": "Número de Variaciones",
+    "paywall_redirecting": "Redirigiendo a precios...",
+    "paywall_title": "No tienes suficientes créditos para continuar. Actualiza ahora y ahorra un 20% con la facturación anual.",
+    "placeholder_text": "Ingresa una indicación, selecciona un estilo y previsualiza el resultado de tu pista de AIVA Music aquí.",
+    "placeholder_title": "Tu pista generada aparecerá aquí",
+    "preview_processing_desc": "Por favor, espera mientras se prepara el arreglo y la mezcla...",
+    "preview_processing_tip": "Generación rápida en curso",
+    "preview_processing_title": "La IA está refinando tu composición...",
+    "progress_15s": "Quedan 15 segundos para completar...",
+    "progress_40s": "Quedan 40 segundos para completar...",
+    "progress_almost": "Casi terminado, por favor espera...",
+    "progress_creating": "La IA está produciendo tu pista...",
+    "progress_start": "La IA está interpretando tu prompt...",
+    "prompt": "Describe tu idea musical aquí",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "p. ej., 'piano y cuerdas cinematográficos para una escena reflexiva, crescendo lento, elevación emocional, textura orquestral elegante'",
+    "random": "Aleatorio",
+    "random_btn": "Aleatorio",
+    "remove_image": "Eliminar archivo",
+    "result_title": "Tu Pista de AIVA Music",
+    "sample_desc": "Tu vista previa de audio generado aparecerá aquí",
+    "sample_tip": "Reproduce la muestra para revisar la tensión, el ritmo y el flujo de la arreglación",
+    "sample_title": "Pista de muestra",
+    "seed_label": "Semilla",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Expansión Inteligente",
+    "song_title": "Título",
+    "song_title_placeholder": "Opcional: nombra tu pista",
+    "style_label": "Estilo Musical",
+    "style_placeholder": "Elige un género o dirección de composición musical...",
+    "style_weight": "Peso del estilo",
+    "style_weight_description": "Los valores más altos hacen que la orquestación y las indicaciones de estilo sean más evidentes",
+    "t2i_coming": "Próximamente llegarán más modos de creación de AIVA Music.",
+    "tab_edit": "Editar con Chat",
+    "tab_lyrics_to_music": "Letra a música con IA",
+    "tab_t2i": "Modo Texto a Música con IA",
+    "tab_text_to_music": "Texto a música con IA",
+    "tips_art_styles": "Usa frases como «AIVA AI para tensión cinematográfica» o «generador de música con IA AIVA AI para composición ambiental» cuando necesites un resultado más específico.",
+    "tips_composition": "Describe ascensos, pausas, crescendos, motivos o transiciones",
+    "tips_quality": "Agrega palabras como \"elegante\", \"melancólico\", \"majestuoso\" o \"minimalista\"",
+    "tips_specific": "Menciona la escena, la instrumentación, el movimiento y la dirección emocional",
+    "tips_title": "Consejos para obtener mejores resultados:",
+    "title": "Crea Música con AIVA Music",
+    "unknown_filename": "Desconocido",
+    "upload_image_alt": "Vista previa del archivo subido",
+    "upload_image_click_text": "Haz clic para subir o arrastra un archivo aquí",
+    "upload_image_formats": "Los formatos admitidos dependen de la herramienta seleccionada, máximo 5MB",
+    "upload_image_label": "Subir archivo",
+    "upload_image_required": "Por favor, sube un archivo de referencia",
+    "upload_success": "¡Archivo subido correctamente!",
+    "vocal_female": "Femenino",
+    "vocal_gender": "Género Vocal",
+    "vocal_label": "Voz",
+    "vocal_male": "Masculino",
+    "vocal_random": "Aleatorio"
+  },
+  "user": {
+    "admin_system": "Sistema de Administración",
+    "api_keys": "Claves de API",
+    "credits": "Créditos",
+    "my_orders": "Mis pedidos",
+    "sign_in": "Iniciar Sesión",
+    "sign_out": "Cerrar sesión",
+    "user_center": "Centro de usuario"
+  },
+  "x_highlights": {
+    "subtitle": "Descubre cómo los creadores hablan de indicaciones, flujos de trabajo de composición y experimentos de música con IA en X.",
+    "title": "AIVA AI en X"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "title": "無料AI歌詞生成 — フローを途切れさせない | producer ai",
+    "description": "制作の流れを止めずに、無料のAI歌詞生成で歌詞を作成。アイデアを説明するだけで、オリジナルのAメロ、サビ、ブリッジを数秒で生成します。登録は不要です。"
+  },
+  "header": {
+    "home": "ホーム",
+    "tools": "ツール"
+  },
+  "hero": {
+    "title": "無料AI歌詞生成 — フローを途切れさせない",
+    "description": "創作の勢いを保ちましょう。曲のアイデアを説明するだけで、producer aiのAIがオリジナルのAメロ、サビ、ブリッジを無料で書き上げ、スランプで良いアイデアを失うことはありません。"
+  },
+  "upload": {
+    "prompt_label": "曲のアイデアを説明",
+    "prompt_placeholder": "例：深夜の街歩きをテーマにした、ゆったりと流れるようなスムーズジャズ…",
+    "title_label": "曲名（任意）",
+    "title_placeholder": "曲名を入力",
+    "generate_btn": "歌詞を生成 (3 クレジット)",
+    "generating": "歌詞を書いています...",
+    "copy_all": "すべてコピー",
+    "copy": "コピー",
+    "copied": "コピーしました！",
+    "lyrics_label": "歌詞",
+    "generate_song_btn": "この歌詞で音楽を生成",
+    "error_prompt_required": "先に曲のアイデアを説明してください",
+    "error_insufficient_credits": "クレジットが不足しています",
+    "error_timeout": "生成がタイムアウトしました。もう一度お試しください。",
+    "error_network": "ネットワークエラーです。接続を確認してください。",
+    "result_title": "生成された歌詞",
+    "max_chars": "/200",
+    "more_settings": "詳細設定",
+    "less_settings": "設定を閉じる",
+    "mood_label": "ムード",
+    "structure_label": "構成",
+    "style_label": "スタイル",
+    "language_label": "言語",
+    "auto_option": "自動",
+    "example_lyrics": "歌詞例",
+    "mood_happy": "明るい",
+    "mood_sad": "悲しい",
+    "mood_energetic": "エネルギッシュ",
+    "mood_romantic": "ロマンチック",
+    "mood_melancholic": "メランコリック",
+    "mood_dark": "ダーク",
+    "mood_inspiring": "感動的",
+    "mood_dreamy": "夢のような",
+    "mood_aggressive": "アグレッシブ",
+    "structure_vc": "バース-コーラス",
+    "structure_vcb": "バース-コーラス-ブリッジ",
+    "structure_vo": "Verseのみ",
+    "structure_co": "Chorusのみ",
+    "structure_freeform": "自由形式",
+    "style_pop": "ポップ",
+    "style_rock": "ロック",
+    "style_hiphop": "ヒップホップ",
+    "style_rnb": "R&B",
+    "style_country": "カントリー",
+    "style_electronic": "エレクトロニック",
+    "style_jazz": "ジャズ",
+    "style_folk": "フォーク",
+    "style_classical": "クラシック",
+    "style_metal": "メタル",
+    "style_indie": "インディー",
+    "lang_english": "英語",
+    "lang_spanish": "スペイン語",
+    "lang_french": "フランス語",
+    "lang_german": "ドイツ語",
+    "lang_italian": "イタリア語",
+    "lang_portuguese": "ポルトガル語",
+    "lang_japanese": "日本語",
+    "lang_korean": "韓国語",
+    "lang_chinese": "中国語",
+    "api_errors": {
+      "sign_in_required": "音楽を生成する前にログインしてください",
+      "lyrics_required": "歌詞から音楽には歌詞が必要です",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。{maxLength}文字以内にしてください。",
+      "style_too_long": "音楽スタイルが長すぎます。{maxLength}文字以内にしてください。",
+      "title_too_long": "タイトルが長すぎます。{maxLength}文字以内にしてください。",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "provider_input_rejected": "音楽サービスがこのリクエストを拒否しました。プロンプトを編集してもう一度お試しください。",
+      "provider_insufficient_quota": "音楽サービスの容量が一時的に不足しています。クレジットは返還されました。",
+      "provider_rate_limited": "音楽サービスが混み合っています。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_unavailable": "音楽サービスは一時的に利用できません。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_bad_response": "音楽サービスから予期しない応答が返されました。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_auth_error": "音楽サービスは一時的に利用できません。後ほどお試しください。クレジットは返還されました。",
+      "provider_missing_task": "音楽サービスからタスク ID が返されませんでした。しばらくしてからお試しください。クレジットは返還されました。"
+    },
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "生成がタイムアウトしました",
+      "generation_error_service_action": "しばらくしてからもう一度お試しください。",
+      "generation_error_network": "ネットワーク接続に失敗しました",
+      "generation_error_retry_action": "入力を確認してもう一度お試しください。",
+      "generation_error_artist_name": "アーティスト名は拒否される可能性があります",
+      "generation_error_artist_name_action": "特定のアーティスト名ではなく、ジャンル、ムード、サウンドを説明してください。",
+      "generation_error_copyright": "著作権のある歌詞は拒否される可能性があります",
+      "generation_error_copyright_action": "オリジナルの歌詞を使用するか、生成前に歌詞を書き換えてください。",
+      "generation_error_moderation": "このリクエストは生成できませんでした",
+      "generation_error_moderation_action": "プロンプトを編集し、制限されたコンテンツや安全でないコンテンツを避けてください。",
+      "generation_error_service": "音楽サービスは一時的に利用できません",
+      "generation_error_audio_failed": "オーディオ生成に失敗しました",
+      "generation_error_audio_failed_action": "よりシンプルなスタイルで明確なプロンプトをお試しください。",
+      "generation_error_lyrics_empty": "歌詞がないか短すぎます",
+      "generation_error_lyrics_empty_action": "完全な歌詞を追加するか、インストゥルメンタルのみに切り替えてください。",
+      "generation_error_generic": "音楽の生成に失敗しました",
+      "copyright_block_title": "著作権のある歌詞を検出しました",
+      "copyright_block_desc": "生成前にオリジナルの歌詞を使用するか、テキストを書き換えてください。クレジットは消費されません。",
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。短くしてからもう一度お試しください。",
+      "style_too_long": "音楽スタイルが長すぎます。短くしてからもう一度お試しください。",
+      "title_too_long": "タイトルが長すぎます。80文字以内にしてください。",
+      "generation_error_provider_input": "音楽サービスがこのリクエストを拒否しました。",
+      "generation_error_provider_input_action": "プロンプトを編集し、制限された名前や著作権のある歌詞を避けてもう一度お試しください。",
+      "generation_error_provider_quota": "音楽サービスの容量が一時的に不足しています。",
+      "generation_error_provider_quota_action": "クレジットは返還されました。後ほどお試しください。",
+      "generation_error_rate_limited": "音楽サービスが混み合っています。",
+      "generation_error_rate_limited_action": "クレジットは返還されました。少し待ってからもう一度お試しください。",
+      "generation_error_provider_bad_response": "音楽サービスから予期しない応答が返されました。",
+      "generation_error_provider_bad_response_action": "クレジットは返還されました。しばらくしてからお試しください。"
+    },
+    "generation_progress": {
+      "progress_initializing": "音楽生成を初期化中...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "あなたの傑作を作成中...",
+      "progress_ready": "音楽の生成に成功しました！",
+      "progress_starting": "Starting...",
+      "progress_preparing": "リクエストを準備中...",
+      "music_ready_toast": "音楽の準備ができました！",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "how_it_works": {
+    "title": "無料AI歌詞が3ステップで完成",
+    "steps": {
+      "upload": {
+        "title": "アイデアを捉える",
+        "description": "曲のテーマを入力しましょう。感情、情景、すでにあるフレーズなど、何でも構いません。ジャンルとムードを選んで方向性を決めます。"
+      },
+      "style": {
+        "title": "AIがあなたの方向性に沿って生成",
+        "description": "producer aiのAIが、選んだスタイルと感情のトーンに沿った自然で滑らかなAメロ、サビ、ブリッジを生成し、あなたの勢いを止めません。"
+      },
+      "generate": {
+        "title": "見直して、そのまま前へ",
+        "description": "無料の歌詞を読み、一行を調整し、プロジェクトにコピーしたり、producer aiのジェネレーターに送ってフルトラックにしたりできます。すべて流れを止めずに。"
+      }
+    },
+    "description": "ストレスなく書き続けよう — producer aiがあなたのアイデアを瞬時に歌詞へ変えます。設定も待ち時間もありません。"
+  },
+  "features": {
+    "title": "producer aiの無料AI歌詞生成を使う理由",
+    "description": "ストレスなく歌詞を書ける — 無料で高速、創作の流れを保つために設計されています",
+    "features": {
+      "advanced_ai": {
+        "title": "思考から歌詞まで数秒",
+        "description": "アイデアが浮かんだ瞬間に捉えましょう。producer aiはどんなひらめきも、構造化されたAメロ、サビ、ブリッジへ瞬時に変換します。"
+      },
+      "vocal_synthesis": {
+        "title": "どんなジャンルでも自然な流れ",
+        "description": "ポップ、ロック、ヒップホップ、ジャズ、エレクトロニック、Lo-Fi、インディー — AIが選んだスタイルにふさわしい語彙とリズムで対応します。"
+      },
+      "audio_export": {
+        "title": "整理された明快な出力",
+        "description": "すべての歌詞には明確な[Verse]、[Chorus]、[Bridge]のラベルが付いており、再整形なしですぐ使える形に整えられています。"
+      },
+      "real_time": {
+        "title": "勢いを失わない",
+        "description": "サビで行き詰まったら？別バージョンを数秒で生成し、曲を前に進め続けられます。"
+      },
+      "collaborative": {
+        "title": "歌詞からフルトラックへシームレスに",
+        "description": "完成した歌詞をワンクリックでproducer aiの楽曲生成に送り、完成した楽曲を受け取れます。"
+      },
+      "commercial_license": {
+        "title": "歌詞はあなたのもの、権利もあなたのもの",
+        "description": "生成した歌詞は、商用リリース、ストリーミング、ライブパフォーマンスに利用できます。クレジット表記も制限も不要です。"
+      }
+    }
+  },
+  "faq": {
+    "title": "無料AI歌詞ジェネレーター FAQ",
+    "description": "producer aiのAIで歌詞を書くことについての簡単な回答",
+    "cta_title": "フローを始めよう",
+    "cta_description": "創作の勢いを保ちましょう。無料クレジットから始められ、中断はありません。",
+    "cta_button": "自由な流れで書く",
+    "stats": {
+      "gardens_designed": "記録されたアイデア",
+      "cities_served": "フローライター",
+      "design_time": "アイデアあたりの秒数",
+      "design_value": "1"
+    },
+    "questions": [
+      {
+        "question": "producer aiのAIは、あなたのフローを途切れさせずにどうやって歌詞を作るのですか？",
+        "answer": "曲のアイデア（テーマ、ムード、ストーリーなど）を入力するだけで、producer aiのAIが適切な構成・リズム・韻を備えたオリジナル歌詞を生成します。ジャンル、ムード、言語を選んで方向性を導きましょう。"
+      },
+      {
+        "question": "producer aiは本当に無料ですか？",
+        "answer": "はい。少量のクレジットで無料AI歌詞を生成できます。サブスクリプション、クレジットカード、必須登録は不要です。"
+      },
+      {
+        "question": "producer aiの違いは何ですか？",
+        "answer": "producer aiはスピードと勢いを重視して設計されています。インターフェースが邪魔をしないので、アイデアを捉え、繰り返し改良し、ストレスなく制作できます。"
+      },
+      {
+        "question": "歌詞は商用利用できますか？",
+        "answer": "はい、生成したすべての歌詞の完全な権利を所有します。商用リリース、ストリーミング、あらゆるプロジェクトでご利用いただけます。"
+      },
+      {
+        "question": "producer aiはどのジャンルに対応していますか？",
+        "answer": "ポップ、ロック、ヒップホップ、R&B、エレクトロニック、ジャズ、Lo-Fi、フォーク、クラシック、メタル、インディーなど、多数のジャンルに対応。それぞれムードと構成をコントロールできます。"
+      },
+      {
+        "question": "producer aiで最高の歌詞を生成するコツは？",
+        "answer": "自然に伝えましょう。「朝もやが晴れていく感覚を描いた、まろやかなアコースティックソング」のように書くと、キーワードの羅列よりもAIにうまく伝わります。"
+      },
+      {
+        "question": "無料のAI歌詞を完成した楽曲にできますか？",
+        "answer": "はい。生成された歌詞ごとにボタンがあり、その歌詞をproducer aiの楽曲ジェネレーターに送ると、ボーカル付きの完成したトラックを作成できます。"
+      }
+    ]
+  },
+  "sidebar": {
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "tools": "ツール",
+    "flow_music": "producer ai",
+    "email": "メール",
+    "ai_lyrics_generator": "AI歌詞ジェネレーター",
+    "ai_music_extender": "AI音楽延長ツール"
+  },
+  "powerful_features": {
+    "badge": "機能"
+  },
+  "featured_music_hub": {
+    "badge": "その他の音楽ツール",
+    "title": "さらにAI音楽ツールを探す",
+    "description": "ホームページに戻ることなく、専用の音楽モデルページを行き来して、さまざまな制作ワークフローを比較できます。",
+    "cards": {
+      "lyria-4": {
+        "description": "プロンプト主導の音楽生成で、素早いメロディ方向と洗練された下書きを作成。",
+        "label": "音楽モデル",
+        "cta": "Lyria 4を試す",
+        "ariaLabel": "Lyria 4を開く"
+      },
+      "suno-v6": {
+        "description": "歌詞やラフなアイデアから、ボーカル入りのフル曲ドラフトへ素早く移行。",
+        "label": "音楽モデル",
+        "cta": "Suno V6を試す",
+        "ariaLabel": "Suno V6を開く"
+      },
+      "producer-ai-music": {
+        "description": "歌詞中心の作曲、アレンジ案、編集可能な曲スケッチを探求。",
+        "label": "音楽モデル",
+        "cta": "Producer AI Musicを試す",
+        "ariaLabel": "Producer AI Musicを開く"
+      },
+      "minimax-music-3-0": {
+        "description": "明確な制作メモから、ポップ、シネマティック、クリエイター向けドラフトを素早く作成。",
+        "label": "音楽モデル",
+        "cta": "Minimax Music 3.0を試す",
+        "ariaLabel": "Minimax Music 3.0を開く"
+      },
+      "mureka-v9": {
+        "description": "フック、構成、商用向けの音楽キューをより速く試作。",
+        "label": "音楽モデル",
+        "cta": "Mureka V9を試す",
+        "ariaLabel": "Mureka V9を開く"
+      },
+      "mubert": {
+        "description": "クリエイターやプロダクトチーム向けに、BGMやループ向け音声を生成。",
+        "label": "音楽モデル",
+        "cta": "Mubertを試す",
+        "ariaLabel": "Mubertを開く"
+      },
+      "aiva-music": {
+        "description": "より強い感情の流れと作曲構造を持つサウンドトラック風ドラフトを作成。",
+        "label": "音楽モデル",
+        "cta": "AIVA Music を試す",
+        "ariaLabel": "AIVA Musicを開く"
+      },
+      "udio": {
+        "description": "柔軟なボーカル、セクション、幅広いジャンルでより完成度の高い曲アイデアを生成。",
+        "label": "音楽モデル",
+        "cta": "Udioを試す",
+        "ariaLabel": "Udioを開く"
+      }
+    }
+  }
+}

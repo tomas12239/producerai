@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "title": "無料AI楽曲延長ツール — シームレスな流れ | producer ai",
+    "description": "producer aiのシームレスなAI延長ツールで、楽曲を無料で延長。任意の音声をアップロードするだけで、完璧に流れにつながる自然な続きが生成されます。登録は不要です。"
+  },
+  "user": {
+    "sign_in": "ログイン",
+    "sign_out": "ログアウト",
+    "credits": "クレジット",
+    "api_keys": "APIキー",
+    "my_orders": "マイオーダー",
+    "user_center": "ユーザーセンター",
+    "admin_system": "管理システム"
+  },
+  "header": {
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "credits_remaining": "{count} クレジット",
+    "add_credits": "クレジットを追加",
+    "showcase": "ショーケース",
+    "free_credits": "無料クレジット",
+    "free_credits_tooltip_title": "無料クレジットを入手",
+    "free_credits_tooltip_desc": "ログインして {count} 無料クレジットを受け取り、AIで音楽拡張を始めましょう。",
+    "get_more_credits_title": "さらにクレジットを入手",
+    "get_more_credits_desc": "料金ページへ移動して新しいトラック拡張を続ける",
+    "claim_now": "今すぐ獲得",
+    "get_free_credits": "{count} クレジットを入手",
+    "for_free": "無料"
+  },
+  "sidebar": {
+    "upgrade_plan": "プランをアップグレード",
+    "save_discount": "20%オフ",
+    "upgrade_card_title": "プレミアムを利用可能に",
+    "upgrade_card_description": "より多くの拡張、書き出し、高度な音楽ツールを利用できます",
+    "upgrade_card_discount": "20%オフ",
+    "upgrade_card_button": "今すぐアップグレード",
+    "credits_card_title": "自分のクレジット",
+    "credits_remaining": "残り {count} クレジット",
+    "credits_card_description": "クレジットを追加して、音楽拡張を中断せず続けましょう",
+    "credits_card_button": "クレジットをさらに追加",
+    "home": "ホーム",
+    "my_creations": "マイクリエーション",
+    "tools": "ツール",
+    "flow_music": "producer ai",
+    "email": "メール",
+    "ai_lyrics_generator": "AI歌詞ジェネレーター",
+    "ai_music_extender": "AI音楽延長ツール"
+  },
+  "hero": {
+    "title": "無料AI楽曲延長ツール — シームレスな流れ",
+    "subtitle": "任意のトラックをアップロードして自然に延長",
+    "description": "任意の音声ファイルを無料でアップロードし、producer aiのAIに楽曲を延長させましょう。オリジナルから自然につながる新しいセクションを生成。まるで最初からそこにあったかのようなシームレスな続きが生まれます。"
+  },
+  "upload": {
+    "tab_upload": "音声をアップロード",
+    "tab_record": "マイミュージックから",
+    "dropzone_title": "ここに音声をドラッグ＆ドロップ",
+    "dropzone_desc": "MP3、WAV、その他の音声形式（最大2分）",
+    "dropzone_button": "音声ファイルを選択",
+    "upload_success": "音声をアップロードしました！",
+    "upload_failed": "アップロードに失敗しました。もう一度お試しください",
+    "file_too_large": "ファイルが大きすぎます。最大2分です。",
+    "file_type_error": "対応していない形式です。MP3、WAV、M4Aを使用してください。",
+    "music_name_label": "音楽名",
+    "music_name_placeholder": "例：私の拡張トラック",
+    "music_style_label": "ミュージックスタイル",
+    "music_style_placeholder": "例：電子要素のある明るいポップ",
+    "music_style_random": "ランダム",
+    "mood_label": "ムード",
+    "mood_auto": "自動",
+    "mood_energetic": "エネルギッシュ",
+    "mood_calm": "穏やか",
+    "mood_sad": "悲しい",
+    "mood_happy": "明るい",
+    "lyrics_label": "歌詞 / 説明",
+    "lyrics_placeholder": "拡張部分で欲しい内容を説明してください...",
+    "lyrics_random": "ランダム",
+    "instrumental_label": "インストのみ",
+    "model_label": "モデル",
+    "extend_button": "音楽を拡張",
+    "extend_button_loading": "拡張中...",
+    "advanced_title": "詳細設定",
+    "continue_at_label": "拡張開始位置（秒）",
+    "continue_at_placeholder": "自動",
+    "style_weight_label": "スタイル強度（0-1）",
+    "prompt_tip": "プロンプトはオリジナルにしてください。実在の曲名やアーティスト名、既存歌詞の貼り付けは避けてください。",
+    "credits_per_gen": "10クレジット",
+    "vocal_label": "ボーカル性別",
+    "vocal_random": "ランダム",
+    "vocal_male": "男性",
+    "vocal_female": "女性",
+    "generation_progress": {
+      "title_generating": "トラックを拡張中",
+      "title_result": "拡張されたトラック",
+      "tracks_generated": "{count, plural, one {# 曲の音楽を生成しました} other {# 曲の音楽を生成しました}}",
+      "track_name": "トラック {number}",
+      "track_description": "AI 生成音楽 {number}/{count}",
+      "download_all": "すべてダウンロード（{count} ファイル）",
+      "download_track": "{title} をダウンロード",
+      "download_success": "音楽のダウンロードを開始しました",
+      "download_error": "ダウンロードに失敗しました。もう一度お試しください",
+      "progress_initializing": "音楽生成を初期化中...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "あなたの傑作を作成中...",
+      "progress_ready": "音楽の生成に成功しました！",
+      "progress_starting": "Starting...",
+      "progress_preparing": "リクエストを準備中...",
+      "music_ready_toast": "音楽の準備ができました！",
+      "default_music_title": "Generated Music"
+    },
+    "api_errors": {
+      "sign_in_required": "音楽を生成する前にログインしてください",
+      "lyrics_required": "歌詞から音楽には歌詞が必要です",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。{maxLength}文字以内にしてください。",
+      "style_too_long": "音楽スタイルが長すぎます。{maxLength}文字以内にしてください。",
+      "title_too_long": "タイトルが長すぎます。{maxLength}文字以内にしてください。",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "provider_input_rejected": "音楽サービスがこのリクエストを拒否しました。プロンプトを編集してもう一度お試しください。",
+      "provider_insufficient_quota": "音楽サービスの容量が一時的に不足しています。クレジットは返還されました。",
+      "provider_rate_limited": "音楽サービスが混み合っています。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_unavailable": "音楽サービスは一時的に利用できません。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_bad_response": "音楽サービスから予期しない応答が返されました。しばらくしてからお試しください。クレジットは返還されました。",
+      "provider_auth_error": "音楽サービスは一時的に利用できません。後ほどお試しください。クレジットは返還されました。",
+      "provider_missing_task": "音楽サービスからタスク ID が返されませんでした。しばらくしてからお試しください。クレジットは返還されました。",
+      "audio_url_required": "先に音声ファイルをアップロードしてください。",
+      "db_record_failed": "タスクは作成されましたが、記録を保存できませんでした。クレジットは返還されました。もう一度お試しください。",
+      "audio_catalog_match": "この音声は公開済みの楽曲と一致しており、著作権上の理由で延長できません。クレジットは返還されました。"
+    },
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "生成がタイムアウトしました",
+      "generation_error_service_action": "しばらくしてからもう一度お試しください。",
+      "generation_error_network": "ネットワーク接続に失敗しました",
+      "generation_error_retry_action": "入力を確認してもう一度お試しください。",
+      "generation_error_artist_name": "アーティスト名は拒否される可能性があります",
+      "generation_error_artist_name_action": "特定のアーティスト名ではなく、ジャンル、ムード、サウンドを説明してください。",
+      "generation_error_copyright": "著作権のある歌詞は拒否される可能性があります",
+      "generation_error_copyright_action": "オリジナルの歌詞を使用するか、生成前に歌詞を書き換えてください。",
+      "generation_error_moderation": "このリクエストは生成できませんでした",
+      "generation_error_moderation_action": "プロンプトを編集し、制限されたコンテンツや安全でないコンテンツを避けてください。",
+      "generation_error_service": "音楽サービスは一時的に利用できません",
+      "generation_error_audio_failed": "オーディオ生成に失敗しました",
+      "generation_error_audio_failed_action": "よりシンプルなスタイルで明確なプロンプトをお試しください。",
+      "generation_error_lyrics_empty": "歌詞がないか短すぎます",
+      "generation_error_lyrics_empty_action": "完全な歌詞を追加するか、インストゥルメンタルのみに切り替えてください。",
+      "generation_error_generic": "音楽の生成に失敗しました",
+      "copyright_block_title": "著作権のある歌詞を検出しました",
+      "copyright_block_desc": "生成前にオリジナルの歌詞を使用するか、テキストを書き換えてください。クレジットは消費されません。",
+      "prompt_required": "楽曲作成にはプロンプトが必要です",
+      "prompt_required_in_custom_mode": "インストゥルメンタルのみが有効でない限り、歌詞が必要です。",
+      "title_required": "歌詞から音楽にはタイトルが必要です",
+      "prompt_too_long": "プロンプトが長すぎます。短くしてからもう一度お試しください。",
+      "style_too_long": "音楽スタイルが長すぎます。短くしてからもう一度お試しください。",
+      "title_too_long": "タイトルが長すぎます。80文字以内にしてください。",
+      "generation_error_provider_input": "音楽サービスがこのリクエストを拒否しました。",
+      "generation_error_provider_input_action": "プロンプトを編集し、制限された名前や著作権のある歌詞を避けてもう一度お試しください。",
+      "generation_error_provider_quota": "音楽サービスの容量が一時的に不足しています。",
+      "generation_error_provider_quota_action": "クレジットは返還されました。後ほどお試しください。",
+      "generation_error_rate_limited": "音楽サービスが混み合っています。",
+      "generation_error_rate_limited_action": "クレジットは返還されました。少し待ってからもう一度お試しください。",
+      "generation_error_provider_bad_response": "音楽サービスから予期しない応答が返されました。",
+      "generation_error_provider_bad_response_action": "クレジットは返還されました。しばらくしてからお試しください。"
+    }
+  },
+  "garden_styles": {
+    "title": "音楽拡張スタイル",
+    "description": "音声に合った延長スタイルを選びましょう。",
+    "styles": [
+      {
+        "name": "ポップ拡張",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "ロック拡張",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "電子リミックス",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "オーケストラ・リフト",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "ジャズフュージョン",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "アンビエント・ドリフト",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "ヒップホップ グルーヴ",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "アコースティックな温かさ",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "シームレスなAI楽曲延長の仕組み",
+    "steps": {
+      "upload": {
+        "title": "トラックをアップロード",
+        "description": "MP3、WAV、M4Aファイルから始めましょう。producer aiのAIが楽曲のテンポ、キー、構成を分析し、自然につながる続きを生成します。"
+      },
+      "style": {
+        "title": "次の方向性を選択",
+        "description": "スタイルを選び、ムードを設定し、ボーカルの好みを選んで、延長部分にどんな雰囲気を求めるかを入力します。"
+      },
+      "generate": {
+        "title": "シームレスな延長を生成",
+        "description": "AIがオリジナルから完璧につながる新しい素材で楽曲を延長します。プレビュー、調整、ダウンロードまで、すべて無料です。"
+      }
+    },
+    "description": "トラックをアップロードして方向性を設定すれば、producer aiのAIがあなたの作品を自然に延長します。無料で始められ、手間もかかりません。",
+    "subtitle": "使い方"
+  },
+  "popular_uses": {
+    "title": "自然な流れで無料で楽曲を延長する方法",
+    "description": "クリエイターはproducer aiのAIを使って、自然に感じられるシームレスな続きで楽曲を延長しています。",
+    "uses": {
+      "ecommerce": {
+        "title": "クリップからフル楽曲へ自然に展開",
+        "description": "フックやリフを完成したトラックへ延長。AIがオリジナルのアイデアから自然につながるセクションを構築します。"
+      },
+      "restoration": {
+        "title": "自然につながるセクションを追加",
+        "description": "イントロやブリッジが必要ですか？AIが、もともと曲の一部だったかのように感じられるセクションで楽曲を延長します。"
+      },
+      "tryon": {
+        "title": "自然なトランジションでリミックス",
+        "description": "トラックをアップロードして別のスタイルで延長。AIがトランジションをシームレスで自然なものにします。"
+      },
+      "background": {
+        "title": "楽曲をスムーズに延長",
+        "description": "インストゥルメンタルのループを不自然な切れ目のない長い楽曲へ延長。動画やポッドキャストに最適なスムーズな流れを実現します。"
+      },
+      "text_editing": {
+        "title": "下書きを自然なアレンジへ発展",
+        "description": "ラフなデモをアップロードすれば、AIが自然に流れるより豊かなアレンジへと延長します。"
+      },
+      "avatar": {
+        "title": "流れるようなコラボレーション",
+        "description": "AIで共作デモを延長し、自然につながるさまざまな方向性を試せます。"
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "producer ai AIエクステンダー デモトラック",
+    "description": "ポップ、ロック、エレクトロニック、アンビエントなど、producer ai AIでシームレスに延長したトラックをお聴きください。"
+  },
+  "powerful_features": {
+    "title": "producer ai 無料AI音楽エクステンダーを選ぶ理由",
+    "description": "短い音声を無料で自然に流れるトラックへ — 不自然なつなぎ目のないシームレスな続き",
+    "features": {
+      "advanced_ai": {
+        "title": "自然な流れの分析",
+        "description": "AIがキー、テンポ、コード構成、エネルギーカーブを分析し、オリジナルから自然につながる延長を生成します。"
+      },
+      "vocal_synthesis": {
+        "title": "流れを保つ楽曲延長",
+        "description": "ポップからアンビエントまで、AIが元のジャンルと雰囲気を保つため、延長部分は1曲の音楽のように自然につながります。"
+      },
+      "audio_export": {
+        "title": "複数の自然なバージョンを生成",
+        "description": "1回のアップロードから無料で複数の延長を生成。それぞれがオリジナルからどうつながるかを比較し、最も自然なものを選べます。"
+      },
+      "real_time": {
+        "title": "高速でスムーズなワークフロー",
+        "description": "音声を素早く処理し、創作の勢いを途切れさせずに繰り返し試せます — ほとんどの延長は90秒以内。"
+      },
+      "collaborative": {
+        "title": "創造的な流れの探求",
+        "description": "新しい方向へ延長し、出発点から自然に流れる音楽の道筋を見つけましょう。"
+      },
+      "commercial_license": {
+        "title": "シームレスな出力品質",
+        "description": "延長されたトラックはプロ品質の音質を維持し、デモ、スタジオ作業、流れるようなコンテンツ制作に適しています。"
+      }
+    }
+  },
+  "transformations": {
+    "badge": "無料フローエクステンダー",
+    "title": "AI楽曲延長を自然な流れで無料に",
+    "description": "producer ai AIエクステンダーはシームレスな続きを生成します。クリエイターが自然にトラックを延長する方法をご紹介します。",
+    "cta_title": "シームレスな延長を無料で始める",
+    "cta_description": "トラックをアップロードして、AIに音楽を自然な流れで延長させましょう。",
+    "examples": [
+      {
+        "title": "フックから1曲全体へ自然につなぐ",
+        "style": "フックからフルトラックへ",
+        "description": "強いリフはあるけれどアレンジがない？AIがフックを自然に流れる1曲へと延長します。"
+      },
+      {
+        "title": "スムーズなイントロとアウトロを追加",
+        "style": "ジャンル適応",
+        "description": "自然に流れるイントロやアウトロが必要ですか？AIがシームレスにつながるセクションを生成します。"
+      },
+      {
+        "title": "自然なトランジションでリミックス",
+        "style": "バージョン探索",
+        "description": "トラックをアップロードし、スムーズで自然なつなぎ目で別のスタイルに延長できます。"
+      },
+      {
+        "title": "流れるようなアンビエント作品を作成",
+        "style": "アンビエント拡張",
+        "description": "インストゥルメンタルのループを、最初から最後までスムーズに流れる長尺の作品へ延長します。"
+      },
+      {
+        "title": "流れの方向性を比較",
+        "style": "バージョン探索",
+        "description": "無料で複数のバージョンを生成し、それぞれがオリジナルからどうつながるかを比較。最も自然なものを選びましょう。"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "クリエイターが語る producer ai AIエクステンダー",
+    "description": "ミュージシャンが、producer ai AIで無料かつシームレスに曲の続きを作る方法を語ります。",
+    "reviews": [
+      {
+        "name": "David Kim",
+        "location": "音楽プロデューサー",
+        "quote": "15秒のギターリフがありました。producer aiがそれをとても自然に1曲へ延長してくれて、どこがオリジナルの終わりでどこからAIなのか分からないほど。午後まるごと節約できました。"
+      },
+      {
+        "name": "Rachel Adams",
+        "location": "動画クリエイター",
+        "quote": "動画には自然に流れるBGMが必要でした。ループをアップロードすると、producer aiがシームレスに2分へ延長してくれました。"
+      },
+      {
+        "name": "Marcus Chen",
+        "location": "ポッドキャストプロデューサー",
+        "quote": "イントロが短すぎました。録り直す代わりに、producer aiで自然に延長。最初からその長さだったかのように聞こえます。"
+      },
+      {
+        "name": "Elena Torres",
+        "location": "インディーズアーティスト",
+        "quote": "デモを録ったけれどブリッジが思いつきませんでした。producer aiが3つのシームレスな延長を提案し、そのうち1つがアルバムの最終版になりました。"
+      },
+      {
+        "name": "James Wilson",
+        "location": "ゲーム開発者",
+        "quote": "ゲーム音楽はどんな長さでもスムーズに流れる必要があります。producer aiは毎回、自然なトランジションでループを延長してくれます。"
+      },
+      {
+        "name": "Sofia Martinez",
+        "location": "フリーランス作曲家",
+        "quote": "クライアントはつながって聞こえる長いバージョンを求めます。producer aiで延長すればシームレスな仕上がり、プロジェクトごとに何時間も節約できます。"
+      }
+    ]
+  },
+  "faq": {
+    "title": "無料AI Music Extender FAQ",
+    "description": "producer ai AIによるシームレスな音楽延長に関するよくある質問。",
+    "cta_title": "シームレスな延長を無料で始めませんか？",
+    "cta_description": "トラックをアップロードして、AIにシームレスな続きを作らせましょう。無料クレジットで開始できます。",
+    "cta_button": "無料で延長を始める",
+    "stats": {
+      "gardens_designed": "シームレス延長",
+      "cities_served": "利用クリエイター",
+      "design_time": "延長あたりの秒数"
+    },
+    "questions": [
+      {
+        "question": "producer aiはどうやってシームレスな曲の続きを生成するのですか？",
+        "answer": "トラックをアップロードすると、AIがキー、テンポ、エネルギーカーブを分析します。オリジナルから自然に流れる新しい素材を生成するので、不自然なつなぎ目はありません。"
+      },
+      {
+        "question": "producer aiのエクステンダーは本当に無料ですか？",
+        "answer": "はい。わずかなクレジットで、無料でシームレスに音楽を延長できます — サブスクリプションもクレジットカードも不要です。"
+      },
+      {
+        "question": "producer aiの違いは何ですか？",
+        "answer": "producer aiは自然なトランジションにこだわります。すべての延長は、ループや継ぎ接ぎではなく、1曲の音楽として感じられるように設計されています。"
+      },
+      {
+        "question": "どのくらい時間がかかりますか？",
+        "answer": "ほとんどの延長は30〜90秒で完了します。"
+      },
+      {
+        "question": "どんな操作ができますか？",
+        "answer": "スタイル、ムード、ボーカルの好みを設定し、希望する内容を記述してください。純粋にインストゥルメンタルな楽曲を延長する場合は「インストゥルメンタルのみ」をオンにしてください。"
+      },
+      {
+        "question": "対応形式は？",
+        "answer": "2分以内のMP3、WAV、M4Aファイルに対応しています。"
+      },
+      {
+        "question": "拡張トラックを商用利用できますか？",
+        "answer": "利用権はプランによって異なります。商用利用の前に最新の規約をご確認ください。"
+      }
+    ]
+  },
+  "footer": {
+    "brand_description": "無料 AI 音楽エクステンダー — producer ai AI で楽曲や音声をシームレスに延長。",
+    "copyright": "© 2025 • producer ai 無断複写・転載を禁じます。",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "blog": "ブログ"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "try_again": "Try Again",
+    "success": "成功！",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "download": "ダウンロード",
+    "upload": "アップロード",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる"
+  }
+}

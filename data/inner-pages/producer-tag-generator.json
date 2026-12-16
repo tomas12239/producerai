@@ -1,0 +1,275 @@
+{
+  "slug": "producer-tag-generator",
+  "route": "/tools/producer-tag-generator",
+  "ogImage": "/og-producer-tag-generator.jpg",
+  "metaTitle": "AI Producer Tag Generator – Free Beat Tags & DJ Drops",
+  "metaDescription": "Create custom vocal beat tags, DJ drops, and podcast intros in seconds. Try our free AI producer tag generator with male or female voices and MP3 export.",
+  "eyebrow": "Beatmaker Audio Signature Studio",
+  "h1": "AI Producer Tag Generator Online",
+  "heroLead": "Type your producer alias or catchphrase and generate crisp vocal beat tags, DJ drops, and podcast signatures right in your browser without studio fees.",
+  "trustBadges": [
+    "10 Free Starter Credits",
+    "Male & Female Vocal Styles",
+    "Ready-to-Mix MP3 Export",
+    "Commercial Rights on Paid Plans"
+  ],
+  "defaultPrompt": "Clean whispered female vocal producer tag saying 'Maya made this beat' over a sparse atmospheric riser, dry studio vocal clarity, short 3-second intro drop",
+  "splitIntro": {
+    "heading": "Why Our Producer Tag Generator Beats Generic Stock Loops",
+    "lead": "Listeners recognize a memorable vocal stamp within two seconds—before the snare even hits.",
+    "paragraphs": [
+      "Independent hip hop beatmakers often recycle overused sample-pack drops or wait days for freelance voice actors to deliver a single phrase. Switching to an ai producer tag generator lets you audition breathy whispers, warm announcer lines, and radio-filtered stingers in one browser session.",
+      "Because Producer AI renders rhythmic vocal phrasing with subtle ambience instead of stiff ai producer tag text to speech cadence, your tag sits cleanly inside trap beat intros, boom-bap loops, and club mixes.",
+      "Whether your beats call for a hushed female producer tag or an authoritative deep male voice, you can compare two takes per run and dial in tone before opening your DAW."
+    ],
+    "statsTitle": "Studio Tag Output Specs",
+    "stats": [
+      { "label": "Credits per Run", "value": "10 credits (2 takes)" },
+      { "label": "Ideal Phrase Length", "value": "2 – 5 spoken words" },
+      { "label": "Export Format", "value": "Downloadable MP3" },
+      { "label": "High-Pass Mix Tip", "value": "140 – 180 Hz roll-off" }
+    ]
+  },
+  "visuals": [
+    {
+      "src": "/imgs/pages/producer-tag-trap-wave.webp",
+      "alt": "High-pass EQ curve at 160 Hz for clean vocal producer tags above 808 sub bass",
+      "caption": "Trap & Drill EQ Target — Keep vocals crisp above heavy 808s"
+    },
+    {
+      "src": "/imgs/pages/producer-tag-dj-drop.webp",
+      "alt": "Stereo 1/4-note ping-pong delay meter setup for DJ drops and radio tags",
+      "caption": "Club DJ Drop Routing — Tempo-synced stereo echo tails"
+    },
+    {
+      "src": "/imgs/pages/producer-tag-daw-grid.webp",
+      "alt": "DAW arrangement bar grid showing producer tag placement at bar 8 and bar 32",
+      "caption": "Beat Protection Grid — Place tags before drum entry and hook"
+    }
+  ],
+  "recipesSection": {
+    "heading": "Beat Tag & DJ Drop Showcase: 6 Prompt Recipes",
+    "intro": "Click any card below to load the prompt straight into the studio above, swap in your own producer name, and compare two vocal variations per run.",
+    "items": [
+      {
+        "voice": "Whispered Female",
+        "title": "Dark Trap Beat Tag",
+        "style": "Hip Hop",
+        "prompt": "Clean whispered female vocal producer tag saying 'Nova made this beat' over a subtle dark atmospheric riser, minimal reverb, crisp studio vocal presence",
+        "bestFor": "Trap, drill, and late-night R&B beat leases"
+      },
+      {
+        "voice": "Deep Male",
+        "title": "Club & Mixtape DJ Drop",
+        "style": "Electronic",
+        "prompt": "Authoritative deep male announcer voice saying 'You are now rocking with DJ Vance', tight stereo slapback delay, energetic club intro drop",
+        "bestFor": "Live DJ transitions, mixtapes, and Twitch streams"
+      },
+      {
+        "voice": "Lo-Fi Radio Filter",
+        "title": "Vintage Boom-Bap Stamp",
+        "style": "Hip Hop",
+        "prompt": "Warm retro telephone-filtered voice saying 'Kairo on the boards' with subtle vinyl crackle and short tape echo tail, crisp boom-bap beat intro",
+        "bestFor": "Boom-bap, jazz-hop, and chill study beat packs"
+      },
+      {
+        "voice": "Melodic Sung",
+        "title": "R&B & Afro-Pop Signature",
+        "style": "R&B",
+        "prompt": "Smooth airy R&B female vocal riff singing 'Produced by Sola' with soft lush harmony tail and clean modern pop sheen",
+        "bestFor": "Afrobeats, pop demos, and melodic type-beat channels"
+      },
+      {
+        "voice": "Bright Spoken",
+        "title": "YouTube Channel Bumper",
+        "style": "Pop",
+        "prompt": "Upbeat crisp studio voice saying 'Sound by Drift Studio' over a short sparkling synth chime, clean podcast and YouTube intro stinger",
+        "bestFor": "YouTube channel bumpers, beat stores, and tutorials"
+      },
+      {
+        "voice": "Glitch Vocoder",
+        "title": "Hyperpop & EDM ID Tag",
+        "style": "Electronic",
+        "prompt": "Crisp futuristic vocoder voice saying 'Vex in the lab' with tight glitch stutter and clean dry ending for fast electronic drops",
+        "bestFor": "EDM sets, hyperpop instrumentals, and gaming intros"
+      }
+    ]
+  },
+  "stepsSection": {
+    "heading": "How to Make a Producer Tag With Our Producer Tag Generator",
+    "intro": "Go from raw alias to a DAW-ready vocal signature in three straightforward moves using the live studio above.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Write a Tight 2–5 Word Catchphrase",
+        "detail": "Enter your exact producer name in quotation marks inside the Prompt box, specify voice tone (such as whispered female or authoritative announcer), and pick a matching Music Style pill."
+      },
+      {
+        "num": "02",
+        "title": "Pick Vocal Gender & Generate Two Takes",
+        "detail": "Select Male, Female, or Random under Vocal Gender so the producer tag maker matches your sonic brand. Every 10-credit run returns two variations to audition side by side."
+      },
+      {
+        "num": "03",
+        "title": "Export MP3 & Place Before the Drum Drop",
+        "detail": "Download your cleanest producer tag mp3 on any paid plan, trim 1.5–3 seconds on a dedicated vocal bus in FL Studio or Ableton, apply a 160 Hz high-pass cut, and drop it right before bar 9."
+      }
+    ]
+  },
+  "checklistSection": {
+    "heading": "What You Can Build With an AI Producer Tag Maker",
+    "intro": "Designed for working beatmakers, DJs, and creators who want fast iteration without studio bottlenecks.",
+    "items": [
+      {
+        "title": "Custom Beat Store Watermarks",
+        "detail": "Stamp BeatStars, Airbit, and YouTube type-beat uploads so unpaid rips stay unmistakably tied to your catalog."
+      },
+      {
+        "title": "Female Producer Tag Whispers",
+        "detail": "Generate breathy studio-style female vocal drops tailored for melodic trap, drill, and contemporary R&B."
+      },
+      {
+        "title": "High-Impact DJ Drop Maker Runs",
+        "detail": "Create hype vocal drops and radio sweepers for live club sets, festival transitions, and mixtape hosts."
+      },
+      {
+        "title": "Podcast Intro Signature Stingers",
+        "detail": "Produce short spoken channel IDs and episode transition bumpers that establish instant audio recall."
+      },
+      {
+        "title": "YouTube Channel Bumper IDs",
+        "detail": "Pair a two-second sonic stamp with your logo reveal so viewers recognize your brand even while scrolling."
+      },
+      {
+        "title": "Fast Alias & Catchphrase Testing",
+        "detail": "Try the producer tag generator free with 10 starter credits to test three phrasing ideas before settling on a final brand line."
+      }
+    ]
+  },
+  "scopeSection": {
+    "heading": "Producer Tag Generator Capabilities vs. Honest Boundaries",
+    "intro": "Clear expectations save mixing time. Here is what the browser studio handles well today—and what it does not claim to do.",
+    "inScopeTitle": "Included in Producer AI Studio",
+    "inScope": [
+      "Browser-based producer tag maker online with zero DAW plugin installation required.",
+      "Text-to-music and custom lyrics modes with selectable Male, Female, or Random vocal styles.",
+      "Downloadable producer tag generator mp3 files plus private mode on Lite, Pro, and Credit Packs.",
+      "Royalty-free commercial usage rights on paid tiers for beat leases, YouTube channels, and client drops."
+    ],
+    "outScopeTitle": "Honest Current Boundaries",
+    "outScope": [
+      "No celebrity or real-artist voice cloning—deceptive impersonation is strictly prohibited.",
+      "Output is full-mix stereo MP3 rather than dry lossless WAV or separated vocal stems (trim short intros in your DAW).",
+      "Free starter credits (10 credits) are for non-commercial evaluation and do not include MP3 downloads.",
+      "Exact pronunciation of unusual acronyms can take 1–2 phonetic spelling tweaks (e.g., writing 'Kay-Row' for 'KRO')."
+    ]
+  },
+  "personasSection": {
+    "heading": "Who Uses Custom Beat Tags for Hip Hop Beats and Podcasts",
+    "items": [
+      {
+        "badge": "Type-Beat Seller",
+        "role": "Independent Trap & Drill Producer",
+        "scenario": "Uploads four instrumentals per week to YouTube and BeatStars and needs a recognizable vocal mark before the first 808 hits.",
+        "outcome": "Generated a 2-second whispered vocal tag in three runs, high-passed it at 160 Hz, and reused it across 40+ beat previews.",
+        "takeaway": "Eliminated uncredited beat rips while keeping intros clean and rhythmic."
+      },
+      {
+        "badge": "Club & Radio DJ",
+        "role": "Weekend Mixshow Host",
+        "scenario": "Needed fresh holiday and venue-specific drops every Friday without paying per-line studio talent fees.",
+        "outcome": "Uses deep male announcer prompts inside the beat tag maker to produce tailored station IDs in under five minutes.",
+        "takeaway": "Keeps live transitions branded for every guest slot and stream."
+      },
+      {
+        "badge": "Creator Brand",
+        "role": "Weekly Tech Podcast Producer",
+        "scenario": "Wanted a cohesive podcast intro signature and short transition stinger matching an existing lo-fi theme bed.",
+        "outcome": "Matched tempo and warm vinyl tone in one studio session and exported clean MP3 cues on a $20 non-expiring credit pack.",
+        "takeaway": "Gave every episode a consistent sonic identity without monthly overhead."
+      }
+    ]
+  },
+  "reviewsSection": {
+    "heading": "What Beatmakers Say About Our Producer Tag Audio Output",
+    "intro": "Representative workflow feedback from independent beatmakers, DJs, and creators using Producer AI tags.",
+    "items": [
+      {
+        "name": "Devon R.",
+        "role": "FL Studio Beatmaker · Atlanta",
+        "tag": "Trap Beat Tag",
+        "quote": "Phonetic spelling nailed my producer alias on the second run. A quick 160 Hz cut and 1/4-note delay in FL Studio made it sit right inside my beat intros."
+      },
+      {
+        "name": "Camila M.",
+        "role": "YouTube Type-Beat Creator",
+        "tag": "Female Vocal Tag",
+        "quote": "Using the producer tag generator female preset gave me an airy whisper drop that fits melodic R&B instrumentals far better than generic robotic TTS."
+      },
+      {
+        "name": "Tariq K.",
+        "role": "Twitch DJ & Podcaster",
+        "tag": "DJ Drop & Bumper",
+        "quote": "I picked up a one-time $20 credit pack because I only refresh my stream drops once a quarter. The producer tag audio cuts straight through club mixes."
+      }
+    ]
+  },
+  "faqSection": {
+    "heading": "Producer Tag Generator FAQ: Voices, MP3 Exports & Rights",
+    "items": [
+      {
+        "q": "Can I try the producer tag generator free before upgrading?",
+        "a": "Yes. New accounts start with 10 free credits—enough for one generation yielding two vocal variations so you can test phrasing and voice tone before choosing a Lite, Pro, or one-time Credit Pack."
+      },
+      {
+        "q": "How do I get a clean female producer tag or deep male voice?",
+        "a": "Select Female or Male in the Vocal Gender selector above and describe the delivery explicitly in your prompt (for example, 'breathy whispered female voice' or 'deep radio announcer voice') while enclosing your alias in quotation marks."
+      },
+      {
+        "q": "How do I download my producer tag as an MP3 for FL Studio or Ableton?",
+        "a": "Any paid subscription (Lite or Pro) or one-time Credit Pack enables direct MP3 downloads. Drag the MP3 into your DAW, trim around the 1.5–3 second vocal phrase, apply a short 10 ms fade, and high-pass around 160 Hz."
+      },
+      {
+        "q": "Can I use my AI producer tag voice on beats I sell or monetize on YouTube?",
+        "a": "Yes, provided the tag was generated under an active paid plan or Credit Pack. Paid tiers include a royalty-free commercial license covering BeatStars leases, YouTube uploads, and client work."
+      },
+      {
+        "q": "Why does my alias sometimes pronounce slightly differently across takes?",
+        "a": "Unusual spellings, numbers, or acronyms can be interpreted multiple ways by AI vocal models. Write your alias phonetically (for example, 'Zee-Ro' instead of 'ZRO') and keep phrases between two and five words for the sharpest diction."
+      },
+      {
+        "q": "Does Producer AI export isolated acapella WAV stems for tags?",
+        "a": "Not currently. Producer AI exports stereo MP3 files. To keep your tag easy to isolate, include phrases like 'minimal sparse riser, dry vocal focus' in your prompt so the voice stands cleanly apart from background texture."
+      }
+    ]
+  },
+  "relatedTools": [
+    {
+      "badge": "Scene Guide",
+      "title": "AI Music for YouTube Videos",
+      "description": "Pair your channel tag with custom royalty-free background tracks and vlog underscores.",
+      "href": "/use-cases/youtube-music",
+      "cta": "Explore YouTube Music →"
+    },
+    {
+      "badge": "Lyrics Tool",
+      "title": "Free AI Lyrics Generator",
+      "description": "Draft tight hooks, verses, and rhythmic tag catchphrases before opening the audio studio.",
+      "href": "/tools/ai-lyrics-generator",
+      "cta": "Open Lyrics Generator →"
+    },
+    {
+      "badge": "Licensing",
+      "title": "Commercial License & Rights",
+      "description": "Verify exact monetization rules for BeatStars leases, YouTube channels, and client drops.",
+      "href": "/commercial-license",
+      "cta": "Read License Matrix →"
+    }
+  ],
+  "notice": {
+    "title": "Independent Studio Disclosure & Originality Policy",
+    "body": "Producer AI (www.producerai.art) is an independent AI music platform not affiliated with Google, Google Labs (producer.ai), or Suno. Please only generate original producer names and catchphrases—voice cloning of real artists is prohibited.",
+    "ctaLabel": "Read Commercial License",
+    "ctaHref": "/commercial-license"
+  }
+}

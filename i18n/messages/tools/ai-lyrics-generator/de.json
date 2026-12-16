@@ -1,0 +1,298 @@
+{
+  "faq": {
+    "cta_button": "Schreiben Sie im freien Fluss",
+    "cta_description": "Halten Sie Ihren kreativen Flow aufrecht. Beginnen Sie mit kostenlosen Credits – keine Unterbrechungen.",
+    "cta_title": "Starte deinen Flow",
+    "description": "Kurze Antworten zum Erstellen von Songtexten mit producer ai AI",
+    "questions": [
+      {
+        "answer": "Beschreiben Sie Ihre Songidee – Thema, Stimmung oder Geschichte – und die KI von producer ai erstellt originalgetreue Liedtexte mit korrekter Struktur, Rhythmus und Reim. Wählen Sie Genre, Stimmung und Sprache, um die Richtung zu bestimmen.",
+        "question": "Wie erstellt producer ai's AI Songtexte, ohne deinen kreativen Flow zu unterbrechen?"
+      },
+      {
+        "answer": "Ja. Beginnen Sie mit der Generierung kostenloser KI-Songtexte mit nur wenigen Guthaben – kein Abonnement, keine Kreditkarte und keine Anmeldung erforderlich.",
+        "question": "Ist producer ai wirklich kostenlos?"
+      },
+      {
+        "answer": "producer ai wurde für Geschwindigkeit und kreativen Schwung entwickelt. Die Oberfläche stört nicht, sodass du Ideen festhalten, überarbeiten und produzieren kannst – ohne jegliche Reibung.",
+        "question": "Wie unterscheidet sich producer ai?"
+      },
+      {
+        "answer": "Ja, Sie besitzen die vollen Rechte an jedem von Ihnen generierten Liedtext. Nutzen Sie ihn in kommerziellen Veröffentlichungen, Streaming-Diensten oder jedem beliebigen Projekt.",
+        "question": "Darf ich die Songtexte kommerziell nutzen?"
+      },
+      {
+        "answer": "Pop, Rock, Hip Hop, R&B, Elektronik, Jazz, Lo-Fi, Folk, Klassik, Metal, Indie und mehr – mit Stimmungs- und Struktursteuerungen für jedes Genre.",
+        "question": "Welche Genres unterstützt producer ai?"
+      },
+      {
+        "answer": "Halten Sie es natürlich. 'Ein ruhiges, gemächtes Akustiklied über das Gefühl, dass morgens der Nebel aufzieht' fließt besser durch die KI als eine Liste von Stichwörtern.",
+        "question": "Wie erhalte ich die besten Songtexte mit producer ai?"
+      },
+      {
+        "answer": "Ja. Jeder generierte Liedtext hat einen Button, der Ihre Worte an den producer ai Song-Generator sendet und so einen vollständigen Track mit Gesang erstellt.",
+        "question": "Kann ich meine kostenlosen KI-Songtexte zu einem vollständigen Lied umwandeln?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Flow-Schriftsteller",
+      "design_time": "Sekunden pro Idee",
+      "design_value": "1",
+      "gardens_designed": "Ideen festgehalten"
+    },
+    "title": "FAQ zum kostenlosen KI-Songtext-Generator"
+  },
+  "featured_music_hub": {
+    "badge": "Weitere Musik-Tools",
+    "cards": {
+      "aiva-music": {
+        "ariaLabel": "AIVA Music öffnen",
+        "cta": "Probieren Sie AIVA Music aus",
+        "description": "Erstellen Sie Soundtrack-ähnliche Entwürfe mit stärkeren emotionalen Bögen und durchdachter Struktur.",
+        "label": "Musikmodell"
+      },
+      "lyria-4": {
+        "ariaLabel": "Lyria 4 öffnen",
+        "cta": "Probieren Sie Lyria 4 aus",
+        "description": "Prompt-gesteuerte Musikgenerierung für schnelle melodische Ausrichtung und verfeinerte Entwürfe.",
+        "label": "Musikmodell"
+      },
+      "minimax-music-3-0": {
+        "ariaLabel": "Minimax Music 3.0 öffnen",
+        "cta": "Probieren Sie Minimax Music 3.0 aus",
+        "description": "Erstellen Sie schnelle Pop-, kinematische und creator-taugliche Songentwürfe anhand klarer Producer-Hinweise.",
+        "label": "Musikmodell"
+      },
+      "mubert": {
+        "ariaLabel": "Mubert öffnen",
+        "cta": "Probier Mubert aus",
+        "description": "Erstelle Hintergrundmusik und loop-optimierte Audio-Dateien für Content-Ersteller und Produktteams.",
+        "label": "Musikmodell"
+      },
+      "mureka-v9": {
+        "ariaLabel": "Mureka V9 öffnen",
+        "cta": "Probieren Sie Mureka V9 aus",
+        "description": "Probieren Sie schnellere Song-Ideenfindung für Hooks, Struktur und mehr kommerzielle Musik-Anspielungen aus.",
+        "label": "Musikmodell"
+      },
+      "producer-ai-music": {
+        "ariaLabel": "Producer AI Music öffnen",
+        "cta": "Probieren Sie Producer AI Music aus",
+        "description": "Entdecken Sie songwriting mit Fokus auf Liedtexte, Arrangementsideen und bearbeitbare Songskizzen.",
+        "label": "Musikmodell"
+      },
+      "suno-v6": {
+        "ariaLabel": "Suno V6 öffnen",
+        "cta": "Probier Suno V6 aus",
+        "description": "Wandeln Sie Liedtexte oder eine rohe Idee schnell zu vollständigen Songentwürfen mit Gesang um.",
+        "label": "Musikmodell"
+      },
+      "udio": {
+        "ariaLabel": "Udio öffnen",
+        "cta": "Udio ausprobieren",
+        "description": "Erstelle detailliertere Songideen mit flexiblen Vocals, Songabschnitten und verschiedenen Genres.",
+        "label": "Musikmodell"
+      }
+    },
+    "description": "Wechseln Sie zwischen dedizierten Musikmodell-Seiten und vergleichen Sie verschiedene Erstellungsworkflows, ohne zur Startseite zurückzukehren.",
+    "title": "Weitere KI-Musiktools entdecken"
+  },
+  "features": {
+    "description": "Erstellen Sie Liedtexte reibungslos – kostenlos, schnell und darauf ausgelegt, Ihren kreativen Fluss aufrechtzuerhalten.",
+    "features": {
+      "advanced_ai": {
+        "description": "Fangen Sie Ideen auf, sobald sie auftauchen. producer ai verwandelt jeden Funken sofort in vollständige, strukturierte Strophen, Refrains und Brücken.",
+        "title": "Von der Idee zu Liedtexten in Sekunden"
+      },
+      "audio_export": {
+        "description": "Jeder Liedtext kommt mit klaren [Verse], [Chorus], [Bridge] Kennzeichnungen – strukturiert und sofort nutzbar ohne Neuformatierung.",
+        "title": "Saubere, strukturierte Ausgabe"
+      },
+      "collaborative": {
+        "description": "Senden Sie Ihre fertigen Liedtexte mit einem Klick an den producer ai KI-Song-Generator und erhalten Sie eine vollständige Produktion zurück.",
+        "title": "Nahtlos von Songtext zu vollständigem Track"
+      },
+      "commercial_license": {
+        "description": "Nutzen Sie Ihre generierten Liedtexte in kommerziellen Veröffentlichungen, Streaming-Diensten oder Auftritten. Keine Namensnennung erforderlich, keine Einschränkungen.",
+        "title": "Ihre Liedtexte, Ihre Rechte"
+      },
+      "real_time": {
+        "description": "Stehen Sie bei einem Refrain fest? Generieren Sie in Sekunden alternative Versionen und setzen Sie die Songerstellung fort.",
+        "title": "Verliere niemals deinen Schwung"
+      },
+      "vocal_synthesis": {
+        "description": "Pop, Rock, Hip Hop, Jazz, Electronic, Lo-Fi, Indie – die KI passt sich Ihrem gewählten Stil mit passendem Vokabular und Rhythmus an.",
+        "title": "Natürlicher Fluss in jedem Genre"
+      }
+    },
+    "title": "Warum den producer ai KI-Songtext-Generator kostenlos nutzen?"
+  },
+  "header": {
+    "home": "Startseite",
+    "tools": "Werkzeuge"
+  },
+  "hero": {
+    "description": "Halten Sie Ihr kreatives Tempo aufrecht. Beschreiben Sie Ihre Liedidee und producer ai erstellt kostenlos originale Strophen, Refrains und Brücken – so verlieren Sie nie einen guten Gedanken an Schreibblockaden.",
+    "title": "Kostenloser KI-Songtext-Generator – Bleiben Sie im Flow"
+  },
+  "how_it_works": {
+    "description": "Schreiben Sie ohne Hemmungen weiter – producer ai wandelt Ihre Ideen sofort in Songtexte um. Keine Einrichtung, keine Verzögerungen.",
+    "steps": {
+      "generate": {
+        "description": "Lesen Sie Ihre kostenlosen Songtexte, passen Sie eine Zeile an, kopieren Sie sie in Ihr Projekt oder senden Sie sie an den producer ai Generator für einen vollständigen Track – alles ohne den Arbeitsablauf zu unterbrechen.",
+        "title": "Überprüfen und weitermachen"
+      },
+      "style": {
+        "description": "Die KI von producer ai erstellt flüssige, natürliche Strophen, Refrains und Brücken, die Ihrem gewählten Stil und emotionalen Ton folgen, ohne Ihren kreativen Flow zu stören.",
+        "title": "Die KI passt sich Ihren Vorgaben an"
+      },
+      "upload": {
+        "description": "Geben Sie ein, worum es in Ihrem Song geht – eine Gefühl, eine Szene, eine Zeile, die Sie bereits haben. Wählen Sie ein Genre und eine Stimmung, um die Richtung festzulegen.",
+        "title": "Ihre Idee festhalten"
+      }
+    },
+    "title": "Wie der kostenlose KI-Songtext-Generator in 3 Schritten funktioniert"
+  },
+  "metadata": {
+    "description": "Nutzen Sie den KI-Songtext-Generator, um einen Songtext mit KI zu erstellen und in Sekunden eigene Strophen, Refrains und Bridges zu erhalten.",
+    "title": "KI-Songtext-Generator — Songtext mit KI erstellen | Producer AI"
+  },
+  "powerful_features": {
+    "badge": "Funktionen"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "KI-Songtext-Generator",
+    "ai_music_extender": "KI-Musikverlängerer",
+    "email": "E-Mail",
+    "flow_music": "producer ai",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "tools": "Werkzeuge"
+  },
+  "upload": {
+    "api_errors": {
+      "lyrics_required": "Liedtexte sind erforderlich für Text zu Musik mit KI",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Prompt ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "provider_auth_error": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_input_rejected": "Der Musikdienst hat diese Anfrage abgelehnt. Passen Sie Ihre Prompt an und versuchen Sie es erneut.",
+      "provider_insufficient_quota": "Der Musikdienst ist vorübergehend ausgelastet. Ihre Guthaben wurden erstattet.",
+      "provider_missing_task": "Der Musikdienst hat keine Aufgaben-ID zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_rate_limited": "Der Musikdienst ist derzeit ausgelastet. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_unavailable": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "sign_in_required": "Bitte melden Sie sich an, bevor Sie Musik generieren",
+      "style_too_long": "Musikstil ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen."
+    },
+    "auto_option": "Automatisch",
+    "copied": "Kopiert!",
+    "copy": "Kopieren",
+    "copy_all": "Alles kopieren",
+    "error_insufficient_credits": "Nicht genügend Guthaben",
+    "error_network": "Netzwerkfehler. Bitte überprüfen Sie Ihre Verbindung.",
+    "error_prompt_required": "Beschreiben Sie zuerst Ihre Liedidee",
+    "error_timeout": "Die Generierung ist abgelaufen. Bitte versuchen Sie es erneut.",
+    "example_lyrics": "Beispiel-Liedtexte",
+    "generate_btn": "Liedtexte generieren (3 Guthaben)",
+    "generate_song_btn": "Erstelle Musik zu diesen Songtexten",
+    "generating": "Ihre Songtexte werden erstellt...",
+    "generation_errors": {
+      "copyright_block_desc": "Verwenden Sie originalen Liedtext oder überarbeiten Sie den Text vor der Generierung. Es wurden keine Guthaben abgebucht.",
+      "copyright_block_title": "Urheberrechtlich geschützte Liedtexte erkannt",
+      "generation_error_artist_name": "Künstlernamen können abgelehnt werden",
+      "generation_error_artist_name_action": "Beschreiben Sie Genre, Stimmung und Sound, anstatt einen bestimmten Künstler zu nennen.",
+      "generation_error_audio_failed": "Audio-Generierung fehlgeschlagen",
+      "generation_error_audio_failed_action": "Versuchen Sie eine klarere Eingabeaufforderung mit einem einfacheren Stil.",
+      "generation_error_copyright": "Urheberrechtlich geschützte Liedtexte können abgelehnt werden",
+      "generation_error_copyright_action": "Nutze die ursprünglichen Songtexte oder überarbeite die Songtexte, bevor du generierst.",
+      "generation_error_generic": "Musik-Generierung fehlgeschlagen",
+      "generation_error_lyrics_empty": "Songtexte fehlen oder sind zu kurz",
+      "generation_error_lyrics_empty_action": "Füge vollständige Songtexte hinzu oder wechsle zum Nur-Instrumental-Modus.",
+      "generation_error_moderation": "Diese Anfrage konnte nicht generiert werden",
+      "generation_error_moderation_action": "Passen Sie Ihre Prompt an und vermeiden Sie eingeschränkte oder unsichere Inhalte.",
+      "generation_error_network": "Netzwerkverbindung fehlgeschlagen",
+      "generation_error_provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben.",
+      "generation_error_provider_bad_response_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es in Kürze erneut.",
+      "generation_error_provider_input": "Der Musikdienst hat diese Anfrage abgelehnt.",
+      "generation_error_provider_input_action": "Passe die Eingabeaufforderung an, vermeide geschützte Namen oder urheberrechtlich geschützte Songtexte und versuche es erneut.",
+      "generation_error_provider_quota": "Der Musikdienst hat vorübergehend keine freien Kapazitäten mehr.",
+      "generation_error_provider_quota_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es später erneut.",
+      "generation_error_rate_limited": "Der Musikdienst ist ausgelastet.",
+      "generation_error_rate_limited_action": "Ihre Guthaben wurden erstattet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+      "generation_error_retry_action": "Überprüfe deine Eingabe und versuche es erneut.",
+      "generation_error_service": "Der Musikdienst ist vorübergehend nicht verfügbar",
+      "generation_error_service_action": "Bitte versuchen Sie es gleich nochmal.",
+      "generation_error_timeout": "Generierung abgelaufen",
+      "generation_error_title": "Generierung fehlgeschlagen",
+      "new_generation": "Neue Generation",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Die Eingabeaufforderung ist zu lang. Bitte kürzen Sie sie und versuchen Sie es erneut.",
+      "style_too_long": "Der Musikstil ist zu lang. Bitte kürzen Sie ihn und versuchen Sie es erneut.",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von 80 Zeichen.",
+      "try_again": "Erneut versuchen"
+    },
+    "generation_progress": {
+      "default_music_title": "Generierte Musik",
+      "music_ready_toast": "Deine Musik ist fertig!",
+      "progress_almost_done": "Fast erledigt...",
+      "progress_composing": "Melodie wird komponiert...",
+      "progress_initializing": "Musikgenerierung wird initialisiert...",
+      "progress_instruments": "Instrumente werden hinzugefügt...",
+      "progress_masterpiece": "Ihr Meisterwerk wird erstellt...",
+      "progress_preparing": "Ihre Anfrage wird vorbereitet...",
+      "progress_ready": "Musik wurde erfolgreich generiert!",
+      "progress_starting": "Startet..."
+    },
+    "lang_chinese": "Chinesisch",
+    "lang_english": "Englisch",
+    "lang_french": "Französisch",
+    "lang_german": "Deutsch",
+    "lang_italian": "Italienisch",
+    "lang_japanese": "Japanisch",
+    "lang_korean": "Koreanisch",
+    "lang_portuguese": "Portugiesisch",
+    "lang_spanish": "Spanisch",
+    "language_label": "Sprache",
+    "less_settings": "Weniger Einstellungen",
+    "lyrics_label": "Liedtexte",
+    "max_chars": "/200",
+    "mood_aggressive": "Agressiv",
+    "mood_dark": "Düster",
+    "mood_dreamy": "Traumhaft",
+    "mood_energetic": "Energetisch",
+    "mood_happy": "Fröhlich",
+    "mood_inspiring": "Inspirierend",
+    "mood_label": "Stimmung",
+    "mood_melancholic": "Melancholisch",
+    "mood_romantic": "Romantisch",
+    "mood_sad": "Traurig",
+    "more_settings": "Mehr Einstellungen",
+    "prompt_label": "Beschreiben Sie Ihre Liedidee",
+    "prompt_placeholder": "Z.B.: Ein sanfter Jazz-Track über Spaziergänge in der Nachtstadt, mit einer entspannten, fließenden Atmosphäre...",
+    "result_title": "Generierte Songtexte",
+    "structure_co": "Nur Refrain",
+    "structure_freeform": "Freiform",
+    "structure_label": "Struktur",
+    "structure_vc": "Strophe-Refrain",
+    "structure_vcb": "Strophe-Refrain-Brücke",
+    "structure_vo": "Nur Strophen",
+    "style_classical": "Klassik",
+    "style_country": "Country",
+    "style_electronic": "Elektronik",
+    "style_folk": "Folk",
+    "style_hiphop": "Hip Hop",
+    "style_indie": "Indie",
+    "style_jazz": "Jazz",
+    "style_label": "Stil",
+    "style_metal": "Metal",
+    "style_pop": "Pop",
+    "style_rnb": "R&B",
+    "style_rock": "Rock",
+    "title_label": "Liedtitel (optional)",
+    "title_placeholder": "Geben Sie einen Titel für Ihr Lied ein"
+  }
+}

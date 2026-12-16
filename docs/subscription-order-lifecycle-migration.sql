@@ -1,0 +1,13 @@
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS order_type VARCHAR(32);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS renewal_of_order_no VARCHAR(255);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS provider_transaction_id VARCHAR(255);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS provider_event_id VARCHAR(255);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS subscription_status VARCHAR(32);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS cancel_at_period_end BOOLEAN DEFAULT FALSE;
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS cancellation_reason VARCHAR(100);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS cancellation_source VARCHAR(32);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS cancellation_requested_at TIMESTAMPTZ;
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS cancelled_at TIMESTAMPTZ;
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS retention_offer VARCHAR(50);
+ALTER TABLE producerai_orders ADD COLUMN IF NOT EXISTS retention_claimed_at TIMESTAMPTZ;
+CREATE INDEX IF NOT EXISTS idx_producerai_orders_sub_id_created_at ON producerai_orders (sub_id, created_at DESC);

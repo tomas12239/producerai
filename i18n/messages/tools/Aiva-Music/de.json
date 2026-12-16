@@ -1,0 +1,1213 @@
+{
+  "banner": {
+    "annual_sale_50": "Mit Jahrestarifen sparst du 20%",
+    "claim_now": "Jetzt einlösen",
+    "get_50_off_annual": "Sparen Sie 20% bei jährlichen Plänen",
+    "get_50_off_now": "Jährliche Einsparungen in Anspruch nehmen",
+    "get_more_credits": "Weitere Credits hinzufügen",
+    "limited_offer": "Begrenztes Angebot",
+    "new_user_title": "Neue Nutzer erhalten nach der Registrierung kostenlose Credits.",
+    "spots_left": "{count} Plätze übrig"
+  },
+  "blog": {
+    "categories": "Kategorien",
+    "description": "Lesen Sie praktische Anleitungen zu AIVA Music, besseren AIVA AI-Eingabeaufforderungen und stärkeren AIVA AI Music Generator-Workflows für Ersteller, Komponisten und Redakteure.",
+    "featured_post": "Vorgestellter Artikel",
+    "latest_posts": "Neueste Beiträge",
+    "read_more_text": "Mehr lesen",
+    "related_posts": "Verwandte Artikel",
+    "share": "Artikel teilen",
+    "tags": "Tags",
+    "title": "AIVA AI Blog – Tipps für Prompts, Kompositionsabläufe und Musikideen"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "download": "Herunterladen",
+    "edit": "Bearbeiten",
+    "error": "Etwas ist schiefgelaufen",
+    "filter": "Filter",
+    "loading": "Laden...",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "save": "Speichern",
+    "search": "Suchen",
+    "sort": "Sortieren",
+    "success": "Erfolg!",
+    "try_again": "Erneut versuchen",
+    "upload": "Hochladen",
+    "view": "Anzeigen"
+  },
+  "cookie": {
+    "banner": {
+      "accept_all": "Alle akzeptieren",
+      "description": "Wir verwenden Cookies, um deine Erfahrung zu verbessern und den Website-Traffic zu analysieren. Du kannst deine Einstellungen jederzeit verwalten.",
+      "privacy_link": "Datenschutzerklärung",
+      "reject_all": "Optional ablehnen",
+      "saved": "✓ Einstellungen gespeichert",
+      "settings": "Cookies verwalten",
+      "title": "🍪 Cookie-Hinweis"
+    },
+    "settings": {
+      "analytics": {
+        "data_collected": "Erfasste Daten: Seitenaufrufe, Sitzungsdauer, Click-Heatmaps, Geräteinformationen (anonymisiert)",
+        "description": "Helfen Sie uns zu verstehen, wie die Website genutzt wird, um die Nutzererfahrung zu verbessern.",
+        "services": [
+          "Google Analytics: Analyse des Website-Traffics und Nutzerverhaltens",
+          "Microsoft Clarity: Benutzererfahrung und Seiten-Heatmap-Analyse",
+          "Plausible Analytics: Datenschutzfreundliche Traffic-Statistiken"
+        ],
+        "title": "Analyse-Cookies"
+      },
+      "description": "Verwalte deine Cookie-Einstellungen. Du kannst diese Einstellungen jederzeit ändern, um zu steuern, wie wir Cookies verwenden, um dein Erlebnis zu verbessern.",
+      "info": {
+        "points": [
+          "Ihre Cookie-Einstellungen werden 365 Tage lang in Ihrem Browser gespeichert",
+          "Du kannst diese Einstellungen jederzeit ändern oder alle Cookies über deine Browsereinstellungen löschen",
+          "Das Deaktivieren bestimmter Cookies kann einige Website-Funktionen beeinträchtigen",
+          "Wenn Sie Fragen haben, besuchen Sie bitte unseren {privacyLink} oder kontaktieren Sie unser Support-Team."
+        ],
+        "title": "Mehr erfahren"
+      },
+      "marketing": {
+        "description": "Wird verwendet, um relevante Werbung und Marketinginhalte anzuzeigen.",
+        "purposes": [
+          "Google Ads und Facebook-Werbung",
+          "Retargeting-Werbung und personalisierte Empfehlungen",
+          "Messung und Optimierung der Werbewirksamkeit",
+          "Integration von Social-Media-Funktionen"
+        ],
+        "retention": "Datenspeicherung: Maximal 365 Tage, Nutzer können ihre Zustimmung jederzeit widerrufen",
+        "title": "Marketing-Cookies"
+      },
+      "necessary": {
+        "always_enabled": "Immer aktiviert",
+        "description": "Diese Cookies sind essenziell für die grundlegende Funktionsweise der Website und können nicht deaktiviert werden.",
+        "purposes": [
+          "Benutzerauthentifizierung und Sitzungsverwaltung",
+          "Website-Sicherheit und -Schutz",
+          "Grundlegende Funktionalität und Seitennavigation",
+          "Deine Einstellungen werden gespeichert"
+        ],
+        "title": "Notwendige Cookies"
+      },
+      "reset_all": "Alle Cookies zurücksetzen",
+      "save_settings": "Einstellungen speichern",
+      "title": "Cookie-Einstellungen"
+    }
+  },
+  "creations": {
+    "login_button": "Zum Login gehen",
+    "login_required_description": "Melden Sie sich an, um Ihre Musikwerke anzuzeigen",
+    "login_required_title": "Bitte zuerst anmelden"
+  },
+  "faq": {
+    "cta_button": "Jetzt Musik erstellen",
+    "cta_description": "Beginnen Sie mit einer Szene, einer Hinweisbeschreibung oder einer kompositorischen Idee und erstellen Sie daraus",
+    "cta_title": "Bereit, deinen ersten Track zu erstellen?",
+    "description": "Antworten auf die häufigsten Fragen zu AIVA Music, darunter Prompts, Struktur, Geschwindigkeit und wie man mit AIVA AI und einem AIVA AI Music Generator-Workflow bessere Ergebnisse erzielt.",
+    "questions": [
+      {
+        "answer": "AIVA Music wandelt Kompositionsprompts, Stimmungshinweise und szenengesteuerte Kurzbeschreibungen in spielbare Tracks um. Je klarer Ihre Absicht ist, desto besser kann AIVA AI einen nutzbaren musikalischen Bogen gestalten.",
+        "question": "Wie funktioniert AIVA Music?"
+      },
+      {
+        "answer": "Ja. Neue Nutzer können kostenlose Guthaben beantragen und AIVA AI testen, bevor sie ein Upgrade durchführen. Bezahlpläne sind besser, wenn Sie mehr Generierungen, Downloads oder kommerzielle Nutzung benötigen.",
+        "question": "Kann ich AIVA AI kostenlos testen?"
+      },
+      {
+        "answer": "Nein. AIVA Music ist auch für Anfänger geeignet, aber ein AIVA AI KI-Musikgenerator wird nützlicher, wenn die Eingabeaufforderung klarere Hinweise zu musikalischem Verlauf, Instrumentierung und emotionalem Verlauf enthält",
+        "question": "Benötige ich Kompositionserfahrung?"
+      },
+      {
+        "answer": "AIVA Music kann Orchester-, Ambient-, Trailer-stilisierte, klaviergeleitete und emotionale Untermalungstracks sowie andere kompositionsorientierte Stile erstellen",
+        "question": "Welche Musikarten kann AIVA Music erstellen?"
+      },
+      {
+        "answer": "Die meisten Generierungen dauern ca. 30 bis 60 Sekunden, je nach Warteschlangenlast und Anforderungskomplexität. Das macht AIVA AI nützlich für schnelle Kompositionsüberprüfungen und Szenentests.",
+        "question": "Wie lange dauert es, einen Track zu generieren?"
+      },
+      {
+        "answer": "AIVA Music ist besonders gut geeignet für score-ähnliche, instrumentelle und atmosphärengesteuerte Arbeiten. Ein AIVA AI Music Generator wirkt am natürlichsten, wenn der Prompt an Stimmung, Erzählung oder Komposition gebunden ist und nicht an eine lyrikgesteuerte Liedstruktur.",
+        "question": "Ist AIVA Music besser für Partituren als für Lieder?"
+      },
+      {
+        "answer": "Nutzungsrechte hängen von Ihrem Tarif und den aktuellen Plattformbedingungen ab. Prüfen Sie diese Bedingungen, bevor Sie AIVA Music- oder AIVA AI-Ausgaben in Kundenarbeiten, Werbung oder monetisierten Inhalten verwenden.",
+        "question": "Kann ich generierte Musik in meinen Projekten nutzen?"
+      },
+      {
+        "answer": "Die Ausgabe ist für Score-Entwürfe, Creator-Workflows und schnelle Überprüfungszyklen gedacht. Prompt-Klarheit, Arrangementkomplexität und Überarbeitungsqualität beeinflussen alle das Ergebnis.",
+        "question": "Welche Audioqualität kann ich erwarten?"
+      },
+      {
+        "answer": "Diese Seite konzentriert sich speziell auf Anwendungsfälle von AIVA Music: kompositionsähnliche Arbeiten, szenenorientierte Prompts, emotionale Struktur und praktische Arbeitsabläufe mit dem AIVA AI Music Generator.",
+        "question": "Was unterscheidet diese Seite von anderen KI-Musikgeneratoren?"
+      },
+      {
+        "answer": "Ja. AIVA AI ist besonders geeignet für instrumentelle Prompts, bei denen es um Stimmung, Tempo, Orchestrierung und narrative Unterstützung geht.",
+        "question": "Kann ich Instrumentalmusik ohne Gesang erstellen?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Aktive Nutzer",
+      "design_time": "Durchschnittliche Generierungszeit",
+      "gardens_designed": "Erstellte Songs"
+    },
+    "title": "AIVA AI Music Generator – Häufig gestellte Fragen"
+  },
+  "footer": {
+    "blog": "Blog",
+    "brand_description": "Song Maker AI ist eine KI-generierte Musikplattform für Soundtracks, Themen, Demos und Instrumentalstücke, die auf praktischen Kompositions-Workflows aufgebaut ist.",
+    "copyright": "© 2025 • Song Maker AI Alle Rechte vorbehalten.",
+    "privacy_policy": "Datenschutzerklärung",
+    "terms_of_service": "Nutzungsbedingungen"
+  },
+  "garden_styles": {
+    "description": "AIVA AI ist besonders nützlich für Soundtrack-Überlegungen, emotionale Themen und kompositionsgesteuerte Prompts.",
+    "styles": [
+      {
+        "image": "/imgs/showcases/1.webp",
+        "name": "Klaviererzählung"
+      },
+      {
+        "image": "/imgs/showcases/2.webp",
+        "name": "Trailer-Spannung"
+      },
+      {
+        "image": "/imgs/showcases/3.webp",
+        "name": "Ambient Drift"
+      },
+      {
+        "image": "/imgs/showcases/4.webp",
+        "name": "Orchesterschub"
+      },
+      {
+        "image": "/imgs/showcases/5.webp",
+        "name": "Kammermusikstimmung"
+      },
+      {
+        "image": "/imgs/showcases/6.webp",
+        "name": "Fantasie-Score"
+      },
+      {
+        "image": "/imgs/showcases/7.webp",
+        "name": "Minimal Pulse"
+      },
+      {
+        "image": "/imgs/showcases/8.webp",
+        "name": "Emotionale Untermalung"
+      }
+    ],
+    "title": "AIVA AI Stile"
+  },
+  "header": {
+    "add_credits": "Guthaben hinzufügen",
+    "claim_now": "Jetzt einlösen",
+    "credits_remaining": "{count} Credits",
+    "for_free": "Kostenlos",
+    "free_credits": "Kostenlose Credits",
+    "free_credits_tooltip_desc": "Melde dich an, um {count} kostenlose Credits zu erhalten und mit AIVA Music zu erstellen.",
+    "free_credits_tooltip_title": "Kostenlose Credits erhalten",
+    "get_free_credits": "Erhalten Sie {count} Credits",
+    "get_more_credits_desc": "Gehe zu Preise, um weiterhin neue Tracks zu generieren.",
+    "get_more_credits_title": "Mehr Credits erhalten",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "showcase": "Showcase"
+  },
+  "hero": {
+    "ai_badge": "AIVA AI",
+    "banner": "Melde dich an, um kostenlose Credits zu erhalten und deine erste AIVA Music-Generierung zu starten.",
+    "button": "Mit AIVA Music erstellen",
+    "description": "AIVA Music ist hilfreich, wenn Sie von Stimmung, Szene oder Konzept zu einem ausgefeilteren musikalischen Entwurf übergehen möchten.",
+    "social_users": "Wird für Soundtracks, Themen, Trailer und strukturierte Entwurfarbeiten verwendet",
+    "subtitle": "Ein KI-Musikgenerator für filmische Ideen, Themen und strukturierte Kompositionen",
+    "title": "AIVA Music KI-Musikgenerator"
+  },
+  "how_it_works": {
+    "description": "Ein AIVA AI Music Generator funktioniert am besten, wenn der Prompt die Geschichte, die Bewegung und den emotionalen Aufstieg des Tracks erklärt.",
+    "steps": {
+      "generate": {
+        "description": "Generieren Sie eine Version, hören Sie die gesamte Bogenform durch, verfeinern Sie dann die Eingabeaufforderung oder exportieren Sie die beste Aufnahme. AIVA AI wird nützlicher, wenn Sie mehrere musikalische Richtungen vergleichen, anstatt nur eine isolierte Darstellung zu bewerten.",
+        "title": "Schritt 3: Erstellen und überprüfen"
+      },
+      "style": {
+        "description": "Verwenden Sie Stilanpassungen und Ausschluss-Einstellungen, um die Instrumentierung, Intensität und Textur zu steuern. Hier wird AIVA Music spezifischer, und ein Arbeitsablauf mit einem AIVA AI KI-Musikgenerator beginnt sich zu lohnen",
+        "title": "Schritt 2: Gestalte das Arrangement"
+      },
+      "upload": {
+        "description": "Beschreiben Sie den Ton, das Tempo und die Rolle der Musik. AIVA AI liefert bessere Ergebnisse, wenn die Eingabeaufforderung wie eine Kompositionsnotiz klingt und nicht nur eine Genre-Liste.",
+        "title": "Schritt 1: Erstelle die Szenenbeschreibung"
+      }
+    },
+    "subtitle": "So funktioniert es",
+    "title": "Wie funktioniert der AIVA AI Music Generator?"
+  },
+  "metadata": {
+    "description": "Verwenden Sie AIVA Music, um aus Eingabeaufforderungen kinematische Themen, Ambient-Stücke und strukturierte Kompositionen zu erstellen. Erkunden Sie AIVA AI-Workflows und generieren Sie Tracks mit einem AIVA AI Music Generator, der für schnelle Musikideen entwickelt wurde.",
+    "title": "AIVA Music: Soundtrack mit KI erstellen"
+  },
+  "music_gallery": {
+    "description": "Höre dir Beispiele an, die mit AIVA Music in den Stilen Klavier, Ambient, Kinomusik und Orchester erstellt wurden.",
+    "title": "AIVA AI Music Generator: Demotracks"
+  },
+  "my_credits": {
+    "left_tip": "Verbleibende Credits: {left_credits}",
+    "no_credits": "Keine Kreditaufzeichnungen",
+    "recharge": "Aufladen",
+    "table": {
+      "credits": "Credits",
+      "trans_no": "Transaktionsnummer",
+      "trans_type": "Typ",
+      "updated_at": "Aktualisiert am"
+    },
+    "title": "Mein Guthaben"
+  },
+  "my_images": {
+    "copy": "Kopieren",
+    "credits_used": "Verwendetes Guthaben",
+    "download": "Herunterladen",
+    "elements": "Generierungsdetails",
+    "generation_date": "Generiert",
+    "no_images": "Noch keine Songs erstellt",
+    "status": "Status",
+    "theme": "Stil",
+    "title": "Meine generierten Spuren"
+  },
+  "my_orders": {
+    "description": "Bestellverlauf anzeigen",
+    "no_orders": "Keine Bestellungen gefunden",
+    "table": {
+      "amount": "Betrag",
+      "email": "E-Mail",
+      "order_no": "Bestell-Nr.",
+      "paid_at": "Bezahlt am",
+      "product_name": "Produkt"
+    },
+    "title": "Meine Bestellungen"
+  },
+  "popular_uses": {
+    "description": "AIVA AI eignet sich hervorragend für Schöpfer, die in Szenen, Stimmungen und Strukturen denken",
+    "title": "Beliebte Verwendungen für AIVA AI",
+    "uses": {
+      "avatar": {
+        "description": "Ein AIVA AI Music Generator kann Regisseuren, Redakteuren oder Marketingteams helfen, sich auf den Ton zu einigen, bevor die tiefere Produktion beginnt.",
+        "title": "Kreative Richtung für Teams"
+      },
+      "background": {
+        "description": "AIVA AI eignet sich gut für nachdenkliche Einleitungen, Szenenübergänge und störungsarme emotionale Begleitung bei Stimmen oder Erzählungen.",
+        "title": "Podcast-, Dokumentar- und Untermalungsarbeiten"
+      },
+      "ecommerce": {
+        "description": "Erstellen Sie Musik, die sich nach Stimmung und Bewegung richtet, statt wiederholte Standard-Cues zu verwenden. AIVA AI kann Ihnen helfen, eine gezieltere Soundtrack-Richtung zu gestalten.",
+        "title": "Kinematische Musik für visuelle Inhalte"
+      },
+      "restoration": {
+        "description": "Nutzen Sie einen AIVA AI Music Generator, um mehrere Themen, Versionen oder emotionale Verläufe zu vergleichen, bevor Sie sich für eine zur weiteren Entwicklung entscheiden.",
+        "title": "Thementest und Variation"
+      },
+      "text_editing": {
+        "description": "Beschreibe die Szene und die emotionale Geschwindigkeit in Worten, dann lass AIVA Music dies in ein strukturierteres musikalisches Entwurf umwandeln.",
+        "title": "Prompt-basierte Kompositionsentwürfe"
+      },
+      "tryon": {
+        "description": "AIVA Music eignet sich gut, wenn ein Projekt eine individuellere emotionale Gestaltung erfordert, als generische Hintergrundmusik bieten kann.",
+        "title": "Maßgeschneiderte Kompositionen für Geschichtenerzählung"
+      }
+    }
+  },
+  "powerful_features": {
+    "description": "Der Wert eines AIVA AI Music Generator liegt darin, dass er Geschichte, Stimmung und Arrangementsabsicht in einen Entwurf umwandeln, den du tatsächlich bewerten kannst.",
+    "features": {
+      "advanced_ai": {
+        "description": "AIVA Music kann eine kurze Kompositionsanfrage in einen Track umwandeln, den du auf seine Bogenform, Spannung und emotionale Passform prüfen kannst.",
+        "title": "Eingabeaufforderung-zu-Komposition-Arbeitsablauf"
+      },
+      "audio_export": {
+        "description": "Ein AIVA AI Music Generator wird nützlicher, wenn Sie mehrere dramatische oder harmonische Richtungen vergleichen, statt einen einzigen Prompt dazu zu bringen, alles zu erledigen.",
+        "title": "Für Variationstests entwickelt"
+      },
+      "collaborative": {
+        "description": "AIVA AI kann Begleitmusik, Trailer, Ambient-, Orchester- und klavierlastige Kompositionen unterstützen, bei denen Timing und emotionale Geschwindigkeit wichtig sind.",
+        "title": "Gut geeignet für score-ähnliche Anwendungsfälle"
+      },
+      "commercial_license": {
+        "description": "AIVA Music ist relevant, wenn das Ergebnis von der Exploration zu einer echten Bearbeitung, einem Projektkonzept oder einer funktionierenden Soundtrack-Referenz übergehen kann.",
+        "title": "Nützlich über Experimente hinaus"
+      },
+      "real_time": {
+        "description": "AIVA Music ist schnell genug, um bei der Planung von Szenen, beim Test von Einleitungen oder bei der Überprüfung von Entwurfsänderungen zu nutzen – statt erst nachdem das gesamte Konzept feststeht.",
+        "title": "Schnell genug für echte Überprüfungszyklen"
+      },
+      "vocal_synthesis": {
+        "description": "AIVA AI funktioniert besonders gut für Instrumentalmusik, filmische Stimmungen und Stücke, bei denen die Atmosphäre wichtiger ist als die lyrische Darbietung.",
+        "title": "Optimiert für Themen und Atmosphäre"
+      }
+    },
+    "title": "Warum Kreatoren den AIVA AI Music Generator nutzen"
+  },
+  "pricing": {
+    "annual_badge": {
+      "save_tag": "Sparen Sie 20%",
+      "title": "Begrenzte Zeit: Sparen Sie 20% bei jährlicher Abrechnung"
+    },
+    "cancel_anytime": "Jederzeit kündbar",
+    "cancel_support_prefix": "Kündige dein Abonnement, wende dich an den Support per E-Mail:",
+    "countdown": {
+      "black_friday_special": "Nur {count} Plätze übrig",
+      "hours": "Std",
+      "limited_offer": "Begrenztes Angebot",
+      "minutes": "Min",
+      "save_50_annual": "Erhalte 50% Rabatt auf den Jahrestarif",
+      "seconds": "Sek",
+      "subtitle": "Verpassen Sie nicht unser größstes Sonderangebot!",
+      "title": "Begrenztes Angebot endet in:"
+    },
+    "credit_pack": {
+      "credits": "{count} Guthaben",
+      "never_expires": "Läuft nie ab"
+    },
+    "credits_per_month": "GUTHABEN PRO MONAT",
+    "credits_per_week": "GUTHABEN PRO WOCHE",
+    "credits_per_year": "GUTHABEN PRO JAHR",
+    "custom_price_label": "INDIVIDUELLER PREIS",
+    "description": "Wählen Sie den Plan, der zur Häufigkeit passt, mit der Sie Musik mit AIVA Music erstellen, testen und herunterladen.",
+    "groups": [
+      {
+        "description": "Sparen Sie 20%",
+        "label": "Sparen Sie 20%",
+        "name": "yearly",
+        "title": "Jährlich"
+      },
+      {
+        "description": "Zahlen nach Verbrauch",
+        "name": "monthly",
+        "title": "Monatlich"
+      },
+      {
+        "description": "Probier es aus",
+        "name": "weekly",
+        "title": "Wöchentlich"
+      },
+      {
+        "description": "Einmaliger Kauf",
+        "name": "one-time",
+        "title": "Einmalig"
+      }
+    ],
+    "offer_banner": {
+      "badge_active": "Aktiv",
+      "badge_limited": "Zeitlich begrenztes Angebot",
+      "cta": "Jährlichen Plan erhalten",
+      "cta_aria": "Wechseln Sie zum Jahresabonnement und scrollen Sie zu den Preisen",
+      "discount": "50 %",
+      "live": "LIVE",
+      "pill_cancel": "Jederzeit kündbar",
+      "pill_money_back": "30-Tage Geld-zurück-Garantie",
+      "pill_no_fees": "Keine Einrichtungsgebühren",
+      "rating": "Bewertung von 4,9/5,0",
+      "social_proof": "Treten 10.000+ Nutzer bei, die auf Pro aufgerüstet haben",
+      "subtitle": "Sichern Sie sich den besten Preis mit unserem zeitlich begrenzten Jahresrabatt.",
+      "title": "Sparen Sie bei jährlichen Plänen",
+      "upgraded_today": "{count}+ heute aufgerüstet"
+    },
+    "one_time_description": "Zahlen Sie nur, was Sie nutzen – kaufen Sie Guthaben bei Bedarf, Guthaben laufen nie ab",
+    "payment": {
+      "more": "Mehr",
+      "title_prefix": "Zahlen Sie sicher und geschützt mit"
+    },
+    "paywall_notice": "Nicht genügend Guthaben. Jetzt upgraden, um fortzufahren – Jahresabonnements sparen 20%.",
+    "plans": [
+      {
+        "button_title": "Loslegen",
+        "description": "Probieren Sie AIVA Music ohne Vorabkosten aus",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Das beste Jahresangebot für häufige Ersteller",
+        "features": [
+          "1800 Guthaben pro Monat",
+          "2400 Songs pro Monat",
+          "Alle Modelle und Tools vereint – Preis mit 3 Credits",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 8 Min pro Spur)",
+          "Stimmenentferner (Standardpreis)",
+          "Stem-Splitter (Standardpreise)",
+          "Private Generierungen",
+          "Dauerhafter Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "Prioritäre E-Mail-Support",
+          "Unbegrenzte gleichzeitige Generierungen",
+          "Weitere Funktionen (in Kürze verfügbar)"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "Bester Wert",
+        "price": "29,99 $",
+        "tip": "Die meisten Funktionen kosten nur 3 Credits bei Annual Pro; Vocal Remover & Stem Splitter verwenden Standardpreise.",
+        "title": "Pro",
+        "unit": "/Monat+"
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Eine kostengünstigere Jahresoption für regelmäßige Nutzung",
+        "features": [
+          "300 Guthaben pro Monat (400 Songs)",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Private Generierungen",
+          "365-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "yearly",
+        "label": "50 % RABATT",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz",
+          "Stimmenentferner",
+          "Stem-Splitter"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "7,99 €",
+        "tip": "Sparen Sie 20 % bei jährlicher Abrechnung",
+        "title": "Lite",
+        "unit": "/Monat"
+      },
+      {
+        "button_title": "Loslegen",
+        "description": "Erstellen Sie los mit einem kostenlosen Konto",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Für Kreatoren, Komponisten und aktive Teams",
+        "features": [
+          "2500 Guthaben pro Monat",
+          "Alle Modelle und Tools vereint: Einheitlicher Preis",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 8 Min pro Spur)",
+          "Stimmenentferner",
+          "Stem-Splitter",
+          "Private Generierungen",
+          "90-Tages-Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "Prioritäre E-Mail-Support",
+          "Unbegrenzte gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "label": "Bester Wert",
+        "price": "29,90 $",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/Monat+"
+      },
+      {
+        "button_title": "Jetzt abonnieren",
+        "description": "Ein ausgewogener Plan für Soloschaffende",
+        "features": [
+          "800 Guthaben pro Monat",
+          "80 Generierungen pro Monat",
+          "160 Songs pro Monat",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Private Generierungen",
+          "30-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "monthly",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "9,90 $",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/Monat"
+      },
+      {
+        "button_title": "Loslegen",
+        "description": "Kostenlos den Arbeitsablauf testen",
+        "features": [
+          "10 Credits",
+          "Text & Songtexte zu Musik mit KI",
+          "Musik verlängern",
+          "Gemeinsame Generierungswarteschlange",
+          "Öffentliche Generierungen",
+          "Liedtext-Scrolling",
+          "Musikteilen",
+          "7-Tages-Cloud-Speicher"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "label": "KOSTENLOS",
+        "not_included": [
+          "Gewerbliche Lizenz",
+          "Zugriff auf das neueste Modell",
+          "Musik zum Verlängern hochladen",
+          "Cover-Song",
+          "KI-Songtext-Generator",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (nicht verfügbar)",
+          "MP3/WAV herunterladen",
+          "Prioritäre E-Mail-Support"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "Kostenlos",
+        "tip": "",
+        "title": "Kostenlos",
+        "unit": ""
+      },
+      {
+        "button_title": "Jetzt testen",
+        "description": "Wöchentlicher Zugang für aktive Ersteller",
+        "features": [
+          "200 Guthaben pro Woche",
+          "Alle Modelle und Tools vereint: Einheitlicher Preis",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 4 Min pro Spur)",
+          "Stimmenentferner",
+          "Stem-Splitter",
+          "Private Generierungen",
+          "14-Tages-Cloud-Speicher",
+          "MP3 & WAV herunterladen",
+          "Gewerbliche Lizenz",
+          "2 gleichzeitige Generierungen"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "label": "Bester Wert",
+        "price": "7,99 €",
+        "tip": "",
+        "title": "Pro",
+        "unit": "/Woche+"
+      },
+      {
+        "button_title": "Jetzt testen",
+        "description": "Eine unkomplizierte Wochenoption",
+        "features": [
+          "75 Guthaben pro Woche",
+          "Zugriff auf das neueste Modell",
+          "Text & Songtexte zu Musik mit KI",
+          "KI-Songtext-Generator",
+          "Musik mit KI verlängern & Cover-Song",
+          "Musik zum Verlängern hochladen",
+          "Musikspuren hinzufügen",
+          "Audio-Upload (bis zu 2 Min pro Spur)",
+          "Private Generierungen",
+          "7-Tages-Cloud-Speicher",
+          "MP3 herunterladen",
+          "1 gleichzeitige Generierung"
+        ],
+        "features_title": "Folgendes ist inklusive:",
+        "group": "weekly",
+        "not_included": [
+          "WAV herunterladen",
+          "Prioritäre E-Mail-Support",
+          "Gewerbliche Lizenz"
+        ],
+        "not_included_title": "Nicht enthalten:",
+        "price": "2,99 $",
+        "tip": "",
+        "title": "Lite",
+        "unit": "/Woche"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Perfekt für gelegentliche Nutzung",
+        "features": [
+          "Start-Guthaben-Paket",
+          "1000 Guthaben",
+          "100 Generierungen",
+          "200 Songs",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf"
+        ],
+        "features_title": "Perfekt zum Einstieg:",
+        "group": "one-time",
+        "price": "20,00 $",
+        "tip": "",
+        "title": "Einsteigerpaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Ideal für professionelle Kreative",
+        "features": [
+          "Wachstums-Credit-Paket",
+          "3000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf"
+        ],
+        "features_title": "Alles aus dem Einsteigerpaket plus:",
+        "group": "one-time",
+        "label": "Am beliebtesten",
+        "price": "50,00 €",
+        "tip": "",
+        "title": "Wachstumspaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Bester Wert für Unternehmen und häufige Nutzer",
+        "features": [
+          "Professionelles Guthaben-Paket",
+          "8000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles aus dem Wachstumspaket plus:",
+        "group": "one-time",
+        "price": "100,00 €",
+        "tip": "",
+        "title": "Professionelles Paket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Bester Wert für Unternehmen und häufige Nutzer",
+        "features": [
+          "Geschäfts-Guthaben-Paket",
+          "20.000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles im Profipaket plus:",
+        "group": "one-time",
+        "price": "200,00 €",
+        "tip": "",
+        "title": "Geschäftspaket"
+      },
+      {
+        "button_title": "Jetzt kaufen",
+        "description": "Maximaler Wert für Teams",
+        "features": [
+          "Enterprise-Credit-Paket",
+          "100.000 Guthaben",
+          "Erstellen Sie Songs und Instrumentalstücke",
+          "Unbegrenzte Spurdownloads",
+          "Permanenter Generierungsverlauf",
+          "Gewerbliche Nutzungslizenz"
+        ],
+        "features_title": "Alles aus dem Geschäftspaket plus:",
+        "group": "one-time",
+        "price": "800,00 €",
+        "tip": "",
+        "title": "Unternehmenspaket"
+      }
+    ],
+    "save_50": "Sparen Sie 20%",
+    "songs_per_month": "SONGS PRO MONAT",
+    "songs_per_week": "SONGS PRO WOCHE",
+    "songs_per_year": "SONGS PRO JAHR",
+    "title": "Preise für den AIVA AI Music Generator",
+    "yearly_credits": "{count} Guthaben/Jahr"
+  },
+  "pricing_faq": {
+    "description": "Erhalte Antworten auf häufige Fragen zu unseren Preismusen und dem Credits-System",
+    "questions": [
+      {
+        "answer": "Guthaben wird verwendet, wenn du Musik generierst oder unterstützte Tools auf der Plattform nutzt. Abonnement-Guthaben wird in deinem Abrechnungszyklus aufgefüllt, während einmalige Guthaben-Pakete nie ablaufen.",
+        "question": "Was sind Credits und wie funktionieren sie?"
+      },
+      {
+        "answer": "Ja, du kannst deinen Tarif jederzeit upgraden oder downgraden. Upgrades werden sofort wirksam, während Downgrades erst im nächsten Abrechnungszyklus wirksam werden. Deine vorhandenen Guthaben bleiben erhalten.",
+        "question": "Kann ich meinen Abonnementplan jederzeit ändern?"
+      },
+      {
+        "answer": "Monatliche Plan-Guthaben werden nicht auf den nächsten Monat übertragen. Jährliche Plan-Guthaben sind für die gesamte Abonnementlaufzeit gültig. Einmalige Guthaben-Pakete laufen nie ab. Wir empfehlen, einen Plan entsprechend Ihren tatsächlichen Nutzungsbedürfnissen zu wählen.",
+        "question": "Werden ungenutzte Credits übertragen?"
+      },
+      {
+        "answer": "Wir unterstützen Kreditkarten, Debitkarten und verschiedene weitere Zahlungsmethoden über Stripe. Alle Zahlungen werden sicher über unsere vertrauenswürdigen Zahlungspartner abgewickelt.",
+        "question": "Welche Zahlungsmethoden werden unterstützt?"
+      },
+      {
+        "answer": "Ja, du kannst dein Abonnement jederzeit kündigen. Du behältst den Zugriff auf die Vorteile deines Tarifs bis zum Ende deines aktuellen Abrechnungszeitraums. Wende dich bei Unterstützung bei der Kündigung an unser Support-Team.",
+        "question": "Kann ich mein Abonnement jederzeit kündigen?"
+      },
+      {
+        "answer": "Jährliche Pläne bieten erhebliche Einsparungen – bis zu 20% Rabatt im Vergleich zur monatlichen Abrechnung. Monatliche Pläne bieten Flexibilität bei monatlicher Bindung, während jährliche Pläne bessere Wertigkeit für langfristige Nutzer bieten.",
+        "question": "Was ist der Unterschied zwischen monatlichen und jährlichen Tarifen?"
+      },
+      {
+        "answer": "Einmalige Guthaben-Pakete sind ideal, wenn du keine regelmäßigen monatlichen Guthaben benötigst. Du zahlst einmal und erhältst Guthaben, die nie ablaufen. Diese eignen sich perfekt für gelegentliche Nutzer oder alle, die unseren Service ohne Abonnement testen möchten.",
+        "question": "Wie funktionieren Einmal-Credit-Pakete?"
+      },
+      {
+        "answer": "Wenn du deine Credits aufgebraucht hast, kannst du entweder auf deinen nächsten Abrechnungszyklus warten (für Abonnementpläne) oder zusätzliche Einmal-Credit-Pakete kaufen. Du kannst auch deinen Plan upgraden, um mehr monatliche Credits zu erhalten.",
+        "question": "Was passiert, wenn ich meine Credits aufgebraucht habe?"
+      },
+      {
+        "answer": "Nein, es gibt keine versteckten Gebühren. Der angezeigte Preis ist genau der Betrag, den Sie zahlen werden. Alle Steuern und Bearbeitungsgebühren werden während des Bestellvorgangs vor Abschluss Ihres Kaufs klar angezeigt.",
+        "question": "Gibt es versteckte Gebühren?"
+      },
+      {
+        "answer": "Bezahlte Pläne umfassen kommerzielle Nutzungsrechte, wie in den Planbedingungen beschrieben. Prüfe die aktuelle Richtlinie, bevor du generierte Songs in Werbung, Kundenprojekten oder monetisierten Veröffentlichungen verwendest.",
+        "question": "Kann ich generierte Lieder kommerziell nutzen?"
+      }
+    ],
+    "support": {
+      "description": "Haben Sie nicht die gesuchte Antwort? Unser Support-Team steht Ihnen gerne zur Verfügung.",
+      "title": "Haben Sie weitere Fragen? Wir helfen gerne weiter"
+    },
+    "title": "Häufig gestellte Fragen"
+  },
+  "showcase": {
+    "cta": {
+      "try_now": "Jetzt testen"
+    },
+    "description": "Durchsuchen Sie Tracks, die mit AIVA Music erstellt wurden, und untersuchen Sie, wie verschiedene Eingabeaufforderungen Harmonie, Spannung und Atmosphäre gestalten.",
+    "filters": {
+      "all": "Alle",
+      "anime": "Anime",
+      "creative": "Kreativ",
+      "landscape": "Querformat",
+      "portrait": "Hochformat",
+      "product": "Produkt"
+    },
+    "gallery": {
+      "date_label": "Datum",
+      "likes_label": "Gefällt mir",
+      "prompt_label": "Prompt:",
+      "try_this": "Probier das aus"
+    },
+    "gallery_description": "Entdecken Sie von der Community erstellte Tracks, die mit AIVA Music erstellt wurden.",
+    "gallery_title": "Präsentationsgalerie",
+    "load_more": "Mehr laden",
+    "ready_section": {
+      "button": "Mit der Erstellung beginnen",
+      "description": "Starten Sie Ihren eigenen AIVA Music-Track und sehen Sie, wie viel ein detaillierteres Kompositionsbriefing das Ergebnis verbessern kann.",
+      "title": "Bereit, dein Meisterwerk zu erstellen?"
+    },
+    "subtitle": "Community-vorgestellt",
+    "title": "AIVA AI Music Generator – Präsentation"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "KI-Songtext-Generator",
+    "ai_music_extender": "KI-Musikverlängerer",
+    "credits_card_button": "Mehr Credits hinzufügen",
+    "credits_card_description": "Fügen Sie Guthaben hinzu, um die Musikerstellung ohne Unterbrechung fortzusetzen.",
+    "credits_card_title": "Deine Credits",
+    "credits_remaining": "{count} Credits übrig",
+    "email": "E-Mail",
+    "flow_music": "producer ai",
+    "home": "Startseite",
+    "my_creations": "Meine Kreationen",
+    "save_discount": "Sparen Sie 20%",
+    "tools": "Werkzeuge",
+    "upgrade_card_button": "Jetzt upgraden",
+    "upgrade_card_description": "Schalte weitere Generierungen, Exporte und fortschrittliche Musikwerkzeuge frei",
+    "upgrade_card_discount": "20% RABATT",
+    "upgrade_card_title": "Premium freischalten",
+    "upgrade_plan": "Tarif upgraden"
+  },
+  "sign_modal": {
+    "bonus_banner": "Melden Sie sich jetzt an und erhalten Sie kostenlose Guthaben!",
+    "cancel_title": "Abbrechen",
+    "close_title": "Schließen",
+    "continue": "Weiter",
+    "email_placeholder": "Geben Sie hier Ihre E-Mail-Adresse ein",
+    "email_sign_in": "Mit E-Mail anmelden",
+    "email_title": "E-Mail",
+    "forgot_password": "Passwort vergessen?",
+    "github_sign_in": "Mit GitHub anmelden",
+    "google_sign_in": "Mit Google anmelden",
+    "no_account": "Noch kein Konto?",
+    "or": "Oder",
+    "password_placeholder": "Gib dein Passwort hier ein",
+    "password_title": "Passwort",
+    "sign_in_description": "Melden Sie sich bei Ihrem Konto an",
+    "sign_in_title": "Anmelden",
+    "sign_up_description": "Konto erstellen",
+    "sign_up_title": "Registrieren"
+  },
+  "testimonials": {
+    "description": "Das sind die Arten von Kompositions- und Score-Workflows, die Kreative in AIVA AI integrieren, wenn sie Geschwindigkeit, Struktur und praktische musikalische Optionen benötigen.",
+    "reviews": [
+      {
+        "location": "Unabhängiger Regisseur",
+        "name": "Emma Chen",
+        "quote": "AIVA AI hat mir geholfen, mehrere emotionale Versionen der gleichen Szene zu testen, bevor wir uns für eine endgültige Score-Richtung entschieden haben."
+      },
+      {
+        "location": "Musiklehrer",
+        "name": "Alex Wang",
+        "quote": "AIVA Music ist im Unterricht nützlich, weil Schüler hören können, wie Tempo und Harmonie die emotionale Interpretation einer Szene verändern."
+      },
+      {
+        "location": "Inhaltsersteller",
+        "name": "Sofia Rodriguez",
+        "quote": "Bei narrativen Videoprojekten liefert mir ein AIVA AI Music Generator einen saubereren ersten Entwurf als generische Hintergrundmusikbibliotheken."
+      },
+      {
+        "location": "Spielentwickler",
+        "name": "Marcus Zhang",
+        "quote": "Ich nutze AIVA AI für die Erkundung von Spielstimmungen, weil ich Spannung, Ruhe und den finalen Höhepunkt vergleichen kann, ohne einen ganzen Tag zu verschwenden"
+      },
+      {
+        "location": "Podcast-Produzent",
+        "name": "Lily Wu",
+        "quote": "AIVA Music hat mir geholfen, einen eleganteren Intro-Sound für meinen Dokumentar-Podcast zu erstellen, ohne den Workflow zu überkomplizieren."
+      },
+      {
+        "location": "Kreativstrateg",
+        "name": "David Kim",
+        "quote": "Ein AIVA AI KI-Musikgenerator ist nützlich, wenn eine Kampagne mehrere stimmungsorientierte Optionen benötigt, bevor wir zur endgültigen Produktion übergehen"
+      }
+    ],
+    "title": "Was Schöpfer mit AIVA AI erstellen"
+  },
+  "transformations": {
+    "badge": "AIVA Workflow",
+    "cta_description": "Schreiben Sie die Szene, gestalten Sie die Emotion und generieren Sie einen Entwurf in wenigen Minuten.",
+    "cta_title": "Erstelle deinen ersten AIVA Music Track",
+    "description": "AIVA AI ist nützlich für szenenzentriertes Schreiben, Kompositionsskizzen und absichtlichere Soundtrack-Eingabeaufforderungen.",
+    "examples": [
+      {
+        "description": "Wenn Sie den emotionalen Zweck des Musikstücks beschreiben können, reicht das oft aus, um einen nützlichen ersten Entwurf zu erhalten. AIVA AI liefert besonders gute Ergebnisse, wenn die Anforderung eine klare narrative oder visuelle Rolle hat.",
+        "style": "Schnellentwurf",
+        "title": "Mit einer Szenen-Eingabeaufforderung beginnen"
+      },
+      {
+        "description": "Verwenden Sie AIVA Music für Einleitungen, emotionale Übergänge und reflektierende Passagen, bei denen Struktur und Zurückhaltung wichtiger sind als laute Wirkung.",
+        "style": "Themenarbeit",
+        "title": "Emotionale Untermalung erstellen"
+      },
+      {
+        "description": "Ein AIVA AI Music Generator wird nützlicher, wenn der Prompt erklärt, wo die Musik steigen, pausieren, aufblühen oder auflösen soll – statt nur einen Stil zu nennen.",
+        "style": "Präzision der Eingabeaufforderung",
+        "title": "Spannung und Auflösung steuern"
+      },
+      {
+        "description": "AIVA Music kann für Trailer-Beds, die Unterstützung von Dokumentarfilmen, App-Atmosphäre und andere score-ähnliche Funktionen genutzt werden, bei denen der Track die Szene unterstützen soll.",
+        "style": "Projektunterstützung",
+        "title": "Generiere praxisnahe Begleit-Scores"
+      },
+      {
+        "description": "AIVA AI wird praktischer, wenn du mehrere Versionen generierst und die Passende auswählst, die dem dramatischen Zweck am besten entspricht – statt dich auf den ersten Entwurf festzulegen.",
+        "style": "Versionsüberprüfung",
+        "title": "Vergleiche Kompositionswege"
+      }
+    ],
+    "title": "Verschiedene Einsatzmöglichkeiten für AIVA AI"
+  },
+  "upload": {
+    "add_image_progress": "Datei hinzufügen {count}/5",
+    "additional_details_label": "Zusätzliche Details (Optional)",
+    "additional_details_placeholder": "z. B. Szenenverweise, Instrumentierungsnotizen, dynamische Form, klangliche Textur...",
+    "advanced_options": "Erweiterte Optionen",
+    "advanced_options_description": "Passen Sie an, wie AIVA Music Ihre Eingabeaufforderung interpretiert",
+    "ai_complete": "AIVA Music Complete",
+    "api_errors": {
+      "api_key_missing": "API-Schlüssel ist nicht konfiguriert",
+      "daily_limit_exceeded": "Tägliches Limit überschritten",
+      "download_failed": "Herunterladen der generierten Datei fehlgeschlagen",
+      "fetch_image_failed": "Bild konnte nicht geladen werden",
+      "generation_failed": "Generierung fehlgeschlagen, bitte versuche es erneut",
+      "image_required": "Bild-Upload ist erforderlich",
+      "insufficient_credits": "Nicht genügend Guthaben",
+      "invalid_api_response": "Ungültige Antwort vom Dienst, bitte versuche es erneut",
+      "invalid_data_url": "Ungültiges Bilddatenformat",
+      "invalid_response": "Ungültige Antwortstruktur",
+      "lyrics_required": "Liedtexte sind erforderlich für Text zu Musik mit KI",
+      "missing_generation_id": "Generierungs-ID ist erforderlich",
+      "missing_task_id": "Task-ID ist erforderlich",
+      "no_image_data": "Keine Bilddaten in der Antwort gefunden",
+      "no_image_found": "Kein Bild in der Antwort gefunden",
+      "no_image_generated": "Kein Bild erstellt",
+      "no_task_id": "Abrufen der Aufgaben-ID vom Dienst fehlgeschlagen",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Prompt ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "provider_auth_error": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_input_rejected": "Der Musikdienst hat diese Anfrage abgelehnt. Passen Sie Ihre Prompt an und versuchen Sie es erneut.",
+      "provider_insufficient_quota": "Der Musikdienst ist vorübergehend ausgelastet. Ihre Guthaben wurden erstattet.",
+      "provider_missing_task": "Der Musikdienst hat keine Aufgaben-ID zurückgegeben. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_rate_limited": "Der Musikdienst ist derzeit ausgelastet. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "provider_unavailable": "Der Musikdienst ist vorübergehend nicht verfügbar. Bitte versuche es später erneut. Deine Guthaben wurden erstattet.",
+      "query_failed": "Status der Generierung konnte nicht abgefragt werden",
+      "r2_upload_failed": "Hochladen in den Speicher fehlgeschlagen",
+      "record_not_found": "Generationsdatensatz nicht gefunden",
+      "replicate_api_error": "Replicate API-Fehler",
+      "sign_in_required": "Bitte melden Sie sich an, bevor Sie Musik generieren",
+      "style_too_long": "Musikstil ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "suno_api_error": "Fehler bei dem Musikgenerierungsdienst",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von {maxLength} Zeichen.",
+      "unexpected_output_format": "Unerwartetes Ausgabeformat vom KI-Modell",
+      "unknown_error": "Ein unbekannter Fehler ist aufgetreten",
+      "unknown_status": "Unbekannter Aufgabenstatus",
+      "upload_failed": "Upload fehlgeschlagen",
+      "webhook_processing_failed": "Webhook-Callback konnte nicht verarbeitet werden",
+      "webhook_url_missing": "Webhook-URL ist nicht konfiguriert"
+    },
+    "aspect_ratio": {
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "9_16": "9:16"
+    },
+    "aspect_ratio_label": "Format",
+    "audio_consistency": "Audiokonstanz",
+    "audio_consistency_description": "Höhere Werte zielen auf eine stabilere Mischung und einen konsistenteren Klangcharakter ab",
+    "change": "Klicke, um deinen Prompt zu bearbeiten",
+    "clear_btn": "Klar",
+    "community_guidelines": "Bitte stelle sicher, dass deine Prompts und Songtexte unseren Community-Richtlinien und Nutzungsbedingungen entsprechen.",
+    "creativity": "Kreativität",
+    "creativity_description": "Höhere Werte lenken die Komposition zu mutigeren melodischen und dynamischen Optionen.",
+    "credits_per_gen": "10 Credits",
+    "credits_per_generation": "10 Guthaben pro Generierung",
+    "description": "Beschreibe die Szene, den Ton oder das Kompositionsziel, dann lass AIVA Music ein spielbares musikalisches Entwurf erstellen.",
+    "download": "Musik herunterladen",
+    "download_failed": "Download fehlgeschlagen",
+    "download_success": "Track erfolgreich heruntergeladen!",
+    "elements_label": "Zusätzliche Anweisungen (Optional)",
+    "elements_placeholder": "z. B. Tempo, Instrumentierung, Orchesterfarbe, Spannungskurve, emotionale Bogen...",
+    "enter_prompt_error": "Bitte gib einen Prompt ein",
+    "error_selection": "Bitte geben Sie eine Eingabeaufforderung ein und wählen Sie einen Musikstil aus",
+    "exclude_tags": "Tags ausschließen",
+    "exclude_tags_description": "Teilen Sie dem Modell mit, welche Klänge oder Elemente vermieden werden sollen",
+    "exclude_tags_placeholder": "z. B. Chor, aggressive Perkussion, verzerrte Synthesizer...",
+    "female": "Weiblich",
+    "file_size_error": "Die Dateigröße darf 5 MB nicht überschreiten",
+    "file_type_error": "Bitte wähle eine unterstützte Datei aus",
+    "formats": "Erstellen Sie kinematische Themen, Hintergrundmusik und Kompositionsentwürfe",
+    "generate_button": "Musik generieren",
+    "generate_with_ai_editor": "Musik generieren",
+    "generate_with_gempix": "Musik generieren",
+    "generated_image_title": "Generierte Spur",
+    "generating": "Ihr AIVA Music-Track wird erstellt...",
+    "generating_text": "Dein Track wird generiert...",
+    "generation_errors": {
+      "copyright_block_desc": "Verwenden Sie originalen Liedtext oder überarbeiten Sie den Text vor der Generierung. Es wurden keine Guthaben abgebucht.",
+      "copyright_block_title": "Urheberrechtlich geschützte Liedtexte erkannt",
+      "generation_error_artist_name": "Künstlernamen können abgelehnt werden",
+      "generation_error_artist_name_action": "Beschreiben Sie Genre, Stimmung und Sound, anstatt einen bestimmten Künstler zu nennen.",
+      "generation_error_audio_failed": "Audio-Generierung fehlgeschlagen",
+      "generation_error_audio_failed_action": "Versuchen Sie eine klarere Eingabeaufforderung mit einem einfacheren Stil.",
+      "generation_error_copyright": "Urheberrechtlich geschützte Liedtexte können abgelehnt werden",
+      "generation_error_copyright_action": "Nutze die ursprünglichen Songtexte oder überarbeite die Songtexte, bevor du generierst.",
+      "generation_error_generic": "Musik-Generierung fehlgeschlagen",
+      "generation_error_lyrics_empty": "Songtexte fehlen oder sind zu kurz",
+      "generation_error_lyrics_empty_action": "Füge vollständige Songtexte hinzu oder wechsle zum Nur-Instrumental-Modus.",
+      "generation_error_moderation": "Diese Anfrage konnte nicht generiert werden",
+      "generation_error_moderation_action": "Passen Sie Ihre Prompt an und vermeiden Sie eingeschränkte oder unsichere Inhalte.",
+      "generation_error_network": "Netzwerkverbindung fehlgeschlagen",
+      "generation_error_provider_bad_response": "Der Musikdienst hat eine unerwartete Antwort zurückgegeben.",
+      "generation_error_provider_bad_response_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es in Kürze erneut.",
+      "generation_error_provider_input": "Der Musikdienst hat diese Anfrage abgelehnt.",
+      "generation_error_provider_input_action": "Passe die Eingabeaufforderung an, vermeide geschützte Namen oder urheberrechtlich geschützte Songtexte und versuche es erneut.",
+      "generation_error_provider_quota": "Der Musikdienst hat vorübergehend keine freien Kapazitäten mehr.",
+      "generation_error_provider_quota_action": "Ihre Guthaben wurden erstattet. Bitte versuchen Sie es später erneut.",
+      "generation_error_rate_limited": "Der Musikdienst ist ausgelastet.",
+      "generation_error_rate_limited_action": "Ihre Guthaben wurden erstattet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+      "generation_error_retry_action": "Überprüfe deine Eingabe und versuche es erneut.",
+      "generation_error_service": "Der Musikdienst ist vorübergehend nicht verfügbar",
+      "generation_error_service_action": "Bitte versuchen Sie es gleich nochmal.",
+      "generation_error_timeout": "Generierung abgelaufen",
+      "generation_error_title": "Generierung fehlgeschlagen",
+      "new_generation": "Neue Generation",
+      "prompt_required": "Prompt ist für die Generierung erforderlich",
+      "prompt_required_in_custom_mode": "Liedtexte sind erforderlich, es sei denn, nur Instrumental ist aktiviert.",
+      "prompt_too_long": "Die Eingabeaufforderung ist zu lang. Bitte kürzen Sie sie und versuchen Sie es erneut.",
+      "style_too_long": "Der Musikstil ist zu lang. Bitte kürzen Sie ihn und versuchen Sie es erneut.",
+      "title_required": "Ein Titel ist erforderlich für Text zu Musik mit KI",
+      "title_too_long": "Titel ist zu lang. Bitte halte dich an die maximale Länge von 80 Zeichen.",
+      "try_again": "Erneut versuchen"
+    },
+    "generation_failed": "Musik-Generierung fehlgeschlagen",
+    "generation_failed_retry": "Musikgenerierung fehlgeschlagen, bitte versuche es erneut",
+    "generation_progress": {
+      "default_music_title": "Generierte Musik",
+      "music_ready_toast": "Deine Musik ist fertig!",
+      "progress_almost_done": "Fast erledigt...",
+      "progress_composing": "Melodie wird komponiert...",
+      "progress_initializing": "Musikgenerierung wird initialisiert...",
+      "progress_instruments": "Instrumente werden hinzugefügt...",
+      "progress_masterpiece": "Ihr Meisterwerk wird erstellt...",
+      "progress_preparing": "Ihre Anfrage wird vorbereitet...",
+      "progress_ready": "Musik wurde erfolgreich generiert!",
+      "progress_starting": "Startet..."
+    },
+    "generation_success": "Track erfolgreich generiert!",
+    "image_style_label": "Musikstil",
+    "image_style_placeholder": "Stil auswählen...",
+    "image_uploaded": "Hochgeladen: {filename}",
+    "instrumental_only": "Nur Instrumental",
+    "login_required": "Bitte melden Sie sich an, um Musik zu erstellen",
+    "lyrics_btn": "Liedtexte",
+    "lyrics_label": "Liedtexte",
+    "male": "Männlich",
+    "max_images": "Du kannst bis zu 5 Dateien hochladen",
+    "music_style_label": "Musikstil",
+    "music_styles": "Musikstile",
+    "music_styles_placeholder": "z. B. Orchester, Ambient, klaviergeleitet, Trailer, Kammermusik...",
+    "number_of_images_label": "Anzahl der Variationen",
+    "paywall_redirecting": "Weiterleitung zur Preise-Seite...",
+    "paywall_title": "Sie haben nicht genügend Guthaben, um fortzufahren. Jetzt upgraden und sparen Sie 20 % bei jährlicher Abrechnung.",
+    "placeholder_text": "Geben Sie eine Eingabeaufforderung ein, wählen Sie einen Stil und zeigen Sie Ihr AIVA Music-Ergebnis hier als Vorschau an",
+    "placeholder_title": "Ihr generierter Track wird hier angezeigt",
+    "preview_processing_desc": "Bitte warten, während die Arrangement und Mischung vorbereitet werden...",
+    "preview_processing_tip": "Schnelle Generierung läuft",
+    "preview_processing_title": "KI verfeinert deine Komposition...",
+    "progress_15s": "Noch 15 Sekunden zum Abschließen...",
+    "progress_40s": "Noch 40 Sekunden zum Abschließen...",
+    "progress_almost": "Fast fertig, bitte warten...",
+    "progress_creating": "KI erstellt gerade deinen Track...",
+    "progress_start": "KI interpretiert deine Eingabe...",
+    "prompt": "Beschreiben Sie hier Ihre Musikidee",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "z. B. 'filmische Klavier- und Streicherklänge für eine nachdenkliche Szene, langsamer Aufbau, emotionaler Anstieg, elegante orchestrale Textur'",
+    "random": "Zufällig",
+    "random_btn": "Zufällig",
+    "remove_image": "Datei entfernen",
+    "result_title": "Ihr AIVA Music Track",
+    "sample_desc": "Ihre generierte Audiovorschau wird hier angezeigt",
+    "sample_tip": "Spielen Sie die Probe ab, um Spannung, rhythmischen Ablauf und Arrangementsfluss zu überprüfen",
+    "sample_title": "Muster-Track",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "smart_expansion": "Intelligente Erweiterung",
+    "song_title": "Titel",
+    "song_title_placeholder": "Optional: Benennen Sie Ihre Spur",
+    "style_label": "Musikstil",
+    "style_placeholder": "Wählen Sie ein Genre oder eine Kompositionsrichtung...",
+    "style_weight": "Stilgewicht",
+    "style_weight_description": "Höhere Werte machen Orchestrierungs- und Stilhinweise deutlicher",
+    "t2i_coming": "Weitere AIVA Music-Erstellungsmodi folgen bald.",
+    "tab_edit": "Mit Chat bearbeiten",
+    "tab_lyrics_to_music": "Songtext zu Musik",
+    "tab_t2i": "Text-zu-Musik-Modus",
+    "tab_text_to_music": "Text zu Musik mit KI",
+    "tips_art_styles": "Verwenden Sie Sätze wie „AIVA AI für kinematische Spannung“ oder „AIVA AI Music Generator für Ambient-Score“, wenn Sie ein spezifischeres Ergebnis wünschen.",
+    "tips_composition": "Beschreibe Steigerungen, Pausen, Crescendi, Motive oder Übergänge",
+    "tips_quality": "Fügen Sie Wörter wie \"elegant\", \"bedrückend\", \"majestätisch\" oder \"minimalistisch\" hinzu",
+    "tips_specific": "Erwähnen Sie Szene, Instrumentierung, Bewegung und emotionale Richtung",
+    "tips_title": "Tipps für bessere Ergebnisse:",
+    "title": "Musik mit AIVA Music erstellen",
+    "unknown_filename": "Unbekannt",
+    "upload_image_alt": "Vorschau der hochgeladenen Datei",
+    "upload_image_click_text": "Klicke zum Hochladen oder ziehe eine Datei hierher",
+    "upload_image_formats": "Unterstützte Formate hängen vom ausgewählten Tool ab, maximal 5 MB",
+    "upload_image_label": "Datei hochladen",
+    "upload_image_required": "Bitte laden Sie eine Referenzdatei hoch.",
+    "upload_success": "Datei erfolgreich hochgeladen!",
+    "vocal_female": "Weiblich",
+    "vocal_gender": "Gesangsgender",
+    "vocal_label": "Gesang",
+    "vocal_male": "Männlich",
+    "vocal_random": "Zufällig"
+  },
+  "user": {
+    "admin_system": "Admin-System",
+    "api_keys": "API Keys",
+    "credits": "Credits",
+    "my_orders": "Meine Bestellungen",
+    "sign_in": "Anmelden",
+    "sign_out": "Abmelden",
+    "user_center": "Benutzerzentrum"
+  },
+  "x_highlights": {
+    "subtitle": "Erfahren Sie, wie Kreative über Prompts, Kompositionsworkflows und KI-Musikexperimente auf X sprechen.",
+    "title": "AIVA AI auf X"
+  }
+}

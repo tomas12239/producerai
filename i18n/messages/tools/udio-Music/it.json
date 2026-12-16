@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "title": "Generatore musicale AI Udio per canzoni, testi e bozze di tracce complete",
+    "description": "Usa Udio per trasformare prompt e testi in canzoni complete in modo rapido. Scopri Udio AI, Udio Music, Udio AI Music, un flusso di lavoro del generatore musicale Udio e una configurazione del generatore musicale AI Udio pensata per i creatori nell'app Udio."
+  },
+  "user": {
+    "sign_in": "Accedi",
+    "sign_out": "Esci",
+    "credits": "Crediti",
+    "api_keys": "Chiavi API",
+    "my_orders": "I Miei Ordini",
+    "user_center": "Centro Utente",
+    "admin_system": "Sistema di Amministrazione"
+  },
+  "header": {
+    "home": "Home",
+    "my_creations": "Le Mie Creazioni",
+    "credits_remaining": "{count} Crediti",
+    "add_credits": "Aggiungi Crediti",
+    "showcase": "Vetrina",
+    "free_credits": "Crediti Gratuiti",
+    "free_credits_tooltip_title": "Ottieni Crediti Gratuiti",
+    "free_credits_tooltip_desc": "Accedi per riscattare {count} Crediti gratuiti e inizia a creare con Udio.",
+    "get_more_credits_title": "Ottieni Altri Crediti",
+    "get_more_credits_desc": "Vai ai prezzi per continuare a generare nuove tracce",
+    "claim_now": "Riscuoti Ora",
+    "get_free_credits": "Ottieni {count} crediti",
+    "for_free": "Gratis"
+  },
+  "creations": {
+    "login_required_title": "Per favore accedi prima",
+    "login_required_description": "Accedi per visualizzare le tue opere musicali",
+    "login_button": "Vai alla Pagina di Accesso"
+  },
+  "sidebar": {
+    "upgrade_plan": "Aggiorna il Piano",
+    "save_discount": "Risparmia il 20%",
+    "upgrade_card_title": "Sblocca la Versione Premium",
+    "upgrade_card_description": "Sblocca più generazioni, esportazioni e strumenti musicali avanzati",
+    "upgrade_card_discount": "20% DI SCONTO",
+    "upgrade_card_button": "Aggiorna Ora",
+    "credits_card_title": "I Tuoi Crediti",
+    "credits_remaining": "{count} Crediti Rimasti",
+    "credits_card_description": "Aggiungi crediti per continuare a creare musica senza interruzioni",
+    "credits_card_button": "Aggiungi Altri Crediti",
+    "home": "Home",
+    "my_creations": "Le Mie Creazioni",
+    "tools": "Strumenti",
+    "flow_music": "producer ai",
+    "email": "Email",
+    "ai_lyrics_generator": "Generatore di testi IA",
+    "ai_music_extender": "Estensore musicale IA"
+  },
+  "banner": {
+    "new_user_title": "I nuovi utenti ricevono crediti gratuiti dopo la registrazione",
+    "annual_sale_50": "I piani annuali fanno risparmiare il 20%",
+    "claim_now": "Riscuoti Ora",
+    "get_more_credits": "Aggiungi altri crediti",
+    "limited_offer": "Offerta Limitata",
+    "spots_left": "{count} posti rimasti",
+    "get_50_off_annual": "Risparmia il 20% sui piani annuali",
+    "get_50_off_now": "Ottieni il risparmio annuale"
+  },
+  "sign_modal": {
+    "sign_in_title": "Accedi",
+    "sign_in_description": "Accedi al tuo account",
+    "bonus_banner": "Accedi ora e ottieni Crediti Gratuiti!",
+    "sign_up_title": "Registrati",
+    "sign_up_description": "Crea un account",
+    "email_title": "Email",
+    "email_placeholder": "Inserisci la tua email qui",
+    "password_title": "Password",
+    "password_placeholder": "Inserisci la tua password qui",
+    "forgot_password": "Hai dimenticato la password?",
+    "or": "Oppure",
+    "continue": "Continua",
+    "no_account": "Non hai un account?",
+    "email_sign_in": "Accedi con Email",
+    "google_sign_in": "Accedi con Google",
+    "github_sign_in": "Accedi con GitHub",
+    "close_title": "Chiudi",
+    "cancel_title": "Annulla"
+  },
+  "hero": {
+    "title": "Generatore musicale AI Udio",
+    "subtitle": "Un flusso di lavoro per musica generata dall'AI per canzoni, hook, testi e bozze musicali rapide",
+    "description": "Udio è progettato per la creazione di canzoni basate su prompt, bozze guidate da testi e un'ideazione più rapida di tracce complete.",
+    "button": "Crea con Udio",
+    "ai_badge": "Udio AI",
+    "social_users": "usato per bozze di canzoni, tracce per contenuti e ideazione creativa",
+    "banner": "Accedi per ricevere crediti gratuiti e iniziare la tua prima generazione con Udio."
+  },
+  "upload": {
+    "title": "Crea musica con Udio",
+    "description": "Descrivi il brano che desideri, incolla il testo se ce l'hai e lascia che Udio crei una prima versione riproducibile.",
+    "change": "Clicca per modificare il tuo prompt",
+    "prompt": "Descrivi qui la tua idea musicale",
+    "formats": "Crea brani completi, bozze vocali e idee strumentali",
+    "style_label": "Stile Musicale",
+    "style_placeholder": "Scegli un genere o un'atmosfera...",
+    "elements_label": "Indicazioni aggiuntive (facoltativo)",
+    "elements_placeholder": "ad es., BPM, timbro vocale, arrangiamento, crescendo emotivo, texture di produzione...",
+    "generating": "Udio sta creando il tuo brano...",
+    "generate_button": "Genera musica",
+    "result_title": "Il tuo brano Udio",
+    "ai_complete": "Udio completato",
+    "download": "Scarica la Musica",
+    "placeholder_title": "La tua traccia generata apparirà qui",
+    "placeholder_text": "Inserisci un prompt, scegli uno stile e visualizza qui il risultato di Udio.",
+    "sample_title": "Sample Track",
+    "sample_desc": "L'anteprima audio generata apparirà qui",
+    "sample_tip": "Riproduci il campione per valutare melodia, flusso delle sezioni e direzione vocale",
+    "error_selection": "Inserisci un prompt e scegli uno stile musicale",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "ad es., 'indie pop anthemico con voce maschile, strofa riflessiva, ritornello esplosivo, mix moderno e rifinito'",
+    "smart_expansion": "Espansione Smart",
+    "number_of_images_label": "Numero di Variazioni",
+    "seed_label": "Seme",
+    "seed_placeholder": "-1",
+    "image_style_label": "Stile Musicale",
+    "image_style_placeholder": "Scegli lo stile...",
+    "additional_details_label": "Dettagli Aggiuntivi (Opzionale)",
+    "additional_details_placeholder": "ad es., riferimenti lirici, note sulla struttura, sensazione del mix, cambi di ritmo...",
+    "generate_with_gempix": "Genera musica",
+    "generate_with_ai_editor": "Genera musica",
+    "generating_text": "Generazione del tuo brano in corso...",
+    "credits_per_gen": "10 crediti",
+    "tab_edit": "Modifica con Chat",
+    "tab_t2i": "Modalità Testo a Musica",
+    "t2i_coming": "Presto arriveranno altre modalità di creazione Udio.",
+    "tips_title": "Consigli per ottenere risultati migliori:",
+    "tips_specific": "Indica genere, timbro vocale, ritmo ed energia del ritornello",
+    "tips_composition": "Descrivi sezioni come intro, strofa, pre-ritornello, drop, bridge o outro",
+    "tips_art_styles": "Usa frasi come \"udio ai music generator for alt-pop\" o \"Udio AI Music for cinematic trap\" quando ti serve un risultato più specifico",
+    "tips_quality": "Aggiungi parole d'atmosfera come \"radio-ready\", \"dark\", \"dreamy\" o \"anthemic\"",
+    "generated_image_title": "Brano generato",
+    "enter_prompt_error": "È richiesto un prompt",
+    "upload_image_required": "Carica un file di riferimento",
+    "login_required": "Per favore accedi per generare musica",
+    "progress_start": "L'AI sta interpretando il tuo prompt...",
+    "progress_15s": "15 secondi al completamento...",
+    "progress_40s": "40 secondi al completamento...",
+    "progress_creating": "L'AI sta producendo la tua traccia...",
+    "progress_almost": "Quasi finito, attendi...",
+    "preview_processing_title": "L'IA sta rifinendo il tuo brano...",
+    "preview_processing_desc": "Attendi mentre prepariamo arrangiamento e mix...",
+    "preview_processing_tip": "Generazione rapida in corso",
+    "upload_image_label": "Carica file",
+    "upload_image_click_text": "Clicca per caricare o trascina un file qui",
+    "upload_image_formats": "I formati supportati dipendono dallo strumento selezionato, max 5 MB",
+    "upload_image_alt": "Anteprima del file caricato",
+    "remove_image": "Rimuovi File",
+    "image_uploaded": "File caricato: {filename}",
+    "aspect_ratio_label": "Formato",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "Brano scaricato con successo!",
+    "download_failed": "Download fallito",
+    "max_images": "Puoi caricare fino a 5 file",
+    "add_image_progress": "Aggiungi File {count}/5",
+    "generation_success": "Brano generato con successo!",
+    "generation_failed": "Generazione musicale fallita",
+    "generation_failed_retry": "Generazione musicale non riuscita, riprova",
+    "file_type_error": "Seleziona un file supportato",
+    "file_size_error": "La dimensione del file non può superare 5MB",
+    "upload_success": "File caricato correttamente!",
+    "unknown_filename": "Sconosciuto",
+    "api_errors": {
+      "prompt_required": "È richiesto un prompt per la generazione",
+      "image_required": "Il caricamento dell'immagine è obbligatorio",
+      "invalid_data_url": "Formato dei dati immagine non valido",
+      "fetch_image_failed": "Impossibile recuperare l'immagine",
+      "no_image_generated": "Nessuna immagine generata",
+      "invalid_response": "Struttura della risposta non valida",
+      "no_image_found": "Nessuna immagine trovata nella risposta",
+      "no_image_data": "Nessun dato immagine nella risposta",
+      "upload_failed": "Caricamento fallito",
+      "insufficient_credits": "Crediti insufficienti",
+      "daily_limit_exceeded": "Limite giornaliero superato",
+      "generation_failed": "Generazione fallita, per favore riprova",
+      "api_key_missing": "Chiave API non configurata",
+      "webhook_url_missing": "URL Webhook non configurato",
+      "no_task_id": "Impossibile ottenere l'ID dell'attività dal servizio",
+      "suno_api_error": "Errore nel servizio di generazione musicale",
+      "invalid_api_response": "Risposta dal servizio non valida, per favore riprova",
+      "download_failed": "Impossibile scaricare il file generato",
+      "r2_upload_failed": "Impossibile caricare nell'archiviazione",
+      "missing_generation_id": "È richiesto l'ID di generazione",
+      "record_not_found": "Record di generazione non trovato",
+      "query_failed": "Impossibile consultare lo stato di generazione",
+      "missing_task_id": "È richiesto l'ID dell'attività",
+      "unknown_status": "Stato dell'attività sconosciuto",
+      "webhook_processing_failed": "Impossibile elaborare la callback del webhook",
+      "unexpected_output_format": "Formato di output non previsto dal modello AI",
+      "replicate_api_error": "Errore API Replicate",
+      "unknown_error": "Si è verificato un errore sconosciuto",
+      "sign_in_required": "Per favore accedi prima di generare musica",
+      "lyrics_required": "I testi sono richiesti per l'opzione Testi in Musica",
+      "title_required": "È richiesto un titolo per Testi in Musica",
+      "prompt_too_long": "Il prompt è troppo lungo. Per favore mantienilo entro {maxLength} caratteri.",
+      "style_too_long": "Lo stile musicale è troppo lungo. Per favore mantienilo entro {maxLength} caratteri.",
+      "title_too_long": "Il titolo è troppo lungo. Per favore mantienilo entro {maxLength} caratteri.",
+      "prompt_required_in_custom_mode": "I testi sono richiesti a meno che non sia attivata la modalità 'Solo strumentale'.",
+      "provider_input_rejected": "Il servizio musicale ha rifiutato questa richiesta. Modifica il prompt e riprova.",
+      "provider_insufficient_quota": "Il servizio musicale non ha capacità disponibile al momento. I crediti sono stati rimborsati.",
+      "provider_rate_limited": "Il servizio musicale è occupato. Riprova tra poco. I crediti sono stati rimborsati.",
+      "provider_unavailable": "Il servizio musicale è temporaneamente non disponibile. Riprova tra poco. I crediti sono stati rimborsati.",
+      "provider_bad_response": "Il servizio musicale ha restituito una risposta inattesa. Riprova tra poco. I crediti sono stati rimborsati.",
+      "provider_auth_error": "Il servizio musicale è temporaneamente non disponibile. Riprova più tardi. I crediti sono stati rimborsati.",
+      "provider_missing_task": "Il servizio musicale non ha restituito un ID attività. Riprova tra poco. I crediti sono stati rimborsati."
+    },
+    "credits_per_generation": "10 crediti per generazione",
+    "community_guidelines": "Assicurati che i tuoi prompt e testi rispettino le nostre linee guida della community e i termini di servizio",
+    "paywall_title": "Non hai crediti sufficienti per continuare. Passa a un piano superiore ora e risparmia il 20% con la fatturazione annuale.",
+    "paywall_redirecting": "Reindirizzamento ai prezzi...",
+    "advanced_options": "Opzioni avanzate",
+    "advanced_options_description": "Metti a punto il modo in cui Udio interpreta il tuo prompt",
+    "song_title": "Titolo",
+    "song_title_placeholder": "Facoltativo: assegna un nome alla tua traccia",
+    "music_styles": "Stili Musicali",
+    "music_styles_placeholder": "es. alt-pop, hyperpop, trap, house, cinematic...",
+    "vocal_gender": "Genere vocale",
+    "random": "Casuale",
+    "male": "Maschile",
+    "female": "Femminile",
+    "vocal_random": "Casuale",
+    "vocal_male": "Maschile",
+    "vocal_female": "Femminile",
+    "exclude_tags": "Escludi tag",
+    "exclude_tags_placeholder": "es. coro, chitarre distorte, rumore lo-fi...",
+    "exclude_tags_description": "Indica al modello quali suoni o elementi evitare",
+    "style_weight": "Peso dello stile",
+    "style_weight_description": "Valori più alti rendono più evidenti gli indizi di genere e produzione",
+    "creativity": "Creatività",
+    "creativity_description": "Valori più alti spingono il brano verso scelte melodiche e di arrangiamento più audaci",
+    "audio_consistency": "Coerenza audio",
+    "audio_consistency_description": "Valori più alti puntano a un mix più stabile e a un carattere sonoro più coerente",
+    "tab_text_to_music": "Testo in musica",
+    "tab_lyrics_to_music": "Testi in musica",
+    "random_btn": "Casuale",
+    "instrumental_only": "Solo strumentale",
+    "lyrics_btn": "Testo",
+    "clear_btn": "Clear",
+    "music_style_label": "Stile Musicale",
+    "vocal_label": "Vocal",
+    "lyrics_label": "Testo",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "Generazione scaduta",
+      "generation_error_service_action": "Per favore riprova tra un momento.",
+      "generation_error_network": "Connessione di rete fallita",
+      "generation_error_retry_action": "Controlla il tuo input e riprova.",
+      "generation_error_artist_name": "I nomi di artisti possono essere rifiutati",
+      "generation_error_artist_name_action": "Descrivi il genere, l'umore e il suono invece di nominare un artista specifico.",
+      "generation_error_copyright": "I testi protetti da copyright potrebbero essere rifiutati",
+      "generation_error_copyright_action": "Usa testi originali o riscrivi i testi prima di generare.",
+      "generation_error_moderation": "Questa richiesta non può essere generata",
+      "generation_error_moderation_action": "Modifica il prompt ed evita contenuti limitati o non sicuri.",
+      "generation_error_service": "Il servizio musicale è temporaneamente non disponibile",
+      "generation_error_audio_failed": "Generazione audio fallita",
+      "generation_error_audio_failed_action": "Prova un prompt più chiaro con uno stile più semplice.",
+      "generation_error_lyrics_empty": "I testi mancano o sono troppo corti",
+      "generation_error_lyrics_empty_action": "Aggiungi testi completi o passa a Solo strumentale.",
+      "generation_error_generic": "Generazione musicale fallita",
+      "copyright_block_title": "Testi protetti rilevati",
+      "copyright_block_desc": "Usa testi originali o riscrivi il testo prima di generare. Nessun credito è stato addebitato.",
+      "prompt_required": "È richiesto un prompt per la generazione",
+      "prompt_required_in_custom_mode": "I testi sono richiesti a meno che non sia attivata la modalità 'Solo strumentale'.",
+      "title_required": "È richiesto un titolo per Testi in Musica",
+      "prompt_too_long": "Il prompt è troppo lungo. Per favore accorcialo e riprova.",
+      "style_too_long": "Lo stile musicale è troppo lungo. Per favore accorcialo e riprova.",
+      "title_too_long": "Il titolo è troppo lungo. Per favore mantienilo entro 80 caratteri.",
+      "generation_error_provider_input": "Il servizio musicale ha rifiutato questa richiesta.",
+      "generation_error_provider_input_action": "Modifica il prompt, evita nomi limitati o testi protetti da copyright e riprova.",
+      "generation_error_provider_quota": "Il servizio musicale non ha capacità disponibile al momento.",
+      "generation_error_provider_quota_action": "I crediti sono stati rimborsati. Riprova più tardi.",
+      "generation_error_rate_limited": "Il servizio musicale è occupato.",
+      "generation_error_rate_limited_action": "I crediti sono stati rimborsati. Attendi un momento e riprova.",
+      "generation_error_provider_bad_response": "Il servizio musicale ha restituito una risposta inattesa.",
+      "generation_error_provider_bad_response_action": "I crediti sono stati rimborsati. Riprova tra poco."
+    },
+    "generation_progress": {
+      "progress_initializing": "Inizializzazione generazione musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Creazione del tuo capolavoro...",
+      "progress_ready": "Musica generata con successo!",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Preparazione della tua richiesta...",
+      "music_ready_toast": "La tua musica è pronta!",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Stili AI Udio",
+    "description": "Udio AI è particolarmente utile per canzoni basate su prompt, idee vocali e bozze stilizzate di tracce complete.",
+    "styles": [
+      {
+        "name": "Ritornello Alt-Pop",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Atmosfera Trap",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Sfumatura Hyperpop",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Slancio Indie Rock",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Energia House",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Atmosfera R&B",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Fusione Cinematografica",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Calore acustico",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Come funziona Udio Music",
+    "subtitle": "Come funziona",
+    "description": "Udio Music funziona meglio quando il prompt descrive non solo il genere ma anche il ruolo del ritornello, l'arco emotivo e il livello di energia.",
+    "steps": {
+      "upload": {
+        "title": "Passo 1: Scrivi il brief della canzone",
+        "description": "Inizia con genere, energia dell'hook, direzione vocale e eventuali idee liriche che hai. Udio Music diventa più preciso quando il prompt assomiglia a una vera nota di sessione."
+      },
+      "style": {
+        "title": "Passaggio 2: Definisci il suono",
+        "description": "Usa le impostazioni per guidare la struttura, le esclusioni e il carattere sonoro. È qui che Udio AI Music e un flusso di lavoro del generatore musicale Udio iniziano a sentirsi più controllati e meno casuali."
+      },
+      "generate": {
+        "title": "Passo 3: Genera e confronta versioni",
+        "description": "Avvia la generazione, ascolta le sezioni e conserva la versione con il ritornello, il ritmo o l'adattamento vocale migliori. Il flusso di lavoro nell'app Udio diventa molto più utile quando confronti diverse bozze."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Usi popolari per Udio AI Music",
+    "description": "Udio AI Music è utile per bozze creative, ideazione di cantautori e test rapidi di concetti musicali.",
+    "uses": {
+      "ecommerce": {
+        "title": "Canzoni per contenuti brevi",
+        "description": "Usa Udio AI Music quando hai bisogno di tracce che sembrino più simili a canzoni e meno a generici audio stock per reel, shorts e post dei creator."
+      },
+      "restoration": {
+        "title": "Test di hook e ritornelli",
+        "description": "Un generatore musicale AI Udio è particolarmente utile quando vuoi confrontare l'impatto dell'hook, il contrasto delle sezioni e l'energia vocale prima di impegnarti in una direzione."
+      },
+      "tryon": {
+        "title": "Canzoni personalizzate per campagne e concept",
+        "description": "Udio Music può aiutare i team a sviluppare tracce per lanci, storie di marca e concept interni che necessitano di più identità della musica stock."
+      },
+      "background": {
+        "title": "Temi per progetti YouTube e podcast",
+        "description": "L'app Udio è utile per creare intro, temi ricorrenti e tracce d'atmosfera che sembrino specifiche per un canale, una serie o un episodio."
+      },
+      "text_editing": {
+        "title": "Da testi a canzoni complete",
+        "description": "Incolla le tue parole e lascia che Udio AI le trasformi in una bozza con melodia, sezioni e movimento strumentale intorno al testo."
+      },
+      "avatar": {
+        "title": "Direzione rapida per team",
+        "description": "Un generatore musicale Udio è utile quando più collaboratori devono ascoltare alcune opzioni di canzoni complete prima di allinearsi sulla più forte."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Tracce demo Udio Music",
+    "description": "Ascolta esempi creati con Udio Music tra canzoni vocali, bozze incentrate sull'hook e flussi di lavoro creativi basati sul genere."
+  },
+  "powerful_features": {
+    "title": "Perché i creative usano il generatore musicale Udio",
+    "description": "Un generatore musicale Udio è prezioso quando hai bisogno di una bozza di traccia completa, non solo di un frammento.",
+    "features": {
+      "advanced_ai": {
+        "title": "Flusso di lavoro da prompt a canzone",
+        "description": "Udio può trasformare un breve brief di canzone in una traccia che puoi valutare per l'impatto del ritornello, il ritmo e l'identità musicale complessiva."
+      },
+      "vocal_synthesis": {
+        "title": "Testi, voci e sezioni complete",
+        "description": "Udio AI è utile quando vuoi ascoltare testi scritti all'interno di un arrangiamento più completo invece di indovinare come potrebbe sentirsi la canzone finale."
+      },
+      "audio_export": {
+        "title": "Progettato per il confronto delle versioni",
+        "description": "Un generatore musicale AI Udio diventa molto più utile quando generi diverse opzioni e conservi solo le versioni con il miglior payoff emotivo e strutturale, specialmente se l'app Udio fa parte del ciclo di revisione."
+      },
+      "real_time": {
+        "title": "Abbastanza veloce per veri cicli creativi",
+        "description": "Udio Music è abbastanza rapido da essere usato mentre si abbozzano concetti, si testano hook e si revisionano idee creative, non solo alla fine di un progetto."
+      },
+      "collaborative": {
+        "title": "Ampia gamma di generi con focus sulla canzone",
+        "description": "Udio AI Music può muoversi tra pop, trap, indie, elettronica e suoni ibridi, mantenendo comunque al centro hook, sezioni e sensazione vocale."
+      },
+      "commercial_license": {
+        "title": "Utile oltre gli esperimenti con i prompt",
+        "description": "L'app Udio conta quando una traccia può passare da concetto grezzo a qualcosa che puoi effettivamente revisionare, condividere e perfezionare all'interno di un progetto in corso, che è esattamente dove un generatore musicale Udio inizia a sembrare pratico."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Flusso di lavoro Udio",
+    "title": "Modi diversi di usare il generatore musicale AI Udio",
+    "description": "Un generatore musicale AI Udio funziona per prompt di canzoni rapidi, bozze basate su testi e test di hook più dettagliati.",
+    "cta_title": "Inizia la tua prima traccia Udio",
+    "cta_description": "Scrivi l'idea della canzone, imposta il tono e genera una bozza in pochi minuti.",
+    "examples": [
+      {
+        "title": "Parti da un'idea di canzone",
+        "style": "Bozze Rapide",
+        "description": "Se hai un'idea vaga del ritornello, dell'energia e del genere, spesso è sufficiente per ottenere un primo passaggio utile. Udio AI è particolarmente utile quando vuoi sentire l'idea prima di pensare troppo ai dettagli."
+      },
+      {
+        "title": "Costruisci a partire dai testi",
+        "style": "Flusso di lavoro dello scrittore",
+        "description": "Incolla i testi e lascia che Udio Music li trasformi in un arrangiamento più completo con melodia, fraseggio e cambi di sezione intorno al testo."
+      },
+      {
+        "title": "Controlla genere ed energia del ritornello",
+        "style": "Precisione nel Prompt",
+        "description": "Un generatore musicale Udio diventa più utile quando il prompt spiega quanto grande dovrebbe essere il ritornello, come dovrebbero contrastare le sezioni e che tipo di payoff emotivo desideri."
+      },
+      {
+        "title": "Genera brani strumentali",
+        "style": "Supporto per creator",
+        "description": "Udio AI Music funziona anche per intro, underscore e casi d'uso di sottofondo quando il progetto necessita di una traccia con più personalità dell'audio stock."
+      },
+      {
+        "title": "Confronta direzioni di canzoni complete",
+        "style": "Revisione delle Versioni",
+        "description": "Un generatore musicale AI Udio diventa più pratico quando confronti diverse direzioni di tracce complete e conservi quella che meglio si adatta all'artista, alla campagna o al brief creativo."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Prezzi per Udio AI",
+    "description": "Scegli il piano che si adatta a quanto spesso crei, testi e scarichi musica con Udio.",
+    "countdown": {
+      "title": "Offerta Limitata Termin tra:",
+      "subtitle": "Non perderti la nostra vendita più grande!",
+      "hours": "ore",
+      "minutes": "minuti",
+      "seconds": "secondi",
+      "limited_offer": "Offerta Limitata",
+      "black_friday_special": "Solo {count} posti rimanenti",
+      "save_50_annual": "Ottieni il 50% DI SCONTO sull'Annualità"
+    },
+    "offer_banner": {
+      "badge_limited": "Offerta Limitata",
+      "badge_active": "Attivo",
+      "title": "Risparmia sugli Abbonamenti Annuali",
+      "discount": "50%",
+      "subtitle": "Assicurati il tuo miglior prezzo con il nostro sconto annuale a tempo limitato.",
+      "social_proof": "Unisciti a oltre 10.000 utenti che sono passati a Pro",
+      "rating": "Valutazione 4.9/5.0",
+      "live": "IN DIRETTA",
+      "upgraded_today": "{count}+ utenti hanno effettuato l'aggiornamento oggi",
+      "pill_no_fees": "Nessuna commissione di attivazione",
+      "pill_cancel": "Annulla l'abbonamento in qualsiasi momento",
+      "pill_money_back": "Rimborso entro 30 giorni",
+      "cta": "Ottieni l'Abbonamento Annuale",
+      "cta_aria": "Passa all'abbonamento annuale e scorri fino alla sezione prezzi"
+    },
+    "payment": {
+      "title_prefix": "Paga in modo sicuro con",
+      "more": "Altro"
+    },
+    "annual_badge": {
+      "title": "Tempo Limitato: Risparmia il 20% con la Fatturazione Annuale",
+      "save_tag": "Risparmia il 20%"
+    },
+    "yearly_credits": "{count} crediti/anno",
+    "credit_pack": {
+      "credits": "{count} crediti",
+      "never_expires": "Non scade mai"
+    },
+    "cancel_anytime": "Annulla l'abbonamento in qualsiasi momento",
+    "one_time_description": "Paga man mano che ti serve: acquista crediti quando ne hai bisogno, i crediti non scadono mai",
+    "cancel_support_prefix": "Per annullare l'abbonamento, contatta l'indirizzo email di supporto:",
+    "custom_price_label": "PREZZO PERSONALIZZATO",
+    "credits_per_month": "CREDITI AL MESE",
+    "credits_per_year": "CREDITI ALL'ANNO",
+    "credits_per_week": "CREDITI ALLA SETTIMANA",
+    "songs_per_month": "CANZONI AL MESE",
+    "songs_per_year": "CANZONI ALL'ANNO",
+    "songs_per_week": "CANZONI ALLA SETTIMANA",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annualmente",
+        "description": "Risparmia il 20%",
+        "label": "Risparmia il 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Mensilmente",
+        "description": "Paga quando usi"
+      },
+      {
+        "name": "weekly",
+        "title": "Settimanalmente",
+        "description": "Provalo"
+      },
+      {
+        "name": "one-time",
+        "title": "Una Volta",
+        "description": "Acquisto Una Tantum"
+      }
+    ],
+    "paywall_notice": "Crediti insufficienti. Effettua l'aggiornamento ora per continuare — gli abbonamenti annuali risparmiano il 20%.",
+    "save_50": "Risparmia il 20%",
+    "plans": [
+      {
+        "title": "Gratuito",
+        "description": "Prova Udio senza costi iniziali",
+        "price": "Gratuito",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "10 crediti",
+          "Da Testo e Testi a Musica",
+          "Estendi la Musica",
+          "Coda di generazione condivisa",
+          "Generazioni Pubbliche",
+          "Scorrimento dei Testi",
+          "Condivisione della Musica",
+          "Archiviazione cloud per 7 giorni"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Licenza Commerciale",
+          "Accesso all'ultimo modello",
+          "Carica la Musica per Estenderla",
+          "Cover Canzone",
+          "Generatore di testi IA",
+          "Aggiungi Tracce Musicali",
+          "Caricamento Audio (non disponibile)",
+          "Scarica MP3/WAV",
+          "Supporto prioritario via email"
+        ],
+        "button_title": "Inizia Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Miglior valore annuale per i creatori frequenti",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "Miglior Rapporto Qualità-Prezzo",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "1800 crediti al mese",
+          "2400 canzoni al mese",
+          "Tutti i modelli, strumenti unificati a 3 crediti",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 8 min per traccia)",
+          "Rimuovi Voce (prezzi standard)",
+          "Separazione Tracce (prezzi standard)",
+          "Generazioni Private",
+          "Archiviazione cloud eterna",
+          "Scarica MP3",
+          "Licenza Commerciale",
+          "Supporto prioritario via email",
+          "Generazioni concorrenti illimitate",
+          "Altre Funzionalità (in arrivo)"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": "La maggior parte delle funzionalità costa solo 3 crediti con Pro Annuale; Rimuovi Voce e Separazione Tracce usano prezzi standard."
+      },
+      {
+        "title": "Lite",
+        "description": "Un'opzione annuale a basso costo per l'uso regolare",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50% DI SCONTO",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "300 crediti al mese (400 canzoni)",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 4 min per traccia)",
+          "Generazioni Private",
+          "Archiviazione cloud di 365 giorni",
+          "Scarica MP3",
+          "2 generazioni simultanee"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Scarica WAV",
+          "Supporto prioritario via email",
+          "Licenza Commerciale",
+          "Rimozione voce",
+          "Separatore di Stem"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": "Risparmia 20% con la fatturazione annuale"
+      },
+      {
+        "title": "Gratuito",
+        "description": "Inizia a creare con un account gratuito",
+        "price": "Gratuito",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "10 crediti",
+          "Da Testo e Testi a Musica",
+          "Estendi la Musica",
+          "Coda di generazione condivisa",
+          "Generazioni Pubbliche",
+          "Scorrimento dei Testi",
+          "Condivisione della Musica",
+          "Archiviazione cloud per 7 giorni"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Licenza Commerciale",
+          "Accesso all'ultimo modello",
+          "Carica la Musica per Estenderla",
+          "Cover Canzone",
+          "Generatore di testi IA",
+          "Aggiungi Tracce Musicali",
+          "Caricamento Audio (non disponibile)",
+          "Scarica MP3/WAV",
+          "Supporto prioritario via email"
+        ],
+        "button_title": "Inizia Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Per creatori, scrittori e team attivi",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "Miglior Rapporto Qualità-Prezzo",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "2500 crediti al mese",
+          "Tutti i modelli e strumenti con prezzo unificato",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 8 min per traccia)",
+          "Rimozione voce",
+          "Separatore di Stem",
+          "Generazioni Private",
+          "Archiviazione cloud di 90 giorni",
+          "Scarica MP3",
+          "Licenza Commerciale",
+          "Supporto prioritario via email",
+          "Generazioni concorrenti illimitate"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Un piano equilibrato per creatori solitari",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "800 crediti al mese",
+          "80 generazioni al mese",
+          "160 brani al mese",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 4 min per traccia)",
+          "Generazioni Private",
+          "Archiviazione cloud di 30 giorni",
+          "Scarica MP3",
+          "2 generazioni simultanee"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Scarica WAV",
+          "Supporto prioritario via email",
+          "Licenza Commerciale"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": ""
+      },
+      {
+        "title": "Gratuito",
+        "description": "Prova il flusso di lavoro gratuitamente",
+        "price": "Gratuito",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "10 crediti",
+          "Da Testo e Testi a Musica",
+          "Estendi la Musica",
+          "Coda di generazione condivisa",
+          "Generazioni Pubbliche",
+          "Scorrimento dei Testi",
+          "Condivisione della Musica",
+          "Archiviazione cloud per 7 giorni"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Licenza Commerciale",
+          "Accesso all'ultimo modello",
+          "Carica la Musica per Estenderla",
+          "Cover Canzone",
+          "Generatore di testi IA",
+          "Aggiungi Tracce Musicali",
+          "Caricamento Audio (non disponibile)",
+          "Scarica MP3/WAV",
+          "Supporto prioritario via email"
+        ],
+        "button_title": "Inizia Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Accesso settimanale per creatori attivi",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Miglior Rapporto Qualità-Prezzo",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "200 crediti a settimana",
+          "Tutti i modelli e strumenti con prezzo unificato",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 4 min per traccia)",
+          "Rimozione voce",
+          "Separatore di Stem",
+          "Generazioni Private",
+          "Archiviazione cloud di 14 giorni",
+          "Scarica MP3",
+          "Licenza Commerciale",
+          "2 generazioni simultanee"
+        ],
+        "button_title": "Prova Ora",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Un'opzione settimanale leggera",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "75 crediti a settimana",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 2 min per traccia)",
+          "Generazioni Private",
+          "Archiviazione cloud per 7 giorni",
+          "Scarica MP3",
+          "1 generazione simultanea"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Scarica WAV",
+          "Supporto prioritario via email",
+          "Licenza Commerciale"
+        ],
+        "button_title": "Prova Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Iniziale",
+        "description": "Ottimo per l'uso occasionale",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Perfetto per iniziare:",
+        "features": [
+          "Pacchetto Starter Generatore Musicale AI",
+          "1000 crediti",
+          "100 generazioni",
+          "200 brani",
+          "Crea brani e strumentali",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Crescita",
+        "description": "Ideale per creatori professionisti",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Più Popolare",
+        "features_title": "Tutto nel pacchetto Starter, più:",
+        "features": [
+          "Pacchetto Crescita Generatore Musicale AI",
+          "3000 crediti",
+          "Crea brani e strumentali",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Professional",
+        "description": "Miglior rapporto qualità-prezzo per aziende e utenti intensivi",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Tutto nel pacchetto Growth, più:",
+        "features": [
+          "Pacchetto Professionale Generatore Musicale AI",
+          "8000 crediti",
+          "Crea brani e strumentali",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente",
+          "Licenza per uso commerciale"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Business",
+        "description": "Miglior rapporto qualità-prezzo per aziende e utenti intensivi",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Tutto nel pacchetto Professional, più:",
+        "features": [
+          "Pacchetto Business Generatore Musicale AI",
+          "20000 crediti",
+          "Crea brani e strumentali",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente",
+          "Licenza per uso commerciale"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Enterprise",
+        "description": "Miglior valore per team",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Tutto nel pacchetto Business, più:",
+        "features": [
+          "Pacchetto Enterprise Generatore Musicale AI",
+          "100000 crediti",
+          "Crea brani e strumentali",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente",
+          "Licenza per uso commerciale"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Cosa creano i creatori con Udio AI",
+    "description": "Questi sono i tipi di flussi di lavoro che i creatori portano in Udio AI quando hanno bisogno di velocità, test di hook e opzioni pratiche di tracce complete.",
+    "reviews": [
+      {
+        "name": "Emma Chen",
+        "location": "Cantautrice",
+        "quote": "Udio AI mi ha aiutato a testare diverse idee di ritornello molto più velocemente che cercare di spiegarle con appunti."
+      },
+      {
+        "name": "Alex Wang",
+        "location": "Insegnante di musica",
+        "quote": "Udio Music rende più facile insegnare la struttura della scrittura di canzoni perché gli studenti possono sentire come i dettagli del prompt cambiano il risultato finale."
+      },
+      {
+        "name": "Sofia Rodriguez",
+        "location": "Creatore di contenuti",
+        "quote": "Per il lavoro creativo, un generatore musicale Udio mi dà migliori idee di canzoni al primo passaggio rispetto a partire da una sessione vuota."
+      },
+      {
+        "name": "Marcus Zhang",
+        "location": "Sviluppatore di videogiochi",
+        "quote": "Udio AI Music è utile quando ho bisogno di diverse direzioni tonali per lo stesso concept prima di decidere cosa sviluppare."
+      },
+      {
+        "name": "Lily Wu",
+        "location": "Produttore di podcast",
+        "quote": "L'app Udio mi ha aiutato a creare un suono di intro ricorrente che sembra realmente legato al mio show invece di sembrare preso in prestito."
+      },
+      {
+        "name": "David Kim",
+        "location": "Produttore creativo",
+        "quote": "Un generatore musicale AI Udio è utile quando un team vuole più opzioni di canzoni complete prima di passare alla produzione finale."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ del generatore musicale AI Udio",
+    "description": "Risposte alle domande più comuni su Udio, inclusi prompt, testi, velocità e come ottenere risultati migliori da Udio AI, Udio Music, Udio AI Music, un generatore musicale Udio, un generatore musicale AI Udio e l'app Udio.",
+    "cta_title": "Pronto per realizzare la tua prima traccia?",
+    "cta_description": "Inizia con un prompt, un'idea lirica o un concept di canzone approssimativo e genera da lì.",
+    "cta_button": "Crea musica ora",
+    "stats": {
+      "gardens_designed": "Canzoni create",
+      "cities_served": "Utenti attivi",
+      "design_time": "Tempo medio di generazione"
+    },
+    "questions": [
+      {
+        "question": "Come funziona Udio?",
+        "answer": "Udio trasforma prompt e testi in bozze di tracce complete con sezioni, melodie e direzione di produzione. Più chiaro è il brief, meglio Udio AI e Udio Music possono modellare un risultato utilizzabile."
+      },
+      {
+        "question": "Posso provare Udio AI gratuitamente?",
+        "answer": "Sì. I nuovi utenti possono richiedere crediti gratuiti e testare Udio AI prima di aggiornare. I piani a pagamento sono migliori se hai bisogno di più generazioni, download o uso commerciale."
+      },
+      {
+        "question": "Devo avere esperienza nella produzione musicale?",
+        "answer": "No. Udio Music funziona per principianti, ma un generatore musicale AI Udio diventa molto più utile quando il prompt include note più chiare sul contrasto delle sezioni, l'atmosfera e il carattere vocale."
+      },
+      {
+        "question": "Che tipi di musica può creare Udio?",
+        "answer": "Udio può generare pop, trap, indie, house, ambient, cinematografico e generi ibridi, mantenendo comunque l'attenzione sulla sensazione di canzone completa e il movimento delle sezioni."
+      },
+      {
+        "question": "Quanto tempo serve per generare una traccia?",
+        "answer": "La maggior parte delle generazioni viene completata in circa 30-60 secondi, a seconda delle condizioni della coda e della complessità della richiesta. Questo rende Udio AI Music utile per un rapido confronto di versioni e revisione di bozze."
+      },
+      {
+        "question": "Posso trasformare i miei testi in una canzone?",
+        "answer": "Sì. Incolla i tuoi testi, aggiungi la direzione stilistica e lascia che Udio AI li trasformi in una bozza di canzone più completa con sezioni e melodia intorno alle parole."
+      },
+      {
+        "question": "Posso usare la musica generata nei miei progetti?",
+        "answer": "I diritti di utilizzo dipendono dal tuo piano e dai termini attuali della piattaforma. Rivedi questi termini prima di utilizzare output di Udio Music, Udio AI Music, generatore musicale Udio o esportazioni dell'app Udio in lavori per clienti, annunci o contenuti monetizzati."
+      },
+      {
+        "question": "Quale qualità audio posso aspettarmi?",
+        "answer": "L'output è destinato ai flussi di lavoro dei creatori, all'ideazione di canzoni e ai cicli di revisione rapidi. La chiarezza del prompt, la complessità strutturale e la qualità delle revisioni influenzano tutte il risultato."
+      },
+      {
+        "question": "Cosa distingue questa pagina da altri strumenti di musica AI?",
+        "answer": "Questa pagina è scritta specificamente per i casi d'uso di Udio: test di hook, bozze da testo a canzone, iterazione di tracce complete, flussi di lavoro pratici del generatore musicale Udio e un vero processo di generatore musicale AI Udio."
+      },
+      {
+        "question": "Posso creare brani strumentali senza voce?",
+        "answer": "Sì. Udio AI Music funziona anche per prompt strumentali, specialmente quando descrivi il ritmo delle sezioni, l'atmosfera e il ruolo che la traccia dovrebbe avere."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "app Udio su X",
+    "subtitle": "Scopri come i creatori parlano di prompt, bozze di canzoni complete ed esperimenti di flussi di lavoro musicali AI su X."
+  },
+  "footer": {
+    "brand_description": "Song Maker AI è una piattaforma di musica generata dall'IA per brani, demo, hook e basi strumentali, pensata attorno ai flussi di lavoro concreti dei creator.",
+    "copyright": "© 2025 • Song Maker AI Tutti i diritti riservati.",
+    "privacy_policy": "Informativa sulla Privacy",
+    "terms_of_service": "Termini di Servizio",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "I Miei Crediti",
+    "left_tip": "Crediti Rimasti: {left_credits}",
+    "no_credits": "Nessun record di crediti",
+    "recharge": "Ricarica",
+    "table": {
+      "trans_no": "Numero Transazione",
+      "trans_type": "Tipo",
+      "credits": "Crediti",
+      "updated_at": "Aggiornato Il"
+    }
+  },
+  "my_orders": {
+    "title": "I Miei Ordini",
+    "description": "Visualizza la tua cronologia ordini",
+    "no_orders": "Nessun ordine trovato",
+    "table": {
+      "order_no": "Numero Ordine",
+      "email": "Email",
+      "product_name": "Prodotto",
+      "amount": "Importo",
+      "paid_at": "Pagato Il"
+    }
+  },
+  "my_images": {
+    "title": "Le mie tracce generate",
+    "no_images": "Nessun brano creato finora",
+    "download": "Scarica",
+    "copy": "Copia",
+    "generation_date": "Generato",
+    "theme": "Stile",
+    "elements": "Dettagli Generazione",
+    "credits_used": "Crediti Utilizzati",
+    "status": "Stato"
+  },
+  "blog": {
+    "title": "Blog di Udio AI - Suggerimenti per prompt, flussi di lavoro per bozze di canzoni e idee creative",
+    "description": "Leggi guide pratiche su Udio AI, Udio Music, Udio AI Music, un flusso di lavoro del generatore musicale Udio, una configurazione del generatore musicale AI Udio e come i creatori usano l'app Udio per un'ideazione di canzoni più rapida, iterazione più veloce e scrittura di prompt migliori.",
+    "read_more_text": "Leggi Di Più",
+    "featured_post": "Articolo in Evidenza",
+    "latest_posts": "Articoli Recenti",
+    "categories": "Categorie",
+    "tags": "Tag",
+    "share": "Condividi Articolo",
+    "related_posts": "Articoli Correlati"
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Qualcosa è andato storto",
+    "try_again": "Try Again",
+    "success": "Successo!",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "view": "Visualizza",
+    "download": "Scarica",
+    "upload": "Carica",
+    "search": "Cerca",
+    "filter": "Filtra",
+    "sort": "Ordina",
+    "next": "Successivo",
+    "previous": "Precedente",
+    "close": "Chiudi"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Informativa sui cookie",
+      "description": "Usiamo i cookie per migliorare la tua esperienza e analizzare il traffico del sito. Puoi gestire le tue preferenze in qualsiasi momento.",
+      "privacy_link": "Informativa sulla Privacy",
+      "accept_all": "Accetta Tutti",
+      "reject_all": "Rifiuta Opzionali",
+      "settings": "Gestisci i Cookie",
+      "saved": "✓ Impostazioni salvate"
+    },
+    "settings": {
+      "title": "Impostazioni Cookie",
+      "description": "Gestisci le tue preferenze sui cookie. Puoi modificare queste impostazioni in qualsiasi momento per controllare come usiamo i cookie per migliorare la tua esperienza.",
+      "necessary": {
+        "title": "Cookie Necessari",
+        "description": "Questi cookie sono essenziali per il funzionamento base del sito e non possono essere disabilitati.",
+        "always_enabled": "Sempre Abilitati",
+        "purposes": [
+          "Autenticazione utente e gestione sessioni",
+          "Sicurezza e protezione del sito",
+          "Funzionalità base e navigazione tra le pagine",
+          "Ricordo delle tue impostazioni di preferenza"
+        ]
+      },
+      "analytics": {
+        "title": "Cookie Analitici",
+        "description": "Aiutaci a capire come viene usato il sito per migliorare l'esperienza dell'utente.",
+        "services": [
+          "Google Analytics: analisi del traffico del sito e del comportamento degli utenti",
+          "Microsoft Clarity: esperienza utente e analisi delle mappe di calore delle pagine",
+          "Plausible Analytics: statistiche di traffico rispettose della privacy"
+        ],
+        "data_collected": "Dati raccolti: visualizzazioni di pagina, durata delle sessioni, mappe di calore dei clic, informazioni sul dispositivo (anonimizzate)"
+      },
+      "marketing": {
+        "title": "Cookie di Marketing",
+        "description": "Usati per visualizzare annunci e contenuti di marketing pertinenti.",
+        "purposes": [
+          "Google Ads e pubblicità su Facebook",
+          "Annunci di retargeting e raccomandazioni personalizzate",
+          "Misurazione e ottimizzazione dell'efficacia della pubblicità",
+          "Funzionalità di integrazione con i social media"
+        ],
+        "retention": "Conservazione dati: massimo 365 giorni, gli utenti possono revocare il consenso in qualsiasi momento"
+      },
+      "save_settings": "Salva Impostazioni",
+      "reset_all": "Reimposta Tutti i Cookie",
+      "info": {
+        "title": "Scopri Di Più",
+        "points": [
+          "Le tue preferenze sui cookie sono salvate nel tuo browser per 365 giorni",
+          "Puoi modificare queste impostazioni in qualsiasi momento o cancellare tutti i cookie tramite le impostazioni del tuo browser",
+          "La disabilitazione di alcuni cookie potrebbe influire su alcune funzionalità del sito",
+          "Se hai domande, controlla la nostra {privacyLink} o contatta il nostro team di supporto"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Showcase Udio Music",
+    "description": "Sfoglia le tracce create con Udio e studia come diversi prompt modellano hook, identità di genere e movimento delle sezioni.",
+    "subtitle": "In Evidenza dalla Community",
+    "gallery_title": "Galleria Vetrina",
+    "gallery_description": "Esplora le tracce create dalla community con Udio",
+    "cta": {
+      "try_now": "Prova Ora"
+    },
+    "filters": {
+      "all": "Tutti",
+      "portrait": "Ritratto",
+      "landscape": "Paesaggio",
+      "product": "Prodotto",
+      "creative": "Creativo",
+      "anime": "Anime"
+    },
+    "gallery": {
+      "try_this": "Prova Questo",
+      "prompt_label": "Prompt:",
+      "likes_label": "Mi piace",
+      "date_label": "Data"
+    },
+    "load_more": "Carica Altro",
+    "ready_section": {
+      "title": "Pronto a Creare il Tuo Capolavoro?",
+      "description": "Inizia la tua traccia Udio e scopri quanto un brief di scrittura più forte può spingere il risultato nell'app Udio, sia che tu preferisca un flusso di lavoro del generatore musicale Udio o un flusso di lavoro del generatore musicale AI Udio.",
+      "button": "Inizia a Creare"
+    }
+  },
+  "pricing_faq": {
+    "title": "Domande Frequenti",
+    "description": "Trova risposte alle domande più comuni sui nostri piani tariffari e sul sistema di crediti",
+    "support": {
+      "title": "Hai altre domande? Siamo qui per aiutarti",
+      "description": "Non trovi la risposta che cerchi? Il nostro team di assistenza è pronto ad aiutarti."
+    },
+    "questions": [
+      {
+        "question": "Cosa sono i crediti e come funzionano?",
+        "answer": "I crediti vengono utilizzati quando generi musica o usi gli strumenti supportati sulla piattaforma. I crediti dell'abbonamento si ricaricano a ogni ciclo di fatturazione, mentre i pacchetti di crediti una tantum non scadono."
+      },
+      {
+        "question": "Posso cambiare il mio piano in qualsiasi momento?",
+        "answer": "Sì, puoi aggiornare o retrocedere il tuo piano in qualsiasi momento. Gli aggiornamenti entrano in vigore immediatamente, mentre i retrocessioni entrano in vigore al prossimo ciclo di fatturazione. I tuoi crediti attuali rimarranno disponibili."
+      },
+      {
+        "question": "I crediti non utilizzati vengono portati al ciclo successivo?",
+        "answer": "I crediti dei piani mensili non vengono portati al mese successivo. I crediti dei piani annuali sono validi per l'intero periodo di abbonamento. I pacchetti di crediti monouso non scadono mai. Ti consigliamo di scegliere un piano in base alle tue reali esigenze di utilizzo."
+      },
+      {
+        "question": "Quali metodi di pagamento sono supportati?",
+        "answer": "Supportiamo carte di credito, carte di debito e diversi altri metodi di pagamento tramite Stripe. Tutti i pagamenti vengono elaborati in modo sicuro dai nostri partner di pagamento affidabili."
+      },
+      {
+        "question": "Posso annullare il mio abbonamento in qualsiasi momento?",
+        "answer": "Sì, puoi annullare il tuo abbonamento in qualsiasi momento. Avrai comunque accesso ai vantaggi del tuo piano fino alla fine del tuo periodo di fatturazione corrente. Per assistenza con l'annullamento, contatta il nostro team di supporto."
+      },
+      {
+        "question": "Qual è la differenza tra i piani mensili e annuali?",
+        "answer": "I piani annuali offrono un risparmio significativo, fino al 20% in meno rispetto alla fatturazione mensile. I piani mensili offrono flessibilità con un impegno mese per mese, mentre i piani annuali garantiscono un valore migliore agli utenti a lungo termine."
+      },
+      {
+        "question": "Come funzionano i pacchetti di crediti monouso?",
+        "answer": "I pacchetti di crediti monouso sono perfetti se non hai bisogno di crediti mensili regolari. Paghi una sola volta e ottieni crediti che non scadono mai. Sono ideali per gli utenti occasionali o per chi vuole provare il nostro servizio senza un abbonamento."
+      },
+      {
+        "question": "Cosa succede se finisco i crediti?",
+        "answer": "Se finisci i crediti, puoi aspettare il tuo prossimo ciclo di fatturazione (per i piani di abbonamento) o acquistare pacchetti di crediti monouso aggiuntivi. Puoi anche aggiornare il tuo piano per ottenere più crediti mensili."
+      },
+      {
+        "question": "Ci sono spese nascoste?",
+        "answer": "No, non ci sono spese nascoste. Il prezzo che vedi è esattamente quello che pagherai. Tutte le tasse e le spese di elaborazione sono chiaramente visualizzate durante il checkout prima di completare il tuo acquisto."
+      },
+      {
+        "question": "Posso usare i brani generati a scopo commerciale?",
+        "answer": "I piani a pagamento includono i diritti di utilizzo commerciale come descritto nei termini del piano. Consulta la policy attuale prima di usare i brani generati in annunci, lavori per clienti o pubblicazioni monetizzate."
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "faq": {
+    "cta_button": "Escribe en flujo libre",
+    "cta_description": "Mantén tu impulso creativo. Empieza con créditos gratuitos, sin interrupciones.",
+    "cta_title": "Inicia tu flujo creativo",
+    "description": "Respuestas rápidas sobre cómo escribir letras de canciones con producer ai AI",
+    "questions": [
+      {
+        "answer": "Describe la idea de tu canción: tema, estado de ánimo o historia, y la IA de producer ai genera letras originales con estructura, ritmo y rima adecuados. Elige el género, el estado de ánimo y el idioma para guiar la dirección.",
+        "question": "¿Cómo crea la IA de producer ai las letras sin interrumpir tu flujo creativo?"
+      },
+      {
+        "answer": "Sí. Empieza a generar letras de canciones con IA gratuitas con solo unos créditos: no necesitas suscripción, tarjeta de crédito ni registro.",
+        "question": "¿Es producer ai realmente gratuito?"
+      },
+      {
+        "answer": "producer ai está diseñado para la velocidad y el impulso creativo. La interfaz no se interpone en tu camino para que puedas capturar ideas, iterar y producir sin complicaciones.",
+        "question": "¿Cómo se diferencia producer ai?"
+      },
+      {
+        "answer": "Sí, eres el propietario de todos los derechos de cada letra que generes. Úsalas en lanzamientos comerciales, transmisiones o cualquier proyecto.",
+        "question": "¿Puedo usar las letras de forma comercial?"
+      },
+      {
+        "answer": "Pop, rock, hip hop, R&B, electrónico, jazz, lo-fi, folk, clásica, metal, indie y más — con controles de ánimo y estructura para cada uno.",
+        "question": "¿Qué géneros admite producer ai?"
+      },
+      {
+        "answer": "Manténlo natural. Una canción acústica suave sobre la sensación de que se disipa la niebla por la mañana fluye mejor con la IA que una lista de palabras clave.",
+        "question": "¿Cómo obtengo las mejores letras de producer ai?"
+      },
+      {
+        "answer": "Sí. Cada letra generada tiene un botón que envía tus palabras al generador de canciones con IA de producer ai, creando una pista completa con voces.",
+        "question": "¿Puedo transformar mis letras de IA gratuitas en una canción completa?"
+      }
+    ],
+    "stats": {
+      "cities_served": "Escritores en flujo",
+      "design_time": "segundos por idea",
+      "design_value": "1",
+      "gardens_designed": "Ideas capturadas"
+    },
+    "title": "Preguntas frecuentes sobre el generador de letras de canciones con IA gratuito"
+  },
+  "featured_music_hub": {
+    "badge": "Más herramientas musicales",
+    "cards": {
+      "aiva-music": {
+        "ariaLabel": "Abrir AIVA Music",
+        "cta": "Prueba AIVA Music",
+        "description": "Crea borradores al estilo de bandas sonoras con arcos emocionales más intensos y estructura compuesta.",
+        "label": "Modelo musical"
+      },
+      "lyria-4": {
+        "ariaLabel": "Abrir Lyria 4",
+        "cta": "Probar Lyria 4",
+        "description": "Generación musical basada en prompts para una dirección melódica rápida y borradores pulidos.",
+        "label": "Modelo musical"
+      },
+      "minimax-music-3-0": {
+        "ariaLabel": "Abrir Minimax Music 3.0",
+        "cta": "Prueba Minimax Music 3.0",
+        "description": "Crea borradores rápidos de pop, cinematográficos y listos para creadores a partir de notas de producción más claras.",
+        "label": "Modelo musical"
+      },
+      "mubert": {
+        "ariaLabel": "Abrir Mubert",
+        "cta": "Prueba Mubert",
+        "description": "Genera pistas de fondo y audio compatible con bucles para creadores y equipos de producto.",
+        "label": "Modelo musical"
+      },
+      "mureka-v9": {
+        "ariaLabel": "Abrir Mureka V9",
+        "cta": "Prueba Mureka V9",
+        "description": "Prueba la ideación de canciones más rápida para ganchos, estructuras y más pistas musicales comerciales.",
+        "label": "Modelo musical"
+      },
+      "producer-ai-music": {
+        "ariaLabel": "Abrir Producer AI Music",
+        "cta": "Prueba Producer AI Music",
+        "description": "Explora la escritura de canciones centrada en las letras, ideas de arreglos y bocetos de canciones editables.",
+        "label": "Modelo musical"
+      },
+      "suno-v6": {
+        "ariaLabel": "Abrir Suno V6",
+        "cta": "Probar Suno V6",
+        "description": "Pasa de las letras o una idea aproximada a borradores de canciones completos con voces de forma rápida.",
+        "label": "Modelo musical"
+      },
+      "udio": {
+        "ariaLabel": "Abrir Udio",
+        "cta": "Prueba Udio",
+        "description": "Genera ideas de canciones más completas con vocales flexibles, secciones y variedad de géneros.",
+        "label": "Modelo musical"
+      }
+    },
+    "description": "Navega entre las páginas dedicadas de los modelos de música y compara diferentes flujos de creación sin volver a la página de inicio.",
+    "title": "Explora más herramientas de música con IA"
+  },
+  "features": {
+    "description": "Escribe letras de canciones sin complicaciones: gratuitas, rápidas y diseñadas para mantener tu flujo creativo intacto",
+    "features": {
+      "advanced_ai": {
+        "description": "Captura tus ideas en el momento en que llegan. producer ai convierte cualquier chispa de inspiración en versos, coros y puentes completos y estructurados al instante.",
+        "title": "De la idea a la letra en segundos"
+      },
+      "audio_export": {
+        "description": "Cada letra incluye etiquetas claras de [Verso], [Coro] y [Puente] — organizada y lista para usar sin necesidad de reestructurarla.",
+        "title": "Salida limpia y estructurada"
+      },
+      "collaborative": {
+        "description": "Envía tus letras terminadas al generador de canciones con IA de producer ai con un solo clic y obtén una producción completa de vuelta.",
+        "title": "De letras a pista completa de forma sin interrupciones"
+      },
+      "commercial_license": {
+        "description": "Usa tus letras generadas en lanzamientos comerciales, transmisiones o presentaciones. No necesitas atribución, sin restricciones.",
+        "title": "Tus letras, tus derechos"
+      },
+      "real_time": {
+        "description": "¿Estás atascado en el estribillo? Genera versiones alternativas en segundos y sigue avanzando con tu canción.",
+        "title": "No pierdas nunca el impulso"
+      },
+      "vocal_synthesis": {
+        "description": "Pop, rock, hip hop, jazz, electrónico, lo-fi, indie — la IA se adapta al estilo que elijas con vocabulario y ritmo adecuados.",
+        "title": "Ritmo natural en cualquier género"
+      }
+    },
+    "title": "¿Por qué usar el generador de letras de canciones con IA gratuitas de producer ai"
+  },
+  "header": {
+    "home": "Inicio",
+    "tools": "Herramientas"
+  },
+  "hero": {
+    "description": "Mantén tu impulso creativo. Describe la idea de tu canción y producer ai AI escribe versos, coros y puentes originales de forma gratuita — así nunca perderás una buena idea por bloqueo creativo.",
+    "title": "Generador de letras de canciones con IA gratuito — Mantén el ritmo"
+  },
+  "how_it_works": {
+    "description": "Sigue escribiendo sin fricciones: producer ai transforma tus ideas en letras al instante. Sin configuración, sin retrasos.",
+    "steps": {
+      "generate": {
+        "description": "Lee tus letras gratuitas, modifica una línea, copia a tu proyecto o envíalas al generador de producer ai para obtener una pista completa, todo sin interrumpir tu ritmo creativo.",
+        "title": "Revisa y sigue avanzando"
+      },
+      "style": {
+        "description": "La IA de producer ai genera versos, estribillos y puentes fluidos y naturales que se ajustan al estilo y tono emocional que elijas sin interrumpir tu flujo creativo.",
+        "title": "La IA se adapta a tu rumbo creativo"
+      },
+      "upload": {
+        "description": "Escribe de qué trata tu canción: un sentimiento, una escena, una frase que ya tengas. Elige un género y estado de ánimo para marcar la dirección.",
+        "title": "Captura tu idea"
+      }
+    },
+    "title": "Cómo generar letras de canciones con IA gratuitas en 3 pasos"
+  },
+  "metadata": {
+    "description": "Usa el generador de letras de canciones con IA para crear letras con IA y obtener estrofas, estribillos y puentes originales en segundos.",
+    "title": "Generador de letras de canciones con IA gratuito — Mantén el ritmo | producer ai"
+  },
+  "powerful_features": {
+    "badge": "Características"
+  },
+  "sidebar": {
+    "ai_lyrics_generator": "Generador de letras de canciones con IA",
+    "ai_music_extender": "Extensor de música con IA",
+    "email": "Correo electrónico",
+    "flow_music": "producer ai",
+    "home": "Inicio",
+    "my_creations": "Mis creaciones",
+    "tools": "Herramientas"
+  },
+  "upload": {
+    "api_errors": {
+      "lyrics_required": "Se necesitan letras para la función Letra a Canción con IA",
+      "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+      "prompt_too_long": "El prompt es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "provider_auth_error": "El servicio de música no está disponible temporalmente. Por favor, inténtalo más tarde. Tus créditos han sido reembolsados.",
+      "provider_bad_response": "El servicio de música devolvió una respuesta inesperada. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_input_rejected": "El servicio de música ha rechazado esta solicitud. Edita tu prompt e inténtalo de nuevo.",
+      "provider_insufficient_quota": "El servicio de música está temporalmente saturado. Tus créditos han sido reembolsados.",
+      "provider_missing_task": "El servicio de música no devolvió un ID de tarea. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_rate_limited": "El servicio de música está saturado. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "provider_unavailable": "El servicio de música no está disponible temporalmente. Por favor, inténtalo de nuevo pronto. Tus créditos han sido reembolsados.",
+      "sign_in_required": "Por favor, inicia sesión antes de generar música",
+      "style_too_long": "El estilo musical es muy largo. Por favor, manténlo dentro de {maxLength} caracteres.",
+      "title_required": "Se necesita un título para la función Letra a Canción con IA",
+      "title_too_long": "El título es muy largo. Por favor, manténlo dentro de {maxLength} caracteres."
+    },
+    "auto_option": "Automático",
+    "copied": "¡Copiado!",
+    "copy": "Copiar",
+    "copy_all": "Copiar todo",
+    "error_insufficient_credits": "Créditos insuficientes",
+    "error_network": "Error de red. Por favor, revisa tu conexión.",
+    "error_prompt_required": "Por favor, describe primero la idea de tu canción",
+    "error_timeout": "La generación agotó el tiempo. Inténtalo de nuevo.",
+    "example_lyrics": "Letras de ejemplo",
+    "generate_btn": "Generar letras (3 créditos)",
+    "generate_song_btn": "Generar música con estas letras",
+    "generating": "Escribiendo tus letras...",
+    "generation_errors": {
+      "copyright_block_desc": "Usa letras originales o reescribe el texto antes de generar. No se han debitado créditos.",
+      "copyright_block_title": "Detectadas letras con derechos de autor",
+      "generation_error_artist_name": "Los nombres de artistas pueden ser rechazados",
+      "generation_error_artist_name_action": "Describe el género, el estado de ánimo y el sonido en lugar de nombrar a un artista específico.",
+      "generation_error_audio_failed": "La generación de audio falló",
+      "generation_error_audio_failed_action": "Prueba un prompt más claro con un estilo más simple.",
+      "generation_error_copyright": "Las letras con derechos de autor pueden ser rechazadas",
+      "generation_error_copyright_action": "Usa letras originales o reescribe las letras antes de generar la pista.",
+      "generation_error_generic": "La generación de música falló",
+      "generation_error_lyrics_empty": "Las letras faltan o son demasiado cortas",
+      "generation_error_lyrics_empty_action": "Agrega letras completas o cambia al modo solo instrumental.",
+      "generation_error_moderation": "No se pudo generar esta solicitud",
+      "generation_error_moderation_action": "Edita el prompt y evita contenido restringido o inseguro.",
+      "generation_error_network": "Fallo en la conexión de red",
+      "generation_error_provider_bad_response": "El servicio de música devolvió una respuesta inesperada.",
+      "generation_error_provider_bad_response_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo en breve.",
+      "generation_error_provider_input": "El servicio de música rechazó esta solicitud.",
+      "generation_error_provider_input_action": "Edita tu prompt, evita nombres restringidos o letras con derechos de autor, e inténtalo de nuevo.",
+      "generation_error_provider_quota": "El servicio de música está temporalmente saturado.",
+      "generation_error_provider_quota_action": "Tus créditos han sido reembolsados. Inténtalo de nuevo más tarde.",
+      "generation_error_rate_limited": "El servicio de música está ocupado.",
+      "generation_error_rate_limited_action": "Tus créditos han sido reembolsados. Espera un momento e inténtalo de nuevo.",
+      "generation_error_retry_action": "Revisa tu entrada e inténtalo de nuevo.",
+      "generation_error_service": "El servicio de música está temporalmente no disponible",
+      "generation_error_service_action": "Por favor, inténtalo de nuevo en un momento.",
+      "generation_error_timeout": "Tiempo de generación agotado",
+      "generation_error_title": "Generación fallida",
+      "new_generation": "Nueva generación",
+      "prompt_required": "Es necesario un prompt para generar",
+      "prompt_required_in_custom_mode": "Las letras son obligatorias a menos que se active la opción Solo instrumental.",
+      "prompt_too_long": "El prompt es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+      "style_too_long": "El estilo musical es demasiado largo. Por favor, acórtalo e inténtalo de nuevo.",
+      "title_required": "Se necesita un título para la función Letra a Canción con IA",
+      "title_too_long": "El título es muy largo. Por favor, manténlo dentro de 80 caracteres.",
+      "try_again": "Intentar de nuevo"
+    },
+    "generation_progress": {
+      "default_music_title": "Música generada",
+      "music_ready_toast": "¡Tu música está lista!",
+      "progress_almost_done": "Casi terminado...",
+      "progress_composing": "Componiendo melodía...",
+      "progress_initializing": "Inicializando la generación de música...",
+      "progress_instruments": "Agregando instrumentos...",
+      "progress_masterpiece": "Creando tu obra maestra...",
+      "progress_preparing": "Preparando tu solicitud...",
+      "progress_ready": "¡Música generada con éxito!",
+      "progress_starting": "Iniciando..."
+    },
+    "lang_chinese": "Chino",
+    "lang_english": "Inglés",
+    "lang_french": "Francés",
+    "lang_german": "Alemán",
+    "lang_italian": "Italiano",
+    "lang_japanese": "Japonés",
+    "lang_korean": "Coreano",
+    "lang_portuguese": "Portugués",
+    "lang_spanish": "Español",
+    "language_label": "Idioma",
+    "less_settings": "Menos configuraciones",
+    "lyrics_label": "Letras",
+    "max_chars": "/200",
+    "mood_aggressive": "Agresivo",
+    "mood_dark": "Oscuro",
+    "mood_dreamy": "Soñador",
+    "mood_energetic": "Enérgico",
+    "mood_happy": "Feliz",
+    "mood_inspiring": "Inspirador",
+    "mood_label": "Ánimo",
+    "mood_melancholic": "Melancólico",
+    "mood_romantic": "Romántico",
+    "mood_sad": "Triste",
+    "more_settings": "Más configuraciones",
+    "prompt_label": "Describe tu idea de canción",
+    "prompt_placeholder": "Por ejemplo: una pista de jazz suave sobre caminatas por la ciudad por la noche, con una sensación relajada y sin prisa...",
+    "result_title": "Letras generadas",
+    "structure_co": "Solo estribillo",
+    "structure_freeform": "Forma libre",
+    "structure_label": "Estructura",
+    "structure_vc": "Verso-Coro",
+    "structure_vcb": "Estrofa-Estribillo-Puente",
+    "structure_vo": "Solo Verso",
+    "style_classical": "Clásica",
+    "style_country": "Country",
+    "style_electronic": "Electrónico",
+    "style_folk": "Folk",
+    "style_hiphop": "Hip Hop",
+    "style_indie": "Indie",
+    "style_jazz": "Jazz",
+    "style_label": "Estilo",
+    "style_metal": "Metal",
+    "style_pop": "Pop",
+    "style_rnb": "R&B",
+    "style_rock": "Rock",
+    "title_label": "Título de la canción (opcional)",
+    "title_placeholder": "Ingresa un título para tu canción"
+  }
+}

@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "title": "Lyria 4 Pro - Generatore di musica IA Google Lyria 4",
+    "description": "Usa Google Lyria 4 su Producer AI per l'ideazione in pre-produzione, la stesura di schizzi musicali e la verifica dei concept. Abbozza, prototipa e ascolta le idee musicali prima della produzione completa."
+  },
+  "user": {
+    "sign_in": "Accedi",
+    "sign_out": "Esci",
+    "credits": "Crediti",
+    "api_keys": "Chiavi API",
+    "my_orders": "I Miei Ordini",
+    "user_center": "Centro Utente",
+    "admin_system": "Sistema di Amministrazione"
+  },
+  "header": {
+    "home": "Home",
+    "my_creations": "Le Mie Creazioni",
+    "credits_remaining": "{count} Crediti",
+    "add_credits": "Aggiungi Crediti",
+    "showcase": "Vetrina",
+    "free_credits": "Crediti Gratuiti",
+    "free_credits_tooltip_title": "Ottieni Crediti Gratuiti",
+    "free_credits_tooltip_desc": "Accedi per riscattare {count} crediti gratuiti e inizia a creare con Google Lyria 4.",
+    "get_more_credits_title": "Ottieni Altri Crediti",
+    "get_more_credits_desc": "Vai alla pagina Prezzi per aggiungere crediti per nuove generazioni",
+    "claim_now": "Riscuoti Ora",
+    "get_free_credits": "Ottieni {count} crediti",
+    "for_free": "Gratis"
+  },
+  "creations": {
+    "login_required_title": "Per favore accedi prima",
+    "login_required_description": "Accedi per visualizzare le tue opere musicali",
+    "login_button": "Vai alla Pagina di Accesso"
+  },
+  "sidebar": {
+    "upgrade_plan": "Aggiorna il Piano",
+    "save_discount": "Risparmia il 20%",
+    "upgrade_card_title": "Sblocca la Versione Premium",
+    "upgrade_card_description": "Sblocca più generazioni, esportazioni e strumenti musicali avanzati",
+    "upgrade_card_discount": "20% DI SCONTO",
+    "upgrade_card_button": "Aggiorna Ora",
+    "credits_card_title": "I Tuoi Crediti",
+    "credits_remaining": "{count} Crediti Rimasti",
+    "credits_card_description": "Aggiungi crediti per continuare a esplorare nuove idee musicali",
+    "credits_card_button": "Aggiungi Altri Crediti",
+    "home": "Home",
+    "my_creations": "Le Mie Creazioni",
+    "tools": "Strumenti",
+    "flow_music": "producer ai",
+    "email": "Email",
+    "ai_lyrics_generator": "Generatore di testi IA",
+    "ai_music_extender": "Estensore musicale IA"
+  },
+  "banner": {
+    "new_user_title": "I nuovi utenti ricevono crediti gratuiti dopo la registrazione",
+    "annual_sale_50": "I piani annuali fanno risparmiare il 20%",
+    "claim_now": "Riscuoti Ora",
+    "get_more_credits": "Aggiungi altri crediti",
+    "limited_offer": "Offerta Limitata",
+    "spots_left": "{count} posti rimasti",
+    "get_50_off_annual": "Risparmia il 20% sui piani annuali",
+    "get_50_off_now": "Ottieni il risparmio annuale"
+  },
+  "sign_modal": {
+    "sign_in_title": "Accedi",
+    "sign_in_description": "Accedi al tuo account",
+    "bonus_banner": "Accedi ora e ottieni Crediti Gratuiti!",
+    "sign_up_title": "Registrati",
+    "sign_up_description": "Crea un account",
+    "email_title": "Email",
+    "email_placeholder": "Inserisci la tua email qui",
+    "password_title": "Password",
+    "password_placeholder": "Inserisci la tua password qui",
+    "forgot_password": "Hai dimenticato la password?",
+    "or": "Oppure",
+    "continue": "Continua",
+    "no_account": "Non hai un account?",
+    "email_sign_in": "Accedi con Email",
+    "google_sign_in": "Accedi con Google",
+    "github_sign_in": "Accedi con GitHub",
+    "close_title": "Chiudi",
+    "cancel_title": "Annulla"
+  },
+  "hero": {
+    "title": "Lyria 4 Pro - Generatore di musica IA Google Lyria 4",
+    "subtitle": "Abbozza idee musicali, prova gli arrangiamenti e prototipa le direzioni sonore prima di impegnarti nella produzione completa",
+    "description": "Producer AI porta Google Lyria 4 nel tuo flusso di lavoro di pre-produzione. Ascolta concept musicali, prova idee di arrangiamento e costruisci progetti sonori prima di aprire il tuo DAW. È l'ideazione, accelerata.",
+    "button": "Crea con Lyria 4",
+    "ai_badge": "Google Lyria 4",
+    "social_users": "utilizzato da produttori musicali, autori e team creativi per la stesura di schizzi in pre-produzione",
+    "banner": "Accedi per riscattare crediti gratuiti e iniziare a prototipare con Lyria 4 su Producer AI."
+  },
+  "upload": {
+    "title": "Abbozza idee musicali con Google Lyria 4",
+    "description": "Descrivi il concetto musicale che vuoi prototipare: una progressione di accordi, un groove, una texture. Google Lyria 4 su Producer AI trasforma le idee in abbozzi riproducibili.",
+    "change": "Clicca per modificare il tuo prompt",
+    "prompt": "Inserisci qui il tuo prompt musicale",
+    "formats": "Genera strumentali e idee di brani ispirati all'atmosfera in pochi secondi",
+    "style_label": "Direzione musicale",
+    "style_placeholder": "Scegli un genere, una texture o una vibe...",
+    "elements_label": "Indicazioni aggiuntive (facoltative)",
+    "elements_placeholder": "es. atmosfera, tempo, texture sonora, strumenti, scena...",
+    "generating": "Creazione della tua traccia Lyria 4...",
+    "generate_button": "Genera musica",
+    "result_title": "Il tuo risultato musicale Lyria 4",
+    "ai_complete": "Lyria 4 completato",
+    "download": "Scarica la Musica",
+    "placeholder_title": "La tua traccia generata apparirà qui",
+    "placeholder_text": "Inserisci un prompt e scegli una direzione per visualizzare qui l'anteprima del tuo risultato Lyria 4.",
+    "sample_title": "Sample Track",
+    "sample_desc": "L'anteprima audio generata apparirà qui",
+    "sample_tip": "Riproduci l'anteprima per verificare energia, movimento e texture",
+    "error_selection": "Inserisci un prompt e scegli una direzione musicale",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "es. 'electronica ambient luminosa con pad eterei, impulsi sottili e una lenta progressione emotiva'",
+    "smart_expansion": "Espansione Smart",
+    "number_of_images_label": "Numero di Variazioni",
+    "seed_label": "Seme",
+    "seed_placeholder": "-1",
+    "image_style_label": "Direzione musicale",
+    "image_style_placeholder": "Scegli lo stile...",
+    "additional_details_label": "Dettagli Aggiuntivi (Opzionale)",
+    "additional_details_placeholder": "es. scena, ritmo narrativo, profondità sonora, ritmo, strumento in primo piano...",
+    "generate_with_gempix": "Genera musica",
+    "generate_with_ai_editor": "Genera musica",
+    "generating_text": "Generazione del tuo brano in corso...",
+    "credits_per_gen": "10 crediti",
+    "tab_edit": "Modifica con Chat",
+    "tab_t2i": "Modalità Testo a Musica",
+    "t2i_coming": "Arriveranno presto altre modalità di creazione google gemini lyria 4.",
+    "tips_title": "Consigli per ottenere risultati migliori:",
+    "tips_specific": "Descrivi texture, ritmo e andamento emotivo",
+    "tips_composition": "Specifica se desideri un loop, un build-up, un drop o una progressione in evoluzione",
+    "tips_art_styles": "Usa descrittori musicali come \"ambient\", \"cinematic\", \"glitchy\" o \"organic electronic\"",
+    "tips_quality": "Aggiungi un linguaggio di scena come \"night drive\", \"meditativo\" o \"documentario scientifico\"",
+    "generated_image_title": "Brano generato",
+    "enter_prompt_error": "È richiesto un prompt",
+    "upload_image_required": "Carica un file di riferimento",
+    "login_required": "Per favore accedi per generare musica",
+    "progress_start": "L'AI sta interpretando la tua idea musicale...",
+    "progress_15s": "15 secondi al completamento...",
+    "progress_40s": "40 secondi al completamento...",
+    "progress_creating": "L'AI sta modellando il tuo brano...",
+    "progress_almost": "Quasi finito, attendi...",
+    "preview_processing_title": "L'AI sta rifinendo la tua musica...",
+    "preview_processing_desc": "Attendi mentre vengono preparati l'arrangiamento e gli strati sonori...",
+    "preview_processing_tip": "Generazione rapida in corso",
+    "upload_image_label": "Carica file",
+    "upload_image_click_text": "Clicca per caricare o trascina un file qui",
+    "upload_image_formats": "I formati supportati dipendono dallo strumento selezionato, max 5 MB",
+    "upload_image_alt": "Anteprima del file caricato",
+    "remove_image": "Rimuovi File",
+    "image_uploaded": "File caricato: {filename}",
+    "aspect_ratio_label": "Formato",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3"
+    },
+    "download_success": "Brano scaricato con successo!",
+    "download_failed": "Download fallito",
+    "max_images": "Puoi caricare fino a 5 file",
+    "add_image_progress": "Aggiungi File {count}/5",
+    "generation_success": "Brano generato con successo!",
+    "generation_failed": "Generazione musicale fallita",
+    "generation_failed_retry": "Generazione musicale non riuscita, riprova",
+    "file_type_error": "Seleziona un file supportato",
+    "file_size_error": "La dimensione del file non può superare 5MB",
+    "upload_success": "File caricato correttamente!",
+    "unknown_filename": "Sconosciuto",
+    "api_errors": {
+      "prompt_required": "È richiesto un prompt per la generazione",
+      "image_required": "Il caricamento dell'immagine è obbligatorio",
+      "invalid_data_url": "Formato dei dati immagine non valido",
+      "fetch_image_failed": "Impossibile recuperare l'immagine",
+      "no_image_generated": "Nessuna immagine generata",
+      "invalid_response": "Struttura della risposta non valida",
+      "no_image_found": "Nessuna immagine trovata nella risposta",
+      "no_image_data": "Nessun dato immagine nella risposta",
+      "upload_failed": "Caricamento fallito",
+      "insufficient_credits": "Crediti insufficienti",
+      "daily_limit_exceeded": "Limite giornaliero superato",
+      "generation_failed": "Generazione fallita, per favore riprova",
+      "api_key_missing": "Chiave API non configurata",
+      "webhook_url_missing": "URL Webhook non configurato",
+      "no_task_id": "Impossibile ottenere l'ID dell'attività dal servizio",
+      "suno_api_error": "Errore nel servizio di generazione musicale",
+      "invalid_api_response": "Risposta dal servizio non valida, per favore riprova",
+      "download_failed": "Impossibile scaricare il file generato",
+      "r2_upload_failed": "Impossibile caricare nell'archiviazione",
+      "missing_generation_id": "È richiesto l'ID di generazione",
+      "record_not_found": "Record di generazione non trovato",
+      "query_failed": "Impossibile consultare lo stato di generazione",
+      "missing_task_id": "È richiesto l'ID dell'attività",
+      "unknown_status": "Stato dell'attività sconosciuto",
+      "webhook_processing_failed": "Impossibile elaborare la callback del webhook",
+      "unexpected_output_format": "Formato di output non previsto dal modello AI",
+      "replicate_api_error": "Errore API Replicate",
+      "unknown_error": "Si è verificato un errore sconosciuto",
+      "sign_in_required": "Per favore accedi prima di generare musica",
+      "lyrics_required": "I testi sono richiesti per l'opzione Testi in Musica",
+      "title_required": "È richiesto un titolo per Testi in Musica",
+      "prompt_too_long": "Il prompt è troppo lungo. Per favore mantienilo entro {maxLength} caratteri.",
+      "style_too_long": "Lo stile musicale è troppo lungo. Per favore mantienilo entro {maxLength} caratteri.",
+      "title_too_long": "Il titolo è troppo lungo. Per favore mantienilo entro {maxLength} caratteri.",
+      "prompt_required_in_custom_mode": "I testi sono richiesti a meno che non sia attivata la modalità 'Solo strumentale'.",
+      "provider_input_rejected": "Il servizio musicale ha rifiutato questa richiesta. Modifica il prompt e riprova.",
+      "provider_insufficient_quota": "Il servizio musicale non ha capacità disponibile al momento. I crediti sono stati rimborsati.",
+      "provider_rate_limited": "Il servizio musicale è occupato. Riprova tra poco. I crediti sono stati rimborsati.",
+      "provider_unavailable": "Il servizio musicale è temporaneamente non disponibile. Riprova tra poco. I crediti sono stati rimborsati.",
+      "provider_bad_response": "Il servizio musicale ha restituito una risposta inattesa. Riprova tra poco. I crediti sono stati rimborsati.",
+      "provider_auth_error": "Il servizio musicale è temporaneamente non disponibile. Riprova più tardi. I crediti sono stati rimborsati.",
+      "provider_missing_task": "Il servizio musicale non ha restituito un ID attività. Riprova tra poco. I crediti sono stati rimborsati."
+    },
+    "credits_per_generation": "10 crediti per generazione",
+    "community_guidelines": "Assicurati che i tuoi prompt e testi rispettino le nostre linee guida della community e i termini di servizio",
+    "paywall_title": "Non hai crediti sufficienti per continuare. Passa a un piano superiore ora e risparmia il 20% con la fatturazione annuale.",
+    "paywall_redirecting": "Reindirizzamento ai prezzi...",
+    "advanced_options": "Opzioni avanzate",
+    "advanced_options_description": "Regola il modo in cui Lyria 4 interpreta il tuo prompt",
+    "song_title": "Titolo",
+    "song_title_placeholder": "Facoltativo: assegna un nome alla tua traccia",
+    "music_styles": "Stili Musicali",
+    "music_styles_placeholder": "es. ambient, cinematografico, synthwave, neoclassico...",
+    "vocal_gender": "Genere vocale",
+    "random": "Casuale",
+    "male": "Maschile",
+    "female": "Femminile",
+    "vocal_random": "Casuale",
+    "vocal_male": "Maschile",
+    "vocal_female": "Femminile",
+    "exclude_tags": "Escludi tag",
+    "exclude_tags_placeholder": "es. batteria aggressiva, basso distorto, coro...",
+    "exclude_tags_description": "Specifica i suoni o i motivi che vuoi che il modello eviti",
+    "style_weight": "Peso dello stile",
+    "style_weight_description": "Valori più alti rendono più evidente nel risultato la direzione scelta",
+    "creativity": "Creatività",
+    "creativity_description": "Valori più alti spingono il modello verso scelte musicali più audaci",
+    "audio_consistency": "Coerenza audio",
+    "audio_consistency_description": "Valori più alti puntano a un timbro, una texture e un mix più costanti",
+    "tab_text_to_music": "Testo in musica",
+    "tab_lyrics_to_music": "Testi in musica",
+    "random_btn": "Casuale",
+    "instrumental_only": "Solo strumentale",
+    "lyrics_btn": "Testo",
+    "clear_btn": "Clear",
+    "music_style_label": "Stile Musicale",
+    "vocal_label": "Vocal",
+    "lyrics_label": "Testo",
+    "generation_errors": {
+      "generation_error_title": "Generation failed",
+      "try_again": "Try Again",
+      "new_generation": "New Generation",
+      "generation_error_timeout": "Generazione scaduta",
+      "generation_error_service_action": "Per favore riprova tra un momento.",
+      "generation_error_network": "Connessione di rete fallita",
+      "generation_error_retry_action": "Controlla il tuo input e riprova.",
+      "generation_error_artist_name": "I nomi di artisti possono essere rifiutati",
+      "generation_error_artist_name_action": "Descrivi il genere, l'umore e il suono invece di nominare un artista specifico.",
+      "generation_error_copyright": "I testi protetti da copyright potrebbero essere rifiutati",
+      "generation_error_copyright_action": "Usa testi originali o riscrivi i testi prima di generare.",
+      "generation_error_moderation": "Questa richiesta non può essere generata",
+      "generation_error_moderation_action": "Modifica il prompt ed evita contenuti limitati o non sicuri.",
+      "generation_error_service": "Il servizio musicale è temporaneamente non disponibile",
+      "generation_error_audio_failed": "Generazione audio fallita",
+      "generation_error_audio_failed_action": "Prova un prompt più chiaro con uno stile più semplice.",
+      "generation_error_lyrics_empty": "I testi mancano o sono troppo corti",
+      "generation_error_lyrics_empty_action": "Aggiungi testi completi o passa a Solo strumentale.",
+      "generation_error_generic": "Generazione musicale fallita",
+      "copyright_block_title": "Testi protetti rilevati",
+      "copyright_block_desc": "Usa testi originali o riscrivi il testo prima di generare. Nessun credito è stato addebitato.",
+      "prompt_required": "È richiesto un prompt per la generazione",
+      "prompt_required_in_custom_mode": "I testi sono richiesti a meno che non sia attivata la modalità 'Solo strumentale'.",
+      "title_required": "È richiesto un titolo per Testi in Musica",
+      "prompt_too_long": "Il prompt è troppo lungo. Per favore accorcialo e riprova.",
+      "style_too_long": "Lo stile musicale è troppo lungo. Per favore accorcialo e riprova.",
+      "title_too_long": "Il titolo è troppo lungo. Per favore mantienilo entro 80 caratteri.",
+      "generation_error_provider_input": "Il servizio musicale ha rifiutato questa richiesta.",
+      "generation_error_provider_input_action": "Modifica il prompt, evita nomi limitati o testi protetti da copyright e riprova.",
+      "generation_error_provider_quota": "Il servizio musicale non ha capacità disponibile al momento.",
+      "generation_error_provider_quota_action": "I crediti sono stati rimborsati. Riprova più tardi.",
+      "generation_error_rate_limited": "Il servizio musicale è occupato.",
+      "generation_error_rate_limited_action": "I crediti sono stati rimborsati. Attendi un momento e riprova.",
+      "generation_error_provider_bad_response": "Il servizio musicale ha restituito una risposta inattesa.",
+      "generation_error_provider_bad_response_action": "I crediti sono stati rimborsati. Riprova tra poco."
+    },
+    "generation_progress": {
+      "progress_initializing": "Inizializzazione generazione musicale...",
+      "progress_composing": "Composing melody...",
+      "progress_instruments": "Adding instruments...",
+      "progress_almost_done": "Almost done...",
+      "progress_masterpiece": "Creazione del tuo capolavoro...",
+      "progress_ready": "Musica generata con successo!",
+      "progress_starting": "Starting...",
+      "progress_preparing": "Preparazione della tua richiesta...",
+      "music_ready_toast": "La tua musica è pronta!",
+      "default_music_title": "Generated Music"
+    }
+  },
+  "garden_styles": {
+    "title": "Stili di schizzo per Lyria 4",
+    "description": "Google Lyria 4 su Producer AI è un generatore musica IA pensato per la prototipazione rapida. Descrivi il progetto sonoro e itera.",
+    "styles": [
+      {
+        "name": "Deriva Ambientale",
+        "image": "/imgs/showcases/1.webp"
+      },
+      {
+        "name": "Impulso cinematografico",
+        "image": "/imgs/showcases/2.webp"
+      },
+      {
+        "name": "Pianoforte meditativo",
+        "image": "/imgs/showcases/3.webp"
+      },
+      {
+        "name": "Bozza future pop",
+        "image": "/imgs/showcases/4.webp"
+      },
+      {
+        "name": "Elettronica organica",
+        "image": "/imgs/showcases/5.webp"
+      },
+      {
+        "name": "Synthwave sognante",
+        "image": "/imgs/showcases/6.webp"
+      },
+      {
+        "name": "Tensione minimale",
+        "image": "/imgs/showcases/7.webp"
+      },
+      {
+        "name": "Sottofondo documentaristico",
+        "image": "/imgs/showcases/8.webp"
+      }
+    ]
+  },
+  "how_it_works": {
+    "title": "Come prototipare con Google Lyria 4",
+    "subtitle": "Come funziona",
+    "description": "Il flusso di lavoro di Producer AI Lyria 4 è progettato per la pre-produzione. Descrivi ciò che vuoi testare, ascolta il risultato e decidi se svilupparlo ulteriormente.",
+    "steps": {
+      "upload": {
+        "title": "Passo 1: descrivi il concept musicale",
+        "description": "Scrivi l'idea che vuoi prototipare — «una linea di basso incalzante con pad atmosferici sopra un pattern di cassa in 4/4» oppure «idea di strofa con una crescita emotiva verso un grande ritornello». Google Lyria 4 trasforma il tuo concept in una bozza ascoltabile."
+      },
+      "style": {
+        "title": "Passo 2: regola i parametri di produzione",
+        "description": "Imposta il peso dello stile, la creatività ed escludi elementi per concentrare lo schizzo. Gemini Lyria 4 ti permette di ascoltare diversi approcci di produzione partendo dallo stesso concept di base."
+      },
+      "generate": {
+        "title": "Passo 3: ascolta e decidi",
+        "description": "Genera uno schizzo, ascolta in modo critico e decidi se sviluppare, scartare o perfezionare. È la pipeline di pre-produzione compressa in pochi minuti."
+      }
+    }
+  },
+  "popular_uses": {
+    "title": "Usi più comuni in pre-produzione di Gemini Lyria 4",
+    "description": "Per i produttori che vogliono testare prima di impegnarsi.",
+    "uses": {
+      "ecommerce": {
+        "title": "Test dei concept di arrangiamento",
+        "description": "Ascolta diverse strutture di arrangiamento — strofa-ritornello-ponte rispetto alla forma through-composed — prima di decidere quale struttura sviluppare ulteriormente."
+      },
+      "restoration": {
+        "title": "Ascolto di generi e stili",
+        "description": "Prova la stessa idea melodica in generi diversi per trovare lo stile che meglio serve il brano. Lyria 4 rende istantaneo il cambio di genere."
+      },
+      "tryon": {
+        "title": "Prototipazione della direzione di produzione",
+        "description": "Prototipa diversi approcci di produzione — acustico essenziale rispetto a elettronico denso — prima di impegnare tempo e risorse in studio."
+      },
+      "background": {
+        "title": "Mappatura di atmosfera e intensità",
+        "description": "Mappa il percorso emotivo di un brano prototipando diversi livelli di intensità e cambi di atmosfera prima dell'arrangiamento finale."
+      },
+      "text_editing": {
+        "title": "Sviluppo di hook e topline",
+        "description": "Ascolta diversi approcci all'hook, variazioni melodiche e idee di topline. Lyria 4 ti aiuta a sentire ciò che funziona prima di presentarlo ai collaboratori."
+      },
+      "avatar": {
+        "title": "Revisione condivisa dei concept",
+        "description": "Condividi più prototipi con il tuo team di produzione e decidete insieme quale direzione seguire. Più veloce che descrivere le idee a parole."
+      }
+    }
+  },
+  "music_gallery": {
+    "title": "Ascolta i prototipi di produzione di Lyria 4",
+    "description": "Ascolta come Google Lyria 4, generatore musica IA, gestisce gli schizzi di pre-produzione, dai concept abbozzati a prototipi più sviluppati."
+  },
+  "powerful_features": {
+    "title": "Perché i produttori usano Lyria 4 su Producer AI",
+    "description": "È uno strumento di pre-produzione che fa risparmiare ore di sperimentazione in studio.",
+    "features": {
+      "advanced_ai": {
+        "title": "Pipeline dal concept allo schizzo",
+        "description": "Descrivi un concept musicale — progressione di accordi, groove ritmico, stile di produzione — e Google Lyria 4 produce uno schizzo ascoltabile in pochi secondi. È il modo più rapido per creare musica con l'IA e verificare se un'idea ha potenziale."
+      },
+      "vocal_synthesis": {
+        "title": "Sistema di ascolto degli arrangiamenti",
+        "description": "Prototipa diverse strutture di arrangiamento per lo stesso materiale di base. Gemini Lyria 4 ti permette di confrontare all'istante approcci strofa-ritornello, through-composed e ibridi."
+      },
+      "audio_export": {
+        "title": "Confronto affiancato dei concept",
+        "description": "Genera più versioni dello stesso concept con parametri diversi e confrontale direttamente. Così le decisioni di produzione sono più rapide e consapevoli."
+      },
+      "real_time": {
+        "title": "Ciclo di iterazione rapida",
+        "description": "Il ciclo di feedback dal concept all'audio richiede meno di un minuto. Google Lyria 4 su Producer AI mantiene vivo lo slancio della tua ideazione."
+      },
+      "collaborative": {
+        "title": "Ascolto di stili e generi",
+        "description": "Verifica come un singolo concept melodico funziona in generi diversi. Questo ti aiuta a scoprire direzioni inaspettate che potrebbero servire il brano meglio dell'idea originale."
+      },
+      "commercial_license": {
+        "title": "Pensato per i team di produzione",
+        "description": "Lyria 4 AI Music Generator Free su Producer AI è progettato per flussi di lavoro di pre-produzione professionali, dove contano velocità e chiarezza dei concept."
+      }
+    }
+  },
+  "transformations": {
+    "badge": "Flusso di lavoro di pre-produzione con Lyria 4",
+    "title": "Tecniche di pre-produzione con Google Lyria 4",
+    "description": "Abbozza, ascolta, confronta e decidi. Lyria 4 accelera la pipeline di pre-produzione del produttore.",
+    "cta_title": "Inizia a prototipare con Lyria 4",
+    "cta_description": "Descrivi un concept musicale e ascoltalo prender vita in pochi secondi.",
+    "examples": [
+      {
+        "title": "Ascolta una progressione di accordi",
+        "style": "Schizzi armonici",
+        "description": "Descrivi il movimento armonico: «progressione di accordi in minore con voicing jazz estesi, lenta e contemplativa». Lyria 4 abbozza l'armonia così puoi sentire se funziona."
+      },
+      {
+        "title": "Metti alla prova un concept di groove",
+        "style": "Prototipazione ritmica",
+        "description": "Descrivi la base ritmica: «groove elettronico sincopato con influenze di percussioni latine a 120 BPM». Ascolta diversi approcci ritmici prima di costruire."
+      },
+      {
+        "title": "Confronta stili di produzione",
+        "style": "Audition di stili",
+        "description": "Genera la stessa idea melodica in due stili di produzione diversi — «acustico essenziale» ed «elettronico denso» — e confronta quale direzione ha più potenziale."
+      },
+      {
+        "title": "Prototipa una sezione bridge",
+        "style": "Sviluppo delle sezioni",
+        "description": "Quando hai bisogno di un bridge ma non sei sicuro della direzione, descrivi cosa dovrebbe ottenere: «bridge che crea tensione prima del ritornello finale». Lyria 4 ti offre delle opzioni."
+      },
+      {
+        "title": "Crea un audio come brief di produzione",
+        "style": "Comunicazione con il team",
+        "description": "Genera un riferimento audio per il tuo team di produzione che catturi l'atmosfera, il tempo e la strumentazione che desideri. Sostituisce la vaga conversazione «qualcosa tipo questo»."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Prezzi Semplici e Trasparenti",
+    "description": "Scegli il piano perfetto per creare musica AI straordinaria con il Generatore Musicale AI",
+    "countdown": {
+      "title": "Offerta Limitata Termin tra:",
+      "subtitle": "Non perderti la nostra vendita più grande!",
+      "hours": "ore",
+      "minutes": "minuti",
+      "seconds": "secondi",
+      "limited_offer": "Offerta Limitata",
+      "black_friday_special": "Solo {count} posti rimanenti",
+      "save_50_annual": "Ottieni il 50% DI SCONTO sull'Annualità"
+    },
+    "offer_banner": {
+      "badge_limited": "Offerta Limitata",
+      "badge_active": "Attivo",
+      "title": "Risparmia sugli Abbonamenti Annuali",
+      "discount": "50%",
+      "subtitle": "Assicurati il tuo miglior prezzo con il nostro sconto annuale a tempo limitato.",
+      "social_proof": "Unisciti a oltre 10.000 utenti che sono passati a Pro",
+      "rating": "Valutazione 4.9/5.0",
+      "live": "IN DIRETTA",
+      "upgraded_today": "{count}+ utenti hanno effettuato l'aggiornamento oggi",
+      "pill_no_fees": "Nessuna commissione di attivazione",
+      "pill_cancel": "Annulla l'abbonamento in qualsiasi momento",
+      "pill_money_back": "Rimborso entro 30 giorni",
+      "cta": "Ottieni l'Abbonamento Annuale",
+      "cta_aria": "Passa all'abbonamento annuale e scorri fino alla sezione prezzi"
+    },
+    "payment": {
+      "title_prefix": "Paga in modo sicuro con",
+      "more": "Altro"
+    },
+    "annual_badge": {
+      "title": "Tempo Limitato: Risparmia il 20% con la Fatturazione Annuale",
+      "save_tag": "Risparmia il 20%"
+    },
+    "yearly_credits": "{count} crediti/anno",
+    "credit_pack": {
+      "credits": "{count} crediti",
+      "never_expires": "Non scade mai"
+    },
+    "cancel_anytime": "Annulla l'abbonamento in qualsiasi momento",
+    "one_time_description": "Paga man mano che ti serve: acquista crediti quando ne hai bisogno, i crediti non scadono mai",
+    "cancel_support_prefix": "Per annullare l'abbonamento, contatta l'indirizzo email di supporto:",
+    "custom_price_label": "PREZZO PERSONALIZZATO",
+    "credits_per_month": "CREDITI AL MESE",
+    "credits_per_year": "CREDITI ALL'ANNO",
+    "credits_per_week": "CREDITI ALLA SETTIMANA",
+    "songs_per_month": "CANZONI AL MESE",
+    "songs_per_year": "CANZONI ALL'ANNO",
+    "songs_per_week": "CANZONI ALLA SETTIMANA",
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annualmente",
+        "description": "Risparmia il 20%",
+        "label": "Risparmia il 20%"
+      },
+      {
+        "name": "monthly",
+        "title": "Mensilmente",
+        "description": "Paga quando usi"
+      },
+      {
+        "name": "weekly",
+        "title": "Settimanalmente",
+        "description": "Provalo"
+      },
+      {
+        "name": "one-time",
+        "title": "Una Volta",
+        "description": "Acquisto Una Tantum"
+      }
+    ],
+    "paywall_notice": "Crediti insufficienti. Effettua l'aggiornamento ora per continuare — gli abbonamenti annuali risparmiano il 20%.",
+    "save_50": "Risparmia il 20%",
+    "plans": [
+      {
+        "title": "Gratuito",
+        "description": "Prova la magia della generazione musicale con l'IA",
+        "price": "Gratuito",
+        "unit": "",
+        "group": "yearly",
+        "label": "20% OFF",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "10 crediti",
+          "Da Testo e Testi a Musica",
+          "Estendi la Musica",
+          "Coda di generazione condivisa",
+          "Generazioni Pubbliche",
+          "Scorrimento dei Testi",
+          "Condivisione della Musica",
+          "Archiviazione cloud per 7 giorni"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Licenza Commerciale",
+          "Accesso all'ultimo modello",
+          "Carica la Musica per Estenderla",
+          "Cover Canzone",
+          "Generatore di testi IA",
+          "Aggiungi Tracce Musicali",
+          "Caricamento Audio (non disponibile)",
+          "Scarica MP3/WAV",
+          "Supporto prioritario via email"
+        ],
+        "button_title": "Inizia Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Piano Pro Annuale con il massimo valore",
+        "price": "$29.99",
+        "unit": "/month+",
+        "group": "yearly",
+        "label": "Miglior Rapporto Qualità-Prezzo",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "1800 crediti al mese",
+          "2400 canzoni al mese",
+          "Tutti i modelli, strumenti unificati a 3 crediti",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 8 min per traccia)",
+          "Rimuovi Voce (prezzi standard)",
+          "Separazione Tracce (prezzi standard)",
+          "Generazioni Private",
+          "Archiviazione cloud eterna",
+          "Scarica MP3",
+          "Licenza Commerciale",
+          "Supporto prioritario via email",
+          "Generazioni concorrenti illimitate",
+          "Altre Funzionalità (in arrivo)"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": "La maggior parte delle funzionalità costa solo 3 crediti con Pro Annuale; Rimuovi Voce e Separazione Tracce usano prezzi standard."
+      },
+      {
+        "title": "Lite",
+        "description": "Fatturazione annuale con più vantaggi",
+        "price": "$7.99",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "50% DI SCONTO",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "300 crediti al mese (400 canzoni)",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 4 min per traccia)",
+          "Generazioni Private",
+          "Archiviazione cloud di 365 giorni",
+          "Scarica MP3",
+          "2 generazioni simultanee"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Scarica WAV",
+          "Supporto prioritario via email",
+          "Licenza Commerciale",
+          "Rimozione voce",
+          "Separatore di Stem"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": "Risparmia 20% con la fatturazione annuale"
+      },
+      {
+        "title": "Gratuito",
+        "description": "Prova la magia della generazione musicale con l'IA",
+        "price": "Gratuito",
+        "unit": "",
+        "group": "monthly",
+        "label": "20% OFF",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "10 crediti",
+          "Da Testo e Testi a Musica",
+          "Estendi la Musica",
+          "Coda di generazione condivisa",
+          "Generazioni Pubbliche",
+          "Scorrimento dei Testi",
+          "Condivisione della Musica",
+          "Archiviazione cloud per 7 giorni"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Licenza Commerciale",
+          "Accesso all'ultimo modello",
+          "Carica la Musica per Estenderla",
+          "Cover Canzone",
+          "Generatore di testi IA",
+          "Aggiungi Tracce Musicali",
+          "Caricamento Audio (non disponibile)",
+          "Scarica MP3/WAV",
+          "Supporto prioritario via email"
+        ],
+        "button_title": "Inizia Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Per creatori e professionisti",
+        "price": "$29.90",
+        "unit": "/month+",
+        "group": "monthly",
+        "label": "Miglior Rapporto Qualità-Prezzo",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "2500 crediti al mese",
+          "Tutti i modelli e strumenti con prezzo unificato",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 8 min per traccia)",
+          "Rimozione voce",
+          "Separatore di Stem",
+          "Generazioni Private",
+          "Archiviazione cloud di 90 giorni",
+          "Scarica MP3",
+          "Licenza Commerciale",
+          "Supporto prioritario via email",
+          "Generazioni concorrenti illimitate"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Perfetto per creatori individuali",
+        "price": "$9.90",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "800 crediti al mese",
+          "80 generazioni al mese",
+          "160 brani al mese",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 4 min per traccia)",
+          "Generazioni Private",
+          "Archiviazione cloud di 30 giorni",
+          "Scarica MP3",
+          "2 generazioni simultanee"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Scarica WAV",
+          "Supporto prioritario via email",
+          "Licenza Commerciale"
+        ],
+        "button_title": "Iscriviti Ora",
+        "tip": ""
+      },
+      {
+        "title": "Gratuito",
+        "description": "Prova la magia della generazione musicale con l'IA",
+        "price": "Gratuito",
+        "unit": "",
+        "group": "weekly",
+        "label": "20% OFF",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "10 crediti",
+          "Da Testo e Testi a Musica",
+          "Estendi la Musica",
+          "Coda di generazione condivisa",
+          "Generazioni Pubbliche",
+          "Scorrimento dei Testi",
+          "Condivisione della Musica",
+          "Archiviazione cloud per 7 giorni"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Licenza Commerciale",
+          "Accesso all'ultimo modello",
+          "Carica la Musica per Estenderla",
+          "Cover Canzone",
+          "Generatore di testi IA",
+          "Aggiungi Tracce Musicali",
+          "Caricamento Audio (non disponibile)",
+          "Scarica MP3/WAV",
+          "Supporto prioritario via email"
+        ],
+        "button_title": "Inizia Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "Per creatori e professionisti",
+        "price": "$7.99",
+        "unit": "/week+",
+        "group": "weekly",
+        "label": "Miglior Rapporto Qualità-Prezzo",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "200 crediti a settimana",
+          "Tutti i modelli e strumenti con prezzo unificato",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 4 min per traccia)",
+          "Rimozione voce",
+          "Separatore di Stem",
+          "Generazioni Private",
+          "Archiviazione cloud di 14 giorni",
+          "Scarica MP3",
+          "Licenza Commerciale",
+          "2 generazioni simultanee"
+        ],
+        "button_title": "Prova Ora",
+        "tip": ""
+      },
+      {
+        "title": "Lite",
+        "description": "Perfetto per provare il servizio a settimana",
+        "price": "$2.99",
+        "unit": "/week",
+        "group": "weekly",
+        "features_title": "Cosa è incluso:",
+        "features": [
+          "75 crediti a settimana",
+          "Accesso all'ultimo modello",
+          "Da Testo e Testi a Musica",
+          "Generatore di testi IA",
+          "Estendi e Cover Canzone",
+          "Carica la Musica per Estenderla",
+          "Aggiungi Tracce Musicali",
+          "Caricamento audio (fino a 2 min per traccia)",
+          "Generazioni Private",
+          "Archiviazione cloud per 7 giorni",
+          "Scarica MP3",
+          "1 generazione simultanea"
+        ],
+        "not_included_title": "Non è incluso:",
+        "not_included": [
+          "Scarica WAV",
+          "Supporto prioritario via email",
+          "Licenza Commerciale"
+        ],
+        "button_title": "Prova Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Iniziale",
+        "description": "Ottimo per l'uso occasionale",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Perfetto per iniziare:",
+        "features": [
+          "Pacchetto Starter Generatore Musicale AI",
+          "1000 crediti",
+          "100 generazioni",
+          "200 brani",
+          "Generazione Musicale Generatore Musicale AI",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Crescita",
+        "description": "Ideale per creatori professionisti",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Più Popolare",
+        "features_title": "Tutto nel pacchetto Starter, più:",
+        "features": [
+          "Pacchetto Crescita Generatore Musicale AI",
+          "3000 crediti",
+          "Generazione Musicale Generatore Musicale AI",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Professional",
+        "description": "Miglior rapporto qualità-prezzo per aziende e utenti intensivi",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Tutto nel pacchetto Growth, più:",
+        "features": [
+          "Pacchetto Professionale Generatore Musicale AI",
+          "8000 crediti",
+          "Generazione Musicale Generatore Musicale AI",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente",
+          "Licenza per uso commerciale"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Business",
+        "description": "Miglior rapporto qualità-prezzo per aziende e utenti intensivi",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Tutto nel pacchetto Professional, più:",
+        "features": [
+          "Pacchetto Business Generatore Musicale AI",
+          "20000 crediti",
+          "Generazione Musicale Generatore Musicale AI",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente",
+          "Licenza per uso commerciale"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Enterprise",
+        "description": "Miglior valore per team",
+        "price": "$800.00",
+        "group": "one-time",
+        "features_title": "Tutto nel pacchetto Business, più:",
+        "features": [
+          "Pacchetto Enterprise Generatore Musicale AI",
+          "100000 crediti",
+          "Generazione Musicale Generatore Musicale AI",
+          "Download illimitati di musica dal Generatore Musicale AI",
+          "Cronologia delle generazioni permanente",
+          "Licenza per uso commerciale"
+        ],
+        "button_title": "Acquista Ora",
+        "tip": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Come i producer usano Lyria 4 su Producer AI",
+    "description": "Producer reali condividono i loro flussi di lavoro di pre-produzione con Google Lyria 4.",
+    "reviews": [
+      {
+        "name": "Dante Williams",
+        "location": "Music Producer",
+        "quote": "Abbozzo ogni idea di arrangiamento con Lyria 4 prima di toccare la mia DAW. Mi risparmia ore di lavoro di produzione senza sbocco."
+      },
+      {
+        "name": "Rachel Park",
+        "location": "Cantautrice",
+        "quote": "Provare generi diversi per lo stesso concept di testo ha cambiato completamente il mio modo di sviluppare le canzoni. Lyria 4 apre porte che non sapevo esistessero."
+      },
+      {
+        "name": "Mike Torres",
+        "location": "Beatmaker",
+        "quote": "Prototipo idee di groove e stili di produzione in pochi minuti. L'audition rapida mi permette di esplorare più opzioni prima di impegnarmi."
+      },
+      {
+        "name": "Zoe Martinez",
+        "location": "Produttore creativo",
+        "quote": "Usiamo i prototipi di Lyria 4 come brief di produzione per il nostro team. Tutti sentono la stessa visione prima di iniziare a registrare."
+      },
+      {
+        "name": "Jake Morrison",
+        "location": "Ingegnere di studio",
+        "quote": "Gli artisti possono mostrarmi l'abbozzo di Lyria 4 di ciò che vogliono e capisco subito la direzione. Elimina gli equivoci nella comunicazione."
+      },
+      {
+        "name": "Priya Kapoor",
+        "location": "Direttrice musicale",
+        "quote": "Per le campagne pubblicitarie, prototipo più direzioni musicali con Lyria 4 prima di presentarle ai clienti. Rende il processo di approvazione molto più fluido."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ su Lyria 4 in Producer AI",
+    "description": "Domande sull'uso di Google Lyria 4 per la pre-produzione, gli abbozzi musicali e la prototipazione di concept su Producer AI.",
+    "cta_title": "Pronto a prototipare con Lyria 4?",
+    "cta_description": "Descrivi un concept musicale e ascolta il tuo abbozzo in pochi secondi.",
+    "cta_button": "Crea musica con Lyria 4",
+    "stats": {
+      "gardens_designed": "Canzoni create",
+      "cities_served": "Utenti attivi",
+      "design_time": "Tempo medio di generazione"
+    },
+    "questions": [
+      {
+        "question": "In che modo Google Lyria 4 aiuta nella pre-produzione musicale?",
+        "answer": "Trasforma concetti musicali grezzi in abbozzi ascoltabili che puoi provare, confrontare e su cui puoi decidere prima di impegnarti nella produzione completa. Risparmia tempo e risorse."
+      },
+      {
+        "question": "Posso provare gratuitamente il generatore musica IA Lyria 4 per la prototipazione?",
+        "answer": "Sì. Il generatore musica IA Lyria 4 gratuito su Producer AI è disponibile con crediti gratuiti, così puoi testare il flusso di lavoro di pre-produzione prima di impegnarti."
+      },
+      {
+        "question": "Devo essere un producer professionista?",
+        "answer": "No. Chiunque abbia idee musicali può usare Lyria 4 per la prototipazione. I principianti imparano cosa funziona, i professionisti validano i loro istinti più rapidamente."
+      },
+      {
+        "question": "Che tipo di abbozzi può creare Lyria 4?",
+        "answer": "Concept di arrangiamento, progressioni di accordi, idee di groove, confronti tra stili di produzione, sviluppo delle sezioni e strutture complete di canzoni a livello di prototipo."
+      },
+      {
+        "question": "In cosa differisce la prototipazione dalla generazione di una canzone finita?",
+        "answer": "La prototipazione si concentra sul test di elementi specifici — arrangiamento, stile, atmosfera — invece che sulla produzione di un prodotto finale rifinito. L'obiettivo è supportare le decisioni, non essere pronti per la radio."
+      },
+      {
+        "question": "Posso confrontare più prototipi affiancati?",
+        "answer": "Sì. Genera varianti dello stesso concept con parametri diversi e confrontale direttamente per prendere decisioni di produzione consapevoli."
+      },
+      {
+        "question": "Quanto è veloce la prototipazione con Lyria 4?",
+        "answer": "La maggior parte dei prototipi viene generata in 30-60 secondi, permettendoti di provare più direzioni in pochi minuti anziché in ore."
+      },
+      {
+        "question": "Posso usare i prototipi nel mio flusso di lavoro di produzione?",
+        "answer": "Sì. I prototipi servono come riferimenti, guide di arrangiamento e audio direzionali che puoi portare nella tua DAW per ulteriori sviluppi."
+      },
+      {
+        "question": "Cosa rende diversa questa pagina di Producer AI su Lyria 4?",
+        "answer": "Questa pagina è costruita attorno alla pipeline di pre-produzione — abbozzare, provare e decidere — anziché alla generazione finale della canzone."
+      },
+      {
+        "question": "Lyria 4 può prototipare arrangiamenti strumentali?",
+        "answer": "Sì. I prototipi strumentali sono particolarmente utili per testare strutture di arrangiamento, stili di produzione e archi emotivi senza distrazioni vocali."
+      }
+    ]
+  },
+  "x_highlights": {
+    "title": "Esplora le Modifiche Immagini con Nano Banana",
+    "subtitle": "Scopri immagini AI straordinarie e post dei creatori su X. Clicca su una card per visualizzare il tweet originale."
+  },
+  "footer": {
+    "brand_description": "Producer AI è un generatore di musica AI per l'ideazione in pre-produzione, la bozza musicale e lo sviluppo di concept.",
+    "copyright": "© 2025 • Producer AI Tutti i diritti riservati.",
+    "privacy_policy": "Informativa sulla Privacy",
+    "terms_of_service": "Termini di Servizio",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "I Miei Crediti",
+    "left_tip": "Crediti Rimasti: {left_credits}",
+    "no_credits": "Nessun record di crediti",
+    "recharge": "Ricarica",
+    "table": {
+      "trans_no": "Numero Transazione",
+      "trans_type": "Tipo",
+      "credits": "Crediti",
+      "updated_at": "Aggiornato Il"
+    }
+  },
+  "my_orders": {
+    "title": "I Miei Ordini",
+    "description": "Visualizza la tua cronologia ordini",
+    "no_orders": "Nessun ordine trovato",
+    "table": {
+      "order_no": "Numero Ordine",
+      "email": "Email",
+      "product_name": "Prodotto",
+      "amount": "Importo",
+      "paid_at": "Pagato Il"
+    }
+  },
+  "my_images": {
+    "title": "Le mie tracce generate",
+    "no_images": "Nessun brano creato finora",
+    "download": "Scarica",
+    "copy": "Copia",
+    "generation_date": "Generato",
+    "theme": "Stile",
+    "elements": "Dettagli Generazione",
+    "credits_used": "Crediti Utilizzati",
+    "status": "Stato"
+  },
+  "blog": {
+    "title": "Blog Lyria 4 — Guide di pre-produzione su Producer AI",
+    "description": "Leggi le guide sull'uso di Google Lyria 4 per la prototipazione musicale, l'audition degli arrangiamenti e il test di concept di produzione su Producer AI.",
+    "read_more_text": "Leggi Di Più",
+    "featured_post": "Articolo in Evidenza",
+    "latest_posts": "Articoli Recenti",
+    "categories": "Categorie",
+    "tags": "Tag",
+    "share": "Condividi Articolo",
+    "related_posts": "Articoli Correlati"
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Qualcosa è andato storto",
+    "try_again": "Try Again",
+    "success": "Successo!",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "view": "Visualizza",
+    "download": "Scarica",
+    "upload": "Carica",
+    "search": "Cerca",
+    "filter": "Filtra",
+    "sort": "Ordina",
+    "next": "Successivo",
+    "previous": "Precedente",
+    "close": "Chiudi"
+  },
+  "cookie": {
+    "banner": {
+      "title": "🍪 Informativa sui cookie",
+      "description": "Usiamo i cookie per migliorare la tua esperienza e analizzare il traffico del sito. Puoi gestire le tue preferenze in qualsiasi momento.",
+      "privacy_link": "Informativa sulla Privacy",
+      "accept_all": "Accetta Tutti",
+      "reject_all": "Rifiuta Opzionali",
+      "settings": "Gestisci i Cookie",
+      "saved": "✓ Impostazioni salvate"
+    },
+    "settings": {
+      "title": "Impostazioni Cookie",
+      "description": "Gestisci le tue preferenze sui cookie. Puoi modificare queste impostazioni in qualsiasi momento per controllare come usiamo i cookie per migliorare la tua esperienza.",
+      "necessary": {
+        "title": "Cookie Necessari",
+        "description": "Questi cookie sono essenziali per il funzionamento base del sito e non possono essere disabilitati.",
+        "always_enabled": "Sempre Abilitati",
+        "purposes": [
+          "Autenticazione utente e gestione sessioni",
+          "Sicurezza e protezione del sito",
+          "Funzionalità base e navigazione tra le pagine",
+          "Ricordo delle tue impostazioni di preferenza"
+        ]
+      },
+      "analytics": {
+        "title": "Cookie Analitici",
+        "description": "Aiutaci a capire come viene usato il sito per migliorare l'esperienza dell'utente.",
+        "services": [
+          "Google Analytics: analisi del traffico del sito e del comportamento degli utenti",
+          "Microsoft Clarity: esperienza utente e analisi delle mappe di calore delle pagine",
+          "Plausible Analytics: statistiche di traffico rispettose della privacy"
+        ],
+        "data_collected": "Dati raccolti: visualizzazioni di pagina, durata delle sessioni, mappe di calore dei clic, informazioni sul dispositivo (anonimizzate)"
+      },
+      "marketing": {
+        "title": "Cookie di Marketing",
+        "description": "Usati per visualizzare annunci e contenuti di marketing pertinenti.",
+        "purposes": [
+          "Google Ads e pubblicità su Facebook",
+          "Annunci di retargeting e raccomandazioni personalizzate",
+          "Misurazione e ottimizzazione dell'efficacia della pubblicità",
+          "Funzionalità di integrazione con i social media"
+        ],
+        "retention": "Conservazione dati: massimo 365 giorni, gli utenti possono revocare il consenso in qualsiasi momento"
+      },
+      "save_settings": "Salva Impostazioni",
+      "reset_all": "Reimposta Tutti i Cookie",
+      "info": {
+        "title": "Scopri Di Più",
+        "points": [
+          "Le tue preferenze sui cookie sono salvate nel tuo browser per 365 giorni",
+          "Puoi modificare queste impostazioni in qualsiasi momento o cancellare tutti i cookie tramite le impostazioni del tuo browser",
+          "La disabilitazione di alcuni cookie potrebbe influire su alcune funzionalità del sito",
+          "Se hai domande, controlla la nostra {privacyLink} o contatta il nostro team di supporto"
+        ]
+      }
+    }
+  },
+  "showcase": {
+    "title": "Dimostrazione di pre-produzione di Lyria 4 su Producer AI",
+    "description": "Esplora i prototipi di produzione creati con Google Lyria 4 e scopri come le descrizioni concettuali si trasformano in bozze audio.",
+    "subtitle": "In Evidenza dalla Community",
+    "gallery_title": "Galleria Vetrina",
+    "gallery_description": "Esplora fantastiche creazioni musicali realizzate dalla nostra community usando il Generatore Musicale AI",
+    "cta": {
+      "try_now": "Prova Ora"
+    },
+    "filters": {
+      "all": "Tutti",
+      "portrait": "Ritratto",
+      "landscape": "Paesaggio",
+      "product": "Prodotto",
+      "creative": "Creativo",
+      "anime": "Anime"
+    },
+    "gallery": {
+      "try_this": "Prova Questo",
+      "prompt_label": "Prompt:",
+      "likes_label": "Mi piace",
+      "date_label": "Data"
+    },
+    "load_more": "Carica Altro",
+    "ready_section": {
+      "title": "Pronto a Creare il Tuo Capolavoro?",
+      "description": "Unisciti a migliaia di creatori che usano il Generatore Musicale AI per trasformare l'immaginazione in realtà",
+      "button": "Inizia a Creare"
+    }
+  },
+  "pricing_faq": {
+    "title": "Domande Frequenti",
+    "description": "Trova risposte alle domande più comuni sui nostri piani tariffari e sul sistema di crediti",
+    "support": {
+      "title": "Hai altre domande? Siamo qui per aiutarti",
+      "description": "Non trovi la risposta che cerchi? Il nostro team di assistenza è pronto ad aiutarti."
+    },
+    "questions": [
+      {
+        "question": "Cosa sono i crediti e come funzionano?",
+        "answer": "I crediti vengono utilizzati quando generi musica o usi gli strumenti supportati sulla piattaforma. I crediti dell'abbonamento si ricaricano a ogni ciclo di fatturazione, mentre i pacchetti una tantum non scadono."
+      },
+      {
+        "question": "Posso cambiare il mio piano in qualsiasi momento?",
+        "answer": "Sì, puoi aggiornare o retrocedere il tuo piano in qualsiasi momento. Gli aggiornamenti entrano in vigore immediatamente, mentre i retrocessioni entrano in vigore al prossimo ciclo di fatturazione. I tuoi crediti attuali rimarranno disponibili."
+      },
+      {
+        "question": "I crediti non utilizzati vengono portati al ciclo successivo?",
+        "answer": "I crediti dei piani mensili non vengono portati al mese successivo. I crediti dei piani annuali sono validi per l'intero periodo di abbonamento. I pacchetti di crediti monouso non scadono mai. Ti consigliamo di scegliere un piano in base alle tue reali esigenze di utilizzo."
+      },
+      {
+        "question": "Quali metodi di pagamento sono supportati?",
+        "answer": "Supportiamo carte di credito, carte di debito e diversi altri metodi di pagamento tramite Stripe. Tutti i pagamenti vengono elaborati in modo sicuro dai nostri partner di pagamento affidabili."
+      },
+      {
+        "question": "Posso annullare il mio abbonamento in qualsiasi momento?",
+        "answer": "Sì, puoi annullare il tuo abbonamento in qualsiasi momento. Avrai comunque accesso ai vantaggi del tuo piano fino alla fine del tuo periodo di fatturazione corrente. Per assistenza con l'annullamento, contatta il nostro team di supporto."
+      },
+      {
+        "question": "Qual è la differenza tra i piani mensili e annuali?",
+        "answer": "I piani annuali offrono un risparmio significativo, fino al 20% in meno rispetto alla fatturazione mensile. I piani mensili offrono flessibilità con un impegno mese per mese, mentre i piani annuali garantiscono un valore migliore agli utenti a lungo termine."
+      },
+      {
+        "question": "Come funzionano i pacchetti di crediti monouso?",
+        "answer": "I pacchetti di crediti monouso sono perfetti se non hai bisogno di crediti mensili regolari. Paghi una sola volta e ottieni crediti che non scadono mai. Sono ideali per gli utenti occasionali o per chi vuole provare il nostro servizio senza un abbonamento."
+      },
+      {
+        "question": "Cosa succede se finisco i crediti?",
+        "answer": "Se finisci i crediti, puoi aspettare il tuo prossimo ciclo di fatturazione (per i piani di abbonamento) o acquistare pacchetti di crediti monouso aggiuntivi. Puoi anche aggiornare il tuo piano per ottenere più crediti mensili."
+      },
+      {
+        "question": "Ci sono spese nascoste?",
+        "answer": "No, non ci sono spese nascoste. Il prezzo che vedi è esattamente quello che pagherai. Tutte le tasse e le spese di elaborazione sono chiaramente visualizzate durante il checkout prima di completare il tuo acquisto."
+      },
+      {
+        "question": "Posso usare i brani generati a scopo commerciale?",
+        "answer": "I piani a pagamento includono i diritti di utilizzo commerciale come descritto nei termini del piano. Consulta la policy attuale prima di usare i brani generati in annunci, lavori per clienti o pubblicazioni monetizzate."
+      }
+    ]
+  }
+}

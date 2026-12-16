@@ -1,0 +1,296 @@
+{
+  "slug": "ai-hip-hop-beat-generator",
+  "route": "/tools/ai-hip-hop-beat-generator",
+  "ogImage": "/imgs/pages/og-ai-hip-hop-beat-generator.webp",
+  "metaTitle": "AI Hip Hop Beat Generator – Free Rap & Boom-Bap Beats",
+  "metaDescription": "Generate boom-bap loops, modern rap beats, and smooth hip hop instrumentals in seconds. Try our AI hip hop beat generator with free credits and MP3 downloads.",
+  "eyebrow": "Hip-Hop, Rap & Boom-Bap Studio",
+  "h1": "AI Hip Hop Beat Generator Online",
+  "heroLead": "Turn a groove idea, drum swing, or sample mood into full hip hop and rap instrumentals right in your browser with two takes per run.",
+  "trustBadges": [
+    "10 Free Starter Credits",
+    "Boom-Bap & Modern Rap",
+    "Instrumental Toggle Built-In",
+    "Commercial Rights on Paid Plans"
+  ],
+  "defaultPrompt": "Golden-era East Coast boom bap hip hop instrumental at 92 BPM in F minor, dusty vinyl crackle, warm Rhodes electric piano chops, swung MPC hi-hats, punchy acoustic kick and crisp snare",
+  "splitIntro": {
+    "heading": "Why Songwriters Pick an AI Hip Hop Beat Generator Over Stock Loops",
+    "lead": "Real rap phrasing lives in the drum pocket—between a swung snare and a warm chord chop that leaves midrange room for your voice.",
+    "paragraphs": [
+      "Searching endless sample libraries for a groove that matches your verse cadence often stalls a writing session before the first chorus is finished. Running an ai hip hop beat generator in your browser lets you dial in exact tempo, swing feel, and melodic texture on demand.",
+      "Every 10-credit generation creates two distinct variations from your prompt. You can audition a dusty 92 BPM boom-bap pocket beside a crisp West Coast synth bounce, making Producer AI a practical hip hop beat maker online for daily songwriting.",
+      "Whether you are drafting independent rap demos or building backing beds for YouTube beat catalogs, the studio keeps midrange frequencies open so spoken and rhythmic vocals cut cleanly through the mix."
+    ],
+    "specStrip": [
+      {
+        "label": "Credits / Run",
+        "value": "10 credits (2 takes)"
+      },
+      {
+        "label": "Boom-Bap Tempo",
+        "value": "84 – 98 BPM"
+      },
+      {
+        "label": "Modern Rap Tempo",
+        "value": "95 – 130 BPM"
+      },
+      {
+        "label": "Export Format",
+        "value": "MP3 on Paid Plans"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "src": "/imgs/pages/hiphop-boom-bap-swing.webp",
+      "alt": "Boom-bap 62 percent swing hi-hat and kick drum groove timeline at 92 BPM",
+      "caption": "62% MPC Swing Pocket — Off-grid hi-hat timing drives classic head-nod bounce"
+    },
+    {
+      "src": "/imgs/pages/hiphop-mpc-pad-layout.webp",
+      "alt": "Eight-pad sample chop and drum bus layering grid with Rhodes, horns, and kick",
+      "caption": "Sample-Chop Architecture — Pair Rhodes chords, brass stabs, and punchy drums"
+    },
+    {
+      "src": "/imgs/pages/hiphop-vocal-pocket-eq.webp",
+      "alt": "Rap vocal pocket EQ curve carving 1.2 kHz to 3.5 kHz midrange space",
+      "caption": "Rap Vocal Pocket — Open midrange headroom keeps verses clear on top of the beat"
+    }
+  ],
+  "recipesSection": {
+    "heading": "Boom-Bap, Melodic Rap & AI Hip Hop Instrumental Recipes",
+    "intro": "Load any prompt preset into the studio above with one click, tweak the tempo or instrumentation, and compare two freshly rendered takes.",
+    "items": [
+      {
+        "voice": "92 BPM • F Minor",
+        "title": "90s East Coast Boom-Bap Groove",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Classic 90s New York boom bap instrumental at 92 BPM in F minor, dusty vinyl crackle, chopped warm Rhodes chords, 62 percent swung hi-hats, gritty punchy kick and snare, deep upright bass",
+        "bestFor": "Lyrical verses, boom bap mixtapes, and freestyle cypher sessions"
+      },
+      {
+        "voice": "96 BPM • G Minor",
+        "title": "West Coast G-Funk Synth Bounce",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Smooth West Coast hip hop beat at 96 BPM in G minor, funky Moog bassline, high-pitched glide lead synth, crisp clap and tight snare, laid-back California cruiser groove",
+        "bestFor": "Laid-back storytelling hooks, summer visuals, and smooth rap flows"
+      },
+      {
+        "voice": "88 BPM • D Minor",
+        "title": "Lo-Fi Jazz-Hop & Brass Chops",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Warm jazz-hop instrumental at 88 BPM in D minor, muted trumpet phrases, mellow Fender Rhodes progression, soft tape saturation, brushed snare, subtle upright bassline",
+        "bestFor": "Introspective rap verses, podcast rap bumpers, and study beat playlists"
+      },
+      {
+        "voice": "104 BPM • C Minor",
+        "title": "Modern Conscious Rap Instrumental",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Contemporary conscious hip hop beat at 104 BPM in C minor, soulful vocal chop ambience, tight acoustic-electronic hybrid drums, warm sub bass, spacious arrangement for clear rap storytelling",
+        "bestFor": "Songwriter topline writing and album-ready vocal demos"
+      },
+      {
+        "voice": "116 BPM • A Minor",
+        "title": "Club Rap & Bounce Instrumental",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Uptempo club rap instrumental at 116 BPM in A minor, bouncy bass stabs, crisp handclaps, rhythmic cowbell percussion, bright brass hits, clean punchy low end",
+        "bestFor": "High-energy party hooks, dance reels, and performance intros"
+      },
+      {
+        "voice": "90 BPM • E Minor",
+        "title": "Gritty Underground Drum-Break Beat",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Raw underground hip hop instrumental at 90 BPM in E minor, chopped live drum break, eerie minor piano loop, gritty 12-bit sampler texture, dark bass hum, zero clutter",
+        "bestFor": "Cypher battles, gritty mixtape freestyles, and underground rap releases"
+      }
+    ]
+  },
+  "stepsSection": {
+    "heading": "How to Build a Beat With Our AI Hip Hop Beat Generator",
+    "intro": "Go from a rough rhythmic idea to an exportable rap instrumental in three direct moves.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Set Era, Drum Swing, and Sample Texture",
+        "detail": "Describe the groove in plain English—such as 90 BPM boom-bap with dusty Rhodes chords or 104 BPM modern rap with tight acoustic drums—and switch on Instrumental for beat-only output."
+      },
+      {
+        "num": "02",
+        "title": "Audition Two Takes With Starter Credits",
+        "detail": "Try the ai hip hop beat generator free with your 10 starter credits. Each run produces two takes so you can test your flow against both drum pockets before choosing a keeper."
+      },
+      {
+        "num": "03",
+        "title": "Download MP3 and Track Your Verses",
+        "detail": "Export your selected ai hip hop instrumental on any paid plan, drop it into your DAW, check key and tempo with our Key & BPM Finder, and record vocals straight into the open midrange pocket."
+      }
+    ]
+  },
+  "comparisonSection": {
+    "heading": "Compare Boom-Bap, Modern Rap Beat Maker & Jazz-Hop Workflows",
+    "intro": "Different hip-hop sub-genres call for different tempo pockets, bass choices, and drum swing cues inside your prompt.",
+    "rows": [
+      {
+        "style": "90s Boom-Bap",
+        "bpm": "84 – 96 BPM",
+        "drums": "Heavy kick, dusty snare crack, 60–65% swung hats",
+        "melody": "Chopped Rhodes, soul piano, muted vinyl horns",
+        "bestPromptCue": "Use our boom bap beat generator cues: 'dusty 12-bit drum break, warm vinyl crackle'"
+      },
+      {
+        "style": "Modern Rap",
+        "bpm": "98 – 128 BPM",
+        "drums": "Tight hybrid kit, crisp claps, clean sub-bass punch",
+        "melody": "Sparse synth keys, subtle vocal chops, open midrange",
+        "bestPromptCue": "Prompt our ai rap beat generator with: 'spacious midrange pocket, punchy low end'"
+      },
+      {
+        "style": "Jazz-Hop / Lo-Fi",
+        "bpm": "80 – 92 BPM",
+        "drums": "Soft brushed snare, lazy off-grid rim clicks",
+        "melody": "Extended minor 9th chords, sax or trumpet phrases",
+        "bestPromptCue": "Steer the ai beat maker online with: 'mellow jazz piano, warm tape saturation'"
+      }
+    ]
+  },
+  "checklistSection": {
+    "heading": "What You Can Create With an AI Hip Hop Beat Maker",
+    "intro": "Practical ways rappers, lyricists, and producers use our browser studio between DAW sessions.",
+    "items": [
+      {
+        "title": "Full-Length Rap Backing Tracks",
+        "detail": "Use the ai rap instrumental generator workflow to render cohesive verse-and-hook grooves that stay steady across long vocal takes."
+      },
+      {
+        "title": "Lyric-Synced Song Sketches",
+        "detail": "Paste written bars into Custom Lyrics mode when you want an ai rap song beat generator reference with vocal rhythm baked in."
+      },
+      {
+        "title": "Zero-Wait Cypher Loops",
+        "detail": "Spin up free ai hip hop beats during studio warm-ups using starter credits so every vocalist gets a fresh tempo."
+      },
+      {
+        "title": "Custom Beat Catalog Concepts",
+        "detail": "Test boom-bap, G-funk, and soulful hip-hop directions quickly for YouTube beat catalogs before spending hours on sound design."
+      },
+      {
+        "title": "Podcast & Video Transition Beds",
+        "detail": "Create warm, head-nodding podcast rap bumpers and channel intros with clean commercial rights on paid plans."
+      },
+      {
+        "title": "Vocal-Ready Topline Drafts",
+        "detail": "Pair our ai rap beat maker with the AI Lyrics Generator to draft hooks and test cadence in one continuous session."
+      }
+    ]
+  },
+  "personasSection": {
+    "heading": "Who Uses Our AI Hip Hop Beat Generator for Daily Writing",
+    "intro": "Built for artists who judge a hip hop beat generator by drum feel and vocal space rather than flashy gimmicks.",
+    "items": [
+      {
+        "role": "Lyricists & Freestyle Artists",
+        "pain": "Running out of fresh boom-bap and modern rap grooves during daily writing drills.",
+        "outcome": "Launch an ai hip hop beat maker free run with starter credits and generate two clean instrumentals tailored to your exact BPM."
+      },
+      {
+        "role": "Independent Songwriters",
+        "pain": "Struggling to communicate a sample-chop vibe to collaborators without a concrete audio reference.",
+        "outcome": "Build a quick reference with the best ai hip hop beat generator workflow in your browser, then refine stems in your DAW."
+      },
+      {
+        "role": "Creators & Podcast Hosts",
+        "pain": "Stuck using generic royalty-free loops that sound dated and clash with spoken narration.",
+        "outcome": "Generate smooth jazz-hop and hip-hop beds with a free rap beat maker ai test, then enable commercial MP3 downloads on a paid plan."
+      }
+    ]
+  },
+  "reviewsSection": {
+    "heading": "Feedback From Independent Rappers and AI Rap Instrumental Creators",
+    "intro": "How working vocalists and beatmakers describe their results in Producer AI.",
+    "items": [
+      {
+        "tag": "Boom-Bap Mixtape",
+        "quote": "Getting genuine 92 BPM swing without stiff quantized drums is hard in web tools. Two runs gave me a Rhodes-and-upright-bass loop that felt ready for a full 16-bar verse.",
+        "name": "Malik J.",
+        "role": "East Coast Rapper & Lyricist"
+      },
+      {
+        "tag": "Songwriting Prep",
+        "quote": "Before booking studio hours I test three tempo ideas with an ai rap beat maker free session. Having two variations per prompt helps me lock the hook pocket fast.",
+        "name": "Nadia P.",
+        "role": "Hip-Hop Topline Writer"
+      },
+      {
+        "tag": "Creator Channel",
+        "quote": "Our weekly sneaker and culture podcast needed warm jazz-hop beds that do not fight spoken voices. Paid MP3 exports and clear commercial terms made the switch straightforward.",
+        "name": "Carlos V.",
+        "role": "Podcast Producer"
+      }
+    ]
+  },
+  "faqSection": {
+    "heading": "AI Hip Hop Beat Generator FAQ",
+    "items": [
+      {
+        "q": "Is the AI hip hop beat generator free to test?",
+        "a": "Yes. Every new account starts with 10 free starter credits, enough for one complete run that delivers two hip hop beat variations. Free credits are for personal non-commercial testing; paid plans and credit packs include MP3 downloads and commercial licensing."
+      },
+      {
+        "q": "Can I generate boom-bap beats without vocals?",
+        "a": "Yes. Enable the Instrumental toggle in the generator above and describe your drum kit and sample mood—such as 90 BPM boom-bap, dusty vinyl crackle, and warm Rhodes chords. You will get an instrumental track built for rapping over."
+      },
+      {
+        "q": "What makes a good prompt for an AI rap instrumental generator?",
+        "a": "Include four clear details: BPM (84–96 for boom-bap, 98–125 for modern rap), musical key or mood, drum feel (swung MPC hi-hats or tight hybrid snare), and one lead instrument like Rhodes piano, brass stabs, or West Coast synth."
+      },
+      {
+        "q": "Do paid plans allow releasing songs on Spotify and YouTube?",
+        "a": "Yes. Beats generated under a paid subscription or one-time credit pack include commercial usage rights as detailed on our Commercial License page, covering YouTube monetization, streaming releases, and client work."
+      },
+      {
+        "q": "Can I combine this tool with Producer AI lyrics and stem tools?",
+        "a": "Yes. You can draft verses in our AI Lyrics Generator, render the beat here, stamp an intro drop with the AI Producer Tag Generator, and isolate drums or bass anytime using the AI Stem Splitter."
+      },
+      {
+        "q": "How is this different from the AI Trap Beat Generator page?",
+        "a": "This studio focuses on classic boom-bap swing (84–96 BPM), G-funk, jazz-hop, and mid-tempo rap instrumentals, whereas our AI Trap Beat Generator focuses on 130–160 BPM gliding 808s, UK/NY drill rhythms, and 1/32 hi-hat rolls."
+      }
+    ]
+  },
+  "relatedTools": [
+    {
+      "badge": "808 & Drill",
+      "title": "AI Trap Beat Generator",
+      "description": "Dial in 140+ BPM dark Atlanta trap, sliding UK/NY drill 808s, and rapid 1/32 hi-hat rolls.",
+      "href": "/tools/ai-trap-beat-generator",
+      "cta": "Open Trap Beat Studio →"
+    },
+    {
+      "badge": "Verse Writing",
+      "title": "AI Lyrics Generator",
+      "description": "Draft structured rap verses, internal rhyme schemes, and catchy hooks ready to record over your beat.",
+      "href": "/tools/ai-lyrics-generator",
+      "cta": "Write Rap Lyrics →"
+    },
+    {
+      "badge": "Beat Watermark",
+      "title": "AI Producer Tag Generator",
+      "description": "Create custom vocal beat tags and DJ drops to protect your instrumental catalog before bar 9.",
+      "href": "/tools/producer-tag-generator",
+      "cta": "Create Producer Tag →"
+    }
+  ],
+  "notice": {
+    "title": "Independent Studio Disclosure & Licensing",
+    "body": "Producer AI (producerai.art) is an independent web music studio. Paid plans and credit packs include commercial usage rights and MP3 downloads; free starter credits are for non-commercial testing.",
+    "ctaHref": "/commercial-license",
+    "ctaLabel": "Read Commercial License"
+  }
+}

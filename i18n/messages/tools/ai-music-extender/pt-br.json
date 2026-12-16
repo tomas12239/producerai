@@ -1,0 +1,430 @@
+{
+    "common": {
+        "cancel": "Cancelar",
+        "close": "Fechar",
+        "confirm": "Confirmar",
+        "delete": "Excluir",
+        "download": "Baixar",
+        "edit": "Editar",
+        "error": "Algo deu errado",
+        "filter": "Filtro",
+        "loading": "Carregando...",
+        "next": "Próximo",
+        "previous": "Anterior",
+        "save": "Salvar",
+        "search": "Pesquisar",
+        "sort": "Ordenar",
+        "success": "Sucesso!",
+        "try_again": "Tentar Novamente",
+        "upload": "Enviar",
+        "view": "Visualizar"
+    },
+    "faq": {
+        "cta_button": "Extensão de Fluxo Gratuita",
+        "cta_description": "Envie a sua faixa e deixe a IA criar continuações sem interrupções. Comece com créditos gratuitos.",
+        "cta_title": "Pronto para a Extensão Sem Interrupções de Graça?",
+        "description": "Perguntas comuns sobre extensão de música sem interrupções com o producer ai.",
+        "questions": [
+            {
+                "answer": "Envie uma faixa, e a IA analisa sua tonalidade, ritmo e curva de energia. Ela gera novo material que flui naturalmente a partir do original — sem transições estranhas.",
+                "question": "Como o producer ai cria continuações de músicas sem interrupções?"
+            },
+            {
+                "answer": "Sim. Comece a ampliar música de forma sem emendas de graça com apenas alguns créditos — sem assinatura, sem necessidade de cartão de crédito.",
+                "question": "O extensor do producer ai é realmente gratuito?"
+            },
+            {
+                "answer": "O producer ai foca em transições naturais. Cada extensão é projetada para parecer uma única peça musical contínua, não um loop ou uma junção de faixas.",
+                "question": "O que torna o producer ai diferente?"
+            },
+            {
+                "answer": "A maioria das extensões é concluída em 30 a 90 segundos.",
+                "question": "Quanto tempo demora?"
+            },
+            {
+                "answer": "Defina o estilo, o humor, a preferência vocal e descreva o que você quer. Alternar para Apenas Instrumental para extensões puramente instrumentais.",
+                "question": "Quais controles eu tenho?"
+            },
+            {
+                "answer": "Arquivos MP3, WAV e M4A com menos de 2 minutos.",
+                "question": "Quais formatos de arquivo são suportados?"
+            },
+            {
+                "answer": "Os direitos de uso dependem do seu plano. Verifique os termos atuais antes de usar comercialmente.",
+                "question": "Posso usar faixas ampliadas de forma comercial?"
+            }
+        ],
+        "stats": {
+            "cities_served": "Criadores de Música Fluida",
+            "design_time": "segundos por fluxo",
+            "gardens_designed": "Extensões sem interrupções"
+        },
+        "title": "Perguntas Frequentes sobre o Extensor de Música com IA Gratuito"
+    },
+    "footer": {
+        "blog": "Blog",
+        "brand_description": "Extensor de Música com IA Gratuito — estenda músicas e áudios com fluxo sem interrupções com o producer ai.",
+        "copyright": "© 2025 • producer ai Todos os direitos reservados.",
+        "privacy_policy": "Política de Privacidade",
+        "terms_of_service": "Termos de Serviço"
+    },
+    "garden_styles": {
+        "description": "Escolha um estilo de extensão que combine com o seu áudio.",
+        "styles": [
+            {
+                "image": "/imgs/showcases/1.webp",
+                "name": "Extensão Pop"
+            },
+            {
+                "image": "/imgs/showcases/2.webp",
+                "name": "Expansão Rock"
+            },
+            {
+                "image": "/imgs/showcases/3.webp",
+                "name": "Remix Eletrônico"
+            },
+            {
+                "image": "/imgs/showcases/4.webp",
+                "name": "Elevação Orquestral"
+            },
+            {
+                "image": "/imgs/showcases/5.webp",
+                "name": "Fusão de Jazz"
+            },
+            {
+                "image": "/imgs/showcases/6.webp",
+                "name": "Deriva Ambiental"
+            },
+            {
+                "image": "/imgs/showcases/7.webp",
+                "name": "Groove de Hip Hop"
+            },
+            {
+                "image": "/imgs/showcases/8.webp",
+                "name": "Calor Acústico"
+            }
+        ],
+        "title": "Estilos do Extensor de Música com IA"
+    },
+    "header": {
+        "add_credits": "Adicionar Créditos",
+        "claim_now": "Resgatar Agora",
+        "credits_remaining": "{count} Créditos",
+        "for_free": "De Graça",
+        "free_credits": "Créditos Gratuitos",
+        "free_credits_tooltip_desc": "Faça login para resgatar {count} Créditos Grátis e começar a ampliar música com IA.",
+        "free_credits_tooltip_title": "Ganhar Créditos Grátis",
+        "get_free_credits": "Obtenha {count} créditos",
+        "get_more_credits_desc": "Acesse a página de Preços para continuar estendendo novas faixas",
+        "get_more_credits_title": "Obter Mais Créditos",
+        "home": "Início",
+        "my_creations": "Minhas Criações",
+        "showcase": "Destaque"
+    },
+    "hero": {
+        "description": "Envie qualquer arquivo de áudio de graça e deixe o producer ai usar IA para ampliar a sua faixa com novas seções que fluem de forma natural a partir do original — continuações sem emendas que parecem ter existido desde o início.",
+        "subtitle": "Envie qualquer faixa e estenda-a de forma natural",
+        "title": "Extensor de Música com IA Gratuito — Fluxo Sem Emendas"
+    },
+    "how_it_works": {
+        "description": "Envie uma faixa, defina o seu rumo e deixe o producer ai estender a sua criação de forma natural — comece de graça, sem complicações.",
+        "steps": {
+            "generate": {
+                "description": "Deixe a IA estender a sua faixa com novo material que flui perfeitamente a partir do original. Visualize, ajuste e baixe — tudo de graça.",
+                "title": "Gerar a Sua Extensão Sem Interrupções"
+            },
+            "style": {
+                "description": "Escolha um estilo, defina o clima, selecione a preferência vocal e descreva como você quer que a extensão se sinta.",
+                "title": "Escolha a Próxima Direção"
+            },
+            "upload": {
+                "description": "Comece com um arquivo MP3, WAV ou M4A. A IA do producer ai analisa o tempo, a tonalidade e a estrutura da sua faixa para criar uma continuação que flui de forma natural.",
+                "title": "Envie a Sua Faixa"
+            }
+        },
+        "subtitle": "Como funciona",
+        "title": "Como Funciona o Extensor de Música com IA Sem Emendas"
+    },
+    "metadata": {
+        "description": "Estenda suas faixas gratuitamente com o extensor de IA sem emendas do producer ai. Envie qualquer áudio e obtenha continuações naturais que fluem perfeitamente. Nenhum cadastro necessário.",
+        "title": "Extensor de Música com IA Gratuito — Fluxo Sem Emendas | producer ai"
+    },
+    "music_gallery": {
+        "description": "Ouça faixas estendidas sem interrupções com o producer ai em estilos de pop, rock, eletrônico e ambiental.",
+        "title": "Faixas de Demonstração do Extensor producer ai AI"
+    },
+    "popular_uses": {
+        "description": "Criadores usam o producer ai para estender canções com continuações sem interrupções que parecem naturais.",
+        "title": "Formas de estender músicas com fluxo natural gratuitamente",
+        "uses": {
+            "avatar": {
+                "description": "Estenda demos de co-autoria com IA. Experimente diferentes direções que transicionam de forma suave.",
+                "title": "Colaboração Fluida"
+            },
+            "background": {
+                "description": "Amplie loops instrumentais em peças mais longas sem cortes estranhos — fluxos perfeitos para vídeos e podcasts.",
+                "title": "Amplie Música de Forma Suave"
+            },
+            "ecommerce": {
+                "description": "Estenda um refrão ou riff para uma faixa completa. A IA cria seções que fluem naturalmente a partir da sua ideia original.",
+                "title": "Fluxo de Clipes para Músicas Completas"
+            },
+            "restoration": {
+                "description": "Precisa de uma introdução ou ponte? Deixe a IA estender sua música com seções que parecem ter sempre feito parte da canção.",
+                "title": "Adicionar Seções que Fluem Naturalmente"
+            },
+            "text_editing": {
+                "description": "Envie demos brutas e deixe a IA estendê-las em arranjos mais completos que fluem naturalmente.",
+                "title": "Transforme rascunhos em arranjos musicais naturais"
+            },
+            "tryon": {
+                "description": "Envie uma faixa e estenda-a em um estilo diferente. A IA deixa a transição sem interrupções e natural.",
+                "title": "Remix com Transição Natural"
+            }
+        }
+    },
+    "powerful_features": {
+        "description": "Estenda áudios curtos em faixas que fluem naturalmente, gratuitamente — continuações sem emendas e sem transições embaraçosas.",
+        "features": {
+            "advanced_ai": {
+                "description": "A IA analisa a tonalidade, o tempo, a estrutura dos acordes e a curva de energia para gerar extensões que fluem de forma natural a partir da sua obra original.",
+                "title": "Análise de Fluxo Natural"
+            },
+            "audio_export": {
+                "description": "Gere várias extensões gratuitas a partir de um único envio. Compare como cada uma flui a partir do seu original e escolha a mais fluida.",
+                "title": "Várias Versões Fluídas"
+            },
+            "collaborative": {
+                "description": "Amplie em novas direções e descubra caminhos musicais que fluem de forma natural a partir do seu ponto inicial.",
+                "title": "Exploração do Fluxo Criativo"
+            },
+            "commercial_license": {
+                "description": "As faixas estendidas mantêm qualidade de áudio profissional, adequada para demos, trabalhos de estúdio e produções de conteúdo fluido.",
+                "title": "Qualidade de Saída Sem Emendas"
+            },
+            "real_time": {
+                "description": "Processe o seu áudio rapidamente e faça ajustes sem interromper o seu ritmo criativo — a maioria das extensões é concluída em menos de 90 segundos.",
+                "title": "Fluxo de Trabalho Rápido e Fluido"
+            },
+            "vocal_synthesis": {
+                "description": "De pop a ambiental, a IA preserva o gênero e a sensação original da sua faixa, para que a extensão flua como uma única peça musical contínua.",
+                "title": "Extensão com Fluxo Consistente"
+            }
+        },
+        "title": "Por Que Usar o Extensor de Música com IA Gratuito producer ai"
+    },
+    "sidebar": {
+        "ai_lyrics_generator": "Gerador de Letras de Músicas com IA",
+        "ai_music_extender": "Extensor de Música com IA",
+        "credits_card_button": "Adicionar Mais Créditos",
+        "credits_card_description": "Adicione créditos para continuar estendendo sua música sem interrupções",
+        "credits_card_title": "Seus Créditos",
+        "credits_remaining": "{count} Créditos Restantes",
+        "email": "E-mail",
+        "flow_music": "producer ai",
+        "home": "Início",
+        "my_creations": "Minhas Criações",
+        "save_discount": "Economize 20%",
+        "tools": "Ferramentas",
+        "upgrade_card_button": "Atualizar Agora",
+        "upgrade_card_description": "Desbloqueie mais extensões, exportações e ferramentas de música avançadas",
+        "upgrade_card_discount": "20% DE DESCONTO",
+        "upgrade_card_title": "Desbloquear Premium",
+        "upgrade_plan": "Plano de Atualização"
+    },
+    "testimonials": {
+        "description": "Músicos compartilham como criam continuações de músicas sem emendas com o producer ai AI gratuitamente.",
+        "reviews": [
+            {
+                "location": "Produtor Musical",
+                "name": "David Kim",
+                "quote": "Eu tinha um riff de guitarra de 15 segundos. O producer ai o ampliou em uma faixa completa de forma tão suave que não se consegue distinguir onde o original termina e onde a IA começa. Me salvou uma tarde inteira."
+            },
+            {
+                "location": "Criador de Vídeos",
+                "name": "Rachel Adams",
+                "quote": "Meu vídeo precisava de música de fundo que fluísse naturalmente. Enviei um loop e o producer ai o estendeu sem emendas até 2 minutos."
+            },
+            {
+                "location": "Produtor de Podcasts",
+                "name": "Marcus Chen",
+                "quote": "A nossa introdução estava muito curta. Em vez de regravar, usei o producer ai para estendê-la de forma natural. Parece que sempre teve esse comprimento."
+            },
+            {
+                "location": "Artista Indie",
+                "name": "Elena Torres",
+                "quote": "Gravei uma demo mas não consegui descobrir a ponte. O producer ai sugeriu três extensões sem emendas, e uma delas se tornou a versão final do meu álbum."
+            },
+            {
+                "location": "Desenvolvedor de Jogos",
+                "name": "James Wilson",
+                "quote": "A música de jogos deve fluir perfeitamente em qualquer duração. O producer ai estende meus loops com transições naturais sempre."
+            },
+            {
+                "location": "Compositor Autônomo",
+                "name": "Sofia Martinez",
+                "quote": "Os clientes querem versões mais longas que soem contínuas. Eu estendo com o producer ai — resultados sem emendas, horas economizadas por projeto."
+            }
+        ],
+        "title": "O que criadores dizem sobre o Extensor de Música com IA producer ai"
+    },
+    "transformations": {
+        "badge": "Extensor de Fluxo Gratuito",
+        "cta_description": "Envie uma faixa e deixe a IA estender sua música com fluxo natural.",
+        "cta_title": "Comece sua Extensão Sem Interrupções de Graça",
+        "description": "O extensor de música com IA do producer ai cria continuações sem emendas. Veja como os criadores ampliam faixas de forma natural.",
+        "examples": [
+            {
+                "description": "Tem um riff forte mas sem arranjo? A IA amplia o seu refrão em uma canção completa que flui de forma natural.",
+                "style": "De Refrão para Faixa Completa",
+                "title": "Fluxo de Refrão para Faixa Completa"
+            },
+            {
+                "description": "Precisa de uma introdução fluida ou um final natural? A IA gera seções que transicionam sem emendas.",
+                "style": "Expansão Estrutural",
+                "title": "Adicionar Intros e Outros Suaves"
+            },
+            {
+                "description": "Envie uma faixa e estenda-a em um estilo diferente com transições suaves e naturais.",
+                "style": "Adaptação de Gênero",
+                "title": "Remix com Transições Naturais"
+            },
+            {
+                "description": "Amplie loops instrumentais em peças mais longas que fluem perfeitamente do início ao fim.",
+                "style": "Extensão Ambiental",
+                "title": "Crie Peças Ambientais Fluídas"
+            },
+            {
+                "description": "Gere várias versões gratuitas e compare como cada uma flui a partir do seu original. Escolha a mais fluida.",
+                "style": "Exploração de Versões",
+                "title": "Compare os Rumos Criativos"
+            }
+        ],
+        "title": "Estenda Músicas com Fluxo Natural Gratuitamente"
+    },
+    "upload": {
+        "advanced_title": "Configurações Avançadas",
+        "api_errors": {
+            "audio_catalog_match": "Este áudio corresponde a uma faixa lançada e não pode ser estendido por questões de direitos autorais. Créditos reembolsados.",
+            "audio_url_required": "Por favor, envie um arquivo de áudio primeiro.",
+            "db_record_failed": "A tarefa foi criada, mas não pôde ser salva. Os créditos foram reembolsados. Tente novamente.",
+            "lyrics_required": "Letras são obrigatórias para Letra para Música com IA",
+            "prompt_required_in_custom_mode": "Letras são obrigatórias, a menos que a opção Apenas Instrumental esteja ativada.",
+            "prompt_too_long": "O prompt está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+            "provider_auth_error": "O serviço de música retornou uma resposta inesperada. Tente novamente em breve. Seus créditos foram reembolsados.",
+            "provider_bad_response": "O serviço de música está temporariamente indisponível. Tente novamente mais tarde. Seus créditos foram reembolsados.",
+            "provider_input_rejected": "O serviço de música rejeitou essa solicitação. Edite o seu prompt e tente novamente.",
+            "provider_insufficient_quota": "O serviço de música está temporariamente sem capacidade. Os seus créditos foram reembolsados.",
+            "provider_missing_task": "O serviço de música não retornou um ID de tarefa. Tente novamente em breve. Seus créditos foram reembolsados.",
+            "provider_rate_limited": "O serviço de música está ocupado. Tente novamente em breve. Seus créditos foram reembolsados.",
+            "provider_unavailable": "O serviço de música está temporariamente indisponível. Tente novamente em breve. Seus créditos foram reembolsados.",
+            "sign_in_required": "Por favor, faça login antes de gerar música",
+            "style_too_long": "O estilo musical está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres.",
+            "title_required": "Título é obrigatório para Letra para Música com IA",
+            "title_too_long": "O título está muito longo. Por favor, mantenha-o dentro de {maxLength} caracteres."
+        },
+        "continue_at_label": "Estender De (segundos)",
+        "continue_at_placeholder": "Automático",
+        "credits_per_gen": "10 créditos",
+        "dropzone_button": "Escolher Arquivo de Áudio",
+        "dropzone_desc": "MP3, WAV ou outros formatos de áudio (máximo 2 minutos)",
+        "dropzone_title": "Arraste e solte seu áudio aqui",
+        "extend_button": "Estender Música",
+        "extend_button_loading": "Ampliando...",
+        "file_too_large": "Arquivo muito grande. Duração máxima de 2 minutos.",
+        "file_type_error": "Formato de arquivo não suportado. Use MP3, WAV ou M4A.",
+        "generation_errors": {
+            "copyright_block_desc": "Use letras originais ou reescreva o texto antes de gerar. Nenhum crédito foi debitado.",
+            "copyright_block_title": "Letras protegidas por direitos autorais detectadas",
+            "generation_error_artist_name": "Nomes de artistas podem ser rejeitados",
+            "generation_error_artist_name_action": "Descreva o gênero, o tom e o som em vez de nomear um artista específico.",
+            "generation_error_audio_failed": "Falha na geração de áudio",
+            "generation_error_audio_failed_action": "Tente um prompt mais claro com um estilo mais simples.",
+            "generation_error_copyright": "Letras protegidas por direitos autorais podem ser rejeitadas",
+            "generation_error_copyright_action": "Use letras originais ou reescreva as letras antes de gerar.",
+            "generation_error_generic": "Falha na geração de música",
+            "generation_error_lyrics_empty": "Letras ausentes ou muito curtas",
+            "generation_error_lyrics_empty_action": "Adicione letras completas ou mude para apenas instrumental.",
+            "generation_error_moderation": "Esta solicitação não pôde ser gerada",
+            "generation_error_moderation_action": "Edite o prompt e evite conteúdo restrito ou não seguro.",
+            "generation_error_network": "Conexão de rede falhou",
+            "generation_error_provider_bad_response": "O serviço de música retornou uma resposta inesperada.",
+            "generation_error_provider_bad_response_action": "Seus créditos foram reembolsados. Tente novamente em instantes.",
+            "generation_error_provider_input": "O serviço de música rejeitou essa solicitação.",
+            "generation_error_provider_input_action": "Edite o prompt, evite nomes restritos ou letras protegidas por direitos autorais e tente novamente.",
+            "generation_error_provider_quota": "O serviço de música está temporariamente lotado.",
+            "generation_error_provider_quota_action": "Seus créditos foram reembolsados. Tente novamente mais tarde.",
+            "generation_error_rate_limited": "O serviço de música está ocupado.",
+            "generation_error_rate_limited_action": "Seus créditos foram reembolsados. Aguarde um momento e tente novamente.",
+            "generation_error_retry_action": "Verifique a sua entrada e tente novamente.",
+            "generation_error_service": "O serviço de música está temporariamente indisponível",
+            "generation_error_service_action": "Tente novamente em alguns instantes.",
+            "generation_error_timeout": "Geração expirada",
+            "generation_error_title": "Falha na Geração",
+            "new_generation": "Nova Geração",
+            "prompt_required": "É necessário inserir um prompt para gerar",
+            "prompt_required_in_custom_mode": "Letras são obrigatórias, a menos que a opção Apenas Instrumental esteja ativada.",
+            "prompt_too_long": "O prompt é muito longo. Encurte-o e tente novamente.",
+            "style_too_long": "O estilo musical é muito longo. Encurte-o e tente novamente.",
+            "title_required": "Título é obrigatório para Letra para Música com IA",
+            "title_too_long": "O título está muito longo. Por favor, mantenha-o dentro de 80 caracteres.",
+            "try_again": "Tentar Novamente"
+        },
+        "generation_progress": {
+            "default_music_title": "Música Gerada",
+            "download_all": "Baixar Tudo ({count} arquivos)",
+            "download_error": "Falha no download, tente novamente",
+            "download_success": "Música baixada com sucesso!",
+            "download_track": "Baixar {title}",
+            "music_ready_toast": "Sua música está pronta!",
+            "progress_almost_done": "Quase pronto...",
+            "progress_composing": "Compondo melodia...",
+            "progress_initializing": "Inicializando a geração de música...",
+            "progress_instruments": "Adicionando instrumentos...",
+            "progress_masterpiece": "Criando sua obra-prima...",
+            "progress_preparing": "Preparando sua solicitação...",
+            "progress_ready": "Música gerada com sucesso!",
+            "progress_starting": "Iniciando...",
+            "title_generating": "Estendendo Sua Faixa",
+            "title_result": "A Sua Faixa Estendida",
+            "track_description": "Música gerada por IA {number} de {count}",
+            "track_name": "Faixa {number}",
+            "tracks_generated": "{count, plural, one {# faixa de música gerada} other {# faixas de música geradas}}"
+        },
+        "instrumental_label": "Apenas Instrumental",
+        "lyrics_label": "Letra / Descrição",
+        "lyrics_placeholder": "Descreva o que você quer na parte estendida...",
+        "lyrics_random": "Aleatório",
+        "model_label": "Modelo",
+        "mood_auto": "Automático",
+        "mood_calm": "Calmo",
+        "mood_energetic": "Enérgico",
+        "mood_happy": "Alegre",
+        "mood_label": "Tom",
+        "mood_sad": "Triste",
+        "music_name_label": "Nome da Música",
+        "music_name_placeholder": "ex: Minha Faixa Estendida",
+        "music_style_label": "Estilo Musical",
+        "music_style_placeholder": "ex: pop animado com elementos eletrônicos",
+        "music_style_random": "Aleatório",
+        "prompt_tip": "Mantenha os prompts originais. Evite nomear músicas ou artistas reais, e não cole letras de músicas existentes.",
+        "style_weight_label": "Peso do Estilo (0-1)",
+        "tab_record": "Da Minha Música",
+        "tab_upload": "Enviar Áudio",
+        "upload_failed": "Falha no envio, tente novamente",
+        "upload_success": "Áudio enviado com sucesso!",
+        "vocal_female": "Feminino",
+        "vocal_label": "Gênero Vocal",
+        "vocal_male": "Masculino",
+        "vocal_random": "Aleatório"
+    },
+    "user": {
+        "admin_system": "Sistema de Administração",
+        "api_keys": "Chaves de API",
+        "credits": "Créditos",
+        "my_orders": "Meus Pedidos",
+        "sign_in": "Entrar",
+        "sign_out": "Sair",
+        "user_center": "Centro do Usuário"
+    }
+}

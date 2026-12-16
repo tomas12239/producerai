@@ -1,0 +1,629 @@
+{
+  "template": "shipany-template-one",
+  "theme": "Leve",
+  "header": {
+    "brand": {
+      "title": "Producer AI",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI - Gerador de Música com IA e Marcas de Produtor Online Gratuito"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Recursos",
+          "url": "/#recursos",
+          "icon": "HiOutlineSparkles"
+        },
+        {
+          "title": "Destaque",
+          "url": "/demonstracao",
+          "icon": "RiGalleryLine"
+        },
+        {
+          "title": "Preços",
+          "url": "/pricing",
+          "icon": "MdPayment"
+        },
+        {
+          "title": "Ferramentas",
+          "url": "/",
+          "icon": "RiSparklingLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Producer AI Free - Plataforma de Música e Tags de Produtor",
+    "highlight_text": "Música com IA e tags",
+    "description": "Transforme suas palavras em músicas originais ou tags de produtor personalizadas com o plano gratuito do Producer AI. Digite uma frase, escolha um gênero e deixe a IA cuidar do resto — sem habilidades, sem software, apenas sua imaginação.<br/>Música de produtor de qualidade profissional em segundos.",
+    "announcement": {
+      "label": "Grátis",
+      "title": "Crie Música e Marcas de Produtor com IA Gratuitamente Agora Mesmo",
+      "url": "/pricing"
+    },
+    "tip": "Sem necessidade de habilidades — Producer AI AI cria músicas incríveis e tags de produtor a partir de texto",
+    "buttons": [
+      {
+        "title": "Comece a criar música e tags com IA",
+        "icon": "RiSparklingFill",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "Padrão"
+      },
+      {
+        "title": "Veja exemplos do Producer AI AI",
+        "icon": "RiEyeLine",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "variant": "Estrutura"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "Impulsionado por Tecnologia Avançada de Música e Tags com IA",
+    "items": [
+      {
+        "title": "Redes Neurais",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "Redes Neurais"
+        }
+      },
+      {
+        "title": "Aprendizado Profundo",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "Aprendizado Profundo"
+        }
+      },
+      {
+        "title": "Síntese de Áudio",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "Síntese de Áudio"
+        }
+      },
+      {
+        "title": "Transferência de Estilo",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "Transferência de Estilo"
+        }
+      },
+      {
+        "title": "Processamento com IA",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "Processamento com IA"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "Apresentar",
+    "title": "Google Producer AI - Gerador de Música com IA e Marcas de Produtor Online",
+    "label": "Por Que o Producer AI",
+    "description": "Pule o estúdio. O Producer AI Generator usa IA avançada para produzir música de produtor original e tags de produtor personalizadas a partir de texto ou letras em segundos. Se você precisar de música de fundo, uma faixa de demonstração, uma música completa com vocais ou uma tag de produtor personalizada — funciona a partir de um único prompt, sem experiência necessária.",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "items": [
+      {
+        "title": "Resultados Imediatos com IA",
+        "description": "Insira um prompt e veja o Producer AI Generator criar uma música profissional ou uma tag de produtor com vocais e instrumentos em segundos.",
+        "icon": "RiTimeLine"
+      },
+      {
+        "title": "Geração Avançada com IA",
+        "description": "Composição de música com IA e geração de tags de produtor com estrutura coerente, precisão de gênero e qualidade de mixagem profissional.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "Saída de Qualidade Profissional",
+        "description": "Canções e tags de produtor de alta fidelidade, ideais para criadores, podcasts, vídeos e uso comercial — tudo sem direitos autorais.",
+        "icon": "RiAwardLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefício",
+    "title": "Veja a magia da música e das tags do Producer AI AI",
+    "label": "Exemplos de Música com IA e Marcas de Produtor",
+    "description": "Músicas reais e tags de produtor criadas com Producer AI AI em segundos. De beats lo-fi a produções pop completas e tags de áudio personalizadas — ouça como é a geração de música com IA.",
+    "items": [
+      {
+        "title": "Música Completa por Prompt de Texto",
+        "description": "Transforme descrições de texto simples em canções profissionais ou tags de produtor usando o Producer AI AI.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "Faixa Profissional com Letras",
+        "description": "Transforme suas letras em uma canção completa com vocais e instrumentação por meio do Producer AI Generator.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "Produção com IA para Qualquer Gênero",
+        "description": "Crie canções e tags de produtor nos estilos pop, rock, jazz, eletrônico ou qualquer outro, com qualidade consistente sempre.",
+        "icon": "RiArrowRightLine",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "Uso",
+    "title": "Producer AI Maker - Crie Canções e Tags de Produtor em 4 Passos",
+    "description": "Música profissional e marcas de produtor em minutos com o Producer AI Maker:",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "image_position": "Esquerda",
+    "text_align": "centro",
+    "items": [
+      {
+        "title": "1. Digite Seu Prompt de Texto",
+        "description": "Descreva a música ou a marca de produtor que você deseja — inclua gênero, humor, ritmo e estilo. O Producer AI Maker cuida do resto.",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "2. Escolha o Estilo da Sua Música",
+        "description": "Selecione entre pop, rock, jazz, eletrônico, lo-fi, hip hop e muito mais. Cada estilo é ajustado para obter resultados profissionais.",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "3. Personalize Seu Som",
+        "description": "Ajuste fino de tempo, estilo vocal, instrumentos e humor. O Producer AI Maker oferece controle criativo sobre cada faixa.",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "4. Gerar e Baixar",
+        "description": "Crie sua canção em segundos e baixe em MP3 ou WAV. Sem direitos autorais, pronto para uso comercial, sem necessidade de atribuição.",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "Recurso",
+    "title": "O que torna o Google Producer AI especial para música e tags?",
+    "description": "O Google Producer AI combina IA avançada com uma interface intuitiva. Gere canções originais e tags de produtor a partir de texto, personalize todos os aspectos e baixe áudio profissional — tudo em um só lugar.",
+    "items": [
+      {
+        "title": "Geração de texto para música com IA",
+        "description": "Gere músicas completas a partir de descrições textuais, com estrutura coesa, vocais e mixagem profissional.",
+        "icon": "RiChatSmile2Line"
+      },
+      {
+        "title": "Múltiplos Gêneros Musicais",
+        "description": "Escolha entre pop, rock, jazz, eletrônico, lo-fi, hip hop, clássico e muito mais — todos otimizados para qualidade.",
+        "icon": "RiCameraLine"
+      },
+      {
+        "title": "Controle Criativo Total",
+        "description": "Ajuste o tempo, o estilo vocal, os instrumentos e o clima. Ajuste cada faixa detalhadamente para combinar com sua visão criativa.",
+        "icon": "RiPaletteLine"
+      },
+      {
+        "title": "Áudio de Alta Qualidade",
+        "description": "Baixe arquivos MP3 e WAV de qualidade de estúdio prontos para YouTube, podcasts, anúncios e projetos comerciais.",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "Geração em Lote",
+        "description": "Crie múltiplas variações de uma música de uma vez para explorar diferentes estilos e arranjos rapidamente.",
+        "icon": "RiStackLine"
+      },
+      {
+        "title": "Processamento de IA Ultrarrápido",
+        "description": "IA avançada cria canções completas em 30 a 60 segundos — sem esperas, sem configuração complexa, só resultados.",
+        "icon": "RiFlashlightLine"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "Demonstração",
+    "title": "Producer AI Music - Estilos de IA para canções e tags de produtor",
+    "description": "Navegue pela variedade de estilos musicais disponíveis no Producer AI APP. Escolha seu gênero e crie músicas originais e tags de produtor com qualidade consistente todas as vezes.",
+    "items": [
+      {
+        "title": "Pop",
+        "description": "Melodias cativantes e produção polida para faixas mainstream",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/7.png"
+        }
+      },
+      {
+        "title": "Eletrônica",
+        "description": "Faixas com sintetizadores como elemento principal, com batidas e texturas dinâmicas",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/5.png"
+        }
+      },
+      {
+        "title": "Lo-Fi",
+        "description": "Batidas calmas e relaxantes com produção no estilo analógico quente",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/1.png"
+        }
+      },
+      {
+        "title": "Jazz",
+        "description": "Improvisação suave com arranjos harmônicos ricos",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/2.png"
+        }
+      },
+      {
+        "title": "Rock",
+        "description": "Faixas energéticas com destaque para guitarra e dinâmicas intensas",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/3.png"
+        }
+      },
+      {
+        "title": "Hip Hop",
+        "description": "Batidas rítmicas com produção moderna e groove",
+        "url": "/#demonstracao",
+        "target": "_self",
+        "image": {
+          "src": "/imgs/showcases/4.png"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "estatísticas",
+    "label": "Estatísticas",
+    "title": "Producer AI Free - Confiável por Criadores de Todo o Mundo",
+    "description": "Junte-se a milhares de criadores que usam o Producer AI AI para gerar música e tags de produtor rápidas e de alta qualidade todos os dias.",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "Músicas Criadas",
+        "label": "100k+",
+        "description": "E contando"
+      },
+      {
+        "title": "Gêneros Disponíveis",
+        "label": "50+",
+        "description": "Opções curadas"
+      },
+      {
+        "title": "Tempo de Geração",
+        "label": "Segundos",
+        "description": "Por Canção"
+      }
+    ]
+  },
+  "pricing": {
+    "name": "Preços",
+    "label": "Preços",
+    "title": "Producer AI Free - Comece a criar músicas e marcas de produtor hoje mesmo",
+    "description": "Comece com créditos gratuitos do Producer AI — sem cartão de crédito necessário. Crie músicas e marcas de produtor, depois atualize quando quiser para desbloquear mais recursos e licenças comerciais.",
+    "groups": [],
+    "items": [
+      {
+        "title": "Teste Grátis",
+        "description": "Experimente o Producer AI Generator gratuitamente.",
+        "features_title": "Inclui",
+        "features": [
+          "10 Créditos Gratuitos",
+          "Estilos Básicos",
+          "Pré-visualizar e baixar",
+          "Suporte por e-mail",
+          "Não é necessário cartão de crédito"
+        ],
+        "interval": "Único",
+        "amount": 0,
+        "cn_amount": 0,
+        "currency": "USD",
+        "price": "Grátis",
+        "original_price": "",
+        "unit": "",
+        "is_featured": true,
+        "tip": "Perfeito para começar!",
+        "button": {
+          "title": "Comece Gratuitamente",
+          "url": "/#pricing",
+          "icon": "RiSparklingFill"
+        },
+        "product_id": "teste-grátis",
+        "product_name": "Teste Gratuito do Producer AI",
+        "credits": 10,
+        "valid_months": 1
+      },
+      {
+        "title": "Pro",
+        "description": "Desbloqueie recursos profissionais.",
+        "label": "Populares",
+        "features_title": "Tudo do plano Gratuito, além de",
+        "features": [
+          "Ilimitadas gerações do Producer AI AI",
+          "Ferramentas de Geração Avançada com IA",
+          "Variações em lote",
+          "Suporte prioritário",
+          "Exportar para WAV/MP3"
+        ],
+        "interval": "Único",
+        "amount": 4900,
+        "cn_amount": 29900,
+        "currency": "USD",
+        "price": "$49",
+        "original_price": "$99",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "A maioria dos criadores escolhe essa opção!",
+        "button": {
+          "title": "Atualizar para Pro",
+          "url": "/#pricing",
+          "icon": "RiVipCrownLine"
+        },
+        "product_id": "pro",
+        "product_name": "Producer AI Pro",
+        "credits": 1000,
+        "valid_months": 12
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "Depoimento",
+    "label": "Depoimento",
+    "title": "O que criadores dizem sobre a música e as tags do Producer AI",
+    "description": "Ouça os criadores que fazem música e tags de produtor com o Producer AI — de forma rápida, simples e profissional todas as vezes.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Sarah Williams",
+        "label": "Criador de Conteúdo, Portland",
+        "description": "O Producer AI transformou minhas ideias brutas em faixas polidas em segundos. Resultados profissionais sem ferramentas extras.",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "Michael Rodriguez",
+        "label": "Designer Digital, NYC",
+        "description": "Como criador freelancer, o Producer AI AI me economiza horas com música de fundo e faixas de demonstração.",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "Lisa Chen",
+        "label": "Especialista em Marketing",
+        "description": "O Producer AI Generator é incrível. Consigo criar vários estilos de música rapidamente para diferentes campanhas.",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "David Thompson",
+        "label": "Proprietário de Pequena Empresa",
+        "description": "Mesmo sem nenhum conhecimento de música, consigo faixas incríveis. O Producer AI é incrivelmente fácil de usar.",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "Emma Martinez",
+        "label": "Gerente de Redes Sociais",
+        "description": "Perfeito para conteúdo social rápido. Crio música onde quer que esteja com o Producer AI APP.",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "Robert Johnson",
+        "label": "Diretor Criativo",
+        "description": "Finalmente, uma ferramenta de música com IA que oferece qualidade consistente e direitos comerciais — o Producer AI AI.",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "Perguntas Frequentes",
+    "label": "Perguntas Frequentes",
+    "title": "Perguntas Frequentes Sobre a Música e as Tags do Google Producer AI",
+    "description": "Tem outra dúvida? Entre em contato conosco por e-mail ou chat. O suporte do Google Producer AI está aqui para ajudar.",
+    "items": [
+      {
+        "title": "Como o Google Producer AI gera canções e tags?",
+        "description": "O Google Producer AI usa IA avançada para analisar seu texto ou letras e produzir uma música completa com vocais, instrumentos e mixagem — ou uma tag de produtor personalizada em segundos."
+      },
+      {
+        "title": "Preciso ter experiência em música para usar o Producer AI?",
+        "description": "De forma alguma. O Producer AI Generator foi desenvolvido para todos. Basta descrever a música ou a tag de produtor que você deseja em inglês simples."
+      },
+      {
+        "title": "O que é uma marca de produtor e posso criar uma com IA?",
+        "description": "Uma marca de produtor é uma marca d'água de áudio curta que os produtores usam para marcar seus beats. A ferramenta de IA de marcas de produtor no Producer AI permite que você crie marcas personalizadas a partir de texto — digite seu nome, escolha uma voz e baixe em segundos."
+      },
+      {
+        "title": "Quais gêneros o Producer AI AI suporta?",
+        "description": "Pop, rock, jazz, eletrônico, lo-fi, hip hop, clássico, R&B e muito mais — com novos estilos adicionados regularmente."
+      },
+      {
+        "title": "Quão rápido é o Producer AI Generator?",
+        "description": "A maioria das músicas é gerada em 30 a 60 segundos, pronta para baixar e usar. As marcas de produtor são geradas em apenas alguns segundos."
+      },
+      {
+        "title": "Posso controlar os instrumentos e o ritmo?",
+        "description": "Sim. Use prompts e configurações avançadas para especificar instrumentos, tempo, estilo vocal e humor para músicas e marcas de produtor."
+      },
+      {
+        "title": "Posso modificar as músicas após a geração?",
+        "description": "Com certeza. Regenere com prompts diferentes, estenda faixas, adicione instrumentos ou crie covers com o gerador de tags de produtor — tudo na mesma plataforma."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Pronto para criar com a música e as tags do Producer AI AI?",
+    "description": "Experimente o Producer AI AI gratuitamente. Digite seu prompt de texto e ouça sua música ou tag de produtor em segundos. Junte-se a milhares de pessoas que criam música original com o Producer AI Generator.",
+    "buttons": [
+      {
+        "title": "Crie Música e Marcas de Produtor com IA Gratuitamente",
+        "url": "/#upload-section",
+        "target": "_self",
+        "icon": "RiSparklingFill"
+      },
+      {
+        "title": "Ver Mais Exemplos",
+        "url": "/#garden-styles",
+        "target": "_self",
+        "variant": "Estrutura"
+      }
+    ]
+  },
+  "showcase_page": {
+    "name": "showcase_page",
+    "title": "Galeria de exposições",
+    "subtitle": "Destaque da comunidade",
+    "description": "Explore músicas e marcas de produtor criadas pela nossa comunidade usando Producer AI AI",
+    "cta": {
+      "try_now": "Gerar Agora"
+    },
+    "filters": {
+      "all": "Todos",
+      "portrait": "Pop",
+      "landscape": "Eletrônica",
+      "product": "Lo-Fi",
+      "creative": "Hip Hop",
+      "anime": "Jazz"
+    },
+    "gallery": {
+      "try_this": "Tente Isso",
+      "prompt_label": "Prompt:",
+      "likes_label": "Curtidas",
+      "date_label": "Data"
+    },
+    "load_more": "Carregar Mais",
+    "ready_section": {
+      "title": "Pronto para criar sua obra-prima?",
+      "description": "Junte-se a milhares de criadores que usam as ferramentas de música e tags do Producer AI para transformar a imaginação em realidade",
+      "button": "Gere sua primeira música ou tag"
+    },
+    "examples": [
+      {
+        "title": "Faixa Pop Animada",
+        "description": "Música pop energética com melodia cativante",
+        "category": "Pop",
+        "prompt": "Uma música pop animada com vocais femininos e batida marcante",
+        "likes": 324,
+        "date": "2025-08-15",
+        "image": "/imgs/useshowcases/1.webp"
+      },
+      {
+        "title": "Batida Lo-Fi Relaxada",
+        "description": "Faixa Instrumental Lo-Fi Relaxada",
+        "category": "Eletrônica",
+        "prompt": "Um beat lo-fi relaxante com estalidos quentes de vinil e piano suave",
+        "likes": 256,
+        "date": "2025-08-14",
+        "image": "/imgs/useshowcases/2.webp"
+      },
+      {
+        "title": "Trilha Sonora Cinematográfica",
+        "description": "Composição de Trilha Sonora Orquestral para Cinema",
+        "category": "Criativo",
+        "prompt": "Peça orquestral cinematográfica com cordas e metais, tom heroico",
+        "likes": 189,
+        "date": "2025-08-13",
+        "image": "/imgs/useshowcases/3.webp"
+      },
+      {
+        "title": "Faixa de Dança Eletrônica",
+        "description": "Produção EDM de alta energia",
+        "category": "Criativo",
+        "prompt": "Faixa de dança eletrônica de alta energia com baixo sintetizador e drop",
+        "likes": 412,
+        "date": "2025-08-12",
+        "image": "/imgs/useshowcases/4.webp"
+      },
+      {
+        "title": "Composição de Jazz Suave",
+        "description": "Jazz emotivo com saxofone",
+        "category": "Jazz",
+        "prompt": "Peça de jazz suave com melodia de saxofone e baixo walking",
+        "likes": 298,
+        "date": "2025-08-11",
+        "image": "/imgs/useshowcases/5.webp"
+      },
+      {
+        "title": "Balada Acústica",
+        "description": "Música Emocional com Violão Acústico",
+        "category": "Pop",
+        "prompt": "Balada acústica emotiva com guitarra suave e vocais calmos",
+        "likes": 367,
+        "date": "2025-08-10",
+        "image": "/imgs/useshowcases/6.webp"
+      }
+    ]
+  },
+  "footer": {
+    "name": "rodapé",
+    "brand": {
+      "title": "Producer AI",
+      "description": "O Producer AI cria músicas originais e marcas de produtor a partir de texto ou letras usando IA. Música sem direitos autorais, qualidade profissional e sem experiência necessária.",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Producer AI"
+      },
+      "url": "/"
+    },
+    "copyright": "2025 Producer AI. Todos os direitos reservados.",
+    "nav": {
+      "items": []
+    },
+    "social": {
+      "items": []
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Política de Privacidade",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Termos de Serviço",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}
