@@ -233,6 +233,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
   );
   const hasUserSelectedRef = useRef(false);
   const stripeRedirectPendingRef = useRef(false);
+  const checkoutInFlightRef = useRef(false);
   const effectiveCountryCode = user?.country_code || detectedCountryCode;
 
   useEffect(() => {
@@ -327,6 +328,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
 
   const resetCheckoutState = useCallback(() => {
     stripeRedirectPendingRef.current = false;
+    checkoutInFlightRef.current = false;
     setIsLoading(false);
   }, []);
 
@@ -374,7 +376,8 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
 
   const handleStripeCheckout = async () => {
     if (!user) return requireLogin();
-    if (!selectedProduct || isLoading) return;
+    if (!selectedProduct || isLoading || checkoutInFlightRef.current) return;
+    checkoutInFlightRef.current = true;
     let redirectStarted = false;
     setIsLoading(true);
     try {
@@ -392,6 +395,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
     } finally {
       if (!redirectStarted) {
         stripeRedirectPendingRef.current = false;
+        checkoutInFlightRef.current = false;
         setIsLoading(false);
       }
     }
@@ -664,10 +668,10 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
                     <span aria-hidden="true">
                       {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
                     </span>
-                    <span>{isLoading ? t("processing") : t("pay_by_card")}</span>
+                    <span>{isLoading ? t("processing") : `Unlock ${selectedProduct.credits.toLocaleString(locale)} Credits`}</span>
                     {!isLoading && <span translate="no">· {actualCharge}</span>}
                   </Button>
-                  <p className="mt-1 text-center text-xs leading-4 text-stone-300">{t("wallet_hint")}</p>
+                  <p className="mt-1.5 text-center text-[11px] font-medium leading-4 text-zinc-300"><span>Apple Pay · Google Pay · Card · Instant unlock</span></p><p className="mt-0.5 text-center text-[10px] leading-4 text-zinc-400"><span>Instant credit unlock right after checkout · Secure Stripe billing</span></p>
                 </>
               ) : (
                 <WaffoPricingCheckout

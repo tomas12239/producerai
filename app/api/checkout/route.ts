@@ -1,4 +1,13 @@
 import { createAnywayCheckoutSession, isAnywayConfigured } from "@/lib/payment/anyway";
+import {
+  STRIPE_BRANDING_API_VERSION,
+  STRIPE_CHECKOUT_BRAND_DISPLAY_NAME,
+  STRIPE_STATEMENT_DESCRIPTOR_SUFFIX,
+  formatStripeBrandLineItemName,
+  formatStripeSubmitMessage,
+  isStripeOptionalBrandingRejection,
+  isSyntheticGuestEmailValue,
+} from "@/lib/payment/stripe-checkout-branding";
 import { getCanonicalPlanOverride } from "@/lib/pricing-plans";
 
 import { getUserEmail, getUserUuid } from "@/services/user";
@@ -216,6 +225,7 @@ export async function POST(req: Request) {
     if (!is_subscription) {
       params.append("payment_intent_data[statement_descriptor_suffix]", "PRODUCERAI");
     }
+    params.append("custom_text[submit][message]", formatStripeSubmitMessage(isSyntheticGuestEmailValue(user_email)));
     
     // 构建 success_url，包含 locale
     const successUrl = locale 
@@ -226,7 +236,7 @@ export async function POST(req: Request) {
 
     // line_items
     params.append("line_items[0][price_data][currency]", currency);
-    params.append("line_items[0][price_data][product_data][name]", product_name);
+    params.append("line_items[0][price_data][product_data][name]", formatStripeBrandLineItemName(product_name));
     params.append("line_items[0][price_data][unit_amount]", amount.toString());
     if (is_subscription) {
       params.append("line_items[0][price_data][recurring][interval]", interval);
@@ -252,7 +262,7 @@ export async function POST(req: Request) {
     });
 
     // customer_email
-    if (user_email) {
+    if (user_email && !isSyntheticGuestEmailValue(user_email)) {
       params.append("customer_email", user_email);
     }
 
@@ -265,21 +275,37 @@ export async function POST(req: Request) {
       });
     }
 
-    const response = await fetchWithTimeout("https://api.stripe.com/v1/checkout/sessions", {
+    let response = await fetchWithTimeout("https://api.stripe.com/v1/checkout/sessions", {
       method: "POST",
       headers: {
         Authorization: `Bearer ${stripeKey}`,
         "Content-Type": "application/x-www-form-urlencoded",
-        // Stripe REST equivalent of the SDK idempotencyKey option.
-        ...(checkoutAttemptId
-          ? { "Idempotency-Key": `checkout_${order_no}` }
-          : {}),
+        "Stripe-Version": STRIPE_BRANDING_API_VERSION,
+          ...(checkoutAttemptId ? { "Idempotency-Key": `checkout_${order_no}` } : {}),
       },
       body: params.toString(),
-      timeout: 15000,
+        timeout: 15000,
     });
 
-    const session = await response.json();
+    let session = await response.json();
+
+    if (!response.ok && isStripeOptionalBrandingRejection(response.status, session)) {
+      const fallbackParams = new URLSearchParams(params.toString());
+      fallbackParams.delete("branding_settings[display_name]");
+      fallbackParams.delete("payment_intent_data[statement_descriptor_suffix]");
+      fallbackParams.delete("custom_text[submit][message]");
+      response = await fetchWithTimeout("https://api.stripe.com/v1/checkout/sessions", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${stripeKey}`,
+          "Content-Type": "application/x-www-form-urlencoded",
+            ...(checkoutAttemptId ? { "Idempotency-Key": `checkout_${order_no}_fb` } : {}),
+        },
+        body: fallbackParams.toString(),
+        timeout: 15000,
+      });
+      session = await response.json();
+    }
 
     if (!response.ok) {
       console.log("stripe checkout failed", session);

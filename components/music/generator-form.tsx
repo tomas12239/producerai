@@ -343,6 +343,13 @@ export function GeneratorForm({
 
           // ✅ 完成
           if (status === 'completed') {
+            try {
+              window.localStorage.setItem("producer_ai_has_generated_song", "1");
+              if (!user) {
+                window.localStorage.setItem("producer_ai_guest_trial_exhausted", "1");
+                window.dispatchEvent(new Event("music:guest-credits-updated"));
+              }
+            } catch {}
             recordMusicEvent(generationId,'backend_completed',{task_id:generationId});
             if(generated_music_url)bindMusicMedia(generated_music_url,generationId);
             for(const track of music_tracks||[])if(track.audio_url)bindMusicMedia(track.audio_url,generationId);

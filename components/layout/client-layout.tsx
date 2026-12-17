@@ -57,7 +57,13 @@ export default function ClientLayout({
       <CheckoutExitOffer />
       
       {/* Language Switcher Prompt */}
-      <LanguageSwitcherPrompt currentLocale={currentLocale} />
+      {/* Language Switcher Prompt - suppress while GDPR cookie banner is visible */}
+
+      {!(hasConsent === false && requiresAnalyticsConsent) && (
+
+        <LanguageSwitcherPrompt currentLocale={currentLocale} />
+
+      )}
       <LyricsFallbackModal />
       
       {/* Analytics - Always load, but adjust based on user consent */}

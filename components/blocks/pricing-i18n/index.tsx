@@ -331,6 +331,7 @@ export default function PricingI18n({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const [isLoading, setIsLoading] = useState(false);
+  const [showEnterprisePacks, setShowEnterprisePacks] = useState(false);
   const [productId, setProductId] = useState<string | null>(null);
   const checkoutInFlightRef = useRef(false);
   const handleCheckoutRef = useRef<(planIndex: number, cn_pay?: boolean) => Promise<void>>(
@@ -1458,7 +1459,7 @@ export default function PricingI18n({
         </div>
         
         {/* Countdown Timer */}
-        <CountdownTimer />
+        {group !== "one-time" && <CountdownTimer />}
         <div className="flex flex-col items-center gap-1.5">
           {groups && groups.length > 0 && (
             <div className="relative z-10 mx-auto mb-2 flex h-12 max-w-xl items-center overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411]/95 p-1.5 shadow-[0_18px_46px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur md:h-12 md:max-w-3xl">
@@ -1551,6 +1552,9 @@ export default function PricingI18n({
                                 group === "yearly" ? productData.yearly[index] : 
                                 group === "weekly" ? productData.weekly[index] :
                                 productData["one-time"][index];
+              if (group === "one-time" && !showEnterprisePacks && index >= 3) {
+                return null;
+              }
               const planDetails = getPlanDetails(index);
               const discountPercent = getDiscountPercent(plan);
               const originalPriceLabel = planDetails ? getOriginalDisplayPrice(plan, planDetails.displayAmount) : "";
@@ -1890,6 +1894,21 @@ export default function PricingI18n({
               );
             })}
           </div>
+          {group === "one-time" && currentPlans.length > 3 && (
+            <div className="mt-5 flex justify-center relative z-10">
+              <button
+                type="button"
+                onClick={() => setShowEnterprisePacks((prev) => !prev)}
+                className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs sm:text-sm font-medium text-white/90 transition-colors hover:border-primary/70 hover:bg-white/15 hover:text-white"
+              >
+                <span>
+                  {showEnterprisePacks
+                    ? "Hide Business ($200) & Enterprise ($800) packs"
+                    : "Need 20,000+ credits? Show Business ($200) & Enterprise ($800) packs"}
+                </span>
+              </button>
+            </div>
+          )}
           {/* Self-serve cancel reassurance (replaces scary email-only cancel notice) */}
           <div className="relative z-10 mt-8 flex items-center justify-center gap-2 text-center text-sm font-medium text-[#b8b0a4]">
             <ShieldCheck className="size-4 shrink-0 text-emerald-400" />
