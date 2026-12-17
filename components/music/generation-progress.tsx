@@ -352,13 +352,13 @@ export function GenerationProgress() {
                           e.stopPropagation();
                           handleDownloadMusic(track.audio_url, track.metadata?.r2_key);
                         }}
-                        className="flex h-10 items-center justify-center gap-2 rounded-xl border border-amber-300/40 bg-amber-300 px-3 text-sm font-black text-stone-950 shadow-[0_10px_24px_rgba(251,191,36,0.16)] transition-colors hover:bg-amber-200"
+                        className="flex h-10 items-center justify-center gap-1.5 sm:gap-2 rounded-xl border border-amber-300/40 bg-amber-300 px-2.5 sm:px-3 text-xs sm:text-sm font-black text-stone-950 shadow-[0_10px_24px_rgba(251,191,36,0.16)] transition-colors hover:bg-amber-200"
                         aria-label={t("generation_progress.download_track", {
                           title: track.title || t("generation_progress.track_name", { number: index + 1 }),
                         })}
                       >
-                        {canDownload ? <Download className="h-4 w-4" /> : <Lock className="h-4 w-4" />}
-                        <span className="hidden sm:inline">{t("generation_progress.download_music")}</span>
+                        {canDownload ? <Download className="h-4 w-4 shrink-0" /> : <Lock className="h-4 w-4 shrink-0" />}
+                        <span className="whitespace-nowrap">{t("generation_progress.download_music")}</span>
                       </button>
                     </div>
                   </div>

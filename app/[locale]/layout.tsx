@@ -20,6 +20,7 @@ import {
 import ClientLayout from "@/components/layout/client-layout";
 import { getCountryFromCloudflare } from "@/lib/cloudflare-country";
 import { isEuropeanCountry } from "@/lib/eu-country-check";
+import { PREHYDRATION_INLINE_BOOTSTRAP_SCRIPT } from "@/lib/prehydration-checkout";
 
 
 const fontSans = FontSans({
@@ -247,6 +248,12 @@ export default async function RootLayout({
                 };
               })();
             `,
+          }}
+        />
+        <script
+          id="prehydration-checkout-guard"
+          dangerouslySetInnerHTML={{
+            __html: PREHYDRATION_INLINE_BOOTSTRAP_SCRIPT,
           }}
         />
         {/* Google tag (gtag.js) */}

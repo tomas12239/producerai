@@ -8,12 +8,12 @@ import { useAppContext } from "@/contexts/app";
 import { DEFAULT_FREE_CREDITS } from "@/lib/country-strategy";
 
 export default function FreeCreditsCta() {
-  const { user, openSignModal } = useAppContext();
+  const { user, isUserLoading, openSignModal } = useAppContext();
   const t = useTranslations("header");
   const [freeCredits, setFreeCredits] = useState(DEFAULT_FREE_CREDITS);
 
   useEffect(() => {
-    if (user) return;
+    if (isUserLoading || user) return;
 
     fetch("/api/trial-credits")
       .then((response) => response.json())
@@ -26,9 +26,9 @@ export default function FreeCreditsCta() {
       .catch(() => {
         setFreeCredits(DEFAULT_FREE_CREDITS);
       });
-  }, [user]);
+  }, [isUserLoading, user]);
 
-  if (user || freeCredits <= 0) return null; // 仅向符合赠送条件的未登录用户显示
+  if (isUserLoading || user || freeCredits <= 0) return null; // 仅向符合赠送条件的未登录访客显示，避免已登录或额度用尽游客闪现误导按钮
 
   return (
           <Button

@@ -187,7 +187,7 @@ export default function LanguageSwitcherPrompt({
     <div
       role="region"
       aria-label={messages.title}
-      className="fixed top-16 inset-x-3 z-40 mx-auto max-w-md rounded-xl border border-amber-500/30 bg-zinc-950/95 px-4 py-3 text-white shadow-xl backdrop-blur-md"
+      className="fixed bottom-4 inset-x-3 sm:bottom-5 sm:right-5 sm:left-auto z-40 mx-auto sm:mx-0 max-w-md rounded-xl border border-amber-500/30 bg-zinc-950/95 px-4 py-3 text-white shadow-xl backdrop-blur-md"
     >
       <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">

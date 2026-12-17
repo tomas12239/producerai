@@ -603,3 +603,11 @@ html, body { overflow-x: clip; }
   }
 }
 @media (max-width: 639px) { body { padding-bottom: 92px; } }
+
+/* Slow-network pre-hydration checkout click feedback */
+[data-prehydration-pending="1"] {
+  cursor: wait !important;
+  opacity: 0.78 !important;
+  pointer-events: none;
+  animation: pulse 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

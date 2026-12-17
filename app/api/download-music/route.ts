@@ -1,5 +1,9 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { NextRequest, NextResponse } from "next/server";
+import {
+  isAllowedProxiedAudioContentType,
+  isTrustedExternalAudioUrl,
+} from "@/lib/trusted-audio-host";
 
 type R2ObjectBodyLike = {
   body: ReadableStream;
@@ -26,6 +30,60 @@ type R2BucketLike = {
 };
 
 const R2_LOOKUP_TIMEOUT_MS = 5_000;
+const EXTERNAL_PROXY_TIMEOUT_MS = 15_000;
+const MAX_PROXIED_AUDIO_BYTES = 25 * 1024 * 1024;
+const MAX_TRUSTED_REDIRECTS = 2;
+
+async function fetchTrustedExternalAudio(
+  rawUrl: string,
+  storageDomain: string | undefined,
+  signal: AbortSignal,
+): Promise<Response | null> {
+  if (!isTrustedExternalAudioUrl(rawUrl, storageDomain)) {
+    return null;
+  }
+
+  let currentUrl = rawUrl.trim();
+  const controller = new AbortController();
+  const onAbort = () => controller.abort();
+  signal.addEventListener("abort", onAbort, { once: true });
+  const timeoutId = setTimeout(() => controller.abort(), EXTERNAL_PROXY_TIMEOUT_MS);
+
+  try {
+    for (let hop = 0; hop <= MAX_TRUSTED_REDIRECTS; hop += 1) {
+      const upstream = await fetch(currentUrl, {
+        method: "GET",
+        redirect: "manual",
+        signal: controller.signal,
+      });
+
+      if (upstream.status >= 300 && upstream.status < 400) {
+        const location = upstream.headers.get("location");
+        void upstream.body?.cancel().catch(() => {});
+        if (!location || hop === MAX_TRUSTED_REDIRECTS) {
+          return null;
+        }
+        let resolvedNext: string;
+        try {
+          resolvedNext = new URL(location, currentUrl).toString();
+        } catch {
+          return null;
+        }
+        if (!isTrustedExternalAudioUrl(resolvedNext, storageDomain)) {
+          return null;
+        }
+        currentUrl = resolvedNext;
+        continue;
+      }
+
+      return upstream;
+    }
+    return null;
+  } finally {
+    clearTimeout(timeoutId);
+    signal.removeEventListener("abort", onAbort);
+  }
+}
 
 async function withR2Timeout<T>(promise: Promise<T>): Promise<T> {
   let timeoutId: ReturnType<typeof setTimeout> | undefined;
@@ -70,8 +128,13 @@ function parseSingleByteRange(
   return { start, end };
 }
 
-function cancellableBody(body: ReadableStream, signal: AbortSignal) {
+function cancellableBody(
+  body: ReadableStream,
+  signal: AbortSignal,
+  maxBytes?: number,
+) {
   const reader = body.getReader();
+  let totalBytes = 0;
   return new ReadableStream({
     async pull(controller) {
       if (signal.aborted) {
@@ -84,6 +147,18 @@ function cancellableBody(body: ReadableStream, signal: AbortSignal) {
       if (done) {
         controller.close();
       } else {
+        if (typeof maxBytes === "number" && value) {
+          const chunkBytes =
+            typeof (value as Uint8Array).byteLength === "number"
+              ? (value as Uint8Array).byteLength
+              : 0;
+          totalBytes += chunkBytes;
+          if (totalBytes > maxBytes) {
+            await reader.cancel("max_bytes_exceeded");
+            controller.error(new Error("media_too_large"));
+            return;
+          }
+        }
         controller.enqueue(value);
       }
     },
@@ -150,23 +225,59 @@ export async function GET(req: NextRequest) {
   const isInline = inlineParam === "1" || inlineParam === "true";
 
   try {
-    const { env } = await getCloudflareContext({ async: true });
-    const bucket = (env as any).MEDIA_R2_BUCKET as R2BucketLike | undefined;
+    const cfContext = await getCloudflareContext({ async: true }).catch(() => ({ env: {} }));
+    const env = (cfContext?.env || {}) as any;
+    const bucket = env.MEDIA_R2_BUCKET as R2BucketLike | undefined;
+    const storageDomain = env.STORAGE_DOMAIN || process.env.STORAGE_DOMAIN;
+    const rawUrl = searchParams.get("url");
+    const key =
+      normalizeR2Key(searchParams.get("key")) ||
+      keyFromStorageUrl(rawUrl, storageDomain);
+
+    if (!key) {
+      if (rawUrl && isTrustedExternalAudioUrl(rawUrl, storageDomain)) {
+        const upstream = await fetchTrustedExternalAudio(rawUrl, storageDomain, req.signal);
+        if (!upstream || !upstream.ok || !upstream.body) {
+          void upstream?.body?.cancel().catch(() => {});
+          return NextResponse.json({ error: "media_not_found" }, { status: 404 });
+        }
+        const contentType = upstream.headers.get("content-type");
+        if (!isAllowedProxiedAudioContentType(contentType)) {
+          void upstream.body.cancel().catch(() => {});
+          return NextResponse.json({ error: "invalid_media_type" }, { status: 415 });
+        }
+        const contentLengthRaw = upstream.headers.get("content-length");
+        const contentLength = contentLengthRaw ? Number(contentLengthRaw) : NaN;
+        if (Number.isFinite(contentLength) && contentLength > MAX_PROXIED_AUDIO_BYTES) {
+          void upstream.body.cancel().catch(() => {});
+          return NextResponse.json({ error: "media_too_large" }, { status: 413 });
+        }
+
+        const headers = new Headers();
+        headers.set("Content-Type", contentType || "audio/mpeg");
+        headers.set(
+          "Content-Disposition",
+          isInline
+            ? `inline; filename="${filename.replace(/"/g, "")}"`
+            : `attachment; filename="${filename.replace(/"/g, "")}"`,
+        );
+        headers.set("Cache-Control", "private, max-age=300");
+        if (Number.isFinite(contentLength) && contentLength > 0) {
+          headers.set("Content-Length", String(contentLength));
+        }
+        return new Response(
+          cancellableBody(upstream.body, req.signal, MAX_PROXIED_AUDIO_BYTES),
+          { headers },
+        );
+      }
+      return NextResponse.json({ error: "invalid_media_key" }, { status: 400 });
+    }
 
     if (!bucket) {
       return NextResponse.json(
         { error: "media_bucket_not_configured" },
         { status: 503 }
       );
-    }
-
-    const storageDomain = (env as any).STORAGE_DOMAIN || process.env.STORAGE_DOMAIN;
-    const key =
-      normalizeR2Key(searchParams.get("key")) ||
-      keyFromStorageUrl(searchParams.get("url"), storageDomain);
-
-    if (!key) {
-      return NextResponse.json({ error: "invalid_media_key" }, { status: 400 });
     }
 
     const parsedRange = isInline ? parseSingleByteRange(req.headers.get("range")) : null;

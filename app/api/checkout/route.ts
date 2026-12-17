@@ -209,6 +209,13 @@ export async function POST(req: Request) {
 
     params.append("allow_promotion_codes", "true");
     params.append("mode", is_subscription ? "subscription" : "payment");
+    params.append(
+      "branding_settings[display_name]",
+      (process.env.STRIPE_CHECKOUT_DISPLAY_NAME || "Producer AI").trim(),
+    );
+    if (!is_subscription) {
+      params.append("payment_intent_data[statement_descriptor_suffix]", "PRODUCERAI");
+    }
     
     // 构建 success_url，包含 locale
     const successUrl = locale 

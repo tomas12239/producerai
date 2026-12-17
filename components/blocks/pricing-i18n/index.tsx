@@ -44,6 +44,13 @@ import {
   trackAnalyticsEvent,
 } from "@/lib/analytics";
 import { buildCheckoutExitReturnUrl } from "@/lib/payment/checkout-exit-return";
+import {
+  buildPrehydrationCheckoutKey,
+  consumePendingPrehydrationCheckout,
+  consumePendingPrehydrationTab,
+  formatUsdMinorPrice,
+  hasRecentPrehydrationInteraction,
+} from "@/lib/prehydration-checkout";
 
 // Product data that doesn't change with language
 export const productData = {
@@ -325,6 +332,10 @@ export default function PricingI18n({
   }, []);
   const [isLoading, setIsLoading] = useState(false);
   const [productId, setProductId] = useState<string | null>(null);
+  const checkoutInFlightRef = useRef(false);
+  const handleCheckoutRef = useRef<(planIndex: number, cn_pay?: boolean) => Promise<void>>(
+    async () => {},
+  );
   const [selectedPlanIndex, setSelectedPlanIndex] = useState(2);
   const sectionRef = useRef<HTMLElement | null>(null);
   const surfaceViewedRef = useRef(false);
@@ -396,7 +407,32 @@ export default function PricingI18n({
   };
 
   useEffect(() => {
-    if (hasUserSelectedPricingRef.current) return;
+    const restoreOnPageShow = (event: PageTransitionEvent) => {
+      if (!event.persisted) return;
+      checkoutInFlightRef.current = false;
+      setIsLoading(false);
+      setProductId(null);
+    };
+    window.addEventListener("pageshow", restoreOnPageShow);
+    return () => window.removeEventListener("pageshow", restoreOnPageShow);
+  }, []);
+
+  useEffect(() => {
+    const pendingTab = consumePendingPrehydrationTab();
+    if (pendingTab === "monthly" || pendingTab === "yearly" || pendingTab === "one-time") {
+      hasUserSelectedPricingRef.current = true;
+      setGroup(pendingTab);
+      setSelectedPlanIndex(getDefaultPaidPlanIndex(pendingTab));
+      return;
+    }
+    if (hasRecentPrehydrationInteraction()) {
+      hasUserSelectedPricingRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (hasUserSelectedPricingRef.current || hasRecentPrehydrationInteraction()) return;
     if (initialOneTime ?? shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
       setGroup("one-time");
       setSelectedPlanIndex(getDefaultPaidPlanIndex("one-time"));
@@ -489,7 +525,7 @@ export default function PricingI18n({
   };
 
   const formatModalPrice = (amount: number) => {
-    return amount === 0 ? "$0.00" : `${(amount / 100).toFixed(2)}`;
+    return formatUsdMinorPrice(amount);
   };
 
   const getDiscountPercent = (plan: any) => {
@@ -581,6 +617,9 @@ export default function PricingI18n({
   }, []);
 
   const handleCheckout = async (planIndex: number, cn_pay: boolean = false) => {
+    if (checkoutInFlightRef.current) return;
+    checkoutInFlightRef.current = true;
+    let redirectStarted = false;
     let checkoutAttemptId: string | undefined;
     let checkoutProductId: string | undefined;
     let checkoutAnalytics:
@@ -829,6 +868,7 @@ export default function PricingI18n({
           provider: "stripe",
         });
         window.location.assign(checkout_url);
+        redirectStarted = true;
       } catch (error) {
         reportPaymentError({
           checkoutAttemptId,
@@ -863,10 +903,30 @@ export default function PricingI18n({
       }
       toast.error(<span>{t("checkout_failed")}</span>);
     } finally {
-      setIsLoading(false);
-      setProductId(null);
+      if (!redirectStarted) {
+        checkoutInFlightRef.current = false;
+        setIsLoading(false);
+        setProductId(null);
+      }
     }
   };
+  handleCheckoutRef.current = handleCheckout;
+
+  useEffect(() => {
+    if (!STRIPE_CHECKOUT_ENABLED) return;
+    const planData = getPlanData(group);
+    for (let i = 0; i < planData.length; i += 1) {
+      const item = planData[i];
+      if (!item || item.is_free) continue;
+      const key = buildPrehydrationCheckoutKey("stripe", item.product_id);
+      if (key && consumePendingPrehydrationCheckout(key)) {
+        hasUserSelectedPricingRef.current = true;
+        void handleCheckoutRef.current(i);
+        break;
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [group]);
 
 
   const refreshUserAfterPayPal = async () => {
@@ -1024,7 +1084,23 @@ export default function PricingI18n({
       >
       <section ref={sectionRef} id="pricing" className="bg-[#0f0e0d] text-stone-100">
         <div className="grid gap-4 lg:grid-cols-[270px_minmax(0,1fr)]">
-          <aside className="hidden overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411] shadow-[0_18px_45px_rgba(0,0,0,0.34)] lg:block lg:min-h-[560px]">
+          <aside
+            onClick={(event) => {
+              const target = event.target as HTMLElement | null;
+              if (target?.closest("button, a, input, label, select, textarea, [role='button']")) {
+                return;
+              }
+              if (window.getSelection()?.toString()) return;
+              const cta = sectionRef.current?.querySelector<HTMLButtonElement>(
+                "[data-pricing-cta-container] button:not(:disabled)",
+              );
+              if (cta) {
+                cta.scrollIntoView({ behavior: "smooth", block: "nearest" });
+                cta.focus({ preventScroll: true });
+              }
+            }}
+            className="hidden cursor-pointer overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411] shadow-[0_18px_45px_rgba(0,0,0,0.34)] transition-colors hover:border-amber-300/35 lg:block lg:min-h-[560px]"
+          >
             <div className="border-b border-[#3a3327] p-4">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-300/35 bg-[#2a2114] px-3 py-1 text-xs font-bold text-[#ffc44d]">
                 <Sparkles className="size-3.5" />
@@ -1207,7 +1283,10 @@ export default function PricingI18n({
             </div>
 
             {selectedDetails && (
-              <div className="sticky bottom-0 z-20 -mx-1 mt-4 space-y-3 border-t border-white/10 bg-[#0f0e0d]/95 px-1 pb-1 pt-3 backdrop-blur-sm">
+              <div
+                data-pricing-cta-container=""
+                className="sticky bottom-0 z-20 -mx-1 mt-4 space-y-3 border-t border-white/10 bg-[#0f0e0d]/95 px-1 pb-1 pt-3 backdrop-blur-sm"
+              >
                 {WAFFO_CHECKOUT_ENABLED && (
                   <WaffoPricingCheckout
                     productId={getWaffoBusinessProductId(
@@ -1221,6 +1300,10 @@ export default function PricingI18n({
                 )}
                 {STRIPE_CHECKOUT_ENABLED && (
                   <Button
+                    data-prehydration-checkout={buildPrehydrationCheckoutKey(
+                      "stripe",
+                      selectedDetails.productInfo.product_id,
+                    )}
                     className="relative h-[52px] w-full overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] text-base font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.35)] ring-2 ring-amber-300/35 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_44px_rgba(255,154,0,0.46)] active:scale-95"
                     disabled={isLoading}
                     onClick={() => {
@@ -1358,34 +1441,34 @@ export default function PricingI18n({
     <link rel="dns-prefetch" href="https://www.paypal.com" />
       </>
     )}
-    <section ref={sectionRef} id="pricing" className="pricing-theme relative overflow-hidden bg-[#0f0e0d] py-6 text-stone-100 md:py-10">
+    <section ref={sectionRef} id="pricing" className="pricing-theme relative overflow-hidden bg-[#0f0e0d] py-3 text-stone-100 md:py-5">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_10%,rgba(245,158,11,0.12),transparent_28%),radial-gradient(circle_at_12%_35%,rgba(89,83,65,0.18),transparent_26%),linear-gradient(180deg,#0f0e0d_0%,#14120f_52%,#0f0e0d_100%)]"></div>
       <div className="relative z-10 mx-auto w-full px-4 md:px-8 lg:px-12 xl:px-16">
-        <div className="relative z-10 mx-auto mb-4 max-w-4xl text-center">
-          <div className="mb-3 inline-flex rounded-full border border-amber-300/35 bg-[#181511] px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+        <div className="relative z-10 mx-auto mb-2.5 max-w-4xl text-center">
+          <div className="mb-1.5 inline-flex rounded-full border border-amber-300/35 bg-[#181511] px-3 py-0.5 text-xs font-bold uppercase tracking-[0.16em] text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
             {t("eyebrow")}
           </div>
-          <HeadingTag className="mb-3 break-words text-balance text-3xl font-black text-[#f4efe7] [overflow-wrap:anywhere] md:text-5xl lg:text-6xl">
+          <HeadingTag className="mb-1.5 break-words text-balance text-2xl font-black leading-tight text-[#f4efe7] [overflow-wrap:anywhere] md:text-4xl lg:text-[2.65rem]">
             {t('title')}
           </HeadingTag>
           {headingAs === "h1" && <h2 className="sr-only">{t("eyebrow")}</h2>}
-          <p className="mx-auto max-w-5xl break-words text-base font-medium text-[#b8b0a4] [overflow-wrap:anywhere] md:text-lg lg:text-xl">
+          <p className="mx-auto max-w-5xl break-words text-sm font-medium text-[#b8b0a4] [overflow-wrap:anywhere] md:text-base">
             {t('description')}
           </p>
         </div>
         
         {/* Countdown Timer */}
         <CountdownTimer />
-        <div className="flex flex-col items-center gap-2">
+        <div className="flex flex-col items-center gap-1.5">
           {groups && groups.length > 0 && (
-            <div className="relative z-10 mx-auto mb-3 flex h-16 max-w-xl items-center overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411]/95 p-2 shadow-[0_18px_46px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur md:h-14 md:max-w-3xl">
+            <div className="relative z-10 mx-auto mb-2 flex h-12 max-w-xl items-center overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411]/95 p-1.5 shadow-[0_18px_46px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur md:h-12 md:max-w-3xl">
               {/* 滑动指示器 */}
               <div
-                className="absolute z-0 h-[calc(100%-1rem)] rounded-xl border border-amber-300/25 bg-[#070706] transition-all duration-300 ease-out"
+                className="absolute z-0 h-[calc(100%-0.75rem)] rounded-xl border border-amber-300/25 bg-[#070706] transition-all duration-300 ease-out"
                 style={{
-                  left: `${indicatorStyle.left + 8}px`,
+                  left: `${indicatorStyle.left + 6}px`,
                   width: `${indicatorStyle.width}px`,
-                  top: '8px',
+                  top: '6px',
                   boxShadow: '0 12px 28px rgba(0, 0, 0, 0.38)',
                 }}
               />
@@ -1400,6 +1483,7 @@ export default function PricingI18n({
                   return (
                     <div
                       key={i}
+                      data-prehydration-tab={item.name}
                       ref={(el) => {
                         tabRefs.current[item.name] = el;
                       }}
@@ -1439,18 +1523,18 @@ export default function PricingI18n({
           )}
           {/* Cancel anytime tip - only show for subscriptions */}
           {group !== "one-time" && (
-            <div className="mb-5 relative z-10">
-              <Badge className="bg-[#070706] px-3 py-2 font-bold text-white shadow-[0_12px_24px_rgba(0,0,0,0.28)]">
-                <Icon name="RiCheckboxCircleFill" className="mr-2 size-4 text-white" />
+            <div className="mb-3 relative z-10">
+              <Badge className="bg-[#070706] px-3 py-1 text-xs font-bold text-white shadow-[0_12px_24px_rgba(0,0,0,0.28)]">
+                <Icon name="RiCheckboxCircleFill" className="mr-2 size-3.5 text-white" />
                 {t('cancel_anytime')}
               </Badge>
             </div>
           )}
           {/* One-time description - only show for one-time purchases */}
           {group === "one-time" && (
-            <div className="mb-5 relative z-10">
-              <div className="inline-flex items-center rounded-full border border-amber-300/35 bg-[#181511] px-4 py-2 font-bold text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
-                <Icon name="RiCheckboxCircleFill" className="mr-2 size-4" />
+            <div className="mb-3 relative z-10">
+              <div className="inline-flex items-center rounded-full border border-amber-300/35 bg-[#181511] px-4 py-1 text-xs font-bold text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+                <Icon name="RiCheckboxCircleFill" className="mr-2 size-3.5" />
                 {t('one_time_description')}
               </div>
             </div>
@@ -1458,7 +1542,7 @@ export default function PricingI18n({
           <div
             className={`mt-0 w-full ${
               group === "one-time" 
-                ? "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 md:gap-4 max-w-[104rem] mx-auto" 
+                ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-[75rem] mx-auto" 
                 : "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-[75rem] mx-auto"
             }`}
           >
@@ -1497,11 +1581,11 @@ export default function PricingI18n({
                       cta.focus({ preventScroll: true });
                     }
                   }}
-                  className={`pricing-card relative w-full rounded-2xl border p-4 transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-[0_24px_58px_rgba(0,0,0,0.48)] md:p-6 ${
+                  className={`pricing-card relative w-full rounded-2xl border p-4 transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-[0_24px_58px_rgba(0,0,0,0.48)] md:p-5 ${
                     !productInfo?.is_free ? "cursor-pointer " : ""
                   }${
                     productInfo?.is_featured
-                      ? "border-amber-300/35 bg-[#171411] shadow-[0_26px_70px_rgba(0,0,0,0.48)] ring-2 ring-amber-300/12 md:scale-105"
+                      ? "border-amber-300/35 bg-[#171411] shadow-[0_26px_70px_rgba(0,0,0,0.48)] ring-2 ring-amber-300/12 md:scale-[1.03]"
                       : "border-[#3a3327] bg-[#171411] shadow-[0_18px_45px_rgba(0,0,0,0.34)] hover:border-amber-300/45"
                   } ${group === "one-time" ? "h-full" : "h-full"} ${getMobilePlanOrderClass(index)}`}
                   style={{
@@ -1515,9 +1599,9 @@ export default function PricingI18n({
                       {plan.label || `${discountPercent}% OFF`}
                     </span>
                   )}
-                  <div className="flex h-full flex-col justify-between gap-5">
+                  <div className="flex h-full flex-col justify-between gap-4">
                     <div>
-                      <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
+                      <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
                         {plan.title && (
                           <h3 className="min-w-0 text-xl font-black leading-snug text-[#f4efe7]">
                             {plan.title}
@@ -1605,7 +1689,7 @@ export default function PricingI18n({
                           </div>
                         </div>
                       ) : (
-                      <div className={`flex items-end gap-2 mb-4 ${group === "one-time" ? "justify-center" : ""}`}>
+                      <div className={`flex items-end gap-2 mb-2.5 ${group === "one-time" ? "justify-center" : ""}`}>
                         {originalPriceLabel && (
                           <span className="text-lg font-semibold text-slate-400 line-through md:text-xl">
                             {originalPriceLabel}
@@ -1613,7 +1697,7 @@ export default function PricingI18n({
                         )}
                         {plan.price && (
                           <span className={`font-black text-[#f4efe7] ${
-                            group === "one-time" ? "text-3xl md:text-4xl" : "text-4xl md:text-5xl"
+                            group === "one-time" ? "text-3xl md:text-4xl" : "text-3xl md:text-4xl"
                           }`}>
                             {plan.price}
                           </span>
@@ -1626,13 +1710,13 @@ export default function PricingI18n({
                       </div>
                       )}
                       {plan.description && (
-                        <p className={`font-medium text-[#b8b0a4] ${group === "one-time" ? "text-center" : ""}`}>
+                        <p className={`text-sm font-medium text-[#b8b0a4] ${group === "one-time" ? "text-center" : ""}`}>
                           {plan.description}
                         </p>
                       )}
                       {/* 只有非滑块套餐才显示固定积分信息 */}
                       {productInfo?.credits && !(productInfo?.is_slider && group !== "one-time") ? (
-                        <div className={`mt-2 mb-4 flex flex-wrap gap-2 ${group === "one-time" ? "justify-center" : ""}`}>
+                        <div className={`mt-1.5 mb-3 flex flex-wrap gap-2 ${group === "one-time" ? "justify-center" : ""}`}>
                           <span className="inline-flex items-center rounded-full border border-amber-300/50 bg-[#2a2114] px-3 py-1 text-xs font-black text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
                             {group === "yearly" 
                               ? t('yearly_credits', { count: productInfo.credits })
@@ -1650,8 +1734,8 @@ export default function PricingI18n({
                       
                       {/* 购买按钮移到这里 - 紧接在积分信息下方 */}
                       {!productInfo?.is_free && (
-                        <div className="mb-4 space-y-2" data-pricing-cta-container="">
-                          <div className="space-y-3">
+                        <div className="mb-3 space-y-2" data-pricing-cta-container="">
+                          <div className="space-y-2.5">
                             {WAFFO_CHECKOUT_ENABLED && (
                               <WaffoPricingCheckout
                                 productId={getWaffoBusinessProductId(
@@ -1665,6 +1749,10 @@ export default function PricingI18n({
                             )}
                             {STRIPE_CHECKOUT_ENABLED && (
                               <Button
+                                data-prehydration-checkout={buildPrehydrationCheckoutKey(
+                                  "stripe",
+                                  productInfo.product_id,
+                                )}
                                 className={`relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] py-4 text-sm font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.32)] ring-2 ring-amber-300/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_46px_rgba(255,154,0,0.46)] active:scale-95 md:py-5 md:text-base ${
                                   productInfo?.is_featured
                                     ? "scale-[1.02]"

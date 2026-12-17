@@ -105,18 +105,41 @@ export function sanitizeAudioFileName(title?: string, fallbackExt = "mp3"): stri
   return `${clean || "studio-track"}.${fallbackExt}`;
 }
 
+export function buildHandoffAudioCandidates(
+  audioUrl: string,
+  filename: string,
+  r2Key?: string,
+): string[] {
+  const candidates: string[] = [];
+  const cleanKey = (r2Key || "").trim().replace(/^\/+/, "");
+  const cleanUrl = (audioUrl || "").trim();
+
+  if (cleanKey.startsWith("generated-music/") && !cleanKey.includes("..") && !cleanKey.includes("\\")) {
+    candidates.push(
+      `/api/download-music?key=${encodeURIComponent(cleanKey)}&filename=${encodeURIComponent(filename)}&inline=1`,
+    );
+  }
+
+  if (cleanUrl && /^https:\/\//i.test(cleanUrl)) {
+    candidates.push(
+      `/api/download-music?url=${encodeURIComponent(cleanUrl)}&filename=${encodeURIComponent(filename)}&inline=1`,
+    );
+  }
+
+  if (cleanUrl && !candidates.includes(cleanUrl)) {
+    candidates.push(cleanUrl);
+  }
+
+  return candidates;
+}
+
 export async function fetchHandoffAudioAsFile(
   audioUrl: string,
   title?: string,
   r2Key?: string,
 ): Promise<File> {
   const filename = sanitizeAudioFileName(title, "mp3");
-  const candidates: string[] = [audioUrl];
-  if (r2Key) {
-    candidates.push(`/api/download-music?key=${encodeURIComponent(r2Key)}&filename=${encodeURIComponent(filename)}`);
-  } else if (/\.r2\.dev\//i.test(audioUrl)) {
-    candidates.push(`/api/download-music?url=${encodeURIComponent(audioUrl)}&filename=${encodeURIComponent(filename)}`);
-  }
+  const candidates = buildHandoffAudioCandidates(audioUrl, filename, r2Key);
 
   let lastErr: unknown;
   for (const url of candidates) {

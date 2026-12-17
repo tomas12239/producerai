@@ -99,86 +99,59 @@ export default function SignModal() {
     });
   };
 
+  const googleAuthEnabled = process.env.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED === "true";
+
   if (isDesktop) {
     return (
       <Dialog open={showSignModal} onOpenChange={handleOpenChange}>
-        <DialogContent className="sm:max-w-[700px] p-8 bg-gradient-to-b from-slate-900 to-slate-800 border-slate-700">
-          <div className="flex flex-col items-center text-center space-y-6">
+        <DialogContent className="sm:max-w-[560px] max-h-[90vh] overflow-y-auto p-6 bg-gradient-to-b from-slate-900 to-slate-800 border-slate-700">
+          <div className="flex flex-col items-center text-center space-y-4">
             {/* Music Icon */}
-            <div className="w-24 h-24 rounded-3xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center shadow-2xl">
-              <Music className="w-12 h-12 text-white" />
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center shadow-xl">
+              <Music className="w-7 h-7 text-white" />
             </div>
 
             {/* Title */}
-            <div className="space-y-2">
-              <h2 className="text-4xl font-bold text-white">
+            <div className="space-y-1">
+              <DialogTitle className="text-2xl sm:text-3xl font-bold text-white text-center">
                 {t("sign_modal.welcome_title")}
-              </h2>
-              <p className="text-lg text-slate-300">
+              </DialogTitle>
+              <DialogDescription className="text-sm sm:text-base text-slate-300 text-center">
                 {t("sign_modal.welcome_subtitle")}
-              </p>
+              </DialogDescription>
             </div>
 
-            {/* Free Credits Card */}
-            <div className="w-full max-w-md bg-gradient-to-r from-lime-500/20 to-lime-600/20 border-2 border-lime-500/40 rounded-2xl p-4 backdrop-blur-sm">
-              <div className="flex items-center justify-center gap-2">
-                <Sparkles className="w-5 h-5 text-lime-400" />
-                <span className="text-white font-semibold text-base">
-                  {t("sign_modal.bonus_credits")}
+            {/* Bonus Credits Pill (clickable trigger when Google OAuth is enabled, avoiding dead clicks) */}
+            {googleAuthEnabled ? (
+              <button
+                type="button"
+                onClick={() => handleSignIn("google")}
+                disabled={Boolean(signingProvider)}
+                className="w-full max-w-md bg-gradient-to-r from-lime-500/20 to-lime-600/20 hover:from-lime-500/30 hover:to-lime-600/30 border border-lime-500/45 rounded-xl px-4 py-2.5 backdrop-blur-sm transition-colors cursor-pointer disabled:opacity-60"
+              >
+                <span className="flex items-center justify-center gap-2">
+                  <Sparkles className="w-4 h-4 text-lime-400 shrink-0" />
+                  <span className="text-white font-semibold text-sm">
+                    {t("sign_modal.bonus_credits")}
+                  </span>
                 </span>
-              </div>
-            </div>
-
-            {/* Features Box */}
-            <div className="w-full max-w-md bg-slate-800/80 rounded-2xl p-6 space-y-4 backdrop-blur-sm border border-slate-700">
-              <h3 className="text-white font-semibold text-left">
-                {t("sign_modal.feature_title")}
-              </h3>
-              
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-green-500/20 flex items-center justify-center shrink-0">
-                    <Zap className="w-5 h-5 text-green-400" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-white font-medium">{t("sign_modal.feature_title")}</p>
-                  </div>
+              </button>
+            ) : (
+              <div className="w-full max-w-md bg-gradient-to-r from-lime-500/20 to-lime-600/20 border border-lime-500/40 rounded-xl px-4 py-2.5 backdrop-blur-sm">
+                <div className="flex items-center justify-center gap-2">
+                  <Sparkles className="w-4 h-4 text-lime-400 shrink-0" />
+                  <span className="text-white font-semibold text-sm">
+                    {t("sign_modal.bonus_credits")}
+                  </span>
                 </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-purple-500/20 flex items-center justify-center shrink-0">
-                    <Lock className="w-5 h-5 text-purple-400" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-white font-medium">{t("sign_modal.feature_commercial")}</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center shrink-0">
-                    <Music className="w-5 h-5 text-blue-400" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-white font-medium">{t("sign_modal.feature_downloads")}</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-pink-500/20 flex items-center justify-center shrink-0">
-                    <Sparkles className="w-5 h-5 text-pink-400" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-white font-medium">{t("sign_modal.feature_tools")}</p>
-                  </div>
               </div>
-              </div>
-            </div>
+            )}
 
-            {/* Google Sign In Button */}
-            {process.env.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED === "true" && (
+            {/* Primary Google Sign In Button promoted above features */}
+            {googleAuthEnabled && (
               <Button
                 variant="default"
-                className="w-full max-w-md bg-gradient-to-r from-lime-600 to-lime-700 hover:from-lime-700 hover:to-lime-800 text-white font-semibold py-6 rounded-2xl shadow-xl text-base"
+                className="w-full max-w-md bg-gradient-to-r from-lime-600 to-lime-700 hover:from-lime-700 hover:to-lime-800 text-white font-semibold py-5 rounded-xl shadow-xl text-base"
                 onClick={() => {
                   handleSignIn("google");
                 }}
@@ -193,9 +166,45 @@ export default function SignModal() {
               </Button>
             )}
 
+            {/* Features Box (deduplicated: removed duplicate feature_title bullet) */}
+            <div className="w-full max-w-md bg-slate-800/80 rounded-xl p-4 space-y-2.5 backdrop-blur-sm border border-slate-700">
+              <h3 className="text-white font-semibold text-left text-sm">
+                {t("sign_modal.feature_title")}
+              </h3>
+              
+              <div className="space-y-2.5">
+                <div className="flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center shrink-0">
+                    <Lock className="w-4 h-4 text-purple-400" />
+                  </div>
+                  <div className="text-left">
+                    <p className="text-white text-sm font-medium">{t("sign_modal.feature_commercial")}</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-lg bg-blue-500/20 flex items-center justify-center shrink-0">
+                    <Music className="w-4 h-4 text-blue-400" />
+                  </div>
+                  <div className="text-left">
+                    <p className="text-white text-sm font-medium">{t("sign_modal.feature_downloads")}</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-lg bg-pink-500/20 flex items-center justify-center shrink-0">
+                    <Sparkles className="w-4 h-4 text-pink-400" />
+                  </div>
+                  <div className="text-left">
+                    <p className="text-white text-sm font-medium">{t("sign_modal.feature_tools")}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             {/* Security Text */}
-            <div className="flex items-center gap-2 text-sm text-slate-400">
-              <Shield className="w-4 h-4" />
+            <div className="flex items-center gap-2 text-xs text-slate-400">
+              <Shield className="w-3.5 h-3.5" />
               <span>{t("sign_modal.secure_login")}</span>
             </div>
 
@@ -218,60 +227,86 @@ export default function SignModal() {
 
   return (
     <Drawer open={showSignModal} onOpenChange={handleOpenChange}>
-      <DrawerContent className="bg-gradient-to-b from-slate-900 to-slate-800 border-slate-700 pb-8">
-        <div className="flex flex-col items-center text-center space-y-4 px-4 pt-6">
+      <DrawerContent className="bg-gradient-to-b from-slate-900 to-slate-800 border-slate-700 pb-6">
+        <div className="flex flex-col items-center text-center space-y-3 px-4 pt-4">
           {/* Music Icon */}
-          <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center shadow-2xl">
-            <Music className="w-10 h-10 text-white" />
+          <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center shadow-xl">
+            <Music className="w-7 h-7 text-white" />
           </div>
 
           {/* Title */}
           <div className="space-y-1">
-            <h2 className="text-3xl font-bold text-white">
+            <DrawerTitle className="text-2xl font-bold text-white text-center">
               {t("sign_modal.welcome_title")}
-            </h2>
-            <p className="text-base text-slate-300">
+            </DrawerTitle>
+            <DrawerDescription className="text-sm text-slate-300 text-center">
               {t("sign_modal.welcome_subtitle")}
-            </p>
+            </DrawerDescription>
           </div>
 
-          {/* Free Credits Card */}
-          <div className="w-full bg-gradient-to-r from-lime-500/20 to-lime-600/20 border-2 border-lime-500/40 rounded-2xl p-4 backdrop-blur-sm">
-            <div className="flex items-center justify-center gap-2">
-              <Sparkles className="w-5 h-5 text-lime-400" />
-              <span className="text-white font-semibold text-sm">
-                {t("sign_modal.bonus_credits")}
+          {/* Bonus Credits Pill (clickable when Google OAuth is enabled) */}
+          {googleAuthEnabled ? (
+            <button
+              type="button"
+              onClick={() => handleSignIn("google")}
+              disabled={Boolean(signingProvider)}
+              className="w-full bg-gradient-to-r from-lime-500/20 to-lime-600/20 hover:from-lime-500/30 hover:to-lime-600/30 border border-lime-500/45 rounded-xl px-4 py-2.5 backdrop-blur-sm transition-colors disabled:opacity-60"
+            >
+              <span className="flex items-center justify-center gap-2">
+                <Sparkles className="w-4 h-4 text-lime-400 shrink-0" />
+                <span className="text-white font-semibold text-sm">
+                  {t("sign_modal.bonus_credits")}
+                </span>
               </span>
+            </button>
+          ) : (
+            <div className="w-full bg-gradient-to-r from-lime-500/20 to-lime-600/20 border border-lime-500/40 rounded-xl px-4 py-2.5 backdrop-blur-sm">
+              <div className="flex items-center justify-center gap-2">
+                <Sparkles className="w-4 h-4 text-lime-400 shrink-0" />
+                <span className="text-white font-semibold text-sm">
+                  {t("sign_modal.bonus_credits")}
+                </span>
+              </div>
             </div>
-          </div>
+          )}
 
-          {/* Features Box */}
-          <div className="w-full bg-slate-800/80 rounded-2xl p-5 space-y-3 backdrop-blur-sm border border-slate-700">
+          {/* Primary Google Sign In Button promoted above features */}
+          {googleAuthEnabled && (
+            <Button
+              variant="default"
+              className="w-full bg-gradient-to-r from-lime-600 to-lime-700 hover:from-lime-700 hover:to-lime-800 text-white font-semibold py-5 rounded-xl shadow-xl"
+              onClick={() => {
+                handleSignIn("google");
+              }}
+              disabled={Boolean(signingProvider)}
+            >
+              <SiGoogle className="w-5 h-5 mr-2" />
+              <span>
+                {signingProvider === "google"
+                  ? t("sign_modal.signing_in")
+                  : t("sign_modal.google_button")}
+              </span>
+            </Button>
+          )}
+
+          {/* Features Box (deduplicated) */}
+          <div className="w-full bg-slate-800/80 rounded-xl p-4 space-y-2.5 backdrop-blur-sm border border-slate-700">
             <h3 className="text-white font-semibold text-left text-sm">
               {t("sign_modal.feature_title")}
             </h3>
             
-            <div className="space-y-3">
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-green-500/20 flex items-center justify-center shrink-0">
-                  <Zap className="w-4 h-4 text-green-400" />
-                </div>
-                <div className="text-left">
-                  <p className="text-white text-sm">{t("sign_modal.feature_title")}</p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-purple-500/20 flex items-center justify-center shrink-0">
+            <div className="space-y-2">
+              <div className="flex items-center gap-3">
+                <div className="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center shrink-0">
                   <Lock className="w-4 h-4 text-purple-400" />
                 </div>
                 <div className="text-left">
                   <p className="text-white text-sm">{t("sign_modal.feature_commercial")}</p>
-          </div>
-        </div>
+                </div>
+              </div>
 
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-blue-500/20 flex items-center justify-center shrink-0">
+              <div className="flex items-center gap-3">
+                <div className="w-8 h-8 rounded-lg bg-blue-500/20 flex items-center justify-center shrink-0">
                   <Music className="w-4 h-4 text-blue-400" />
                 </div>
                 <div className="text-left">
@@ -279,35 +314,16 @@ export default function SignModal() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-pink-500/20 flex items-center justify-center shrink-0">
+              <div className="flex items-center gap-3">
+                <div className="w-8 h-8 rounded-lg bg-pink-500/20 flex items-center justify-center shrink-0">
                   <Sparkles className="w-4 h-4 text-pink-400" />
                 </div>
                 <div className="text-left">
                   <p className="text-white text-sm">{t("sign_modal.feature_tools")}</p>
                 </div>
               </div>
-      </div>
-      </div>
-
-          {/* Google Sign In Button */}
-      {process.env.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED === "true" && (
-        <Button
-          variant="default"
-          className="w-full bg-gradient-to-r from-lime-600 to-lime-700 hover:from-lime-700 hover:to-lime-800 text-white font-semibold py-5 rounded-2xl shadow-xl"
-          onClick={() => {
-            handleSignIn("google");
-          }}
-          disabled={Boolean(signingProvider)}
-        >
-              <SiGoogle className="w-5 h-5 mr-2" />
-              <span>
-                {signingProvider === "google"
-                  ? t("sign_modal.signing_in")
-                  : t("sign_modal.google_button")}
-              </span>
-        </Button>
-      )}
+            </div>
+          </div>
 
           {/* Security Text */}
           <div className="flex items-center gap-2 text-xs text-slate-400">
@@ -326,7 +342,7 @@ export default function SignModal() {
               {t("footer.privacy_policy")}
             </Link>
           </p>
-    </div>
+        </div>
       </DrawerContent>
     </Drawer>
   );

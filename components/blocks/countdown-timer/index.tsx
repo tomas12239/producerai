@@ -50,12 +50,12 @@ export default function CountdownTimer() {
 
   return (
     <>
-      <div className="w-full max-w-5xl mx-auto mb-3 px-4">
+      <div className="w-full max-w-5xl mx-auto mb-2.5 px-4">
         <div className="relative rounded-xl bg-gradient-to-r from-orange-500 via-rose-400 to-purple-500 border-2 border-orange-400/50 overflow-hidden shadow-lg">
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent animate-shimmer" />
 
-          <div className="relative z-10 py-3 px-4 sm:py-4 sm:px-6">
-            <div className="flex flex-col md:flex-row items-center justify-between gap-3 md:gap-4">
+          <div className="relative z-10 py-2 px-3 sm:py-2.5 sm:px-5">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-2 md:gap-4">
               {/* 左侧：倒计时 + 礼物 + Limited Offer + Only X spots left */}
               <div className="flex flex-wrap items-center justify-center gap-2 md:gap-3">
                 <div className="flex items-center gap-0.5 md:gap-1">

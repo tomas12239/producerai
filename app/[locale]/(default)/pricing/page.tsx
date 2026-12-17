@@ -139,7 +139,7 @@ export default async function PricingPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
       />
-      <div className="relative z-10 pt-6 md:pt-8">
+      <div className="relative z-10 pt-2 md:pt-3">
         <PricingI18n headingAs="h1" />
         <PricingOfferBanner />
         <PricingPaymentMethods />

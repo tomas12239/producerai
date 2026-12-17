@@ -10,6 +10,7 @@ import { useEffect } from "react";
 import { useLocale } from "next-intl";
 import { NewUserGiftModal } from "@/components/sign/new-user-gift-modal";
 import { captureFirstTouchAttribution } from "@/lib/first-touch-attribution";
+import { markProducerAppHydrated } from "@/lib/prehydration-checkout";
 import PurchaseReturnTracker from "@/components/analytics/purchase-return-tracker";
 import CheckoutExitOffer from "@/components/pricing/checkout-exit-offer";
 
@@ -34,6 +35,7 @@ export default function ClientLayout({
 
   // Capture immutable first-touch attribution, including direct/referral visits.
   useEffect(() => {
+    markProducerAppHydrated();
     try {
       captureFirstTouchAttribution();
     } catch {

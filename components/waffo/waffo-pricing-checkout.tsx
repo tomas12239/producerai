@@ -10,6 +10,10 @@ import { trackAnalyticsEvent } from "@/lib/analytics";
 import { getClientBrowserFingerprint } from "@/lib/guest-client";
 import { createProviderCheckoutAttemptId } from "@/lib/payment/checkout-exit-return";
 import {
+  buildPrehydrationCheckoutKey,
+  consumePendingPrehydrationCheckout,
+} from "@/lib/prehydration-checkout";
+import {
   getPaymentRequestId,
   reportPaymentError,
 } from "@/lib/payment/payment-error-client";
@@ -34,6 +38,8 @@ export function WaffoPricingCheckout({
 
   const [failed, setFailed] = useState(false);
   const pending = useRef(false);
+  const openCheckoutRef = useRef<() => Promise<void>>(async () => {});
+  const prehydrationKey = buildPrehydrationCheckoutKey("waffo", productId);
   const t = useTranslations("mobile_starter_pricing_modal");
   const locale = useLocale();
   useEffect(() => {
@@ -47,6 +53,12 @@ export function WaffoPricingCheckout({
     return () => window.removeEventListener("pageshow", restore);
   }, [onBusyChange]);
   useEffect(() => setFailed(false), [productId]);
+  useEffect(() => {
+    if (!prehydrationKey) return;
+    if (consumePendingPrehydrationCheckout(prehydrationKey)) {
+      void openCheckoutRef.current();
+    }
+  }, [prehydrationKey]);
 
   const openCheckout = async () => {
     if (pending.current || !productId) return;
@@ -147,15 +159,17 @@ export function WaffoPricingCheckout({
       }
     }
   };
+  openCheckoutRef.current = openCheckout;
 
   return (
     <div className="flex w-full flex-col gap-1.5">
       <button
         aria-busy={loading}
+        data-prehydration-checkout={prehydrationKey || undefined}
         type="button"
         disabled={loading || !productId}
         onClick={openCheckout}
-        className="flex min-h-[52px] w-full items-center justify-center gap-2 rounded-xl border border-emerald-500 bg-gradient-to-r from-emerald-600 to-teal-600 px-4 py-3.5 text-base font-black text-white shadow-lg shadow-emerald-700/25 transition active:scale-[0.98] hover:from-emerald-500 hover:to-teal-500 focus:outline-none focus:ring-2 focus:ring-amber-300 focus:ring-offset-2 focus:ring-offset-[#171411] disabled:cursor-wait disabled:opacity-60"
+        className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl border border-emerald-500 bg-gradient-to-r from-emerald-600 to-teal-600 px-4 py-3 text-base font-black text-white shadow-lg shadow-emerald-700/25 transition active:scale-[0.98] hover:from-emerald-500 hover:to-teal-500 focus:outline-none focus:ring-2 focus:ring-amber-300 focus:ring-offset-2 focus:ring-offset-[#171411] disabled:cursor-wait disabled:opacity-60"
       >
         {loading ? <Loader className="h-5 w-5 animate-spin" /> : <ArrowRight className="h-5 w-5" />}
         <span>{loading ? (loadingLabel || t("processing")) : (label || t("checkout_cta"))}</span>

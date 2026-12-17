@@ -6,19 +6,19 @@ import { Plus } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useAppContext } from "@/contexts/app";
-import { DEFAULT_FREE_CREDITS } from "@/lib/country-strategy";
 
 export default function CreditsDisplay() {
   const { user } = useAppContext();
   const t = useTranslations('header');
-  const [credits, setCredits] = useState<number>(DEFAULT_FREE_CREDITS); // 默认显示免费积分
-  const [loading, setLoading] = useState(false);
+  const knownCredits = typeof user?.credits?.left_credits === "number" ? user.credits.left_credits : null;
+  const [credits, setCredits] = useState<number>(knownCredits ?? 0);
+  const [loading, setLoading] = useState(knownCredits === null);
 
   const fetchCredits = async () => {
     if (!user) return;
     
     try {
-      setLoading(true);
+      setLoading(knownCredits === null);
       const response = await fetch('/api/get-user-credits', {
         method: 'POST',
         headers: {
@@ -40,8 +40,12 @@ export default function CreditsDisplay() {
   };
 
   useEffect(() => {
+    if (typeof user?.credits?.left_credits === "number") {
+      setCredits(user.credits.left_credits);
+      setLoading(false);
+    }
     if (user) {
-      // 已登录：获取用户实际积分
+      // 已登录/游客：获取最新实际积分
       fetchCredits();
     }
   }, [user]);

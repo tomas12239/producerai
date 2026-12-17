@@ -412,7 +412,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
       <DialogContent
         overlayClassName="!z-[9999]"
         dir={locale.startsWith("ar") ? "rtl" : "ltr"}
-        className="!z-[10000] bottom-0 top-auto h-[96svh] max-h-[96svh] w-full max-w-[680px] translate-y-0 gap-0 overflow-hidden rounded-b-none rounded-t-[30px] border border-b-0 border-white/15 bg-[#101014] p-0 font-sans text-white shadow-[0_30px_100px_rgba(0,0,0,0.78)] focus:outline-none data-[state=open]:slide-in-from-bottom-6 data-[state=open]:zoom-in-100 [@media(max-height:720px)]:h-[100svh] [@media(max-height:720px)]:max-h-[100svh] [@media(max-height:720px)]:rounded-t-none [&>button]:right-4 [&>button]:top-5 [&>button]:z-30 [&>button]:h-11 [&>button]:w-11 [&>button]:rounded-full [&>button]:bg-white/[0.08] [&>button]:text-white [&>button]:opacity-100"
+        className="!z-[10000] bottom-0 top-auto h-[96svh] max-h-[96svh] w-full max-w-[680px] translate-y-0 gap-0 overflow-hidden rounded-b-none rounded-t-[30px] border border-b-0 border-white/15 bg-[#101014] p-0 font-sans text-white shadow-[0_30px_100px_rgba(0,0,0,0.78)] focus:outline-none data-[state=open]:slide-in-from-bottom-6 data-[state=open]:zoom-in-100 [@media(max-height:720px)]:h-[100svh] [@media(max-height:720px)]:max-h-[100svh] [@media(max-height:720px)]:rounded-t-none [&>button]:right-4 [&>button]:top-5 [&>button]:z-30 [&>button]:inline-flex [&>button]:h-11 [&>button]:w-11 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-full [&>button]:bg-white/[0.08] [&>button]:text-white [&>button]:opacity-100"
       >
         <div className="relative z-10 flex h-full min-h-0 flex-col overflow-hidden">
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-5 pt-7 min-[390px]:px-5">
@@ -495,7 +495,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
                   return (
                     <button
                       aria-pressed={isSelected}
-                      className={`min-h-[66px] min-w-[116px] flex-1 snap-start rounded-xl border px-3 py-2.5 text-start [@media(max-height:720px)]:min-h-[54px] [@media(max-height:720px)]:py-2 ${isSelected ? "border-fuchsia-300/70 bg-fuchsia-400/[0.12]" : "border-white/10 bg-white/[0.025]"}`}
+                      className={`min-h-[66px] min-w-[132px] flex-1 snap-start rounded-xl border px-3 py-2.5 text-start [@media(max-height:720px)]:min-h-[54px] [@media(max-height:720px)]:py-2 ${isSelected ? "border-fuchsia-300/70 bg-fuchsia-400/[0.12]" : "border-white/10 bg-white/[0.025]"}`}
                       key={product.product_id}
                       onClick={() => {
                         hasUserSelectedRef.current = true;
@@ -504,7 +504,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
                       }}
                       type="button"
                     >
-                      <span className="block truncate text-xs font-black text-white">
+                      <span className="block line-clamp-2 text-xs font-black leading-tight text-white">
                         {localizedPlan?.title || product.product_name}
                       </span>
                       <span className="mt-1 block text-[13px] font-black text-zinc-300" translate="no">
@@ -654,18 +654,21 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
           {(STRIPE_CHECKOUT_ENABLED || WAFFO_CHECKOUT_ENABLED) && (
             <footer className="shrink-0 border-t border-white/10 bg-[#101014]/95 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 shadow-[0_-16px_40px_rgba(0,0,0,0.46)] backdrop-blur-xl min-[390px]:px-5">
               {STRIPE_CHECKOUT_ENABLED ? (
-                <Button
-                  className="min-h-[54px] w-full whitespace-normal rounded-xl border border-white bg-white px-3 font-mono text-sm font-black text-black hover:bg-zinc-200 disabled:opacity-60"
-                  disabled={isLoading}
-                  onClick={handleStripeCheckout}
-                  type="button"
-                >
-                  <span aria-hidden="true">
-                    {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
-                  </span>
-                  <span>{isLoading ? t("processing") : t("pay_by_card")}</span>
-                  {!isLoading && <span translate="no">· {actualCharge}</span>}
-                </Button>
+                <>
+                  <Button
+                    className="min-h-[54px] w-full whitespace-normal rounded-xl border border-white bg-white px-3 font-mono text-sm font-black text-black hover:bg-zinc-200 disabled:opacity-60"
+                    disabled={isLoading}
+                    onClick={handleStripeCheckout}
+                    type="button"
+                  >
+                    <span aria-hidden="true">
+                      {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
+                    </span>
+                    <span>{isLoading ? t("processing") : t("pay_by_card")}</span>
+                    {!isLoading && <span translate="no">· {actualCharge}</span>}
+                  </Button>
+                  <p className="mt-1 text-center text-xs leading-4 text-stone-300">{t("wallet_hint")}</p>
+                </>
               ) : (
                 <WaffoPricingCheckout
                   productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}

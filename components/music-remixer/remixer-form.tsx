@@ -42,8 +42,8 @@ function readDuration(file: File) {
   });
 }
 
-function AudioPicker({ label, hint, value, copy, disabled, onChange }: {
-  label: string; hint: string; value: PickedAudio | null; copy: MusicRemixerCopy; disabled: boolean;
+function AudioPicker({ label, hint, value, copy, disabled, loadingHandoff, onChange }: {
+  label: string; hint: string; value: PickedAudio | null; copy: MusicRemixerCopy; disabled: boolean; loadingHandoff?: boolean;
   onChange: (value: PickedAudio | null) => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
@@ -82,6 +82,11 @@ function AudioPicker({ label, hint, value, copy, disabled, onChange }: {
             <Button type="button" variant="outline" size="icon" disabled={disabled} aria-label={copy.removeFile} onClick={() => { URL.revokeObjectURL(value.previewUrl); onChange(null); }}><Trash2 className="size-4" /></Button>
           </div>
         </div>
+      ) : loadingHandoff ? (
+        <div className="flex h-28 w-full flex-col items-center justify-center gap-2 rounded-[10px] border border-dashed border-[#ff9f0a]/50 bg-black/25 text-sm text-white/80">
+          <Loader2 className="size-5 animate-spin text-[#ff9f0a]" />
+          <span>Loading track from Studio...</span>
+        </div>
       ) : (
         <Button type="button" variant="outline" className="h-28 w-full rounded-[10px] border-dashed border-white/20 bg-black/15 hover:border-[#ff9f0a]/70 hover:bg-white/5" disabled={disabled} onClick={() => inputRef.current?.click()}>
           <span className="flex flex-col items-center gap-2"><Upload className="size-5" />{copy.chooseFile}</span>
@@ -96,6 +101,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
   const { status: sessionStatus } = useSession();
   const { openSignModal, openPricingModal } = useAppContext();
   const [audioA, setAudioA] = useState<PickedAudio | null>(null);
+  const [loadingHandoff, setLoadingHandoff] = useState(false);
   const [prompt, setPrompt] = useState("");
   const [instrumental, setInstrumental] = useState(false);
   const [musicStyles, setMusicStyles] = useState<string[]>([]);
@@ -104,6 +110,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
   const [tracks, setTracks] = useState<ResultTrack[]>([]);
   const audioARef = useRef<PickedAudio | null>(null);
   const submittingRef = useRef(false);
+  const pendingHandoffRef = useRef<ReturnType<typeof consumeStudioHandoff>>(null);
   const busy = ["uploading", "creating", "processing", "finalizing"].includes(stage);
   const musicStyleOptions = [
     { value: "Country", label: t("genres.country") },
@@ -125,20 +132,34 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
     if (audioARef.current) URL.revokeObjectURL(audioARef.current.previewUrl);
   }, []);
   useEffect(() => {
-    const handoff = consumeStudioHandoff("audio");
+    const handoff = pendingHandoffRef.current ?? consumeStudioHandoff("audio");
     if (!handoff?.audioUrl) return;
+    pendingHandoffRef.current = handoff;
     let cancelled = false;
+    setLoadingHandoff(true);
     void fetchHandoffAudioAsFile(handoff.audioUrl, handoff.title, handoff.r2Key)
       .then(async (loaded) => {
         if (cancelled) return;
         const duration = await readDuration(loaded).catch(() => handoff.duration || 120);
         if (cancelled) return;
+        pendingHandoffRef.current = null;
         setAudioA({ file: loaded, duration: Math.min(MAX_SECONDS - 1, Math.max(1, duration)), previewUrl: URL.createObjectURL(loaded) });
         toast.success(<span>Loaded track from Studio: {handoff.title || loaded.name}</span>);
       })
-      .catch(() => {});
-    return () => { cancelled = true; };
-  }, []);
+      .catch(() => {
+        if (!cancelled) {
+          pendingHandoffRef.current = null;
+          toast.error(<span>{copy.unreadable}</span>);
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setLoadingHandoff(false);
+      });
+    return () => {
+      cancelled = true;
+      setLoadingHandoff(false);
+    };
+  }, [copy.unreadable]);
 
   useEffect(() => {
     if (!generationId || !["processing", "finalizing"].includes(stage)) return;
@@ -242,7 +263,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
         <div className="flex min-h-0 flex-1 flex-col">
           <div className="min-h-0 flex-1 overflow-y-auto pr-1">
             <div className="space-y-5 pr-1 sm:space-y-6">
-              <AudioPicker label={copy.audioA} hint={copy.audioAHint} value={audioA} copy={copy} disabled={busy} onChange={setAudioA} />
+              <AudioPicker label={copy.audioA} hint={copy.audioAHint} value={audioA} copy={copy} disabled={busy || loadingHandoff} loadingHandoff={loadingHandoff} onChange={setAudioA} />
               <p className="text-center text-xs text-white/45"><span>{copy.uploadLimits}</span></p>
 
               <div className="space-y-3">
