@@ -272,9 +272,11 @@ function normalizeCountryCode(countryCode?: string | null) {
 export default function PricingI18n({
   variant = "page",
   headingAs = "h2",
+  initialOneTime,
 }: {
   variant?: "page" | "modal";
   headingAs?: "h1" | "h2";
+  initialOneTime?: boolean;
 }) {
   const HeadingTag = headingAs;
   const {
@@ -382,7 +384,7 @@ export default function PricingI18n({
       if (liteMonthlyIndex >= 0) return liteMonthlyIndex;
     }
 
-    if (LOW_PURCHASING_POWER_COUNTRIES.has(normalizedCountry) && targetGroup === "one-time") {
+    if ((initialOneTime || LOW_PURCHASING_POWER_COUNTRIES.has(normalizedCountry)) && targetGroup === "one-time") {
       const starterPackIndex = planData.findIndex((item) => item.product_id === "starter_pack");
       if (starterPackIndex >= 0) return starterPackIndex;
     }
@@ -395,7 +397,7 @@ export default function PricingI18n({
 
   useEffect(() => {
     if (hasUserSelectedPricingRef.current) return;
-    if (shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
+    if (initialOneTime ?? shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
       setGroup("one-time");
       setSelectedPlanIndex(getDefaultPaidPlanIndex("one-time"));
     } else {
@@ -403,7 +405,7 @@ export default function PricingI18n({
       setSelectedPlanIndex(getDefaultPaidPlanIndex("monthly"));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [locale, effectiveCountryCode]);
+  }, [locale, effectiveCountryCode, initialOneTime]);
 
 
   const songCreditsDivisor = 5;

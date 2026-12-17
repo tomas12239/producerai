@@ -1,5 +1,10 @@
 {
   "mobile_starter_pricing_modal": {
+    "wallet_hint": "国を確認後、対応している場合は Apple Pay または Google Pay を選べます。",
+    "checkout_cta": "お支払いへ",
+    "guest_checkout_hint": "次にWaffoでメールアドレスを入力します。登録不要です。",
+    "no_renewal": "自動更新なし",
+    "renews_monthly": "毎月自動更新",
     "choose_title": "創作を続ける",
     "choose_description": "お支払い方法を選択してください",
     "plan_selector_label": "料金プラン",

@@ -19,7 +19,11 @@ function loadTsModule(relPath, mocks = {}, globals = {}) {
   );
   fn(
     mod.exports,
-    (s) => (Object.prototype.hasOwnProperty.call(mocks, s) ? mocks[s] : require(s)),
+    (s) => {
+      if (Object.prototype.hasOwnProperty.call(mocks, s)) return mocks[s];
+      if (s.startsWith('@/lib/')) return loadTsModule(s.slice(2) + '.ts', mocks, globals);
+      return require(s);
+    },
     mod,
     fullPath,
     path.dirname(fullPath),
@@ -175,7 +179,7 @@ test('4) SQL migration enforces all 5 videoany.ai invariants', () => {
 let pglitePath = null;
 try {
   pglitePath = require.resolve('@electric-sql/pglite');
-} catch {}
+} catch { /* Optional PGlite dependency. */ }
 
 test('5) SQL migration executes cleanly in PGlite with 3/24h NAT and zero cross-IP collisions', { skip: !pglitePath }, async () => {
   const { PGlite } = require(pglitePath);

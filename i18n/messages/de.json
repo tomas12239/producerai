@@ -1,5 +1,10 @@
 {
   "mobile_starter_pricing_modal": {
+    "wallet_hint": "Nach der Länderwahl sind ggf. Apple Pay oder Google Pay verfügbar.",
+    "checkout_cta": "Weiter zur Kasse",
+    "guest_checkout_hint": "E-Mail bei Waffo eingeben. Kein Konto nötig.",
+    "no_renewal": "Keine automatische Verlängerung",
+    "renews_monthly": "Monatliche Verlängerung",
     "choose_title": "Weiter erstellen",
     "choose_description": "Wählen Sie, wie Sie zahlen möchten",
     "plan_selector_label": "Zahlungsplan",

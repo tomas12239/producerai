@@ -1,5 +1,10 @@
 {
   "mobile_starter_pricing_modal": {
+    "wallet_hint": "Na bevestiging van je land kun je mogelijk Apple Pay of Google Pay kiezen.",
+    "checkout_cta": "Naar afrekenen",
+    "guest_checkout_hint": "Vul je e-mailadres in bij Waffo. Geen account nodig.",
+    "no_renewal": "Geen automatische verlenging",
+    "renews_monthly": "Maandelijkse verlenging",
     "choose_title": "Blijf creëren",
     "choose_description": "Kies hoe je wilt betalen",
     "plan_selector_label": "Betalingsplan",

@@ -26,7 +26,7 @@ import { trackAnalyticsEvent } from "@/lib/analytics";
 import { isDownloadGatePricingContext } from "@/lib/music-audio-fallback";
 import { PAYPAL_CHECKOUT_ENABLED } from "@/lib/payment/provider-availability";
 
-export default function PricingModal() {
+export default function PricingModal({ initialOneTime }: { initialOneTime?: boolean }) {
   const t = useTranslations();
   const {
     showPricingModal,
@@ -78,8 +78,9 @@ export default function PricingModal() {
     return (
       <Dialog open={showPricingModal} onOpenChange={handleOpenChange} modal={true}>
         <DialogContent
+          overlayClassName="!z-[9999]"
           translate="no"
-          className="notranslate max-w-[94vw] lg:max-w-[920px] xl:max-w-[980px] max-h-[90vh] overflow-y-auto p-5 bg-background border-border !z-[9999]"
+          className="notranslate max-w-[94vw] lg:max-w-[920px] xl:max-w-[980px] max-h-[90vh] overflow-y-auto p-5 bg-background border-border !z-[10000]"
         >
           <DialogHeader className="mb-0 pb-0 relative z-[10000]">
             <DialogTitle className="text-center text-lg mb-1 text-foreground flex items-center justify-center gap-2">
@@ -99,7 +100,7 @@ export default function PricingModal() {
             )}
           </DialogHeader>
           <div className="pricing-modal-compact relative z-[10000]">
-            <PricingI18n variant="modal" />
+            <PricingI18n variant="modal" initialOneTime={initialOneTime} />
           </div>
         </DialogContent>
       </Dialog>
@@ -122,7 +123,7 @@ export default function PricingModal() {
           </DrawerTitle>
         </DrawerHeader>
         <div className="max-h-[74vh] overflow-y-auto px-6">
-          <PricingI18n variant="modal" />
+          <PricingI18n variant="modal" initialOneTime={initialOneTime} />
         </div>
         <DrawerFooter className="pt-4">
           <DrawerClose asChild>

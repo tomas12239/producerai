@@ -197,7 +197,7 @@ async function startStripeCheckout(
   return payload.data.checkout_url;
 }
 
-export default function MobileStarterPricingModal() {
+export default function MobileStarterPricingModal({ initialOneTime }: { initialOneTime?: boolean }) {
   const appContext = useAppContext();
   const {
     showPricingModal,
@@ -255,10 +255,12 @@ export default function MobileStarterPricingModal() {
   }, [locale, showPricingModal, user?.country_code]);
 
   const applyRegionalDefault = useCallback(() => {
-    if (shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
+    if (initialOneTime ?? shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
       setPurchaseType("one-time");
       setSubscriptionPeriod(DEFAULT_SUBSCRIPTION_PERIOD);
-      setSelectedPlanIndex(defaultPlanIndex(eligibleProducts("one-time")));
+      const packs = eligibleProducts("one-time");
+      const starter = packs.findIndex(item => item.product_id === "starter_pack");
+      setSelectedPlanIndex(initialOneTime && starter >= 0 ? starter : defaultPlanIndex(packs));
     } else {
       setPurchaseType(DEFAULT_PURCHASE_TYPE);
       setSubscriptionPeriod(DEFAULT_SUBSCRIPTION_PERIOD);
@@ -266,7 +268,7 @@ export default function MobileStarterPricingModal() {
         defaultPlanIndex(eligibleProducts(DEFAULT_SUBSCRIPTION_PERIOD)),
       );
     }
-  }, [effectiveCountryCode, locale]);
+  }, [effectiveCountryCode, locale, initialOneTime]);
 
   useEffect(() => {
     if (!showPricingModal || hasUserSelectedRef.current) return;
@@ -408,8 +410,9 @@ export default function MobileStarterPricingModal() {
   return (
     <Dialog open={showPricingModal} onOpenChange={handleOpenChange}>
       <DialogContent
+        overlayClassName="!z-[9999]"
         dir={locale.startsWith("ar") ? "rtl" : "ltr"}
-        className="bottom-0 top-auto h-[96svh] max-h-[96svh] w-full max-w-[680px] translate-y-0 gap-0 overflow-hidden rounded-b-none rounded-t-[30px] border border-b-0 border-white/15 bg-[#101014] p-0 font-mono text-white shadow-[0_30px_100px_rgba(0,0,0,0.78)] focus:outline-none data-[state=open]:slide-in-from-bottom-6 data-[state=open]:zoom-in-100 [@media(max-height:720px)]:h-[100svh] [@media(max-height:720px)]:max-h-[100svh] [@media(max-height:720px)]:rounded-t-none [&>button]:right-4 [&>button]:top-5 [&>button]:z-30 [&>button]:h-11 [&>button]:w-11 [&>button]:rounded-full [&>button]:bg-white/[0.08] [&>button]:text-white [&>button]:opacity-100"
+        className="!z-[10000] bottom-0 top-auto h-[96svh] max-h-[96svh] w-full max-w-[680px] translate-y-0 gap-0 overflow-hidden rounded-b-none rounded-t-[30px] border border-b-0 border-white/15 bg-[#101014] p-0 font-sans text-white shadow-[0_30px_100px_rgba(0,0,0,0.78)] focus:outline-none data-[state=open]:slide-in-from-bottom-6 data-[state=open]:zoom-in-100 [@media(max-height:720px)]:h-[100svh] [@media(max-height:720px)]:max-h-[100svh] [@media(max-height:720px)]:rounded-t-none [&>button]:right-4 [&>button]:top-5 [&>button]:z-30 [&>button]:h-11 [&>button]:w-11 [&>button]:rounded-full [&>button]:bg-white/[0.08] [&>button]:text-white [&>button]:opacity-100"
       >
         <div className="relative z-10 flex h-full min-h-0 flex-col overflow-hidden">
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-5 pt-7 min-[390px]:px-5">
@@ -566,7 +569,7 @@ export default function MobileStarterPricingModal() {
                       productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
                       isAuthenticated={Boolean(user)}
                       onRequireLogin={requireLogin}
-                      label={`${t("pay_by_card")} · ${actualCharge}`}
+                      label={`${t("checkout_cta")} · ${actualCharge}`}
                       loadingLabel={t("processing")}
                     />
                   </div>
@@ -668,7 +671,7 @@ export default function MobileStarterPricingModal() {
                   productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
                   isAuthenticated={Boolean(user)}
                   onRequireLogin={requireLogin}
-                  label={`${t("pay_by_card")} · ${actualCharge}`}
+                  label={`${t("checkout_cta")} · ${actualCharge}`}
                   loadingLabel={t("processing")}
                 />
               )}

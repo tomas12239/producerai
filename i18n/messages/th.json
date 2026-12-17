@@ -1,5 +1,10 @@
 {
   "mobile_starter_pricing_modal": {
+    "wallet_hint": "หลังยืนยันประเทศแล้ว อาจเลือก Apple Pay หรือ Google Pay ได้หากรองรับ",
+    "checkout_cta": "ดำเนินการชำระเงิน",
+    "guest_checkout_hint": "กรอกอีเมลที่ Waffo ในขั้นตอนถัดไป ไม่ต้องสมัครบัญชี",
+    "no_renewal": "ไม่ต่ออายุอัตโนมัติ",
+    "renews_monthly": "ต่ออายุทุกเดือน",
     "choose_title": "ต่อไปสร้างสรรค์",
     "choose_description": "เลือกวิธีชำระเงินที่คุณต้องการ",
     "plan_selector_label": "แผนการชำระเงิน",

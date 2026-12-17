@@ -1,7 +1,9 @@
 import "server-only";
+import { after, type NextResponse } from "next/server";
+import { getFirstTouchAttributionFromCookieHeader } from "@/lib/first-touch-attribution";
+import { sanitizeDeviceInfo } from "@/lib/device-info";
 
 import { cookies, headers } from "next/headers";
-import type { NextResponse } from "next/server";
 import { getSupabaseClient, getTableName } from "@/models/db";
 import { normalizeTrustedIsoCountryCode } from "@/lib/music-audio-fallback";
 
@@ -253,6 +255,7 @@ export async function verifyTurnstileIfConfigured(
 export async function ensureGuestSession(options: {
   reqHeaders?: Headers;
   browserFingerprint?: string | null;
+  deviceInfo?: unknown;
 } = {}): Promise<{
   session: ActiveGuestSession;
   cookiesToSet: GuestCookieAttachment;
@@ -304,6 +307,24 @@ export async function ensureGuestSession(options: {
 
   if (error || !opened) {
     throw new Error(error?.message || "guest_rate_limited");
+  }
+
+  // First touch only. Attribution failure must not block trial or payment.
+  const device = sanitizeDeviceInfo(options.deviceInfo);
+  const first = getFirstTouchAttributionFromCookieHeader(reqHeaders.get("cookie") || "");
+  const path = first.first_landing_path?.split(/[?#]/)[0];
+  const landing = path && /^\/(?!\/)/.test(path) ? path : undefined;
+  if (device.device_type || landing) {
+    after(async () => {
+      try {
+        const { error } = await supabase.from(getTableName("users"))
+          .update({ ...device, first_landing_path: landing })
+          .eq("uuid", userUuid).eq("signin_type", "guest");
+        if (error) console.warn("[GuestSession] attribution unavailable", error.code);
+      } catch {
+        console.warn("[GuestSession] attribution unavailable");
+      }
+    });
   }
 
   return {

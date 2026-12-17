@@ -1,7 +1,7 @@
 "use client";
 import {recordMusicEvent,bindMusicMedia} from "@/lib/music-observability";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, useCallback } from "react";
 import { consumeStudioHandoff } from "@/lib/studio-handoff";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
@@ -52,6 +52,14 @@ export function GeneratorForm({
   // 表单状态
   const [lyrics, setLyrics] = useState("");
   const [prompt, setPrompt] = useState(defaultPrompt);
+  // The server-rendered textarea is editable before React has attached events.
+  // Capture its live value at first mount, before any controlled re-render.
+  const restorePrompt = useCallback((node: HTMLTextAreaElement | null) => {
+    if (node && node.value !== node.defaultValue) setPrompt(node.value.slice(0, 500));
+  }, []);
+  const restoreLyrics = useCallback((node: HTMLTextAreaElement | null) => {
+    if (node && node.value !== node.defaultValue) setLyrics(node.value.slice(0, 5000));
+  }, []);
   const [title, setTitle] = useState("");
   const [instrumental, setInstrumental] = useState(false);
   const [activeTab, setActiveTab] = useState("text");
@@ -686,6 +694,7 @@ export function GeneratorForm({
             <div className="relative">
               <Textarea
                 placeholder={t("prompt_placeholder_music")}
+                ref={restorePrompt}
                 value={prompt}
                 onChange={(e) => setPrompt(e.target.value)}
                 className={`resize-none rounded-[10px] border-[#334128] bg-[#0f0e0d] pb-24 text-base text-[#f4efe7] shadow-inner shadow-black/30 placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a] sm:pb-14 ${
@@ -816,6 +825,7 @@ export function GeneratorForm({
               <div className="relative">
                 <Textarea
                   placeholder={t("lyrics_placeholder")}
+                  ref={restoreLyrics}
                   value={lyrics}
                   onChange={(e) => setLyrics(e.target.value)}
                   className={`resize-none rounded-[10px] border-[#334128] bg-[#0f0e0d] pb-12 text-sm text-[#f4efe7] shadow-inner shadow-black/30 placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a] md:text-base ${

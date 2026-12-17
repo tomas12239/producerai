@@ -1,5 +1,7 @@
 "use client";
 
+import { collectDeviceInfo } from "@/lib/device-info";
+
 const BROWSER_STORAGE_KEY = "pa_browser_fp_v1";
 let memoryBrowserKey = "";
 
@@ -93,6 +95,7 @@ export function ensureGuestSessionClient(
         body: JSON.stringify({
           mode,
           browser_fp: browserFingerprint,
+          device_info: collectDeviceInfo(),
           turnstile_token: turnstileToken,
         }),
       });

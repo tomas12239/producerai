@@ -26,6 +26,7 @@ export async function POST(request: NextRequest) {
     const body = (await request.json().catch(() => ({}))) as {
       mode?: "trial" | "checkout";
       browser_fp?: string;
+      device_info?: unknown;
       turnstile_token?: string;
     };
     const mode = body?.mode === "trial" ? "trial" : "checkout";
@@ -62,6 +63,7 @@ export async function POST(request: NextRequest) {
     const { session, cookiesToSet } = await ensureGuestSession({
       reqHeaders: request.headers,
       browserFingerprint: body?.browser_fp,
+      deviceInfo: body?.device_info,
     });
 
     let trialGranted = false;

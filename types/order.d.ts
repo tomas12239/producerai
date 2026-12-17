@@ -33,6 +33,7 @@ export interface Order {
   utm_campaign?: string;
   utm_term?: string;
   utm_content?: string;
+  first_landing_path?: string;
   device_type?: string;
   device_os?: string;
   device_browser?: string;

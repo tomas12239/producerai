@@ -1,5 +1,10 @@
 {
   "mobile_starter_pricing_modal": {
+    "wallet_hint": "قد يتوفر Apple Pay أو Google Pay بعد تأكيد بلدك.",
+    "checkout_cta": "متابعة الدفع",
+    "guest_checkout_hint": "أدخل بريدك الإلكتروني في Waffo. لا حاجة إلى حساب.",
+    "no_renewal": "بدون تجديد تلقائي",
+    "renews_monthly": "يتجدد شهريًا",
     "choose_title": "واصل الإبداع",
     "choose_description": "اختر طريقة الدفع التي تفضّلها",
     "plan_selector_label": "خطة الدفع",
