@@ -36,7 +36,6 @@ import {
 } from "@/lib/payment/payment-error-client";
 import { recoverCheckoutAttempt } from "@/lib/payment/checkout-recovery-client";
 import { useTranslations, useLocale } from "next-intl";
-import CountdownTimer from "@/components/blocks/countdown-timer";
 import {
   createCheckoutAnalyticsContext,
   getPricingSurface,
@@ -301,7 +300,7 @@ export default function PricingI18n({
   // 仅弹出 toast，不在页面插入额外提示元素
   // 保持定价页干净：不再弹 toast
 
-  const [group, setGroup] = useState("monthly");
+  const [group, setGroup] = useState("one-time");
   const [detectedCountryCode, setDetectedCountryCode] = useState<string | null>(
     null,
   );
@@ -337,7 +336,7 @@ export default function PricingI18n({
   const handleCheckoutRef = useRef<(planIndex: number, cn_pay?: boolean) => Promise<void>>(
     async () => {},
   );
-  const [selectedPlanIndex, setSelectedPlanIndex] = useState(2);
+  const [selectedPlanIndex, setSelectedPlanIndex] = useState(0);
   const sectionRef = useRef<HTMLElement | null>(null);
   const surfaceViewedRef = useRef(false);
   const viewedPlansRef = useRef(new Set<string>());
@@ -396,7 +395,7 @@ export default function PricingI18n({
       if (liteMonthlyIndex >= 0) return liteMonthlyIndex;
     }
 
-    if ((initialOneTime || LOW_PURCHASING_POWER_COUNTRIES.has(normalizedCountry)) && targetGroup === "one-time") {
+    if (targetGroup === "one-time") {
       const starterPackIndex = planData.findIndex((item) => item.product_id === "starter_pack");
       if (starterPackIndex >= 0) return starterPackIndex;
     }
@@ -434,12 +433,12 @@ export default function PricingI18n({
 
   useEffect(() => {
     if (hasUserSelectedPricingRef.current || hasRecentPrehydrationInteraction()) return;
-    if (initialOneTime ?? shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
-      setGroup("one-time");
-      setSelectedPlanIndex(getDefaultPaidPlanIndex("one-time"));
-    } else {
+    if (initialOneTime === false) {
       setGroup("monthly");
       setSelectedPlanIndex(getDefaultPaidPlanIndex("monthly"));
+    } else {
+      setGroup("one-time");
+      setSelectedPlanIndex(getDefaultPaidPlanIndex("one-time"));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [locale, effectiveCountryCode, initialOneTime]);
@@ -1105,7 +1104,12 @@ export default function PricingI18n({
             <div className="border-b border-[#3a3327] p-4">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-300/35 bg-[#2a2114] px-3 py-1 text-xs font-bold text-[#ffc44d]">
                 <Sparkles className="size-3.5" />
-                <span>{selectedPlan?.label || selectedPlan?.title}</span>
+                <span>
+                  {selectedDetails?.productInfo.product_id === "lite_monthly" ||
+                  selectedDetails?.productInfo.product_id === "lite_yearly"
+                    ? selectedPlan?.title
+                    : selectedPlan?.label || selectedPlan?.title}
+                </span>
               </div>
               <div className="text-2xl font-black leading-tight text-[#f4efe7]">
                 {selectedPlan?.title}
@@ -1204,7 +1208,13 @@ export default function PricingI18n({
                     : group === "weekly"
                       ? `${details.finalCredits.toLocaleString()} credits/week`
                       : `${details.finalCredits.toLocaleString()} credits/month`;
-                const originalPriceLabel = getOriginalDisplayPrice(plan, details.displayAmount);
+                const hideLiteDiscountBadge =
+                  details.productInfo.product_id === "lite_monthly" ||
+                  details.productInfo.product_id === "lite_yearly";
+                const modalPlanLabel = hideLiteDiscountBadge ? "" : plan.label;
+                const originalPriceLabel = hideLiteDiscountBadge
+                  ? ""
+                  : getOriginalDisplayPrice(plan, details.displayAmount);
 
                 return (
                   <button
@@ -1233,13 +1243,13 @@ export default function PricingI18n({
                         : "border-[#3a3327] bg-[#14120f] hover:border-amber-300/35 hover:bg-[#171411]"
                     } ${getMobilePlanOrderClass(index)}`}
                   >
-                    {(details.productInfo.is_featured || plan.label) && (
+                    {(details.productInfo.is_featured || modalPlanLabel) && (
                       <span className={`absolute -right-2 -top-3 rounded-full px-3 py-1 text-xs font-semibold ${
                         details.productInfo.is_featured
                           ? "bg-[#070706] text-white"
                           : "bg-[#2a2114] text-[#ffc44d]"
                       }`}>
-                        {plan.label || "Popular"}
+                        {modalPlanLabel || "Popular"}
                       </span>
                     )}
                     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
@@ -1459,7 +1469,7 @@ export default function PricingI18n({
         </div>
         
         {/* Countdown Timer */}
-        {group !== "one-time" && <CountdownTimer />}
+        {/* 去除廉价虚假倒计时，提升定价可信度（对标 Suno 定价页） */}
         <div className="flex flex-col items-center gap-1.5">
           {groups && groups.length > 0 && (
             <div className="relative z-10 mx-auto mb-2 flex h-12 max-w-xl items-center overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411]/95 p-1.5 shadow-[0_18px_46px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur md:h-12 md:max-w-3xl">
@@ -1556,8 +1566,16 @@ export default function PricingI18n({
                 return null;
               }
               const planDetails = getPlanDetails(index);
-              const discountPercent = getDiscountPercent(plan);
-              const originalPriceLabel = planDetails ? getOriginalDisplayPrice(plan, planDetails.displayAmount) : "";
+              const rawDiscountPercent = getDiscountPercent(plan);
+              // 避免月付出现高于年付的矛盾折扣角标，且不对 Waffo 固定 $142.80 (12,000分/年) 的 lite_yearly 显示与月付 $9.90 (800分/月) 冲突的折扣角标
+              const hideLiteDiscountBadge =
+                productInfo?.product_id === "lite_monthly" || productInfo?.product_id === "lite_yearly";
+              const discountPercent = hideLiteDiscountBadge ? null : rawDiscountPercent;
+              const displayPlanLabel = hideLiteDiscountBadge ? "" : plan.label;
+              const originalPriceLabel =
+                discountPercent && planDetails
+                  ? getOriginalDisplayPrice(plan, planDetails.displayAmount)
+                  : "";
               
               return (
                 <div
@@ -1611,12 +1629,12 @@ export default function PricingI18n({
                             {plan.title}
                           </h3>
                         )}
-                        {plan.label && !discountPercent && (
+                        {displayPlanLabel && !discountPercent && (
                           <Badge
                             variant="outline"
                             className="shrink-0 whitespace-nowrap border-amber-300/25 bg-[#070706] px-2.5 py-0.5 text-xs font-bold text-white"
                           >
-                            {plan.label}
+                            {displayPlanLabel}
                           </Badge>
                         )}
                       </div>
@@ -1731,6 +1749,11 @@ export default function PricingI18n({
                           {group === "one-time" && (
                             <span className="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-bold text-[#d8d0c4]">
                               {t('credit_pack.never_expires')}
+                            </span>
+                          )}
+                          {productInfo?.product_id === "lite_yearly" && (
+                            <span className="inline-flex items-center rounded-full border border-emerald-400/35 bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-200">
+                              1,000 credits/mo (+25% vs Lite Monthly)
                             </span>
                           )}
                         </div>

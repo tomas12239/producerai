@@ -193,12 +193,50 @@ async function getOptionalSigninMetadata() {
   };
 }
 
+const isProducerAiProdCookie =
+  process.env.NODE_ENV === "production" &&
+  /^https:\/\/([^/]+\.)?producerai\.art/i.test(
+    process.env.AUTH_URL || process.env.NEXT_PUBLIC_BASE_URL || ""
+  );
+
+const sharedOAuthCookieOptions = isProducerAiProdCookie
+  ? {
+      httpOnly: true,
+      sameSite: "lax" as const,
+      path: "/",
+      secure: true,
+      domain: ".producerai.art",
+    }
+  : undefined;
+
 export const authOptions: NextAuthConfig = {
   providers,
   pages: {
     signIn: "/auth/signin",
     error: "/auth/error",
   },
+  ...(sharedOAuthCookieOptions
+    ? {
+        cookies: {
+          pkceCodeVerifier: {
+            name: "__Secure-authjs.pkce.code_verifier",
+            options: { ...sharedOAuthCookieOptions, maxAge: 60 * 15 },
+          },
+          state: {
+            name: "__Secure-authjs.state",
+            options: { ...sharedOAuthCookieOptions, maxAge: 60 * 15 },
+          },
+          nonce: {
+            name: "__Secure-authjs.nonce",
+            options: sharedOAuthCookieOptions,
+          },
+          callbackUrl: {
+            name: "__Secure-authjs.callback-url",
+            options: { ...sharedOAuthCookieOptions, httpOnly: false },
+          },
+        },
+      }
+    : {}),
   logger: {
     error(error) {
       const normalized = normalizeAuthError(error);

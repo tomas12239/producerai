@@ -17,6 +17,7 @@ import {
 } from "@/lib/music-audio-fallback";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
+import { buildDeterministicBars } from "@/components/music/waveform-audio-player";
 
 export function GenerationProgress() {
   const t = useTranslations("upload");
@@ -237,6 +238,29 @@ export function GenerationProgress() {
                 <span>{generationProgress}</span>
               </p>
             </div>
+          </div>
+
+          {/* 实时三阶段创作管线提示（保留后端 15s 策略不变，提升等待期预期与留存） */}
+          <div className="grid grid-cols-3 gap-2 text-[11px]">
+            {[
+              { label: "1. Melody & Lyrics", min: 0 },
+              { label: "2. Arrangement", min: 35 },
+              { label: "3. 48kHz Master", min: 72 },
+            ].map((stage, idx) => {
+              const active = progressPercent >= stage.min;
+              return (
+                <div
+                  key={idx}
+                  className={`rounded-lg border px-2 py-1.5 text-center font-semibold transition-all ${
+                    active
+                      ? "border-amber-300/45 bg-amber-300/15 text-amber-200"
+                      : "border-white/10 bg-white/[0.03] text-white/40"
+                  }`}
+                >
+                  <span>{stage.label}</span>
+                </div>
+              );
+            })}
           </div>
 
           {/* 提示文字 */}
@@ -588,28 +612,44 @@ export function GenerationProgress() {
               </div>
 
               <div className="flex items-center gap-3">
-                <span className="min-w-[40px] text-xs font-mono text-white/55">
+                <span className="min-w-[40px] text-xs font-mono text-white/65">
                   <span>{formatTime(currentTime)}</span>
                 </span>
                 <div
-                  className="h-1.5 flex-1 cursor-pointer overflow-hidden rounded-full bg-white/15"
+                  role="slider"
+                  tabIndex={0}
+                  aria-label="Seek track waveform"
+                  aria-valuemin={0}
+                  aria-valuemax={Math.round(audioRefs.current[currentTrack.id]?.duration || 0)}
+                  aria-valuenow={Math.round(currentTime)}
+                  className="group/wave flex h-8 flex-1 cursor-pointer items-end gap-[2px] py-0.5 select-none"
                   onClick={(e) => {
                     const audio = audioRefs.current[currentTrack.id];
                     if (!audio || !audio.duration) return;
                     const rect = e.currentTarget.getBoundingClientRect();
-                    const pct = (e.clientX - rect.left) / rect.width;
+                    const pct = Math.max(0, Math.min(1, (e.clientX - rect.left) / Math.max(1, rect.width)));
                     audio.currentTime = pct * audio.duration;
                     setCurrentTime(audio.currentTime);
                   }}
                 >
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-amber-300 to-white transition-all duration-200"
-                    style={{
-                      width: `${(currentTime / (audioRefs.current[currentTrack.id]?.duration || 1)) * 100}%`,
-                    }}
-                  />
+                  {(() => {
+                    const waveBars = buildDeterministicBars(`${currentTrack.id}:${currentTrack.title || ""}`);
+                    const dur = audioRefs.current[currentTrack.id]?.duration || 1;
+                    const activeCount = Math.round((currentTime / dur) * waveBars.length);
+                    return waveBars.map((h, i) => (
+                      <span
+                        key={i}
+                        style={{ height: `${h}%` }}
+                        className={`flex-1 rounded-full transition-colors ${
+                          i < activeCount
+                            ? "bg-gradient-to-t from-amber-400 to-yellow-200"
+                            : "bg-white/20 group-hover/wave:bg-white/30"
+                        }`}
+                      />
+                    ));
+                  })()}
                 </div>
-                <span className="min-w-[40px] text-right text-xs font-mono text-white/55">
+                <span className="min-w-[40px] text-right text-xs font-mono text-white/65">
                   <span>
                     {audioRefs.current[currentTrack.id]?.duration
                       ? formatTime(audioRefs.current[currentTrack.id]!.duration)

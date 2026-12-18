@@ -17,6 +17,7 @@ import {
 import { useAppContext } from "@/contexts/app";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
+import { WaveformAudioPlayer } from "@/components/music/waveform-audio-player";
 
 interface MultiMusicCardProps {
   generation: MusicGeneration;
@@ -165,24 +166,24 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
   const statusLabel = t.has(statusKey) ? t(statusKey) : generation.status;
 
   return (
-    <div className="bg-card rounded-lg shadow-lg overflow-hidden border" data-clarity-mask="true">
+    <div className="bg-[#151411] text-stone-100 rounded-xl shadow-lg overflow-hidden border border-white/10" data-clarity-mask="true">
       {/* 主要信息区域 */}
-      <div className="p-4 border-b bg-gradient-to-r from-purple-50 to-pink-50 dark:from-purple-950/20 dark:to-pink-950/20">
+      <div className="p-4 border-b border-white/10 bg-gradient-to-r from-[#1f1a14] via-[#1a1612] to-[#14120f]">
         {/* 标题和状态 */}
         <div className="flex justify-between items-start mb-2 gap-2">
           <div className="flex-1 min-w-0">
-            <h3 className="font-semibold text-base line-clamp-2 mb-1">
+            <h3 className="font-bold text-base text-white line-clamp-2 mb-1">
               {generation.title || generation.prompt || t("untitled")}
             </h3>
-            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <Music className="w-4 h-4" />
+            <div className="flex items-center gap-2 text-sm text-stone-300">
+              <Music className="w-4 h-4 text-amber-300" />
               <span>{t("track_count", { count: tracks.length })}</span>
             </div>
           </div>
-          <span className={`px-2 py-1 rounded text-xs whitespace-nowrap shrink-0 ${
-            generation.status === 'completed' ? 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200' :
-            generation.status === 'processing' ? 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200' :
-            'bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-200'
+          <span className={`px-2 py-1 rounded text-xs font-semibold whitespace-nowrap shrink-0 ${
+            generation.status === 'completed' ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/30' :
+            generation.status === 'processing' ? 'bg-amber-500/20 text-amber-200 border border-amber-400/30' :
+            'bg-red-500/20 text-red-300 border border-red-400/30'
           }`}>
             {statusLabel}
           </span>
@@ -190,20 +191,20 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
 
         {/* Prompt/描述 */}
         {generation.prompt && generation.title && (
-          <p className="text-sm text-muted-foreground line-clamp-2">
+          <p className="text-sm text-stone-300/85 line-clamp-2">
             {generation.prompt}
           </p>
         )}
 
         {/* Tags */}
         {generation.tags && (
-          <p className="text-sm text-muted-foreground mt-1">
-            <strong>{t("style")}:</strong> {generation.tags}
+          <p className="text-sm text-stone-300/80 mt-1">
+            <strong className="text-amber-200">{t("style")}:</strong> {generation.tags}
           </p>
         )}
 
         {/* 信息行 */}
-        <div className="flex justify-between items-center text-sm text-muted-foreground mt-2">
+        <div className="flex justify-between items-center text-sm text-stone-400 mt-2">
           <span>{formatCreatedAt(generation.created_at)}</span>
           <div className="flex items-center gap-2">
             <span className="text-xs">💰 {generation.credits_used || 10}</span>
@@ -214,74 +215,55 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
       {/* 音乐轨道列表 */}
       <div className="p-4 space-y-3">
         {tracks.map((track, index) => (
-          <div key={track.id} className="bg-muted/30 rounded-lg p-3 border">
+          <div key={track.id} className="bg-white/[0.04] rounded-xl p-3 border border-white/10">
             {/* 轨道标题 */}
-            <div className="flex justify-between items-center mb-2">
-              <h4 className="font-medium text-sm flex-1 min-w-0">
+            <div className="flex justify-between items-center mb-2 gap-2">
+              <h4 className="font-semibold text-sm text-white flex-1 min-w-0 truncate">
                 {track.title || t("track_number", { number: index + 1 })}
               </h4>
               {track.duration && (
-                <span className="text-xs text-muted-foreground">
+                <span className="text-xs text-stone-400 shrink-0">
                   ⏱️ {formatDuration(track.duration)}
                 </span>
               )}
             </div>
 
-            {/* 音频播放器 */}
-            <div className="relative h-16 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-md flex items-center justify-center mb-2">
+            {/* 音频播放器（交互波形+进度拖拽+歌词面板+preload="none"防iOS雪崩） */}
+            <div className="mb-2.5">
               {track.audio_url ? (
-                <>
-                  <button
-                    onClick={() => handlePlayPause(track.id)}
-                    className="absolute inset-0 flex items-center justify-center bg-black/10 hover:bg-black/20 transition-colors rounded-md"
-                  >
-                    {playingTrackId === track.id ? (
-                      <Pause className="w-6 h-6 text-purple-700 dark:text-purple-300" />
-                    ) : (
-                      <Play className="w-6 h-6 text-purple-700 dark:text-purple-300 ml-1" />
-                    )}
-                  </button>
-                  <audio
-                    onLoadedData={(e) => {
-                      e.currentTarget.dataset.fallbackRecovering = "";
-                      recordTaskPlayback(generation.uuid, true);
-                    }}
-                    onError={(e) => {
-                      const audioEl = e.currentTarget;
-                      if (isStalePrimaryAudioError(audioEl)) {
-                        return;
-                      }
-                      const shouldResume =
-                        audioEl.dataset.wantPlay === "1" || playingTrackId === track.id;
-                      if (
-                        attemptSameOriginAudioFallback(audioEl, track.audio_url, {
-                          shouldResume,
-                          onResumed: () => setPlayingTrackId(track.id),
-                          onFailed: () =>
-                            setPlayingTrackId((current) =>
-                              current === track.id ? null : current
-                            ),
-                        })
-                      ) {
-                        return;
-                      }
-                      audioEl.dataset.fallbackRecovering = "";
-                      audioEl.dataset.wantPlay = "";
-                      setPlayingTrackId((current) => (current === track.id ? null : current));
-                      recordTaskPlayback(generation.uuid, false);
-                    }}
-                    ref={(el) => {
-                      if (el) {
-                        audioRefs.current[track.id] = el;
-                      }
-                    }}
-                    src={track.audio_url}
-                    onEnded={() => handleAudioEnded(track.id)}
-                    className="hidden"
-                  />
-                </>
+                <WaveformAudioPlayer
+                  trackId={track.id}
+                  audioUrl={track.audio_url}
+                  title={track.title || generation.title || t("track_number", { number: index + 1 })}
+                  durationHint={track.duration || generation.duration}
+                  lyrics={track.prompt || generation.prompt}
+                  styleTags={generation.tags}
+                  accent="amber"
+                  compact
+                  isPlaying={playingTrackId === track.id}
+                  audioRefCallback={(el) => {
+                    if (el) {
+                      audioRefs.current[track.id] = el;
+                    }
+                  }}
+                  onPreviewStarted={() => {
+                    if (playingTrackId && playingTrackId !== track.id && audioRefs.current[playingTrackId]) {
+                      audioRefs.current[playingTrackId].dataset.wantPlay = "";
+                      audioRefs.current[playingTrackId].pause();
+                    }
+                    trackAnalyticsEvent("ResultPreviewed", {
+                      tool: "music_generator",
+                      result_type: "music",
+                      source: "creations_card",
+                    });
+                  }}
+                  onPlayStateChange={(playing) => {
+                    setPlayingTrackId(playing ? track.id : (cur) => (cur === track.id ? null : cur));
+                  }}
+                  onPlaybackResult={(ok) => recordTaskPlayback(generation.uuid, ok)}
+                />
               ) : (
-                <div className="text-muted-foreground text-center">
+                <div className="rounded-lg border border-white/10 bg-black/30 py-4 text-stone-400 text-center">
                   <p className="text-xs">{t("no_audio")}</p>
                 </div>
               )}

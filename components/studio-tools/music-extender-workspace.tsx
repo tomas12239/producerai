@@ -11,6 +11,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
+import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import { StudioSamplesShowcase } from "./studio-samples-showcase";
 import { getInsufficientCreditsDelayMsForUser, hasInsufficientCredits, runInsufficientCreditsFakeLoading } from "@/lib/insufficient-credits-flow";
 import type { MusicTrack } from "@/types/music-generation";
@@ -465,10 +466,13 @@ export function MusicExtenderWorkspace({ copy }: { copy: ExtenderWorkspaceCopy }
                 {tracks.map((tr, i) => (
                   <div key={tr.id || i} className="rounded-xl border border-[#334128] bg-[#0f0e0d] p-4">
                     <p className="mb-2 truncate font-bold text-white"><span>{tr.title || `Extended Track ${i + 1}`}</span></p>
-                    <audio controls preload="metadata" src={tr.audio_url} className="mb-3 w-full" />
-                    <Button asChild variant="secondary" className="w-full">
-                      <a href={tr.audio_url} download><Download className="mr-2 size-4" /><span>{copy.downloadBtn}</span></a>
-                    </Button>
+                    <audio controls preload="none" src={tr.audio_url} className="mb-3 w-full" />
+                    <GatedTrackDownloadButton
+                      href={tr.metadata?.r2_key ? `/api/download-music?key=${encodeURIComponent(tr.metadata.r2_key)}` : tr.audio_url}
+                      label={copy.downloadBtn}
+                      tool="ai_music_extender"
+                      className="w-full"
+                    />
                     <StudioHandoffBar audioUrl={tr.audio_url} r2Key={tr.metadata?.r2_key} title={tr.title} duration={tr.duration} sourceTool="/ai-music-extender" excludeHref="/ai-music-extender" />
                   </div>
                 ))}

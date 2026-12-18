@@ -99,7 +99,7 @@ const CATALOG = productData as unknown as Record<
   PricingGroup,
   readonly PricingProduct[]
 >;
-const DEFAULT_PURCHASE_TYPE: PurchaseType = "subscription";
+const DEFAULT_PURCHASE_TYPE: PurchaseType = "one-time";
 const DEFAULT_SUBSCRIPTION_PERIOD: SubscriptionPeriod = "monthly";
 
 function eligibleProducts(group: PricingGroup) {
@@ -114,6 +114,8 @@ function eligibleProducts(group: PricingGroup) {
 }
 
 function defaultPlanIndex(products: readonly PricingProduct[]) {
+  const starterPackIndex = products.findIndex((product) => product.product_id === "starter_pack");
+  if (starterPackIndex >= 0) return starterPackIndex;
   const liteMonthlyIndex = products.findIndex((product) => product.product_id === "lite_monthly");
   if (liteMonthlyIndex >= 0) return liteMonthlyIndex;
   const featuredIndex = products.findIndex((product) => product.is_featured);
@@ -224,7 +226,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
   const [subscriptionPeriod, setSubscriptionPeriod] =
     useState<SubscriptionPeriod>(DEFAULT_SUBSCRIPTION_PERIOD);
   const [selectedPlanIndex, setSelectedPlanIndex] = useState(() =>
-    defaultPlanIndex(eligibleProducts(DEFAULT_SUBSCRIPTION_PERIOD)),
+    defaultPlanIndex(eligibleProducts(DEFAULT_PURCHASE_TYPE === "one-time" ? "one-time" : DEFAULT_SUBSCRIPTION_PERIOD)),
   );
   const [isLoading, setIsLoading] = useState(false);
   const [showPayPal, setShowPayPal] = useState(false);
@@ -256,20 +258,19 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
   }, [locale, showPricingModal, user?.country_code]);
 
   const applyRegionalDefault = useCallback(() => {
-    if (initialOneTime ?? shouldDefaultToOneTimePricing(locale, effectiveCountryCode)) {
-      setPurchaseType("one-time");
-      setSubscriptionPeriod(DEFAULT_SUBSCRIPTION_PERIOD);
-      const packs = eligibleProducts("one-time");
-      const starter = packs.findIndex(item => item.product_id === "starter_pack");
-      setSelectedPlanIndex(initialOneTime && starter >= 0 ? starter : defaultPlanIndex(packs));
-    } else {
-      setPurchaseType(DEFAULT_PURCHASE_TYPE);
+    if (initialOneTime === false) {
+      setPurchaseType("subscription");
       setSubscriptionPeriod(DEFAULT_SUBSCRIPTION_PERIOD);
       setSelectedPlanIndex(
         defaultPlanIndex(eligibleProducts(DEFAULT_SUBSCRIPTION_PERIOD)),
       );
+    } else {
+      setPurchaseType("one-time");
+      setSubscriptionPeriod(DEFAULT_SUBSCRIPTION_PERIOD);
+      const packs = eligibleProducts("one-time");
+      setSelectedPlanIndex(defaultPlanIndex(packs));
     }
-  }, [effectiveCountryCode, locale, initialOneTime]);
+  }, [initialOneTime]);
 
   useEffect(() => {
     if (!showPricingModal || hasUserSelectedRef.current) return;

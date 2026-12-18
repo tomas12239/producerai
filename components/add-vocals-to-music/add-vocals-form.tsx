@@ -14,6 +14,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { versionStaticAudio } from "@/lib/static-media";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
+import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import type { AddVocalsCopy } from "./copy";
 
 const MAX_BYTES = 10 * 1024 * 1024;
@@ -277,7 +278,7 @@ export function AddVocalsForm({ copy }: { copy: AddVocalsCopy }) {
         </div>
       </div> : tracks.length ? <div className="flex h-full min-h-0 w-full flex-col">
         <h2 className="mb-5 flex-shrink-0 text-2xl font-black text-[#f4efe7] sm:text-3xl"><span>{copy.result}</span></h2>
-        <div className="min-h-0 flex-1 overflow-y-auto pr-1"><div className="space-y-4">{tracks.map((track, index) => { const key = track.metadata?.r2_key; const downloadUrl = key ? `/api/download-music?key=${encodeURIComponent(key)}` : track.audio_url; return <div key={track.id || `${track.audio_url}-${index}`} className="rounded-[14px] border border-[#334128] bg-[#0f0e0d] p-4 transition-all hover:border-[#ff9f0a]/70 hover:shadow-[0_0_24px_rgba(245,158,11,0.12)]"><p className="mb-3 truncate font-semibold text-white"><span>{track.title || `${copy.result} ${index + 1}`}</span></p><audio controls preload="metadata" src={track.audio_url} className="mb-3 w-full max-w-full" /><Button asChild variant="secondary" className="min-h-11 w-full"><a href={downloadUrl} download><Download className="mr-2 size-4" /><span>{copy.download}</span></a></Button><StudioHandoffBar audioUrl={track.audio_url} r2Key={key} title={track.title || `${copy.result} ${index + 1}`} sourceTool="/add-vocals-to-music" excludeHref="/add-vocals-to-music" /></div>; })}</div></div>
+        <div className="min-h-0 flex-1 overflow-y-auto pr-1"><div className="space-y-4">{tracks.map((track, index) => { const key = track.metadata?.r2_key; const downloadUrl = key ? `/api/download-music?key=${encodeURIComponent(key)}` : track.audio_url; return <div key={track.id || `${track.audio_url}-${index}`} className="rounded-[14px] border border-[#334128] bg-[#0f0e0d] p-4 transition-all hover:border-[#ff9f0a]/70 hover:shadow-[0_0_24px_rgba(245,158,11,0.12)]"><p className="mb-3 truncate font-semibold text-white"><span>{track.title || `${copy.result} ${index + 1}`}</span></p><audio controls preload="none" src={track.audio_url} className="mb-3 w-full max-w-full" /><GatedTrackDownloadButton href={downloadUrl} label={copy.download} tool="add_vocals_to_music" /><StudioHandoffBar audioUrl={track.audio_url} r2Key={key} title={track.title || `${copy.result} ${index + 1}`} sourceTool="/add-vocals-to-music" excludeHref="/add-vocals-to-music" /></div>; })}</div></div>
       </div> : <SampleWorksPanel title={t("sample_works")} completeLabel={commonT("complete")} />}
     </aside>
   </div>;

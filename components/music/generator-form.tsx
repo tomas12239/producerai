@@ -278,7 +278,16 @@ export function GeneratorForm({
       setGenerationProgress,
       durationMs: getInsufficientCreditsDelayMsForUser(user),
       onComplete: () => {
-        toast.error(<span>{t("api_errors.insufficient_credits")}</span>);
+        toast.error(<span>{t("api_errors.insufficient_credits")}</span>, {
+          action: {
+            label: "Upgrade",
+            onClick: () =>
+              openPricingModal("insufficient_credits_toast", {
+                reason: "insufficient_credits",
+                tool: "music_generator",
+              }),
+          },
+        });
         if (shouldShowLyricsFallbackForUser(user)) {
           setShowLyricsFallbackModal(true);
         } else {
@@ -438,22 +447,12 @@ export function GeneratorForm({
     }
 
     try {
-    // 双轨防薅免登录体验（Dola AI 设备指纹+墓碑表 + VideoAny DAW-1413 免登录付费）
-    if (!session?.user) {
-      const guestRes = await ensureGuestSessionClient("trial");
-      if (!guestRes.ok) {
-        toast.error(<span>{guestRes.error || t("api_errors.sign_in_required")}</span>);
-        openPricingModal("guest_trial_exhausted");
-        return;
-      }
-      if ((guestRes.remainingCredits || 0) < 10) {
-        openPricingModal("guest_trial_exhausted");
-        return;
-      }
-    }
-
-    // 参数验证
-    const trimmedPrompt = currentPrompt.trim();
+    // 参数验证前置：先校验必填与风格自动兜底，再触发游客建会，避免空点白建 Guest Session
+    const rawTrimmedPrompt = currentPrompt.trim();
+    const trimmedPrompt =
+      !isLyricsMode && !rawTrimmedPrompt && musicStyles.length > 0
+        ? `A ${musicStyles.join(", ")} ${instrumental ? "instrumental" : "song"} track`
+        : rawTrimmedPrompt;
     const trimmedTitle = title.trim();
     if (!isLyricsMode && !trimmedPrompt) {
       toast.error(<span>{t("api_errors.prompt_required")}</span>);
@@ -482,6 +481,25 @@ export function GeneratorForm({
     if (isLyricsMode && !instrumental && trimmedPrompt.length > LYRICS_PROMPT_MAX_LENGTH) {
       toast.error(<span>{t("api_errors.prompt_too_long", { maxLength: LYRICS_PROMPT_MAX_LENGTH })}</span>);
       return;
+    }
+
+    // 双轨防薅免登录体验（Dola AI 设备指纹+墓碑表 + VideoAny DAW-1413 免登录付费）
+    if (!session?.user) {
+      const guestRes = await ensureGuestSessionClient("trial");
+      if (!guestRes.ok) {
+        toast.error(<span>{guestRes.error || t("api_errors.sign_in_required")}</span>, {
+          action: {
+            label: "Upgrade",
+            onClick: () => openPricingModal("guest_trial_exhausted"),
+          },
+        });
+        openPricingModal("guest_trial_exhausted");
+        return;
+      }
+      if ((guestRes.remainingCredits || 0) < 10) {
+        openPricingModal("guest_trial_exhausted");
+        return;
+      }
     }
 
     // 前端检测：艺人名提示（不阻止，只是提醒）
@@ -706,13 +724,13 @@ export function GeneratorForm({
                 onChange={(e) => setPrompt(e.target.value)}
                 className={`resize-none rounded-[10px] border-[#334128] bg-[#0f0e0d] pb-24 text-base text-[#f4efe7] shadow-inner shadow-black/30 placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a] sm:pb-14 ${
                   expanded
-                    ? "min-h-[250px] md:min-h-[300px]"
-                    : "min-h-[156px] md:min-h-[100px] lg:min-h-[120px]"
+                    ? "min-h-[260px] md:min-h-[300px]"
+                    : "min-h-[196px] sm:min-h-[140px] lg:min-h-[144px]"
                 }`}
                 maxLength={TEXT_PROMPT_MAX_LENGTH}
                 disabled={isGenerating}
               />
-              <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between gap-1.5">
+              <div className="absolute bottom-1 left-1 right-1 flex items-center justify-between gap-1.5 rounded-b-[9px] bg-gradient-to-t from-[#0f0e0d] via-[#0f0e0d]/95 to-transparent px-1.5 pb-1.5 pt-3">
                 <div className="flex min-w-0 flex-wrap items-center gap-1.5">
                   <button
                     type="button"
@@ -978,7 +996,7 @@ export function GeneratorForm({
               className="notranslate h-14 w-full rounded-[12px] bg-gradient-to-r from-[#ff9f0a] via-amber-500 to-orange-500 text-base font-black text-white shadow-[0_16px_34px_rgba(255,159,10,0.28)] transition-all active:scale-[0.98] hover:-translate-y-0.5 hover:bg-[#ffad2e]"
               size="lg"
               onClick={handleGenerate}
-              disabled={isGenerating || !canSubmit}
+              disabled={isGenerating}
             >
               <div className="flex items-center justify-center w-full">
                 {isGenerating ? (

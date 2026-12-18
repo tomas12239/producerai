@@ -117,6 +117,7 @@ export default function MusicCard({ generation }: MusicCardProps) {
               )}
             </button>
             <audio
+              preload="none"
               onLoadedData={(e) => {
                 e.currentTarget.dataset.fallbackRecovering = "";
                 recordTaskPlayback(generation.uuid, true);

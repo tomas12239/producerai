@@ -13,6 +13,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { SampleWorks } from "@/components/music/sample-works";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
+import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import type { MusicRemixerCopy } from "./copy";
 
 const MAX_BYTES = 10 * 1024 * 1024;
@@ -350,7 +351,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
                 : <div className="space-y-4">{tracks.map((track, index) => {
                     const key = track.metadata?.r2_key;
                     const downloadUrl = key ? `/api/download-music?key=${encodeURIComponent(key)}` : track.audio_url;
-                    return <div key={track.id || `${track.audio_url}-${index}`} className="rounded-[14px] border border-[#334128] bg-[#0f0e0d] p-4"><p className="mb-3 truncate font-semibold text-white"><span>{track.title || `${copy.result} ${index + 1}`}</span></p><audio controls preload="metadata" src={track.audio_url} className="mb-3 w-full" /><Button asChild variant="secondary" className="w-full"><a href={downloadUrl} download><Download className="mr-2 size-4" /><span>{copy.download}</span></a></Button><StudioHandoffBar audioUrl={track.audio_url} r2Key={key} title={track.title || `${copy.result} ${index + 1}`} sourceTool="/ai-music-remixer" excludeHref="/ai-music-remixer" /></div>;
+                    return <div key={track.id || `${track.audio_url}-${index}`} className="rounded-[14px] border border-[#334128] bg-[#0f0e0d] p-4"><p className="mb-3 truncate font-semibold text-white"><span>{track.title || `${copy.result} ${index + 1}`}</span></p><audio controls preload="none" src={track.audio_url} className="mb-3 w-full" /><GatedTrackDownloadButton href={downloadUrl} label={copy.download} tool="ai_music_remixer" className="w-full" /><StudioHandoffBar audioUrl={track.audio_url} r2Key={key} title={track.title || `${copy.result} ${index + 1}`} sourceTool="/ai-music-remixer" excludeHref="/ai-music-remixer" /></div>;
                   })}</div>}
             </div>
           </div>

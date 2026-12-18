@@ -12,6 +12,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { SampleWorks } from "@/components/music/sample-works";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
+import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import type { AiCoverCopy } from "./copy";
 
 const MAX_BYTES = 10 * 1024 * 1024;
@@ -419,10 +420,8 @@ export function AiCoverForm({ copy }: { copy: AiCoverCopy }) {
                     return (
                       <div key={track.id || `${track.audio_url}-${index}`} className="rounded-[14px] border border-[#334128] bg-[#0f0e0d] p-4">
                         <p className="mb-3 truncate font-semibold text-white"><span>{track.title || `${copy.result} ${index + 1}`}</span></p>
-                        <audio controls preload="metadata" src={track.audio_url} className="mb-3 w-full max-w-full" />
-                        <Button asChild variant="secondary" className="min-h-11 w-full">
-                          <a href={downloadUrl} download><Download className="mr-2 size-4" /><span>{copy.download}</span></a>
-                        </Button>
+                        <audio controls preload="none" src={track.audio_url} className="mb-3 w-full max-w-full" />
+                        <GatedTrackDownloadButton href={downloadUrl} label={copy.download} tool="ai_cover_generator" />
                         <StudioHandoffBar audioUrl={track.audio_url} r2Key={key} title={track.title || `${copy.result} ${index + 1}`} sourceTool="/ai-cover-generator" excludeHref="/ai-cover-generator" />
                       </div>
                     );
