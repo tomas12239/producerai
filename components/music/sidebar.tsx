@@ -11,7 +11,7 @@ import {
   SidebarMenuButton, SidebarGroup, SidebarGroupLabel, SidebarGroupContent, SidebarSeparator, useSidebar,
 } from "@/components/ui/sidebar";
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { useAppContext } from "@/contexts/app";
 import { useEffect, useState } from "react";
@@ -48,6 +48,8 @@ const WORKSPACE_ITEMS: NavItem[] = [
 
 export function MusicSidebar() {
   const pathname = usePathname();
+  const locale = useLocale();
+  const isRtl = locale.startsWith("ar");
   const { state, toggleSidebar, setOpenMobile } = useSidebar();
   const isCollapsed = state === "collapsed";
   const t = useTranslations("sidebar");
@@ -94,7 +96,11 @@ export function MusicSidebar() {
     });
 
   return (
-    <Sidebar collapsible={isMobile ? "offcanvas" : "icon"} className="border-r border-white/[0.07] bg-[#140f0c]">
+    <Sidebar
+      side={isRtl ? "right" : "left"}
+      collapsible={isMobile ? "offcanvas" : "icon"}
+      className={`${isRtl ? "border-l" : "border-r"} border-white/[0.07] bg-[#140f0c]`}
+    >
       <SidebarHeader className="px-3 pt-3 pb-2">
         <div className="flex items-center justify-between gap-2">
           <Link href="/" className="flex items-center gap-2.5 min-w-0 group-data-[collapsible=icon]:hidden">

@@ -220,11 +220,11 @@ export const authOptions: NextAuthConfig = {
         cookies: {
           pkceCodeVerifier: {
             name: "__Secure-authjs.pkce.code_verifier",
-            options: { ...sharedOAuthCookieOptions, maxAge: 60 * 15 },
+            options: { ...sharedOAuthCookieOptions, maxAge: 60 * 30 },
           },
           state: {
             name: "__Secure-authjs.state",
-            options: { ...sharedOAuthCookieOptions, maxAge: 60 * 15 },
+            options: { ...sharedOAuthCookieOptions, maxAge: 60 * 30 },
           },
           nonce: {
             name: "__Secure-authjs.nonce",

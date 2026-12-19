@@ -49,21 +49,32 @@ export function GeneratorForm({
 
   const t = useTranslations("upload");
   const REQUIRED_MUSIC_CREDITS = 10;
+  const STUDIO_DRAFT_STORAGE_KEY = "producerai_studio_draft_v1";
+  const STUDIO_DRAFT_TTL_MS = 30 * 60 * 1000;
 
   // 表单状态
   const [lyrics, setLyrics] = useState("");
   const [prompt, setPrompt] = useState(defaultPrompt);
+  const [isPreparingSession, setIsPreparingSession] = useState(false);
+  const hasRestoredDraftRef = useRef(false);
+  const hadPrehydrationInputRef = useRef(false);
   // The server-rendered textarea is editable before React has attached events.
   // Capture its live value at first mount, before any controlled re-render.
   const promptTextareaRef = useRef<HTMLTextAreaElement | null>(null);
   const lyricsTextareaRef = useRef<HTMLTextAreaElement | null>(null);
   const restorePrompt = useCallback((node: HTMLTextAreaElement | null) => {
     promptTextareaRef.current = node;
-    if (node && node.value !== node.defaultValue) setPrompt(node.value.slice(0, 500));
+    if (node && node.value !== node.defaultValue) {
+      hadPrehydrationInputRef.current = true;
+      setPrompt(node.value.slice(0, 500));
+    }
   }, []);
   const restoreLyrics = useCallback((node: HTMLTextAreaElement | null) => {
     lyricsTextareaRef.current = node;
-    if (node && node.value !== node.defaultValue) setLyrics(node.value.slice(0, 5000));
+    if (node && node.value !== node.defaultValue) {
+      hadPrehydrationInputRef.current = true;
+      setLyrics(node.value.slice(0, 5000));
+    }
   }, []);
   const [title, setTitle] = useState("");
   const [instrumental, setInstrumental] = useState(false);
@@ -124,18 +135,89 @@ export function GeneratorForm({
   const clientRequestIdRef = useRef<string | null>(null);
   const clientRequestFingerprintRef = useRef<string | null>(null);
 
-  // Consume incoming lyrics handoff from AI Lyrics Generator
+  // Consume incoming lyrics handoff from AI Lyrics Generator, or restore OAuth-safe studio draft
   useEffect(() => {
     const handoff = consumeStudioHandoff("lyrics");
-    if (!handoff?.lyrics) return;
-    setActiveTab("lyrics");
-    setInstrumental(false);
-    setLyrics(handoff.lyrics.slice(0, 5000));
-    if (handoff.title) {
-      setTitle(handoff.title.slice(0, TITLE_MAX_LENGTH));
+    if (handoff?.lyrics) {
+      setActiveTab("lyrics");
+      setInstrumental(false);
+      setLyrics(handoff.lyrics.slice(0, 5000));
+      if (handoff.title) {
+        setTitle(handoff.title.slice(0, TITLE_MAX_LENGTH));
+      }
+      hasRestoredDraftRef.current = true;
+      toast.success(<span>Lyrics loaded into Studio! Pick a style and click Generate.</span>);
+      return;
     }
-    toast.success(<span>Lyrics loaded into Studio! Pick a style and click Generate.</span>);
-  }, []);
+
+    if (!hadPrehydrationInputRef.current && !defaultPrompt) {
+      try {
+        const raw = window.localStorage.getItem(STUDIO_DRAFT_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as {
+            prompt?: string;
+            lyrics?: string;
+            title?: string;
+            activeTab?: string;
+            instrumental?: boolean;
+            musicStyles?: string[];
+            savedAt?: number;
+          };
+          if (parsed?.savedAt && Date.now() - parsed.savedAt <= STUDIO_DRAFT_TTL_MS) {
+            if (typeof parsed.prompt === "string" && parsed.prompt.trim()) {
+              setPrompt(parsed.prompt.slice(0, TEXT_PROMPT_MAX_LENGTH));
+            }
+            if (typeof parsed.lyrics === "string" && parsed.lyrics.trim()) {
+              setLyrics(parsed.lyrics.slice(0, 5000));
+            }
+            if (typeof parsed.title === "string" && parsed.title.trim()) {
+              setTitle(parsed.title.slice(0, TITLE_MAX_LENGTH));
+            }
+            if (parsed.activeTab === "text" || parsed.activeTab === "lyrics") {
+              setActiveTab(parsed.activeTab);
+            }
+            if (typeof parsed.instrumental === "boolean") {
+              setInstrumental(parsed.instrumental);
+            }
+            if (Array.isArray(parsed.musicStyles) && parsed.musicStyles.length > 0) {
+              setMusicStyles(parsed.musicStyles.filter((s): s is string => typeof s === "string"));
+            }
+          } else {
+            window.localStorage.removeItem(STUDIO_DRAFT_STORAGE_KEY);
+          }
+        }
+      } catch {
+        // Ignore storage errors in private browsing
+      }
+    }
+    hasRestoredDraftRef.current = true;
+  }, [defaultPrompt]);
+
+  // Persist user draft so Google OAuth sign-in redirects never erase typed prompts/lyrics
+  useEffect(() => {
+    if (!hasRestoredDraftRef.current) return;
+    try {
+      const hasDraft = Boolean(prompt.trim() || lyrics.trim() || title.trim() || musicStyles.length > 0);
+      if (!hasDraft) {
+        window.localStorage.removeItem(STUDIO_DRAFT_STORAGE_KEY);
+        return;
+      }
+      window.localStorage.setItem(
+        STUDIO_DRAFT_STORAGE_KEY,
+        JSON.stringify({
+          prompt,
+          lyrics,
+          title,
+          activeTab,
+          instrumental,
+          musicStyles,
+          savedAt: Date.now(),
+        }),
+      );
+    } catch {
+      // Ignore storage quota or private mode errors
+    }
+  }, [prompt, lyrics, title, activeTab, instrumental, musicStyles]);
   const isLyricsMode = activeTab === "lyrics";
   const currentPrompt = isLyricsMode ? lyrics : prompt;
   const canSubmit = isLyricsMode
@@ -515,8 +597,14 @@ export function GeneratorForm({
 
     // 双轨防薅免登录体验（Dola AI 设备指纹+墓碑表 + VideoAny DAW-1413 免登录付费）
     if (!session?.user) {
+      setIsPreparingSession(true);
       const guestRes = await ensureGuestSessionClient("trial");
+      setIsPreparingSession(false);
       if (!guestRes.ok) {
+        if (guestRes.error === "timeout" || guestRes.error === "network_error") {
+          handleGenerationError(guestRes.error);
+          return;
+        }
         const openGuestUpgrade = () => openPricingModal("guest_trial_exhausted");
         toast.error(
           <button
@@ -675,6 +763,11 @@ export function GeneratorForm({
         recordMusicEvent(clientRequestIdRef.current,'task_received',{task_id:result.generation_id});
         clientRequestIdRef.current = null;
         keepLock = true;
+        try {
+          window.localStorage.removeItem(STUDIO_DRAFT_STORAGE_KEY);
+        } catch {
+          // Ignore storage errors
+        }
         trackAnalyticsEvent("GenerationStarted", {
           tool: "music_generator",
           model: selectedModel,
@@ -718,6 +811,7 @@ export function GeneratorForm({
     }
     } finally {
       stopSubmitTicker();
+      setIsPreparingSession(false);
       if (!keepLock) isGeneratingRef.current = false;
     }
   };
@@ -757,27 +851,27 @@ export function GeneratorForm({
                 <span>{prompt.length}/{TEXT_PROMPT_MAX_LENGTH}</span>
               </div>
             </div>
-            <div className="relative">
+            <div className="overflow-hidden rounded-[10px] border border-[#334128] bg-[#0f0e0d] shadow-inner shadow-black/30 focus-within:ring-2 focus-within:ring-[#ff9f0a]">
               <Textarea
                 placeholder={t("prompt_placeholder_music")}
                 ref={restorePrompt}
                 value={prompt}
                 onChange={(e) => setPrompt(e.target.value)}
-                className={`resize-none rounded-[10px] border-[#334128] bg-[#0f0e0d] pb-24 text-base text-[#f4efe7] shadow-inner shadow-black/30 placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a] sm:pb-14 ${
+                className={`resize-none border-0 bg-transparent px-3 py-3 text-base text-[#f4efe7] shadow-none placeholder:text-[#575d51] focus-visible:ring-0 focus-visible:ring-offset-0 ${
                   expanded
-                    ? "min-h-[260px] md:min-h-[300px]"
-                    : "min-h-[196px] sm:min-h-[140px] lg:min-h-[144px]"
+                    ? "min-h-[220px] md:min-h-[260px]"
+                    : "min-h-[124px] sm:min-h-[108px] lg:min-h-[112px]"
                 }`}
                 maxLength={TEXT_PROMPT_MAX_LENGTH}
-                disabled={isGenerating}
+                disabled={isGenerating || isPreparingSession}
               />
-              <div className="absolute bottom-1 left-1 right-1 flex items-center justify-between gap-1.5 rounded-b-[9px] bg-gradient-to-t from-[#0f0e0d] via-[#0f0e0d]/95 to-transparent px-1.5 pb-1.5 pt-3">
+              <div className="flex flex-wrap items-center justify-between gap-1.5 border-t border-white/[0.06] bg-[#141311]/95 px-2 py-2">
                 <div className="flex min-w-0 flex-wrap items-center gap-1.5">
                   <button
                     type="button"
                     onClick={handleRandomPrompt}
-                    disabled={isGenerating}
-                    className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-[10px] border border-white/[0.04] bg-white/[0.035] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white disabled:opacity-50 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm"
+                    disabled={isGenerating || isPreparingSession}
+                    className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-[10px] border border-white/[0.06] bg-white/[0.04] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white disabled:opacity-50 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm"
                   >
                     <Shuffle className="size-3.5 shrink-0" />
                     <span>{t("random_btn")}</span>
@@ -786,11 +880,11 @@ export function GeneratorForm({
                   <button
                     type="button"
                     onClick={() => setInstrumental(!instrumental)}
-                    disabled={isGenerating}
+                    disabled={isGenerating || isPreparingSession}
                     className={`flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border px-2.5 text-xs font-semibold transition-colors sm:px-3 sm:text-sm ${
                       instrumental
                         ? "border-[#ff9f0a] bg-[#ff9f0a] text-white"
-                        : "border-white/[0.04] bg-white/[0.035] text-[#c8c1b5] hover:border-[#ff9f0a]/70 hover:text-white"
+                        : "border-white/[0.06] bg-white/[0.04] text-[#c8c1b5] hover:border-[#ff9f0a]/70 hover:text-white"
                     }`}
                   >
                     <span className={`flex items-center justify-center w-4 h-4 shrink-0 rounded border transition-colors ${
@@ -806,7 +900,7 @@ export function GeneratorForm({
                   <button
                     type="button"
                     onClick={() => { setActiveTab("lyrics"); setInstrumental(false); }}
-                    className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-[10px] border border-white/[0.04] bg-white/[0.035] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white sm:h-9 sm:px-3 sm:text-sm"
+                    className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-[10px] border border-white/[0.06] bg-white/[0.04] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white sm:h-9 sm:px-3 sm:text-sm"
                   >
                     <Plus className="size-3.5 shrink-0 sm:size-4" />
                     <span>{t("lyrics_btn")}</span>
@@ -816,7 +910,8 @@ export function GeneratorForm({
                   <button
                     type="button"
                     onClick={() => setExpanded(!expanded)}
-                    className="flex h-8 w-8 items-center justify-center rounded-[10px] border border-white/[0.04] bg-white/[0.035] text-[#aebb9e] transition-colors hover:border-[#ff9f0a]/70 hover:text-white sm:h-9 sm:w-9"
+                    aria-label={expanded ? "Collapse prompt editor" : "Expand prompt editor"}
+                    className="flex h-8 w-8 items-center justify-center rounded-[10px] border border-white/[0.06] bg-white/[0.04] text-[#aebb9e] transition-colors hover:border-[#ff9f0a]/70 hover:text-white sm:h-9 sm:w-9"
                   >
                     {expanded ? <Minimize2 className="size-4" /> : <Maximize2 className="size-4" />}
                   </button>
@@ -888,27 +983,27 @@ export function GeneratorForm({
                   <span>{lyrics.length}/5000</span>
                 </div>
               </div>
-              <div className="relative">
+              <div className="overflow-hidden rounded-[10px] border border-[#334128] bg-[#0f0e0d] shadow-inner shadow-black/30 focus-within:ring-2 focus-within:ring-[#ff9f0a]">
                 <Textarea
                   placeholder={t("lyrics_placeholder")}
                   ref={restoreLyrics}
                   value={lyrics}
                   onChange={(e) => setLyrics(e.target.value)}
-                  className={`resize-none rounded-[10px] border-[#334128] bg-[#0f0e0d] pb-12 text-sm text-[#f4efe7] shadow-inner shadow-black/30 placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a] md:text-base ${
+                  className={`resize-none border-0 bg-transparent px-3 py-3 text-sm text-[#f4efe7] shadow-none placeholder:text-[#575d51] focus-visible:ring-0 focus-visible:ring-offset-0 md:text-base ${
                     expanded
-                      ? "min-h-[300px] md:min-h-[400px]"
-                      : "min-h-[180px] md:min-h-[150px] lg:min-h-[180px]"
+                      ? "min-h-[260px] md:min-h-[340px]"
+                      : "min-h-[140px] md:min-h-[130px] lg:min-h-[150px]"
                   }`}
                   maxLength={5000}
-                  disabled={isGenerating}
+                  disabled={isGenerating || isPreparingSession}
                 />
-                <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between gap-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-1.5 border-t border-white/[0.06] bg-[#141311]/95 px-2 py-2">
                   <div className="flex min-w-0 flex-wrap items-center gap-1.5">
                     <button
                       type="button"
                       onClick={handleRandomLyrics}
-                      disabled={isGenerating}
-                      className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-[10px] border border-white/[0.04] bg-white/[0.035] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white disabled:opacity-50 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm"
+                      disabled={isGenerating || isPreparingSession}
+                      className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-[10px] border border-white/[0.06] bg-white/[0.04] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white disabled:opacity-50 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm"
                     >
                       <Shuffle className="size-3.5 shrink-0" />
                       <span>{t("random_btn")}</span>
@@ -917,11 +1012,11 @@ export function GeneratorForm({
                     <button
                       type="button"
                       onClick={() => setInstrumental(!instrumental)}
-                      disabled={isGenerating}
+                      disabled={isGenerating || isPreparingSession}
                       className={`flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border px-2.5 text-xs font-semibold transition-colors sm:px-3 sm:text-sm ${
                         instrumental
                           ? "border-[#ff9f0a] bg-[#ff9f0a] text-white"
-                          : "border-white/[0.04] bg-white/[0.035] text-[#c8c1b5] hover:border-[#ff9f0a]/70 hover:text-white"
+                          : "border-white/[0.06] bg-white/[0.04] text-[#c8c1b5] hover:border-[#ff9f0a]/70 hover:text-white"
                       }`}
                     >
                       <span className={`flex items-center justify-center w-4 h-4 rounded border transition-colors ${
@@ -934,12 +1029,12 @@ export function GeneratorForm({
                       <span>{t("instrumental_only")}</span>
                     </button>
                   </div>
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex shrink-0 items-center gap-1.5">
                     <button
                       type="button"
                       onClick={() => setLyrics("")}
-                      disabled={isGenerating || !lyrics}
-                      className="flex h-9 items-center gap-1.5 rounded-[10px] border border-white/[0.04] bg-white/[0.035] px-3 text-sm font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white disabled:cursor-not-allowed disabled:opacity-30"
+                      disabled={isGenerating || isPreparingSession || !lyrics}
+                      className="flex h-8 items-center gap-1.5 rounded-[10px] border border-white/[0.06] bg-white/[0.04] px-2.5 text-xs font-semibold text-[#c8c1b5] transition-colors hover:border-[#ff9f0a]/70 hover:text-white disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:px-3 sm:text-sm"
                     >
                       <Trash2 className="size-3.5" />
                       <span>{t("clear_btn")}</span>
@@ -947,7 +1042,8 @@ export function GeneratorForm({
                     <button
                       type="button"
                       onClick={() => setExpanded(!expanded)}
-                      className="flex h-9 w-9 items-center justify-center rounded-[10px] border border-white/[0.04] bg-white/[0.035] text-[#aebb9e] transition-colors hover:border-[#ff9f0a]/70 hover:text-white"
+                      aria-label={expanded ? "Collapse lyrics editor" : "Expand lyrics editor"}
+                      className="flex h-8 w-8 items-center justify-center rounded-[10px] border border-white/[0.06] bg-white/[0.04] text-[#aebb9e] transition-colors hover:border-[#ff9f0a]/70 hover:text-white sm:h-9 sm:w-9"
                     >
                       {expanded ? <Minimize2 className="size-4" /> : <Maximize2 className="size-4" />}
                     </button>
@@ -1059,13 +1155,13 @@ export function GeneratorForm({
               className="notranslate h-14 w-full rounded-[12px] bg-gradient-to-r from-[#ff9f0a] via-amber-500 to-orange-500 text-base font-black text-white shadow-[0_16px_34px_rgba(255,159,10,0.28)] transition-all active:scale-[0.98] hover:-translate-y-0.5 hover:bg-[#ffad2e]"
               size="lg"
               onClick={handleGenerate}
-              disabled={isGenerating}
+              disabled={isGenerating || isPreparingSession}
             >
               <div className="flex items-center justify-center w-full">
-                {isGenerating ? (
+                {isGenerating || isPreparingSession ? (
                   <>
                     <Loader2 className="mr-2 size-5 animate-spin" />
-                    <span>{generationProgress || t("generating_text")}</span>
+                    <span>{isPreparingSession ? t("generation_progress.progress_preparing") : (generationProgress || t("generating_text"))}</span>
                   </>
                 ) : (
                   <>

@@ -104,7 +104,7 @@
       "title": "Crie mais faixas hoje",
       "description": "Continue construindo a sua biblioteca musical com mais créditos. Comece com um plano acessível e continue gerando instantaneamente.",
       "plan_name": "Plano Lite Mensal",
-      "plan_credits": "Crie até 160 faixas",
+      "plan_credits": "Crie até 80 faixas",
       "plan_price": "$9,90",
       "plan_period": "por mês",
       "cta": "Adicionar Créditos",
@@ -837,8 +837,7 @@
       {
         "name": "monthly",
         "title": "Mensal",
-        "description": "Pague conforme usa",
-        "label": "Economize 30%"
+        "description": "Pague conforme usa"
       },
       {
         "name": "weekly",
@@ -952,7 +951,7 @@
         ],
         "button_title": "Inscreva-se agora",
         "tip": "Economize 20% com faturamento anual",
-        "discount_percent": 20
+        "discount_percent": 0
       },
       {
         "title": "Grátis",
@@ -996,7 +995,7 @@
         "features_title": "O que está incluso:",
         "features": [
           "3000 créditos por mês",
-          "600 faixas por mês",
+          "300 faixas por mês",
           "Acesso aos modelos mais recentes",
           "Texto e Letras para Música com IA",
           "Gerador de Letras de Músicas com IA",
@@ -1030,7 +1029,7 @@
         "features": [
           "800 créditos por mês",
           "80 gerações por mês",
-          "160 músicas por mês",
+          "80 músicas por mês",
           "Acesso aos modelos mais recentes",
           "Texto e Letras para Música com IA",
           "Gerador de Letras de Músicas com IA",
@@ -1156,7 +1155,7 @@
           "Pacote Inicial do Gerador Producer AI",
           "1000 créditos",
           "100 gerações",
-          "200 músicas",
+          "100 músicas",
           "Geração de Música Producer AI",
           "Downloads ilimitados",
           "Histórico Permanente de Gerações",
@@ -1841,18 +1840,18 @@
     "later": "Talvez depois"
   },
   "login_upgrade_offer": {
-    "badge": "Oferta de atualização por tempo limitado",
-    "title": "Tempo limitado: 50% de desconto em planos anuais de música",
-    "subtitle": "Atualize agora para desbloquear a criação de música com IA premium por menos.",
+    "badge": "Créditos de estúdio e downloads",
+    "title": "Desbloqueie músicas completas e downloads em MP3 na hora",
+    "subtitle": "Comece com um pacote avulso ou economize 20% no plano Pro anual.",
     "current_balance": "Saldo atual",
     "credits": "créditos",
-    "offer_line": "Economize 50% quando escolher o plano anual",
+    "offer_line": "Pacotes avulsos nunca expiram · Cancele quando quiser",
     "body": "Continue transformando ideias em músicas completas. Obtenha modelos de música premium, filas mais rápidas, downloads de alta qualidade e créditos suficientes para faixas reais.",
     "benefit_models": "Modelos de Música Premium",
     "benefit_priority": "Geração prioritária",
     "benefit_downloads": "Downloads de MP3/WAV",
     "benefit_creations": "Mais faixas, menos limites",
-    "cta": "Aproveite 50% de desconto agora",
+    "cta": "Ver planos e créditos",
     "later": "Talvez depois"
   },
   "error_page": {

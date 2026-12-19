@@ -104,7 +104,7 @@
       "title": "Erstellen Sie heute weitere Tracks",
       "description": "Erweitern Sie Ihre Musikbibliothek mit weiteren Credits. Beginnen Sie mit einem erschwinglichen Tarif und generieren Sie sofort weiter.",
       "plan_name": "Lite Monatsplan",
-      "plan_credits": "Erstellen Sie bis zu 160 Songs",
+      "plan_credits": "Erstellen Sie bis zu 80 Songs",
       "plan_price": "9,90 $",
       "plan_period": "pro Monat",
       "cta": "Guthaben hinzufügen",
@@ -837,8 +837,7 @@
       {
         "name": "monthly",
         "title": "Monatlich",
-        "description": "Zahlen nach Verbrauch",
-        "label": "Sparen Sie 30%"
+        "description": "Zahlen nach Verbrauch"
       },
       {
         "name": "weekly",
@@ -952,7 +951,7 @@
         ],
         "button_title": "Jetzt abonnieren",
         "tip": "Sparen Sie 20 % bei jährlicher Abrechnung",
-        "discount_percent": 20
+        "discount_percent": 0
       },
       {
         "title": "Kostenlos",
@@ -996,7 +995,7 @@
         "features_title": "Folgendes ist inklusive:",
         "features": [
           "3.000 Credits pro Monat",
-          "600 Songs pro Monat",
+          "300 Songs pro Monat",
           "Zugriff auf das neueste Modell",
           "Text & Songtexte zu Musik mit KI",
           "KI-Songtext-Generator",
@@ -1030,7 +1029,7 @@
         "features": [
           "800 Guthaben pro Monat",
           "80 Generierungen pro Monat",
-          "160 Songs pro Monat",
+          "80 Songs pro Monat",
           "Zugriff auf das neueste Modell",
           "Text & Songtexte zu Musik mit KI",
           "KI-Songtext-Generator",
@@ -1156,7 +1155,7 @@
           "Producer AI Generator Einsteigerpaket",
           "1000 Guthaben",
           "100 Generierungen",
-          "200 Songs",
+          "100 Songs",
           "Producer AI Musikgenerierung",
           "Unbegrenzte Downloads",
           "Permanenter Generierungsverlauf",
@@ -1841,18 +1840,18 @@
     "later": "Vielleicht später"
   },
   "login_upgrade_offer": {
-    "badge": "Begrenztes Upgrade-Angebot",
-    "title": "Begrenzte Zeit: 50% Rabatt auf jährliche Musik-Pläne",
-    "subtitle": "Upgraden Sie jetzt, um Premium-KI-Musikerstellung zu einem günstigeren Preis freizuschalten.",
+    "badge": "Studio-Credits & Downloads",
+    "title": "Volle Songs & sofortige MP3-Downloads freischalten",
+    "subtitle": "Starte mit einem Einmal-Paket oder spare 20 % im jährlichen Pro-Plan.",
     "current_balance": "Aktueller Guthabenstand",
     "credits": "Guthaben",
-    "offer_line": "Spar 50% bei der Wahl des Jahresplans",
+    "offer_line": "Einmal-Credits verfallen nie · Abos jederzeit kündbar",
     "body": "Setze Ideen weiter zu vollständigen Songs um. Erhalte Premium-Musikmodelle, schnellere Warteschlangen, hochwertige Downloads und genügend Credits für echte Tracks.",
     "benefit_models": "Premium-Musikmodelle",
     "benefit_priority": "Priorisierte Erstellung",
     "benefit_downloads": "MP3/WAV-Downloads",
     "benefit_creations": "Mehr Songs, weniger Einschränkungen",
-    "cta": "Sichern Sie sich jetzt 50% Rabatt",
+    "cta": "Pläne & Credits ansehen",
     "later": "Vielleicht später"
   },
   "error_page": {

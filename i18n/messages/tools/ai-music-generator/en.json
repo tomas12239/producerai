@@ -92,7 +92,7 @@
   },
   "upload": {
     "title": "producer ai APP - Generate Music Anywhere",
-    "description": "Create original songs from any device with producer ai APP. Type a prompt, pick a style, and let producer ai AI handle the rest — professional results in seconds, wherever you are.",
+    "description": "Create original songs from any device with producer ai APP. Type a prompt, pick a style, and let Producer AI handle the rest — professional results in seconds, wherever you are.",
     "change": "Click to change prompt",
     "prompt": "Enter your text prompt here",
     "formats": "Download as MP3 or WAV — up to studio quality",
@@ -100,10 +100,10 @@
     "style_placeholder": "Choose style...",
     "elements_label": "Additional Details (Optional)",
     "elements_placeholder": "e.g., mood, tempo, instruments, vocals...",
-    "generating": "producer ai AI is creating your song...",
+    "generating": "Producer AI is creating your song...",
     "generate_button": "Generate Music",
-    "result_title": "Your producer ai AI Generated Song",
-    "ai_complete": "producer ai AI",
+    "result_title": "Your Producer AI Generated Song",
+    "ai_complete": "Producer AI",
     "download": "Download Music",
     "placeholder_title": "Your producer ai Generator Song Will Appear Here",
     "placeholder_text": "Enter your text prompt and choose a style to see your AI-generated song here",
@@ -122,7 +122,7 @@
     "additional_details_label": "Additional Details (Optional)",
     "additional_details_placeholder": "e.g., mood, tempo, instruments, vocal style...",
     "generate_with_gempix": "Create with producer ai Generator",
-    "generate_with_ai_editor": "Create with producer ai AI",
+    "generate_with_ai_editor": "Create with Producer AI",
     "generating_text": "Generating...",
     "credits_per_gen": "10 credits",
     "tab_text_to_music": "Text to Music",
@@ -460,40 +460,40 @@
     }
   },
   "transformations": {
-    "badge": "producer ai AI Platform",
+    "badge": "Producer AI Platform",
     "title": "Explore All AI Music Capabilities with producer ai",
-    "description": "See what producer ai free tier can create — from text-to-music generation to AI song covers and multi-track production. Every tool is free to start, powered by producer ai AI.",
+    "description": "See what producer ai free tier can create — from text-to-music generation to AI song covers and multi-track production. Every tool is free to start, powered by Producer AI.",
     "cta_title": "Ready to Create Your First AI Song?",
-    "cta_description": "Start with producer ai free — no credit card needed. Explore producer ai AI features and upgrade anytime.",
+    "cta_description": "Start with producer ai free — no credit card needed. Explore Producer AI features and upgrade anytime.",
     "examples": [
       {
         "title": "AI Music Generator - Text to Song Creator",
-        "style": "producer ai AI Generator",
-        "description": "Describe any musical idea in plain words and producer ai AI produces a complete song with vocals and instruments. Type \"energetic pop\" or \"cinematic orchestral\" — our AI music generator creates studio-quality tracks in seconds.",
+        "style": "Producer AI Generator",
+        "description": "Describe any musical idea in plain words and Producer AI produces a complete song with vocals and instruments. Type \"energetic pop\" or \"cinematic orchestral\" — our AI music generator creates studio-quality tracks in seconds.",
         "cta": "Create AI Song Free"
       },
       {
         "title": "Lyrics to Music Converter - AI Vocalist",
-        "style": "producer ai AI Vocalist",
+        "style": "Producer AI Vocalist",
         "description": "Paste your lyrics, pick a genre, and hear your words sung with natural AI vocals and professional instrumentation. Built for songwriters and poets who want to hear their writing come to life as music.",
         "cta": "Turn Lyrics into Song"
       },
       {
         "title": "AI Music Extender - Lengthen Tracks Online",
-        "style": "producer ai AI Extender",
-        "description": "producer ai AI intelligently extends any track while preserving the original melody and production quality. Seamlessly extend AI songs or uploaded audio for videos, playlists, and more.",
+        "style": "Producer AI Extender",
+        "description": "Producer AI intelligently extends any track while preserving the original melody and production quality. Seamlessly extend AI songs or uploaded audio for videos, playlists, and more.",
         "cta": "Extend Track Free"
       },
       {
         "title": "AI Cover Generator - Remix Any Song",
-        "style": "producer ai AI Cover",
+        "style": "Producer AI Cover",
         "description": "Transform any song into a new style — pop to jazz, rap to rock — or change vocal delivery while keeping the original melody. Create unique covers for social media in seconds.",
         "cta": "Create AI Cover Free"
       },
       {
         "title": "Add Instruments to Music - AI Layering Tool",
-        "style": "producer ai AI Studio",
-        "description": "Add drums, bass, harmonies, or orchestral layers to your tracks with producer ai AI. The intelligent mixing engine blends new instruments naturally into existing songs without complex software.",
+        "style": "Producer AI Studio",
+        "description": "Add drums, bass, harmonies, or orchestral layers to your tracks with Producer AI. The intelligent mixing engine blends new instruments naturally into existing songs without complex software.",
         "cta": "Layer Instruments Free"
       }
     ]
@@ -971,7 +971,7 @@
       {
         "name": "David L.",
         "location": "YouTube Creator",
-        "quote": "producer ai AI sets the right mood for every video, every time. I don't stress about background music anymore — it just works."
+        "quote": "Producer AI sets the right mood for every video, every time. I don't stress about background music anymore — it just works."
       },
       {
         "name": "Emma J.",
@@ -986,11 +986,11 @@
     ]
   },
   "faq": {
-    "title": "Frequently Asked Questions About producer ai AI",
-    "description": "Common questions about producer ai AI, how the AI music generator works, pricing, and commercial use.",
-    "cta_title": "Try producer ai AI Now",
+    "title": "Frequently Asked Questions About Producer AI",
+    "description": "Common questions about Producer AI, how the AI music generator works, pricing, and commercial use.",
+    "cta_title": "Try Producer AI Now",
     "cta_description": "Start with free credits — no credit card needed.",
-    "cta_button": "Create with producer ai AI",
+    "cta_button": "Create with Producer AI",
     "stats": {
       "gardens_designed": "AI Songs Generated",
       "cities_served": "Happy Musicians",
@@ -998,12 +998,12 @@
     },
     "questions": [
       {
-        "question": "What is producer ai AI and how does it work?",
-        "answer": "producer ai AI is an AI music generator that turns text or lyrics into complete songs. Describe the genre, mood, and instruments you want — the AI produces a professional track with vocals in seconds."
+        "question": "What is Producer AI and how does it work?",
+        "answer": "Producer AI is an AI music generator that turns text or lyrics into complete songs. Describe the genre, mood, and instruments you want — the AI produces a professional track with vocals in seconds."
       },
       {
         "question": "Do I need musical experience to use producer ai?",
-        "answer": "No — producer ai AI is built for everyone. Just describe the music you want in plain English, and the AI creates the track. No instruments, software, or training required."
+        "answer": "No — Producer AI is built for everyone. Just describe the music you want in plain English, and the AI creates the track. No instruments, software, or training required."
       },
       {
         "question": "Can I use AI-generated music commercially?",
@@ -1022,8 +1022,8 @@
         "answer": "Yes — the producer ai free tier gives you credits to start creating immediately with no credit card required. Upgrade anytime to unlock more features."
       },
       {
-        "question": "What music styles can I create with producer ai AI?",
-        "answer": "producer ai AI supports pop, rock, jazz, electronic, lo-fi, hip hop, classical, R&B, and more. You can also customize instruments, tempo, and mood."
+        "question": "What music styles can I create with Producer AI?",
+        "answer": "Producer AI supports pop, rock, jazz, electronic, lo-fi, hip hop, classical, R&B, and more. You can also customize instruments, tempo, and mood."
       },
       {
         "question": "Can I upload my own lyrics to create a song?",
@@ -1044,7 +1044,7 @@
     "subtitle": "Discover stunning AI-generated images and creators' posts on X. Click a card to view the original tweet."
   },
   "footer": {
-    "brand_description": "producer ai is the AI music generator platform that turns your ideas into professional songs. Create, download, and share royalty-free music with producer ai AI.",
+    "brand_description": "producer ai is the AI music generator platform that turns your ideas into professional songs. Create, download, and share royalty-free music with Producer AI.",
     "copyright": "2025 producer ai. All rights reserved.",
     "privacy_policy": "Privacy Policy",
     "terms_of_service": "Terms of Service",
@@ -1175,11 +1175,11 @@
     }
   },
   "showcase": {
-    "title": "Community Showcase - producer ai AI Gallery",
-    "description": "Explore songs created by our community using producer ai AI. Get inspired by original tracks, covers, and compositions made from simple text prompts.",
+    "title": "Community Showcase - Producer AI Gallery",
+    "description": "Explore songs created by our community using Producer AI. Get inspired by original tracks, covers, and compositions made from simple text prompts.",
     "subtitle": "Community Featured",
     "gallery_title": "Showcase Gallery",
-    "gallery_description": "Original songs created by our community using producer ai AI and producer ai Generator",
+    "gallery_description": "Original songs created by our community using Producer AI and producer ai Generator",
     "cta": {
       "try_now": "Try Now"
     },

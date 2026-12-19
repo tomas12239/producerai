@@ -104,7 +104,7 @@
       "title": "Créez plus de morceaux aujourd'hui",
       "description": "Développez votre bibliothèque musicale avec plus de crédits. Commencez avec un forfait abordable et générez instantanément.",
       "plan_name": "Lite Mensuel",
-      "plan_credits": "Créez jusqu’à 160 chansons",
+      "plan_credits": "Créez jusqu’à 80 chansons",
       "plan_price": "$9.90",
       "plan_period": "par mois",
       "cta": "Ajouter des crédits",
@@ -837,8 +837,7 @@
       {
         "name": "monthly",
         "title": "Mensuellement",
-        "description": "Payez au fur et à mesure",
-        "label": "Économisez 30 %"
+        "description": "Payez au fur et à mesure"
       },
       {
         "name": "weekly",
@@ -952,7 +951,7 @@
         ],
         "button_title": "S'abonner maintenant",
         "tip": "Économisez 20% avec la facturation annuelle",
-        "discount_percent": 20
+        "discount_percent": 0
       },
       {
         "title": "Gratuit",
@@ -996,7 +995,7 @@
         "features_title": "Ce qui est inclus :",
         "features": [
           "3 000 crédits par mois",
-          "600 chansons par mois",
+          "300 chansons par mois",
           "Accès aux derniers modèles",
           "Texte et paroles vers musique",
           "Générateur de paroles IA",
@@ -1030,7 +1029,7 @@
         "features": [
           "800 crédits par mois",
           "80 générations par mois",
-          "160 chansons par mois",
+          "80 chansons par mois",
           "Accès aux derniers modèles",
           "Texte et paroles vers musique",
           "Générateur de paroles IA",
@@ -1156,7 +1155,7 @@
           "Pack de démarrage Producer AI Generator",
           "1 000 crédits",
           "100 générations",
-          "200 chansons",
+          "100 chansons",
           "Génération de musique avec outil de génération Producer AI",
           "Téléchargements illimités",
           "Historique de génération permanent",
@@ -1841,18 +1840,18 @@
     "later": "Plus tard"
   },
   "login_upgrade_offer": {
-    "badge": "Offre de mise à niveau à durée limitée",
-    "title": "Durée limitée : -50 % sur les forfaits musicaux annuels",
-    "subtitle": "Passez à la version supérieure dès maintenant pour débloquer la création musicale IA premium à moindre coût.",
+    "badge": "Crédits Studio et téléchargements",
+    "title": "Débloquez les titres complets et le téléchargement MP3",
+    "subtitle": "Commencez avec un pack unique ou économisez 20 % sur Pro annuel.",
     "current_balance": "Solde actuel",
     "credits": "crédits",
-    "offer_line": "Économisez 50 % avec l'abonnement annuel",
+    "offer_line": "Les packs uniques n’expirent jamais · Annulation à tout moment",
     "body": "Continuez à transformer vos idées en chansons complètes. Profitez de modèles musicaux premium, de files d'attente plus rapides, de téléchargements haute qualité et de suffisamment de crédits pour de vrais morceaux.",
     "benefit_models": "Modèles musicaux premium",
     "benefit_priority": "Génération prioritaire",
     "benefit_downloads": "Téléchargements MP3/WAV",
     "benefit_creations": "Plus de chansons, moins de limites",
-    "cta": "Profitez de 50 % de réduction maintenant",
+    "cta": "Voir les forfaits et crédits",
     "later": "Plus tard"
   },
   "error_page": {

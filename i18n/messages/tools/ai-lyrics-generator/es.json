@@ -3,7 +3,7 @@
     "cta_button": "Escribe en flujo libre",
     "cta_description": "Mantén tu impulso creativo. Empieza con créditos gratuitos, sin interrupciones.",
     "cta_title": "Inicia tu flujo creativo",
-    "description": "Respuestas rápidas sobre cómo escribir letras de canciones con producer ai AI",
+    "description": "Respuestas rápidas sobre cómo escribir letras de canciones con Producer AI",
     "questions": [
       {
         "answer": "Describe la idea de tu canción: tema, estado de ánimo o historia, y la IA de producer ai genera letras originales con estructura, ritmo y rima adecuados. Elige el género, el estado de ánimo y el idioma para guiar la dirección.",
@@ -132,7 +132,7 @@
     "tools": "Herramientas"
   },
   "hero": {
-    "description": "Mantén tu impulso creativo. Describe la idea de tu canción y producer ai AI escribe versos, coros y puentes originales de forma gratuita — así nunca perderás una buena idea por bloqueo creativo.",
+    "description": "Mantén tu impulso creativo. Describe la idea de tu canción y Producer AI escribe versos, coros y puentes originales de forma gratuita — así nunca perderás una buena idea por bloqueo creativo.",
     "title": "Generador de letras de canciones con IA gratuito — Mantén el ritmo"
   },
   "how_it_works": {

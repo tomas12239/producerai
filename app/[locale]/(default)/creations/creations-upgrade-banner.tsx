@@ -8,9 +8,12 @@ import { useEffect } from "react";
 
 export default function CreationsUpgradeBanner() {
   const t = useTranslations("creations.upgrade_banner");
-  const { openPricingModal } = useAppContext();
+  const { openPricingModal, user } = useAppContext();
+  const isPaidWithCredits =
+    Boolean(user?.credits?.is_recharged) && Number(user?.credits?.left_credits ?? 0) >= 50;
 
   useEffect(() => {
+    if (isPaidWithCredits) return;
     if (typeof window !== "undefined" && (window as any).plausible) {
       (window as any).plausible("PlanPromoShown", {
         props: {
@@ -19,7 +22,11 @@ export default function CreationsUpgradeBanner() {
         },
       });
     }
-  }, []);
+  }, [isPaidWithCredits]);
+
+  if (isPaidWithCredits) {
+    return null;
+  }
 
   const handleAddCredits = () => {
     openPricingModal("creations_banner", {

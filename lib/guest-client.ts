@@ -84,10 +84,16 @@ export function ensureGuestSessionClient(
   if (inflight) return inflight;
 
   const task = (async (): Promise<GuestSessionResponse> => {
+    const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timeoutId =
+      controller && typeof window !== "undefined"
+        ? window.setTimeout(() => controller.abort(), 15000)
+        : null;
     try {
       const browserFingerprint = getOrCreateBrowserKey();
       const res = await fetch("/api/guest/session", {
         method: "POST",
+        signal: controller?.signal,
         headers: {
           "Content-Type": "application/json",
           ...(browserFingerprint ? { "x-guest-browser-fp": browserFingerprint } : {}),
@@ -122,8 +128,12 @@ export function ensureGuestSessionClient(
         remainingCredits: Number(json.data.remaining_credits || 0),
       };
     } catch (error) {
+      if (error instanceof Error && error.name === "AbortError") {
+        return { ok: false, error: "timeout" };
+      }
       return { ok: false, error: error instanceof Error ? error.message : "network_error" };
     } finally {
+      if (timeoutId !== null) window.clearTimeout(timeoutId);
       inflightMap.delete(mode);
     }
   })();

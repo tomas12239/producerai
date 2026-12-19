@@ -123,6 +123,19 @@ export function StudioHandoffBar({
           </button>
         );
       })}
+      {!compact && (
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            router.push("/" as any);
+          }}
+          className="inline-flex items-center gap-1 rounded-lg bg-[#ff9f0a] px-2.5 py-1 text-[11px] font-black text-stone-950 transition hover:bg-[#ffb239]"
+        >
+          <Sparkles className="size-3 shrink-0" />
+          <span>Create AI Song</span>
+        </button>
+      )}
     </div>
   );
 }

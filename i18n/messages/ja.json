@@ -837,8 +837,7 @@
       {
         "name": "monthly",
         "title": "月額",
-        "description": "都度払い",
-        "label": "30%お得"
+        "description": "都度払い"
       },
       {
         "name": "weekly",
@@ -952,7 +951,7 @@
         ],
         "button_title": "今すぐ購入",
         "tip": "年払いで20%お得",
-        "discount_percent": 20
+        "discount_percent": 0
       },
       {
         "title": "フリー",
@@ -1841,18 +1840,18 @@
     "later": "後で"
   },
   "login_upgrade_offer": {
-    "badge": "期間限定のアップグレード特典",
-    "title": "期間限定：年額音楽プランが50%OFF",
-    "subtitle": "今すぐアップグレードして、お得にプレミアムなAI音楽制作を解禁しましょう。",
+    "badge": "スタジオクレジット＆ダウンロード",
+    "title": "フル楽曲とMP3即時ダウンロードを解放",
+    "subtitle": "買い切りパックから始めるか、年間Proプランで20%お得に。",
     "current_balance": "現在の残高",
     "credits": "クレジット",
-    "offer_line": "年額プランなら50%お得",
+    "offer_line": "買い切りクレジットは無期限・サブスクはいつでも解約可能",
     "body": "アイデアを完成した楽曲へ。プレミアム音楽モデル、優先キュー、高品質ダウンロード、本格的なトラック制作に十分なクレジットを手に入れましょう。",
     "benefit_models": "プレミアム音楽モデル",
     "benefit_priority": "優先生成",
     "benefit_downloads": "MP3/WAVダウンロード",
     "benefit_creations": "より多くの楽曲を、より少ない制限で",
-    "cta": "今すぐ50%オフを獲得",
+    "cta": "プランとクレジットを見る",
     "later": "後で"
   },
   "error_page": {

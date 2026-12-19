@@ -104,7 +104,7 @@
       "title": "Create more tracks today",
       "description": "Keep building your music library with more credits. Start with an affordable plan and continue generating instantly.",
       "plan_name": "Lite Monthly",
-      "plan_credits": "Create up to 160 songs",
+      "plan_credits": "Create up to 80 songs",
       "plan_price": "$9.90",
       "plan_period": "per month",
       "cta": "Add Credits",
@@ -837,8 +837,7 @@
       {
         "name": "monthly",
         "title": "Monthly",
-        "description": "Pay as you go",
-        "label": "Save 30%"
+        "description": "Pay as you go"
       },
       {
         "name": "weekly",
@@ -898,7 +897,7 @@
         "features_title": "What's included:",
         "features": [
           "36000 credits per year",
-          "3,600 generations (up to 7,200 tracks)",
+          "3,600 songs per year",
           "Latest model access",
           "Text & Lyrics to Music",
           "AI Lyrics Generator",
@@ -931,7 +930,7 @@
         "features_title": "What's included:",
         "features": [
           "12000 credits per year",
-          "1,200 generations (up to 2,400 tracks)",
+          "1,200 songs per year",
           "Latest model access",
           "Text & Lyrics to Music",
           "AI Lyrics Generator",
@@ -951,8 +950,8 @@
           "Priority email support"
         ],
         "button_title": "Subscribe Now",
-        "tip": "Save 20% with annual billing",
-        "discount_percent": 20
+        "tip": "1,000 credits/month · billed annually",
+        "discount_percent": 0
       },
       {
         "title": "Free",
@@ -996,7 +995,7 @@
         "features_title": "What's included:",
         "features": [
           "3000 credits per month",
-          "600 songs per month",
+          "300 songs per month",
           "Latest model access",
           "Text & Lyrics to Music",
           "AI Lyrics Generator",
@@ -1030,7 +1029,7 @@
         "features": [
           "800 credits per month",
           "80 generations per month",
-          "160 songs per month",
+          "80 songs per month",
           "Latest model access",
           "Text & Lyrics to Music",
           "AI Lyrics Generator",
@@ -1156,7 +1155,7 @@
           "Producer AI Generator Starter Package",
           "1000 credits",
           "100 generations",
-          "200 songs",
+          "100 songs",
           "Producer AI Music Generation",
           "Unlimited downloads",
           "Permanent generation history",
@@ -1841,18 +1840,18 @@
     "later": "Maybe later"
   },
   "login_upgrade_offer": {
-    "badge": "Limited-time upgrade offer",
-    "title": "Limited time: 50% off annual music plans",
-    "subtitle": "Upgrade now to unlock premium AI music creation for less.",
+    "badge": "Studio Credits & Downloads",
+    "title": "Unlock full songs & instant MP3 downloads",
+    "subtitle": "Start with a One-Time Credit Pack or save 20% on Annual Pro.",
     "current_balance": "Current balance",
     "credits": "credits",
-    "offer_line": "Save 50% when you choose annual",
+    "offer_line": "One-Time Packs never expire · Cancel subscriptions anytime",
     "body": "Keep turning ideas into complete songs. Get premium music models, faster queues, high-quality downloads, and enough credits for real tracks.",
     "benefit_models": "Premium music models",
     "benefit_priority": "Priority generation",
     "benefit_downloads": "MP3/WAV downloads",
     "benefit_creations": "More songs, fewer limits",
-    "cta": "Claim 50% off now",
+    "cta": "View Plans & Credits",
     "later": "Maybe later"
   },
   "error_page": {

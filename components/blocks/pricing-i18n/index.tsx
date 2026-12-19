@@ -444,7 +444,7 @@ export default function PricingI18n({
   }, [locale, effectiveCountryCode, initialOneTime]);
 
 
-  const songCreditsDivisor = 5;
+  const songCreditsDivisor = 10;
 
   // 计算动态价格对应的积分（按比例，原始版本）
   const calculateCredits = (price: number, interval: 'monthly' | 'yearly' | 'weekly') => {
@@ -1169,17 +1169,17 @@ export default function PricingI18n({
                       key={item.name}
                       type="button"
                       onClick={() => selectGroup(item.name)}
-                      className={`relative flex min-h-12 flex-1 items-center justify-center rounded-full px-2 py-2 text-sm font-semibold transition-colors sm:flex-none sm:px-4 ${
+                      className={`relative flex min-h-12 flex-1 flex-col items-center justify-center gap-0.5 rounded-full px-2 py-1.5 text-xs font-semibold transition-colors sm:flex-none sm:flex-row sm:gap-1.5 sm:px-4 sm:text-sm ${
                         group === item.name
                           ? "bg-[#070706] text-white shadow-sm"
                           : "text-[#b8b0a4] hover:text-[#f4efe7]"
                       }`}
                     >
-                      <span className="min-w-0 break-words text-center leading-tight [overflow-wrap:anywhere] md:shrink-0">
+                      <span className="whitespace-nowrap text-center leading-tight">
                         {item.title}
                       </span>
-                      {item.label && (
-                        <span className="ml-1 inline-flex h-8 w-8 shrink-0 flex-col items-center justify-center rounded-full border border-amber-100/70 bg-gradient-to-r from-[#ff8a00] to-[#ffd166] px-0 py-0 text-[9px] font-black text-stone-950 shadow-[0_0_14px_rgba(255,176,0,0.36)] sm:ml-2 sm:h-auto sm:w-auto sm:flex-row sm:gap-1 sm:px-2 sm:py-0.5 sm:text-xs">
+                      {item.label && item.name !== "monthly" && (
+                        <span className="inline-flex shrink-0 items-center justify-center gap-0.5 whitespace-nowrap rounded-full border border-amber-100/70 bg-gradient-to-r from-[#ff8a00] to-[#ffd166] px-1.5 py-0.5 text-[9px] font-black leading-none text-stone-950 shadow-[0_0_14px_rgba(255,176,0,0.36)] sm:px-2 sm:py-0.5 sm:text-xs">
                           {renderDiscountBadgeContent(item.label)}
                         </span>
                       )}
@@ -1454,7 +1454,7 @@ export default function PricingI18n({
     )}
     <section ref={sectionRef} id="pricing" className="pricing-theme relative overflow-hidden bg-[#0f0e0d] py-3 text-stone-100 md:py-5">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_10%,rgba(245,158,11,0.12),transparent_28%),radial-gradient(circle_at_12%_35%,rgba(89,83,65,0.18),transparent_26%),linear-gradient(180deg,#0f0e0d_0%,#14120f_52%,#0f0e0d_100%)]"></div>
-      <div className="relative z-10 mx-auto w-full px-4 md:px-8 lg:px-12 xl:px-16">
+      <div className="relative z-10 mx-auto w-full px-4 md:px-6 lg:px-8 xl:px-12">
         <div className="relative z-10 mx-auto mb-2.5 max-w-4xl text-center">
           <div className="mb-1.5 inline-flex rounded-full border border-amber-300/35 bg-[#181511] px-3 py-0.5 text-xs font-bold uppercase tracking-[0.16em] text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
             {t("eyebrow")}
@@ -1472,7 +1472,7 @@ export default function PricingI18n({
         {/* 去除廉价虚假倒计时，提升定价可信度（对标 Suno 定价页） */}
         <div className="flex flex-col items-center gap-1.5">
           {groups && groups.length > 0 && (
-            <div className="relative z-10 mx-auto mb-2 flex h-12 max-w-xl items-center overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411]/95 p-1.5 shadow-[0_18px_46px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur md:h-12 md:max-w-3xl">
+            <div className="relative z-10 mx-auto mb-2 flex min-h-12 w-full max-w-xl items-center overflow-hidden rounded-2xl border border-[#3a3327] bg-[#171411]/95 p-1.5 shadow-[0_18px_46px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur md:max-w-3xl">
               {/* 滑动指示器 */}
               <div
                 className="absolute z-0 h-[calc(100%-0.75rem)] rounded-xl border border-amber-300/25 bg-[#070706] transition-all duration-300 ease-out"
@@ -1508,19 +1508,19 @@ export default function PricingI18n({
                       />
                       <Label
                         htmlFor={item.name}
-                        className="relative z-10 flex h-full min-w-0 cursor-pointer items-center justify-center gap-1 px-2 text-[11px] font-black leading-tight text-[#b8b0a4] transition-all duration-200 hover:text-[#f4efe7] peer-data-[state=checked]:text-white sm:text-sm md:gap-2 md:px-4 md:text-sm lg:px-6 lg:text-base"
+                        className="relative z-10 flex h-full min-w-0 cursor-pointer flex-col items-center justify-center gap-0.5 px-1.5 py-1.5 text-[11px] font-black leading-tight text-[#b8b0a4] transition-all duration-200 hover:text-[#f4efe7] peer-data-[state=checked]:text-white sm:flex-row sm:gap-1.5 sm:px-3 sm:text-sm md:gap-2 md:px-4 lg:px-6 lg:text-base"
                         onClick={(e) => {
                           e.preventDefault();
                           selectGroup(item.name);
                         }}
                       >
-                        <span className="min-w-0 break-words text-center leading-tight [overflow-wrap:anywhere] md:shrink-0">
+                        <span className="whitespace-nowrap text-center leading-tight">
                           {item.title}
                         </span>
-                        {item.label && (
+                        {item.label && item.name !== "monthly" && (
                           <Badge
                             variant="outline"
-                            className="ml-1 inline-flex h-8 w-8 shrink-0 flex-col items-center justify-center rounded-full border-amber-100/70 bg-gradient-to-r from-[#ff8a00] to-[#ffd166] px-0 py-0 text-[9px] font-black text-stone-950 shadow-[0_0_14px_rgba(255,176,0,0.36)] md:ml-2 md:h-auto md:w-auto md:flex-row md:gap-1 md:px-2 md:py-0.5 md:text-xs md:leading-5"
+                            className="inline-flex shrink-0 items-center justify-center gap-0.5 whitespace-nowrap rounded-full border-amber-100/70 bg-gradient-to-r from-[#ff8a00] to-[#ffd166] px-1.5 py-0.5 text-[9px] font-black leading-none text-stone-950 shadow-[0_0_14px_rgba(255,176,0,0.36)] sm:px-2 sm:py-0.5 sm:text-xs sm:leading-4"
                           >
                             {renderDiscountBadgeContent(item.label)}
                           </Badge>
@@ -1603,11 +1603,11 @@ export default function PricingI18n({
                       cta.focus({ preventScroll: true });
                     }
                   }}
-                  className={`pricing-card relative w-full rounded-2xl border p-4 transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-[0_24px_58px_rgba(0,0,0,0.48)] md:p-5 ${
+                  className={`pricing-card relative w-full min-w-0 rounded-2xl border p-4 transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-[0_24px_58px_rgba(0,0,0,0.48)] md:p-5 ${
                     !productInfo?.is_free ? "cursor-pointer " : ""
                   }${
                     productInfo?.is_featured
-                      ? "border-amber-300/35 bg-[#171411] shadow-[0_26px_70px_rgba(0,0,0,0.48)] ring-2 ring-amber-300/12 md:scale-[1.03]"
+                      ? "border-amber-300/45 bg-[#171411] shadow-[0_26px_70px_rgba(0,0,0,0.48)] ring-2 ring-amber-300/15"
                       : "border-[#3a3327] bg-[#171411] shadow-[0_18px_45px_rgba(0,0,0,0.34)] hover:border-amber-300/45"
                   } ${group === "one-time" ? "h-full" : "h-full"} ${getMobilePlanOrderClass(index)}`}
                   style={{
@@ -1642,19 +1642,19 @@ export default function PricingI18n({
                       {productInfo?.is_slider && group !== "one-time" ? (
                         <div className="mb-4">
                           {/* Custom Price Label */}
-                          <div className="flex items-center justify-between mb-3">
-                            <span className="text-sm font-bold text-[#b8b0a4]">{t('custom_price_label')}</span>
-                            <div className="flex min-w-0 flex-col items-end">
+                          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
+                            <span className="shrink-0 text-xs font-bold uppercase tracking-wide text-[#b8b0a4]">{t('custom_price_label')}</span>
+                            <div className="flex min-w-0 flex-wrap items-baseline justify-end gap-x-1.5 gap-y-0.5">
                               {originalPriceLabel && (
-                                <span className="mb-0.5 text-sm font-semibold text-[#9f9689] line-through">
+                                <span className="text-xs font-semibold text-[#9f9689] line-through xl:text-sm">
                                   {originalPriceLabel}
                                 </span>
                               )}
-                              <span className={`text-3xl font-black text-[#f4efe7] md:text-4xl`}>
+                              <span className="whitespace-nowrap text-2xl font-black tabular-nums text-[#f4efe7] xl:text-3xl">
                                 ${(customPrice[group] / 100).toFixed(2)}
                               </span>
+                              <span className="shrink-0 whitespace-nowrap text-xs font-bold text-[#b8b0a4] xl:text-sm">{plan.unit}</span>
                             </div>
-                            <span className="text-sm font-bold text-[#b8b0a4]">{plan.unit}</span>
                           </div>
                           
                           {/* Price Slider */}
@@ -1684,48 +1684,46 @@ export default function PricingI18n({
                           </div>
 
                           {/* Credits and Songs Display */}
-                          <div className="grid grid-cols-2 gap-3 rounded-xl border border-amber-300/35 bg-[#080807] p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_14px_34px_rgba(0,0,0,0.28)]">
-                            <div className="text-center">
-                              <div className="text-2xl font-black text-[#fff9ec] md:text-3xl">
+                          <div className="grid grid-cols-2 gap-2.5 rounded-xl border border-amber-300/35 bg-[#080807] p-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_14px_34px_rgba(0,0,0,0.28)]">
+                            <div className="min-w-0 text-center">
+                              <div className="text-xl font-black leading-tight tabular-nums text-[#fff9ec] xl:text-2xl">
                                 {(() => {
                                   const monthlyCredits = calculateCredits(customPrice[group], group as 'monthly' | 'yearly' | 'weekly');
                                   return group === "yearly" ? (monthlyCredits * 12).toLocaleString() : monthlyCredits.toLocaleString();
                                 })()}
                               </div>
-                              <div className="mt-1 text-xs font-black uppercase tracking-wide text-[#ffc44d]">
+                              <div className="mt-1 text-[11px] font-black uppercase tracking-wide text-[#ffc44d]">
                                 {t(group === "monthly" ? 'credits_per_month' : group === "yearly" ? 'credits_per_year' : 'credits_per_week')}
                               </div>
                             </div>
-                            <div className="text-center">
-                              <div className="text-2xl font-black text-[#fff9ec] md:text-3xl">
+                            <div className="min-w-0 text-center">
+                              <div className="text-xl font-black leading-tight tabular-nums text-[#fff9ec] xl:text-2xl">
                                 {(() => {
                                   const monthlyCredits = calculateCredits(customPrice[group], group as 'monthly' | 'yearly' | 'weekly');
-                                  const monthlySongs = Math.round(monthlyCredits / 5); // 除以5实现歌曲数量翻倍（因为10积分现在生成2首歌）
+                                  const monthlySongs = Math.round(monthlyCredits / songCreditsDivisor);
                                   return group === "yearly" ? (monthlySongs * 12).toLocaleString() : monthlySongs.toLocaleString();
                                 })()}
                               </div>
-                              <div className="mt-1 text-xs font-black uppercase tracking-wide text-[#ffc44d]">
+                              <div className="mt-1 text-[11px] font-black uppercase tracking-wide text-[#ffc44d]">
                                 {t(group === "monthly" ? 'songs_per_month' : group === "yearly" ? 'songs_per_year' : 'songs_per_week')}
                               </div>
                             </div>
                           </div>
                         </div>
                       ) : (
-                      <div className={`flex items-end gap-2 mb-2.5 ${group === "one-time" ? "justify-center" : ""}`}>
+                      <div className={`mb-2.5 flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-0.5 ${group === "one-time" ? "justify-center" : ""}`}>
                         {originalPriceLabel && (
-                          <span className="text-lg font-semibold text-slate-400 line-through md:text-xl">
+                          <span className="text-base font-semibold text-slate-400 line-through xl:text-lg">
                             {originalPriceLabel}
                           </span>
                         )}
                         {plan.price && (
-                          <span className={`font-black text-[#f4efe7] ${
-                            group === "one-time" ? "text-3xl md:text-4xl" : "text-3xl md:text-4xl"
-                          }`}>
+                          <span className="whitespace-nowrap text-2xl font-black tabular-nums text-[#f4efe7] xl:text-3xl">
                             {plan.price}
                           </span>
                         )}
                         {plan.unit && (
-                          <span className="block text-sm font-bold text-[#b8b0a4] md:text-base">
+                          <span className="shrink-0 whitespace-nowrap text-xs font-bold text-[#b8b0a4] xl:text-sm">
                             {plan.unit}
                           </span>
                         )}
@@ -1736,8 +1734,8 @@ export default function PricingI18n({
                           {plan.description}
                         </p>
                       )}
-                      {/* 只有非滑块套餐才显示固定积分信息 */}
-                      {productInfo?.credits && !(productInfo?.is_slider && group !== "one-time") ? (
+                      {/* 只有非滑块且非免费套餐才显示固定积分胶囊，避免免费卡片误标 credits/month */}
+                      {productInfo?.credits && !productInfo?.is_free && !(productInfo?.is_slider && group !== "one-time") ? (
                         <div className={`mt-1.5 mb-3 flex flex-wrap gap-2 ${group === "one-time" ? "justify-center" : ""}`}>
                           <span className="inline-flex items-center rounded-full border border-amber-300/50 bg-[#2a2114] px-3 py-1 text-xs font-black text-[#ffc44d] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
                             {group === "yearly" 
@@ -1848,7 +1846,7 @@ export default function PricingI18n({
                             let displayFeature = feature;
                             if (productInfo?.is_slider && group !== "one-time") {
                               const monthlyCredits = calculateCredits(customPrice[group], group as 'monthly' | 'yearly' | 'weekly');
-                              const monthlySongs = Math.round(monthlyCredits / 5); // 除以5实现歌曲数量翻倍
+                              const monthlySongs = Math.round(monthlyCredits / songCreditsDivisor);
                               // 年付需要显示年付总量（月付 × 12）
                               const currentCredits = group === "yearly" ? monthlyCredits * 12 : monthlyCredits;
                               const currentSongs = group === "yearly" ? monthlySongs * 12 : monthlySongs;

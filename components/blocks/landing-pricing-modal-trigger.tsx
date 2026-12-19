@@ -13,6 +13,9 @@ export default function LandingPricingModalTrigger() {
   useEffect(() => {
     if (!user) return;
 
+    // Never full-screen interrupt anonymous guest visitors on landing before they try the studio.
+    if (user.signin_type === "guest") return;
+
     // Paid gating must use is_recharged. Free trial credits can make is_pro true.
     const isPaidUser = Boolean(user.credits?.is_recharged);
     if (isPaidUser) return;

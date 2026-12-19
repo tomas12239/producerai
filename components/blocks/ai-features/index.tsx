@@ -5,27 +5,27 @@ import { useTranslations } from "next-intl";
 
 const featureImages = [
   {
-    src: "https://cdn-o.suno.com/splash-page/highlights/highlight%201.png",
-    alt: "Producer AI AI music generator for YouTube content creators - compose original songs and background music with artificial intelligence",
+    src: "/imgs/highlights/highlight-1.webp",
+    alt: "Producer AI music generator for YouTube content creators - compose original songs and background music with artificial intelligence",
   },
   {
-    src: "https://cdn-o.suno.com/splash-page/highlights/highlight%202.png",
+    src: "/imgs/highlights/highlight-2.webp",
     alt: "Producer AI podcast music maker - generate professional intro, outro and background music for podcasts using AI technology",
   },
   {
-    src: "https://cdn-o.suno.com/splash-page/highlights/highlight%203.png",
-    alt: "Producer AI AI for filmmakers - create custom film scores and cinematic soundtracks powered by artificial intelligence",
+    src: "/imgs/highlights/highlight-3.webp",
+    alt: "Producer AI for filmmakers - create custom film scores and cinematic soundtracks powered by artificial intelligence",
   },
   {
-    src: "https://cdn-o.suno.com/splash-page/highlights/highlight%204.png",
+    src: "/imgs/highlights/highlight-4.webp",
     alt: "Producer AI advertising music tool - produce branded sonic identities and commercial jingles with AI music generation",
   },
   {
-    src: "https://cdn-o.suno.com/splash-page/highlights/highlight%205-v2.png",
-    alt: "Producer AI AI musician assistant - compose and generate original music across all genres with intelligent AI tools",
+    src: "/imgs/highlights/highlight-5.webp",
+    alt: "Producer AI musician assistant - compose and generate original music across all genres with intelligent AI tools",
   },
   {
-    src: "https://cdn-o.suno.com/splash-page/highlights/highlight%206.png",
+    src: "/imgs/highlights/highlight-6.webp",
     alt: "Producer AI brand identity music generator - create signature brand anthems and audio logos with AI music maker",
   },
 ];

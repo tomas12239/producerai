@@ -104,7 +104,7 @@
       "title": "Maak vandaag nog meer nummers",
       "description": "Bouw je muziekbibliotheek verder aan met meer tegoeden. Begin met een betaalbaar abonnement en blijf direct genereren.",
       "plan_name": "Lite Maandelijks",
-      "plan_credits": "Maak maximaal 160 liedjes",
+      "plan_credits": "Maak maximaal 80 liedjes",
       "plan_price": "$9,90",
       "plan_period": "per maand",
       "cta": "Voeg credits toe",
@@ -837,8 +837,7 @@
       {
         "name": "monthly",
         "title": "Maandelijks",
-        "description": "Betaal per gebruik",
-        "label": "Bespaar 30%"
+        "description": "Betaal per gebruik"
       },
       {
         "name": "weekly",
@@ -952,7 +951,7 @@
         ],
         "button_title": "Abonneer u nu",
         "tip": "Bespaar 20% met jaarlijkse betaling",
-        "discount_percent": 20
+        "discount_percent": 0
       },
       {
         "title": "Gratis",
@@ -996,7 +995,7 @@
         "features_title": "Wat is inbegrepen:",
         "features": [
           "3000 tegoeden per maand",
-          "600 liedjes per maand",
+          "300 liedjes per maand",
           "Toegang tot het nieuwste model",
           "Tekst & Songtekst naar muziek met AI",
           "AI-songtekstgenerator",
@@ -1030,7 +1029,7 @@
         "features": [
           "800 tegoeden per maand",
           "80 generaties per maand",
-          "160 nummers per maand",
+          "80 nummers per maand",
           "Toegang tot het nieuwste model",
           "Tekst & Songtekst naar muziek met AI",
           "AI-songtekstgenerator",
@@ -1156,7 +1155,7 @@
           "Producer AI Generator-startpakket",
           "1000 tegoeden",
           "100 generaties",
-          "200 nummers",
+          "100 nummers",
           "Producer AI Muziekgeneratie",
           "Onbeperkte downloads",
           "Permanente generatiegeschiedenis",
@@ -1841,18 +1840,18 @@
     "later": "Misschien later"
   },
   "login_upgrade_offer": {
-    "badge": "Beperkte tijdelijke upgrade-aanbieding",
-    "title": "Beperkte tijd: 50% korting op jaarlijkse muziekabonnementen",
-    "subtitle": "Upgrade nu om premium AI-muziekcreatie voor minder te ontgrendelen.",
+    "badge": "Studio-credits & downloads",
+    "title": "Ontgrendel volledige nummers en directe MP3-downloads",
+    "subtitle": "Start met een eenmalig pakket of bespaar 20% op het jaarlijkse Pro-plan.",
     "current_balance": "Huidige saldo",
     "credits": "tegoeden",
-    "offer_line": "Bespaar 50% als je kiest voor jaarabonnement",
+    "offer_line": "Eenmalige credits verlopen nooit · Abonnement altijd opzegbaar",
     "body": "Blijf ideeën omzetten in complete liedjes. Krijg premium muziekmodellen, snellere wachtrijen, downloads van hoge kwaliteit en genoeg tegoeden voor echte nummers.",
     "benefit_models": "Premium muziekmodellen",
     "benefit_priority": "Prioriteitsgeneratie",
     "benefit_downloads": "MP3/WAV-downloads",
     "benefit_creations": "Meer liedjes, minder beperkingen",
-    "cta": "Verkrijg nu 50% korting",
+    "cta": "Bekijk plannen en credits",
     "later": "Misschien later"
   },
   "error_page": {
