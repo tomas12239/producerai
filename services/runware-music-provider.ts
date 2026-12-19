@@ -29,14 +29,44 @@ function apiUrl() {
   return `${(process.env.RUNWARE_API_BASE_URL || "https://api.runware.ai").replace(/\/$/, "")}/v1`;
 }
 
-function errorResult(taskUUID: string, value: any): RunwareResult {
-  const code = String(value?.code || value?.status || "provider_error");
-  const message = String(value?.message || value?.error || "Runware generation failed");
-  const normalized = `${code} ${message}`.toLowerCase();
-  const terminal = ["400", "401", "402", "403", "422", "invalid", "auth", "balance", "credit", "quota", "copyright", "moderation", "policy", "inappropriate"]
+function errorResult(taskUUID: string, value: any, httpStatus?: number): RunwareResult {
+  const code = String(value?.code || value?.status || (httpStatus ? `http_${httpStatus}` : "provider_error"));
+  const message = String(value?.message || value?.error || (httpStatus ? `Runware HTTP ${httpStatus}` : "Runware generation failed"));
+  const normalized = `${code} ${message} ${httpStatus ?? ""}`.toLowerCase();
+  const terminal = [
+    "400", "401", "402", "403", "422", "invalid", "apikey", "api key", "unauthorized", "forbidden", "unauthenticated",
+    "auth", "balance", "credit", "quota", "copyright", "moderation", "policy", "inappropriate",
+  ].some((needle) => normalized.includes(needle));
+  const policyBlocked = ["copyright", "moderation", "policy", "inappropriate"]
     .some((needle) => normalized.includes(needle));
-  const fallbackable = ["invalidlyrics", "invalidprompt", "invalidsettings", "invalidsteps", "unsupportedlanguage", "unsupported_language"]
-    .some((needle) => normalized.includes(needle));
+  const fallbackable =
+    !policyBlocked &&
+    [
+      "invalidlyrics",
+      "invalidprompt",
+      "invalidsettings",
+      "invalidsteps",
+      "unsupportedlanguage",
+      "unsupported_language",
+      "invalidapikey",
+      "invalid_api_key",
+      "apikey",
+      "api key",
+      "missing_api_key",
+      "unauthorized",
+      "forbidden",
+      "unauthenticated",
+      "insufficientcredits",
+      "insufficient_credits",
+      "insufficientbalance",
+      "balance",
+      "credit",
+      "quota",
+      "401",
+      "402",
+      "403",
+      "auth",
+    ].some((needle) => normalized.includes(needle));
   return { kind: "failed", taskUUID, code, message, retryable: !terminal, fallbackable };
 }
 
@@ -72,6 +102,7 @@ export function normalizeRunwareQueryResponse(
     const failure = errorResult(
       taskUUID,
       payload?.errors?.[0] || { status: httpStatus, message: `Runware HTTP ${httpStatus}` },
+      httpStatus,
     );
     if (failure.kind === "failed" && !failure.retryable) return failure;
     return { kind: "outcome_unknown", taskUUID, message: `Runware query HTTP ${httpStatus}` };
@@ -97,7 +128,7 @@ export async function submitRunwareMusic(input: {
   steps?: number;
 }): Promise<RunwareResult> {
   const key = process.env.RUNWARE_API_KEY;
-  if (!key) return { kind: "failed", taskUUID: input.taskUUID, code: "missing_api_key", message: "RUNWARE_API_KEY is missing", retryable: false };
+  if (!key) return { kind: "failed", taskUUID: input.taskUUID, code: "missing_api_key", message: "RUNWARE_API_KEY is missing", retryable: false, fallbackable: true };
   const configuredDuration = input.durationSeconds ?? Number(process.env.RUNWARE_MUSIC_DURATION_SECONDS || 180);
   const duration = Math.min(300, Math.max(30, Number.isFinite(configuredDuration) ? configuredDuration : 180));
   const settings: Record<string, unknown> = {};
@@ -143,13 +174,13 @@ export async function submitRunwareMusic(input: {
   let payload: any;
   try { payload = await response.json(); } catch { payload = undefined; }
   if (response.status >= 500) return { kind: "outcome_unknown", taskUUID: input.taskUUID, message: `Runware HTTP ${response.status}` };
-  if (!response.ok) return errorResult(input.taskUUID, payload?.errors?.[0] || { status: response.status, message: `Runware HTTP ${response.status}` });
+  if (!response.ok) return errorResult(input.taskUUID, payload?.errors?.[0] || { status: response.status, message: `Runware HTTP ${response.status}` }, response.status);
   return normalizeRunwareResponse(payload, input.taskUUID);
 }
 
 export async function queryRunwareMusic(taskUUID: string): Promise<RunwareResult> {
   const key = process.env.RUNWARE_API_KEY;
-  if (!key) return { kind: "failed", taskUUID, code: "missing_api_key", message: "RUNWARE_API_KEY is missing", retryable: false };
+  if (!key) return { kind: "failed", taskUUID, code: "missing_api_key", message: "RUNWARE_API_KEY is missing", retryable: false, fallbackable: true };
   try {
     const response = await fetch(apiUrl(), {
       method: "POST",

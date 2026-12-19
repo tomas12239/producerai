@@ -8,7 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Shuffle, Sparkles, Loader2, Check, Maximize2, Minimize2, Plus, Trash2, AlertTriangle} from "lucide-react";
+import { Shuffle, Sparkles, Loader2, Check, Maximize2, Minimize2, Plus, Trash2, AlertTriangle, X } from "lucide-react";
 import { detectArtistNames, detectCopyrightedLyrics } from "@/lib/artist-keywords";
 import { getInsufficientCreditsDelayMsForUser, hasInsufficientCredits, runInsufficientCreditsFakeLoading } from "@/lib/insufficient-credits-flow";
 import { toast } from "sonner";
@@ -43,6 +43,7 @@ export function GeneratorForm({
     setGeneratedMusicUrl,
     setGeneratedMusicTitle,
     setGeneratedMusicTracks,
+    generationError,
     setGenerationError,
   } = useMusicGeneration();
 
@@ -54,10 +55,14 @@ export function GeneratorForm({
   const [prompt, setPrompt] = useState(defaultPrompt);
   // The server-rendered textarea is editable before React has attached events.
   // Capture its live value at first mount, before any controlled re-render.
+  const promptTextareaRef = useRef<HTMLTextAreaElement | null>(null);
+  const lyricsTextareaRef = useRef<HTMLTextAreaElement | null>(null);
   const restorePrompt = useCallback((node: HTMLTextAreaElement | null) => {
+    promptTextareaRef.current = node;
     if (node && node.value !== node.defaultValue) setPrompt(node.value.slice(0, 500));
   }, []);
   const restoreLyrics = useCallback((node: HTMLTextAreaElement | null) => {
+    lyricsTextareaRef.current = node;
     if (node && node.value !== node.defaultValue) setLyrics(node.value.slice(0, 5000));
   }, []);
   const [title, setTitle] = useState("");
@@ -206,7 +211,12 @@ export function GeneratorForm({
       messageKey: "generation_error_rate_limited",
       actionKey: "generation_error_rate_limited_action",
     };
-    if (rawError === "provider_auth_error" || rawError === "provider_unavailable") return {
+    if (
+      rawError === "provider_auth_error" ||
+      rawError === "provider_unavailable" ||
+      rawError === "runware_generation_failed" ||
+      rawError === "runware_not_configured"
+    ) return {
       messageKey: "generation_error_service",
       actionKey: "generation_error_service_action",
     };
@@ -262,10 +272,16 @@ export function GeneratorForm({
     setGenerationProgress("");
 
     const { messageKey, actionKey } = categorizeError(errorMessage || "");
+    const messageText = t(`generation_errors.${messageKey}`);
+    const actionText = actionKey ? t(`generation_errors.${actionKey}`) : undefined;
     setGenerationError({
-      message: t(`generation_errors.${messageKey}`),
-      action: actionKey ? t(`generation_errors.${actionKey}`) : undefined,
+      message: messageText,
+      action: actionText,
       creditStatus: options?.creditStatus,
+    });
+    toast.error(<span>{messageText}</span>, {
+      description: actionText ? <span>{actionText}</span> : undefined,
+      duration: 6000,
     });
   };
 
@@ -278,16 +294,26 @@ export function GeneratorForm({
       setGenerationProgress,
       durationMs: getInsufficientCreditsDelayMsForUser(user),
       onComplete: () => {
-        toast.error(<span>{t("api_errors.insufficient_credits")}</span>, {
-          action: {
-            label: "Upgrade",
-            onClick: () =>
-              openPricingModal("insufficient_credits_toast", {
-                reason: "insufficient_credits",
-                tool: "music_generator",
-              }),
+        const openUpgradeFromToast = () =>
+          openPricingModal("insufficient_credits_toast", {
+            reason: "insufficient_credits",
+            tool: "music_generator",
+          });
+        toast.error(
+          <button
+            type="button"
+            onClick={openUpgradeFromToast}
+            className="text-left underline-offset-2 hover:underline"
+          >
+            <span>{t("api_errors.insufficient_credits")}</span>
+          </button>,
+          {
+            action: {
+              label: "Upgrade",
+              onClick: openUpgradeFromToast,
+            },
           },
-        });
+        );
         if (shouldShowLyricsFallbackForUser(user)) {
           setShowLyricsFallbackModal(true);
         } else {
@@ -456,6 +482,8 @@ export function GeneratorForm({
     const trimmedTitle = title.trim();
     if (!isLyricsMode && !trimmedPrompt) {
       toast.error(<span>{t("api_errors.prompt_required")}</span>);
+      promptTextareaRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      promptTextareaRef.current?.focus();
       return;
     }
 
@@ -475,6 +503,8 @@ export function GeneratorForm({
 
     if (isLyricsMode && !instrumental && !trimmedPrompt) {
       toast.error(<span>{t("api_errors.lyrics_required")}</span>);
+      lyricsTextareaRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      lyricsTextareaRef.current?.focus();
       return;
     }
 
@@ -487,13 +517,23 @@ export function GeneratorForm({
     if (!session?.user) {
       const guestRes = await ensureGuestSessionClient("trial");
       if (!guestRes.ok) {
-        toast.error(<span>{guestRes.error || t("api_errors.sign_in_required")}</span>, {
-          action: {
-            label: "Upgrade",
-            onClick: () => openPricingModal("guest_trial_exhausted"),
+        const openGuestUpgrade = () => openPricingModal("guest_trial_exhausted");
+        toast.error(
+          <button
+            type="button"
+            onClick={openGuestUpgrade}
+            className="text-left underline-offset-2 hover:underline"
+          >
+            <span>{guestRes.error || t("api_errors.sign_in_required")}</span>
+          </button>,
+          {
+            action: {
+              label: "Upgrade",
+              onClick: openGuestUpgrade,
+            },
           },
-        });
-        openPricingModal("guest_trial_exhausted");
+        );
+        openGuestUpgrade();
         return;
       }
       if ((guestRes.remainingCredits || 0) < 10) {
@@ -532,6 +572,7 @@ export function GeneratorForm({
       return;
     }
 
+    setGenerationError(null);
     setIsGenerating(true);
     setProgressPercent(6);
     setGenerationProgress(t("generation_progress.progress_preparing"));
@@ -991,6 +1032,28 @@ export function GeneratorForm({
 
           {/* 固定在底部的生成按钮区域（移动端固定吸底，突破父级 overflow 限制，一指触达） */}
           <div className="fixed inset-x-0 bottom-0 z-40 flex-shrink-0 border-t border-[#25301f] bg-[#151411]/95 px-4 pt-3 pb-[max(0.875rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] backdrop-blur-md sm:static sm:-mx-5 sm:-mb-5 sm:px-5 sm:py-4 sm:shadow-none">
+            {generationError && !isGenerating && (
+              <div
+                role="alert"
+                className="mb-2.5 flex items-start gap-2 rounded-xl border border-red-500/35 bg-red-950/75 px-3 py-2 text-xs text-red-100"
+              >
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-red-400" aria-hidden="true" />
+                <div className="min-w-0 flex-1">
+                  <p className="font-semibold leading-snug text-red-100"><span>{generationError.message}</span></p>
+                  {generationError.action && (
+                    <p className="mt-0.5 text-[11px] leading-snug text-red-200/85"><span>{generationError.action}</span></p>
+                  )}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setGenerationError(null)}
+                  aria-label="Dismiss error"
+                  className="rounded-md p-1 text-red-200/75 transition-colors hover:bg-white/10 hover:text-white"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            )}
             <Button
               translate="no"
               className="notranslate h-14 w-full rounded-[12px] bg-gradient-to-r from-[#ff9f0a] via-amber-500 to-orange-500 text-base font-black text-white shadow-[0_16px_34px_rgba(255,159,10,0.28)] transition-all active:scale-[0.98] hover:-translate-y-0.5 hover:bg-[#ffad2e]"

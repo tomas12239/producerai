@@ -29,6 +29,15 @@ function fmt(sec: number) {
   return `${m}:${s}`;
 }
 
+function safeCloseAudioContext(ctx: AudioContext | null | undefined) {
+  if (!ctx || ctx.state === "closed") return;
+  try {
+    void ctx.close().catch(() => {});
+  } catch {
+    // Ignore InvalidStateError when AudioContext is already closing/closed
+  }
+}
+
 export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
   const [fileName, setFileName] = useState("");
   const [audioBuffer, setAudioBuffer] = useState<AudioBuffer | null>(null);
@@ -48,18 +57,22 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
 
   useEffect(() => { exportedRef.current = exportedUrl; }, [exportedUrl]);
   useEffect(() => () => {
-    playSourceRef.current?.stop();
-    void playCtxRef.current?.close();
+    try { playSourceRef.current?.stop(); } catch {}
+    playSourceRef.current = null;
+    safeCloseAudioContext(playCtxRef.current);
+    playCtxRef.current = null;
     if (exportedRef.current) URL.revokeObjectURL(exportedRef.current);
   }, []);
 
   const decodeFile = async (file: File) => {
     setDecoding(true);
+    let ctx: AudioContext | null = null;
     try {
       const arrayBuffer = await file.arrayBuffer();
-      const ctx = new AudioContext();
+      ctx = new AudioContext();
       const decoded = await ctx.decodeAudioData(arrayBuffer.slice(0));
-      await ctx.close();
+      safeCloseAudioContext(ctx);
+      ctx = null;
       setAudioBuffer(decoded);
       setFileName(file.name);
       setPeaks(extractWaveformPeaks(decoded, 96));
@@ -74,6 +87,7 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
     } catch {
       toast.error(<span>Unable to decode this audio file. Try MP3, WAV, M4A, or OGG.</span>);
     } finally {
+      safeCloseAudioContext(ctx);
       setDecoding(false);
     }
   };
@@ -97,8 +111,9 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
     try { playSourceRef.current?.stop(); } catch {}
     playSourceRef.current = null;
     if (playCtxRef.current) {
-      void playCtxRef.current.close();
+      const ctxToClose = playCtxRef.current;
       playCtxRef.current = null;
+      safeCloseAudioContext(ctxToClose);
     }
     setIsPlaying(false);
   };
@@ -115,13 +130,22 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
     src.buffer = trimmed;
     src.connect(ctx.destination);
     src.onended = () => {
+      if (playSourceRef.current === src) playSourceRef.current = null;
+      if (playCtxRef.current === ctx) playCtxRef.current = null;
       setIsPlaying(false);
-      void ctx.close();
+      safeCloseAudioContext(ctx);
     };
     playCtxRef.current = ctx;
     playSourceRef.current = src;
-    src.start(0);
-    setIsPlaying(true);
+    try {
+      src.start(0);
+      setIsPlaying(true);
+    } catch {
+      playSourceRef.current = null;
+      playCtxRef.current = null;
+      safeCloseAudioContext(ctx);
+      setIsPlaying(false);
+    }
   };
 
   const handleExport = () => {

@@ -83,7 +83,26 @@ export function ExtendMusicForm() {
       ],
       durationMs: getInsufficientCreditsDelayMsForUser(user),
       onComplete: () => {
-        toast.error(<span>{tr("api_errors.insufficient_credits", "Insufficient credits")}</span>);
+        const openUpgradeFromToast = () =>
+          openPricingModal("music_extend_insufficient_credits_toast", {
+            reason: "insufficient_credits",
+            tool: "music_extender",
+          });
+        toast.error(
+          <button
+            type="button"
+            onClick={openUpgradeFromToast}
+            className="text-left underline-offset-2 hover:underline"
+          >
+            <span>{tr("api_errors.insufficient_credits", "Insufficient credits")}</span>
+          </button>,
+          {
+            action: {
+              label: "Upgrade",
+              onClick: openUpgradeFromToast,
+            },
+          },
+        );
         if (shouldShowLyricsFallbackForUser(user)) {
           setShowLyricsFallbackModal(true);
         } else {

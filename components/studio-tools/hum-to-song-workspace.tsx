@@ -108,8 +108,14 @@ export function HumToSongWorkspace({ copy }: { copy: HumWorkspaceCopy }) {
           // Convert mic capture cleanly to standard 16-bit PCM WAV so KIE upload-cover accepts 100% of browsers
           const arrayBuf = await rawBlob.arrayBuffer();
           const audioCtx = new AudioContext();
-          const decoded = await audioCtx.decodeAudioData(arrayBuf.slice(0));
-          await audioCtx.close();
+          let decoded: AudioBuffer;
+          try {
+            decoded = await audioCtx.decodeAudioData(arrayBuf.slice(0));
+          } finally {
+            if (audioCtx.state !== "closed") {
+              await audioCtx.close().catch(() => {});
+            }
+          }
           const wavBlob = encodeAudioBufferToWavBlob(decoded);
           const wavFile = new File([wavBlob], `hum-melody-${Date.now()}.wav`, { type: "audio/wav" });
           if (previewRef.current) URL.revokeObjectURL(previewRef.current);

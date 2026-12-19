@@ -26,6 +26,7 @@ import {
 } from "@/lib/pricing-region";
 import { isDownloadGatePricingContext } from "@/lib/music-audio-fallback";
 import {
+  ArrowRight,
   Check,
   ChevronDown,
   CreditCard,
@@ -236,6 +237,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
   const hasUserSelectedRef = useRef(false);
   const stripeRedirectPendingRef = useRef(false);
   const checkoutInFlightRef = useRef(false);
+  const checkoutFooterRef = useRef<HTMLElement | null>(null);
   const effectiveCountryCode = user?.country_code || detectedCountryCode;
 
   useEffect(() => {
@@ -402,6 +404,24 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
     }
   };
 
+  const triggerPrimaryCheckout = () => {
+    if (STRIPE_CHECKOUT_ENABLED) {
+      void handleStripeCheckout();
+      return;
+    }
+    const primaryBtn = checkoutFooterRef.current?.querySelector<HTMLButtonElement>(
+      "button:not(:disabled)",
+    );
+    if (primaryBtn) {
+      primaryBtn.click();
+    } else {
+      checkoutFooterRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+      });
+    }
+  };
+
   if (!selectedProduct) return null;
 
   const selectedTitle =
@@ -417,7 +437,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
       <DialogContent
         overlayClassName="!z-[9999]"
         dir={locale.startsWith("ar") ? "rtl" : "ltr"}
-        className="!z-[10000] bottom-0 top-auto h-[96svh] max-h-[96svh] w-full max-w-[680px] translate-y-0 gap-0 overflow-hidden rounded-b-none rounded-t-[30px] border border-b-0 border-white/15 bg-[#101014] p-0 font-sans text-white shadow-[0_30px_100px_rgba(0,0,0,0.78)] focus:outline-none data-[state=open]:slide-in-from-bottom-6 data-[state=open]:zoom-in-100 [@media(max-height:720px)]:h-[100svh] [@media(max-height:720px)]:max-h-[100svh] [@media(max-height:720px)]:rounded-t-none [&>button]:right-4 [&>button]:top-5 [&>button]:z-30 [&>button]:inline-flex [&>button]:h-11 [&>button]:w-11 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-full [&>button]:bg-white/[0.08] [&>button]:text-white [&>button]:opacity-100"
+        className="!z-[10000] bottom-0 top-auto h-[92dvh] max-h-[92dvh] w-full max-w-[680px] translate-y-0 gap-0 overflow-hidden rounded-b-none rounded-t-[30px] border border-b-0 border-white/15 bg-[#101014] p-0 font-sans text-white shadow-[0_30px_100px_rgba(0,0,0,0.78)] focus:outline-none data-[state=open]:slide-in-from-bottom-6 data-[state=open]:zoom-in-100 [@media(max-height:720px)]:h-[100dvh] [@media(max-height:720px)]:max-h-[100dvh] [@media(max-height:720px)]:rounded-t-none [&>button]:right-4 [&>button]:top-5 [&>button]:z-30 [&>button]:inline-flex [&>button]:h-11 [&>button]:w-11 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-full [&>button]:bg-white/[0.08] [&>button]:text-white [&>button]:opacity-100"
       >
         <div className="relative z-10 flex h-full min-h-0 flex-col overflow-hidden">
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-5 pt-7 min-[390px]:px-5">
@@ -522,49 +542,62 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
               </div>
             </section>
 
-            <section className="mt-3 rounded-[20px] border border-white/12 bg-white/[0.055] p-4 [@media(max-height:720px)]:mt-2 [@media(max-height:720px)]:p-3">
-              <span className="block text-[10px] font-black uppercase tracking-[0.16em] text-zinc-500">
-                {t("selected_plan")}
-              </span>
-              <span className="mt-1 block truncate text-base font-black text-white">
-                {selectedTitle}
-              </span>
-              <div className="mt-3 flex flex-wrap items-end gap-x-2 [@media(max-height:720px)]:mt-2">
-                <span className="text-[34px] font-black leading-none tracking-[-0.04em] text-white" translate="no">
-                  {displayedPrice}
+            <section className="mt-3 [@media(max-height:720px)]:mt-2">
+              <button
+                type="button"
+                disabled={isLoading}
+                onClick={triggerPrimaryCheckout}
+                className="block w-full rounded-[20px] border border-white/12 bg-white/[0.055] p-4 text-start transition-colors hover:border-fuchsia-300/40 hover:bg-white/[0.08] active:scale-[0.99] disabled:opacity-60 [@media(max-height:720px)]:p-3"
+              >
+                <span className="block text-[10px] font-black uppercase tracking-[0.16em] text-zinc-500">
+                  {t("selected_plan")}
                 </span>
-                <span className="text-sm font-bold text-zinc-400">
-                  {activeGroup === "one-time" ? t("once") : t("per_month")}
+                <span className="mt-1 block truncate text-base font-black text-white">
+                  {selectedTitle}
                 </span>
-              </div>
-              <span className="mt-1.5 block text-xs font-bold text-zinc-400">
-                {t(
-                  activeGroup === "monthly"
-                    ? "charged_monthly"
-                    : activeGroup === "yearly"
-                      ? "charged_yearly"
-                      : "charged_once",
-                  { amount: actualCharge },
-                )}
-              </span>
+                <div className="mt-3 flex flex-wrap items-end gap-x-2 [@media(max-height:720px)]:mt-2">
+                  <span className="text-[34px] font-black leading-none tracking-[-0.04em] text-white" translate="no">
+                    {displayedPrice}
+                  </span>
+                  <span className="text-sm font-bold text-zinc-400">
+                    {activeGroup === "one-time" ? t("once") : t("per_month")}
+                  </span>
+                </div>
+                <span className="mt-1.5 block text-xs font-bold text-zinc-400">
+                  {t(
+                    activeGroup === "monthly"
+                      ? "charged_monthly"
+                      : activeGroup === "yearly"
+                        ? "charged_yearly"
+                        : "charged_once",
+                    { amount: actualCharge },
+                  )}
+                </span>
+              </button>
             </section>
 
-            <div className="mt-3 flex items-center gap-3 rounded-2xl border border-fuchsia-300/15 bg-fuchsia-400/[0.08] px-3 py-3">
+            <button
+              type="button"
+              disabled={isLoading}
+              onClick={triggerPrimaryCheckout}
+              className="mt-3 flex w-full items-center gap-3 rounded-2xl border border-fuchsia-300/25 bg-fuchsia-400/[0.10] px-3 py-3 text-start transition-colors hover:border-fuchsia-300/50 hover:bg-fuchsia-400/[0.16] active:scale-[0.99] disabled:opacity-60"
+            >
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/[0.08] text-fuchsia-200">
                 <Gem className="h-5 w-5" />
               </span>
-              <div>
-                <span className="block text-[10px] font-bold uppercase tracking-wide text-zinc-500 [@media(max-height:720px)]:hidden">
+              <div className="min-w-0 flex-1">
+                <span className="block text-[10px] font-bold uppercase tracking-wide text-zinc-400 [@media(max-height:720px)]:hidden">
                   {t("credits_label")}
                 </span>
                 <span className="text-sm font-black text-white" translate="no">
                   {selectedProduct.credits.toLocaleString(locale)}
                 </span>
-                <span className="ms-1 text-xs font-bold text-zinc-400">
+                <span className="ms-1 text-xs font-bold text-zinc-300">
                   {t("credits", { credits: "" }).trim()}
                 </span>
               </div>
-            </div>
+              <ArrowRight className="h-4 w-4 shrink-0 text-fuchsia-200/80" aria-hidden="true" />
+            </button>
 
             {(STRIPE_CHECKOUT_ENABLED || PAYPAL_CHECKOUT_ENABLED) && (
               <section className="mt-4">
@@ -657,7 +690,10 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
           </div>
 
           {(STRIPE_CHECKOUT_ENABLED || WAFFO_CHECKOUT_ENABLED) && (
-            <footer className="shrink-0 border-t border-white/10 bg-[#101014]/95 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 shadow-[0_-16px_40px_rgba(0,0,0,0.46)] backdrop-blur-xl min-[390px]:px-5">
+            <footer
+              ref={checkoutFooterRef}
+              className="shrink-0 border-t border-white/10 bg-[#101014]/95 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 shadow-[0_-16px_40px_rgba(0,0,0,0.46)] backdrop-blur-xl min-[390px]:px-5"
+            >
               {STRIPE_CHECKOUT_ENABLED ? (
                 <>
                   <Button

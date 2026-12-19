@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { Card, CardContent } from "@/components/ui/card";
-import { Play, Pause, SkipBack, SkipForward, Repeat, Volume2, VolumeX, X } from "lucide-react";
+import { Loader2, Play, Pause, SkipBack, SkipForward, Repeat, Volume2, VolumeX, X } from "lucide-react";
 import Image from "next/image";
 import { useMusicGeneration } from "@/contexts/music-generation-context";
 import { GenerationProgress } from "./generation-progress";
@@ -49,6 +49,7 @@ export function SampleWorks() {
   const commonT = useTranslations("common");
   const { isGenerating, generatedMusicUrl, generatedMusicTracks } = useMusicGeneration();
   const [playingId, setPlayingId] = useState<number | null>(null);
+  const [loadingId, setLoadingId] = useState<number | null>(null);
   const [currentTime, setCurrentTime] = useState(0);
   const [volume, setVolume] = useState(1);
   const [showVolumeSlider, setShowVolumeSlider] = useState(false);
@@ -70,10 +71,13 @@ export function SampleWorks() {
       if (playingId === workId) {
         audio.pause();
         setPlayingId(null);
+        setLoadingId(null);
       } else {
         setPlayingId(workId);
+        setLoadingId(audio.readyState < 3 ? workId : null);
         void Promise.resolve(audio.play()).catch(() => {
           setPlayingId((current) => (current === workId ? null : current));
+          setLoadingId((current) => (current === workId ? null : current));
         });
       }
     }
@@ -101,6 +105,7 @@ export function SampleWorks() {
         audio.currentTime = 0;
       }
       setPlayingId(null);
+      setLoadingId(null);
     }
   };
 
@@ -180,7 +185,17 @@ export function SampleWorks() {
                     ref={(el) => { audioRefs.current[work.id] = el; }}
                     src={versionStaticAudio(work.audio)}
                     preload="none"
-                    onEnded={() => setPlayingId(null)}
+                    onCanPlay={() => setLoadingId((cur) => (cur === work.id ? null : cur))}
+                    onPlaying={() => setLoadingId((cur) => (cur === work.id ? null : cur))}
+                    onWaiting={() => { if (playingId === work.id) setLoadingId(work.id); }}
+                    onError={() => {
+                      setLoadingId((cur) => (cur === work.id ? null : cur));
+                      setPlayingId((cur) => (cur === work.id ? null : cur));
+                    }}
+                    onEnded={() => {
+                      setPlayingId(null);
+                      setLoadingId(null);
+                    }}
                     onTimeUpdate={(e) => {
                       if (playingId === work.id) {
                         setCurrentTime((e.target as HTMLAudioElement).currentTime);
@@ -189,10 +204,10 @@ export function SampleWorks() {
                   />
 
                 {/* 渐变遮罩 - 底部 */}
-                <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
 
                 {/* 作品信息 - 叠加在图片底部 */}
-                <div className="absolute bottom-0 left-0 right-0 p-4 z-10">
+                <div className="pointer-events-none absolute bottom-0 left-0 right-0 p-4 z-10">
                   <div className="mb-1 truncate text-xl font-black text-white">
                     {work.title}
                   </div>
@@ -216,7 +231,9 @@ export function SampleWorks() {
                         : "border-white/35 bg-black/60 text-white group-hover:border-[#ff9f0a] group-hover:bg-[#ff9f0a] group-hover:text-stone-950"
                     }`}
                   >
-                    {playingId === work.id ? (
+                    {loadingId === work.id ? (
+                      <Loader2 className="h-6 w-6 animate-spin" />
+                    ) : playingId === work.id ? (
                       <Pause className="h-6 w-6" fill="currentColor" />
                     ) : (
                       <Play className="ml-0.5 h-6 w-6" fill="currentColor" />

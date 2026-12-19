@@ -5,7 +5,8 @@ import { MusicGeneration, MusicTrack } from "@/types/music-generation";
 import { useLocale, useTranslations } from "next-intl";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import { Download, Lock, Play, Pause, Music } from "lucide-react";
+import { Download, Lock, Play, Pause, Music, RotateCcw } from "lucide-react";
+import { Link } from "@/i18n/routing";
 import { useState, useRef } from "react";
 import { downloadRemoteMedia } from "@/lib/client-media-download";
 import { canDownloadGeneratedMusic } from "@/lib/music-download-gate";
@@ -263,8 +264,17 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
                   onPlaybackResult={(ok) => recordTaskPlayback(generation.uuid, ok)}
                 />
               ) : (
-                <div className="rounded-lg border border-white/10 bg-black/30 py-4 text-stone-400 text-center">
-                  <p className="text-xs">{t("no_audio")}</p>
+                <div className="rounded-lg border border-white/10 bg-black/30 px-3 py-4 text-stone-300 text-center space-y-2.5">
+                  <p className="text-xs text-stone-400"><span>{t("no_audio")}</span></p>
+                  {generation.status === "failed" && (
+                    <Link
+                      href="/"
+                      className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#ff9f0a] px-3.5 py-2 text-xs font-bold text-stone-950 transition-colors hover:bg-[#ffb22d]"
+                    >
+                      <RotateCcw className="h-3.5 w-3.5" />
+                      <span>{t.has("try_again") ? t("try_again") : "Generate Again"}</span>
+                    </Link>
+                  )}
                 </div>
               )}
             </div>
@@ -276,23 +286,25 @@ export default function MultiMusicCard({ generation }: MultiMusicCardProps) {
               </p>
             )}
 
-            {/* 下载按钮 */}
-            <Button
-              onClick={() => handleDownload(track)}
-              disabled={!track.audio_url || generation.status !== 'completed'}
-              variant="outline"
-              className="w-full"
-              size="sm"
-            >
-              {canDownload ? <Download className="w-3 h-3 mr-1.5" /> : <Lock className="w-3 h-3 mr-1.5" />}
-          <span className="text-xs">
-            {t("download_named", {
-              title: track.title
-                ? track.title.substring(0, 15)
-                : t("track_number", { number: index + 1 }),
-            })}
-          </span>
-            </Button>
+            {/* 下载按钮（失败无音频时避免死点击禁用按钮） */}
+            {track.audio_url || generation.status !== "failed" ? (
+              <Button
+                onClick={() => handleDownload(track)}
+                disabled={!track.audio_url || generation.status !== 'completed'}
+                variant="outline"
+                className="w-full"
+                size="sm"
+              >
+                {canDownload ? <Download className="w-3 h-3 mr-1.5" /> : <Lock className="w-3 h-3 mr-1.5" />}
+                <span className="text-xs">
+                  {t("download_named", {
+                    title: track.title
+                      ? track.title.substring(0, 15)
+                      : t("track_number", { number: index + 1 }),
+                  })}
+                </span>
+              </Button>
+            ) : null}
             {generation.status === "completed" && track.audio_url && (
               <StudioHandoffBar
                 audioUrl={track.audio_url}

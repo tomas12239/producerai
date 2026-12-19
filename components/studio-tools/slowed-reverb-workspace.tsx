@@ -50,8 +50,14 @@ export function SlowedReverbWorkspace({ copy }: { copy: SlowedReverbCopy }) {
     try {
       const ab = await file.arrayBuffer();
       const ctx = new AudioContext();
-      const decoded = await ctx.decodeAudioData(ab.slice(0));
-      await ctx.close();
+      let decoded: AudioBuffer;
+      try {
+        decoded = await ctx.decodeAudioData(ab.slice(0));
+      } finally {
+        if (ctx.state !== "closed") {
+          await ctx.close().catch(() => {});
+        }
+      }
       setSourceBuffer(decoded);
       setFileName(file.name);
       if (outputRef.current) {

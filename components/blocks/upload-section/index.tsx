@@ -139,7 +139,26 @@ export default function UploadSection() {
       setGenerationProgress,
       durationMs: getInsufficientCreditsDelayMsForUser(user),
       onComplete: () => {
-        toast.error(<span>{t("upload.paywall_title")}</span>);
+        const openUpgradeFromToast = () =>
+          openPricingModal("image_generator_insufficient_credits_toast", {
+            reason: "insufficient_credits",
+            tool: "image_generator",
+          });
+        toast.error(
+          <button
+            type="button"
+            onClick={openUpgradeFromToast}
+            className="text-left underline-offset-2 hover:underline"
+          >
+            <span>{t("upload.paywall_title")}</span>
+          </button>,
+          {
+            action: {
+              label: "Upgrade",
+              onClick: openUpgradeFromToast,
+            },
+          },
+        );
         openPricingModal("image_generator_insufficient_credits", {
           reason: "insufficient_credits",
           tool: "image_generator",

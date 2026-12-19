@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import { Heart, Play, Pause, SkipBack, SkipForward, Repeat, Volume2, VolumeX, X } from "lucide-react";
+import { Heart, Loader2, Play, Pause, SkipBack, SkipForward, Repeat, Volume2, VolumeX, X } from "lucide-react";
 import { useScrollAnimation } from "@/components/hooks/useScrollAnimation";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
@@ -24,6 +24,8 @@ export default function MusicGallery() {
   const t = useTranslations('music_gallery');
   const commonT = useTranslations("common");
   const [playingId, setPlayingId] = useState<string | null>(null);
+  const [loadingId, setLoadingId] = useState<string | null>(null);
+  const [likedIds, setLikedIds] = useState<string[]>([]);
   const [currentTime, setCurrentTime] = useState(0);
   const [volume, setVolume] = useState(1);
   const [showVolumeSlider, setShowVolumeSlider] = useState(false);
@@ -46,6 +48,14 @@ export default function MusicGallery() {
     { id: "12", title: "Limitless Horizons", artist: "Producer AI", duration: "4:18", plays: 19800, likes: 1340, tags: ["inspirational", "motivation"], image: "/imgs/music/12.jpeg", audio: "/audio/music-gallery/12.mp3" },
   ];
 
+  const toggleLike = (trackId: string) => {
+    setLikedIds((prev) =>
+      prev.includes(trackId)
+        ? prev.filter((id) => id !== trackId)
+        : [...prev, trackId]
+    );
+  };
+
   const togglePlay = (trackId: string) => {
     const audio = audioRefs.current[trackId];
     if (playingId && playingId !== trackId) {
@@ -53,11 +63,16 @@ export default function MusicGallery() {
       if (currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; }
     }
     if (audio) {
-      if (playingId === trackId) { audio.pause(); setPlayingId(null); }
-      else {
+      if (playingId === trackId) {
+        audio.pause();
+        setPlayingId(null);
+        setLoadingId(null);
+      } else {
         setPlayingId(trackId);
+        setLoadingId(audio.readyState < 3 ? trackId : null);
         void Promise.resolve(audio.play()).catch(() => {
           setPlayingId((current) => (current === trackId ? null : current));
+          setLoadingId((current) => (current === trackId ? null : current));
         });
       }
     }
@@ -80,6 +95,7 @@ export default function MusicGallery() {
       const audio = audioRefs.current[playingId];
       if (audio) { audio.pause(); audio.currentTime = 0; }
       setPlayingId(null);
+      setLoadingId(null);
     }
   };
 
@@ -126,7 +142,11 @@ export default function MusicGallery() {
 
           {/* Music cards grid — compact */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-3 sm:gap-4">
-            {tracks.map((track, index) => (
+            {tracks.map((track, index) => {
+              const isLiked = likedIds.includes(track.id);
+              const isPlaying = playingId === track.id;
+              const isBuffering = loadingId === track.id;
+              return (
               <div
                 key={track.id}
                 className={`group relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-teal-300 hover:shadow-[0_18px_45px_rgba(15,23,42,0.10)] ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -149,44 +169,76 @@ export default function MusicGallery() {
                     ref={(el) => { audioRefs.current[track.id] = el; }}
                     src={versionStaticAudio(track.audio)}
                     preload="none"
-                    onEnded={() => setPlayingId(null)}
+                    onCanPlay={() => setLoadingId((cur) => (cur === track.id ? null : cur))}
+                    onPlaying={() => setLoadingId((cur) => (cur === track.id ? null : cur))}
+                    onWaiting={() => { if (playingId === track.id) setLoadingId(track.id); }}
+                    onError={() => {
+                      setLoadingId((cur) => (cur === track.id ? null : cur));
+                      setPlayingId((cur) => (cur === track.id ? null : cur));
+                    }}
+                    onEnded={() => {
+                      setPlayingId(null);
+                      setLoadingId(null);
+                    }}
                     onTimeUpdate={(e) => {
                       if (playingId === track.id) setCurrentTime((e.target as HTMLAudioElement).currentTime);
                     }}
                   />
 
-                  {/* Hover play overlay */}
+                  {/* Play overlay — visible on mobile & playing state so mobile users never dead-click */}
                   <button
+                    type="button"
+                    aria-label={isPlaying ? `Pause ${track.title}` : `Play ${track.title}`}
                     onClick={(e) => { e.stopPropagation(); togglePlay(track.id); }}
-                    className="absolute inset-0 z-10 flex items-center justify-center bg-slate-950/35 opacity-0 transition-opacity group-hover:opacity-100"
+                    className={`absolute inset-0 z-10 flex items-center justify-center bg-slate-950/25 transition-opacity ${
+                      isPlaying || isBuffering
+                        ? "opacity-100 bg-slate-950/40"
+                        : "opacity-100 md:opacity-0 md:group-hover:opacity-100"
+                    }`}
                   >
-                    {playingId === track.id ? (
-                      <Pause className="h-8 w-8 text-white" />
-                    ) : (
-                      <Play className="ml-1 h-8 w-8 text-white" />
-                    )}
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-950/75 text-white shadow-lg backdrop-blur-sm">
+                      {isBuffering ? (
+                        <Loader2 className="h-5 w-5 animate-spin" />
+                      ) : isPlaying ? (
+                        <Pause className="h-5 w-5" />
+                      ) : (
+                        <Play className="ml-0.5 h-5 w-5" />
+                      )}
+                    </span>
                   </button>
 
                   {/* Duration badge */}
-                  <div className="absolute bottom-2 right-2 z-20 rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-bold text-slate-950 shadow-sm backdrop-blur">
+                  <div className="pointer-events-none absolute bottom-2 right-2 z-20 rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-bold text-slate-950 shadow-sm backdrop-blur">
                     {track.duration}
                   </div>
                 </div>
 
                 {/* Info */}
                 <div className="space-y-1 p-3">
-                  <h3 className="truncate text-sm font-bold leading-tight text-slate-950">
-                    {track.title}
-                  </h3>
-                  <p className="truncate text-[11px] font-medium text-slate-500">
-                    {track.artist}
-                  </p>
+                  <button
+                    type="button"
+                    onClick={() => togglePlay(track.id)}
+                    className="block w-full text-left"
+                  >
+                    <h3 className="truncate text-sm font-bold leading-tight text-slate-950 hover:text-teal-700">
+                      {track.title}
+                    </h3>
+                    <p className="truncate text-[11px] font-medium text-slate-500">
+                      {track.artist}
+                    </p>
+                  </button>
                   <div className="flex items-center gap-2 text-[10px] font-semibold text-slate-400">
                     <span>{formatNumber(track.plays)}</span>
                     <span>·</span>
-                    <span>{formatNumber(track.likes)}</span>
-                    <button className="ml-auto rounded-full p-0.5 transition-colors hover:text-teal-600" aria-label={commonT("view")}>
-                      <Heart className="w-3 h-3" />
+                    <span>{formatNumber(track.likes + (isLiked ? 1 : 0))}</span>
+                    <button
+                      type="button"
+                      onClick={(e) => { e.stopPropagation(); toggleLike(track.id); }}
+                      aria-pressed={isLiked}
+                      aria-label={`Like ${track.title}`}
+                      className={`ml-auto rounded-full p-1 transition-colors ${isLiked ? "text-rose-500" : "hover:text-teal-600"}`}
+                    >
+                      <Heart className={`w-3.5 h-3.5 ${isLiked ? "fill-current" : ""}`} />
                     </button>
                   </div>
                   {/* Tags */}
@@ -199,7 +251,8 @@ export default function MusicGallery() {
                   </div>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

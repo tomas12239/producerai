@@ -42,8 +42,14 @@ export function KeyBpmFinderWorkspace({ copy }: { copy: KeyBpmCopy }) {
       try {
         const buf = await file.arrayBuffer();
         const ctx = new AudioContext();
-        const decoded = await ctx.decodeAudioData(buf.slice(0));
-        await ctx.close();
+        let decoded: AudioBuffer;
+        try {
+          decoded = await ctx.decodeAudioData(buf.slice(0));
+        } finally {
+          if (ctx.state !== "closed") {
+            await ctx.close().catch(() => {});
+          }
+        }
         // Mix to mono Float32Array
         const mono = new Float32Array(decoded.length);
         const channels = decoded.numberOfChannels;
