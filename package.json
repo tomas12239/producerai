@@ -18,7 +18,7 @@
     "cf:upload": "pnpm worker:build && opennextjs-cloudflare upload",
     "cf:typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "deploy": "chmod +x scripts/deploy-cloudflare.sh && ./scripts/deploy-cloudflare.sh",
-    "worker:build": "cross-env BUILD_FOR_WORKER=1 next build && node scripts/clean-dot-underscore.js .next && opennextjs-cloudflare build --skipBuild --dangerouslyUseUnsupportedNextVersion",
+    "worker:build": "node scripts/build-worker-prod.mjs",
     "worker:deploy": "pnpm worker:build && opennextjs-cloudflare deploy",
     "worker:preview": "pnpm worker:build && opennextjs-cloudflare preview",
     "docker:build": "docker build -f Dockerfile -t shipany-template-one:latest .",

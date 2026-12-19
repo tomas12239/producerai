@@ -145,3 +145,65 @@ test("Strategy whitelist: 15s pre-generation start delay remains untouched", () 
   const countryStrategy = readRepoFile("lib/country-strategy.ts");
   assert.match(countryStrategy, /const MUSIC_GENERATION_START_DELAY_MS\s*=\s*15\s*\*\s*1000\s*;/);
 });
+
+test("Cloud build guard: wrangler [env.production.vars] injects NEXT_PUBLIC_* and blocks localhost/ngrok", async () => {
+  const os = await import("node:os");
+  const { parseWranglerProdVars, extractCompileTimeProdEnv, scanOpenNextArtifacts } = await import(
+    "../scripts/build-worker-prod.mjs"
+  );
+  const prodVars = parseWranglerProdVars(readRepoFile("wrangler.toml"));
+  const compileEnv = extractCompileTimeProdEnv(prodVars);
+  assert.equal(compileEnv.NEXT_PUBLIC_WEB_URL, "https://www.producerai.art");
+  assert.equal(compileEnv.NEXT_PUBLIC_MICROSOFT_ANALYTICS_ID, "x7nszeqo6q");
+  assert.equal(compileEnv.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED, "true");
+  assert.equal(compileEnv.NEXT_PUBLIC_USE_PRICING_MODAL, "true");
+  assert.equal(compileEnv.NEXT_PUBLIC_PAYPAL_ENABLED, "false");
+  assert.equal(compileEnv.NEXT_PUBLIC_ANYWAY_ENABLED, "false");
+  assert.throws(() =>
+    extractCompileTimeProdEnv({ NEXT_PUBLIC_WEB_URL: "http://localhost:3000" }),
+  );
+  assert.throws(() =>
+    extractCompileTimeProdEnv({ NEXT_PUBLIC_WEB_URL: "https://abc.ngrok-free.app" }),
+  );
+
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), "cf-build-guard-"));
+  try {
+    fs.mkdirSync(path.join(tmpRoot, ".open-next", "assets"), { recursive: true });
+    fs.mkdirSync(path.join(tmpRoot, ".open-next", "server-functions", "default", "node_modules", "next"), {
+      recursive: true,
+    });
+    fs.writeFileSync(
+      path.join(tmpRoot, ".open-next", "server-functions", "default", "node_modules", "next", "dev.js"),
+      'const devUrl = "http://127.0.0.1:9229/json/list";',
+    );
+    fs.writeFileSync(
+      path.join(tmpRoot, ".open-next", "worker.js"),
+      [
+        'const u="https://www.producerai.art";',
+        'const authFallback=new URL("http://localhost:3000/api/auth");',
+        'const doc={curl_example:"curl -H \'CF-IPCountry: CN\' http://localhost:3000/api/test-country"};',
+        'const isLocal=["localhost","127.0.0.1"].includes(host);',
+        't4.host="localhost:3000",t4.protocol="http";',
+      ].join("\n"),
+    );
+    assert.equal(scanOpenNextArtifacts(tmpRoot).scannedFiles, 1);
+
+    for (const leaked of [
+      'const base="http://localhost:3000";',
+      'const base="http://127.0.0.1:3000/api/webhook";',
+      'const hook="https://demo.ngrok-free.app/api/kie-webhook";',
+    ]) {
+      fs.writeFileSync(path.join(tmpRoot, ".open-next", "bad.js"), leaked);
+      assert.throws(() => scanOpenNextArtifacts(tmpRoot), `expected throw for ${leaked}`);
+      fs.rmSync(path.join(tmpRoot, ".open-next", "bad.js"));
+    }
+
+    fs.writeFileSync(
+      path.join(tmpRoot, ".open-next", "assets", "._indexnow-key.txt"),
+      "junk",
+    );
+    assert.throws(() => scanOpenNextArtifacts(tmpRoot));
+  } finally {
+    fs.rmSync(tmpRoot, { recursive: true, force: true });
+  }
+});
