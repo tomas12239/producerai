@@ -117,6 +117,9 @@ export function TopNav() {
               <Link href={"/image-to-music" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Image to Music</span></Link>
               <Link href={"/tools/ai-trap-beat-generator" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Trap Beat Generator</span></Link>
               <Link href={"/tools/ai-hip-hop-beat-generator" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Hip Hop Beat Generator</span></Link>
+              <Link href={"/tools/ai-drill-beat-generator" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Drill Beat Generator</span></Link>
+              <Link href={"/tools/ai-afrobeat-generator" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Afrobeat Generator</span></Link>
+              <Link href={"/tools/ai-reggaeton-beat-generator" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Reggaeton Beat Generator</span></Link>
               <Link href={"/tools/producer-tag-generator" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>Producer Tag Generator</span></Link>
               <p className="mt-2 px-3 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><span>Edit &amp; Remix</span></p>
               <Link href={"/ai-music-extender" as any} className="rounded-md px-3 py-1.5 text-sm font-semibold hover:bg-accent"><span>AI Music Extender</span></Link>

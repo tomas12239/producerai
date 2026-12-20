@@ -1,0 +1,101 @@
+{
+  "ai-drill-beat-generator": {
+    "core": [
+      "ai drill beat generator",
+      "ai drill beat maker",
+      "ai drill music generator"
+    ],
+    "secondary": [
+      "drill beat maker online",
+      "drill beat maker free",
+      "drill beat maker ai",
+      "uk drill beat instrumental",
+      "ai drill song generator",
+      "ai drill music maker",
+      "drill music maker",
+      "drill beat online"
+    ],
+    "scene": [
+      "uk drill cyphers",
+      "ny drill sessions",
+      "sliding 808 glides",
+      "drill vocal sketches",
+      "grime freestyle warmups",
+      "street mixtape intros"
+    ],
+    "longtail": [
+      "drill beat maker online free",
+      "ai drill music generator free",
+      "uk drill beat free",
+      "how to make a drill beat",
+      "drill beat prompt",
+      "uk drill beat instrumental mp3"
+    ]
+  },
+  "ai-afrobeat-generator": {
+    "core": [
+      "ai afrobeat generator",
+      "ai afrobeat music generator",
+      "afrobeat beat maker"
+    ],
+    "secondary": [
+      "ai afrobeat maker",
+      "ai afrobeat song generator",
+      "afrobeat music generator",
+      "afrobeat music maker",
+      "afrobeat instrumental",
+      "afrobeat drum pattern",
+      "amapiano afrobeat instrumental",
+      "afrobeats beat maker"
+    ],
+    "scene": [
+      "lagos afropop hooks",
+      "log drum percussion",
+      "summer dance reels",
+      "afrobeats vocal sessions",
+      "dj remix warmups",
+      "bandlab beat sketches"
+    ],
+    "longtail": [
+      "afrobeat ai music generator free",
+      "free afrobeat music generator",
+      "how to make afrobeat drums",
+      "how to make afrobeat instrumental",
+      "afrobeat instrumental beat",
+      "afrobeat song maker"
+    ]
+  },
+  "ai-reggaeton-beat-generator": {
+    "core": [
+      "ai reggaeton beat generator",
+      "reggaeton beat maker",
+      "ai reggaeton music generator"
+    ],
+    "secondary": [
+      "reggaeton beat maker online",
+      "reggaeton beat maker free",
+      "reggaeton music maker",
+      "reggaeton song generator",
+      "reggaeton instrumental beats",
+      "dembow beat maker",
+      "dembow rhythm pattern",
+      "latin beat maker"
+    ],
+    "scene": [
+      "perreo club hooks",
+      "latin urban tracks",
+      "spanish vocal topline",
+      "reggaeton dj transitions",
+      "summer festival intros",
+      "dancehall fusion loops"
+    ],
+    "longtail": [
+      "how to make a reggaeton beat",
+      "free reggaeton instrumental",
+      "reggaeton perreo beat",
+      "reggaeton instrumental mp3",
+      "reggaeton beat making",
+      "perreo type beat"
+    ]
+  }
+}

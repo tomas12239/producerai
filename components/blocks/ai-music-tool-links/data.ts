@@ -14,6 +14,45 @@ export type MusicToolCard = {
 
 export const AI_MUSIC_TOOL_CARDS: MusicToolCard[] = [
   {
+    "key": "ai_drill_beat_generator",
+    "slug": "ai-drill-beat-generator",
+    "title": "AI Drill Beat Generator",
+    "href": "/tools/ai-drill-beat-generator",
+    "category": "generators",
+    "description": "Craft UK and NY drill instrumentals with octave-sliding 808 glides, beat-four counter-snares, and dark minor pianos.",
+    "labelKey": "card_label",
+    "logoSrc": "",
+    "accent": "#f43f5e",
+    "surface": "#f43f5e24",
+    "edge": "#f43f5e44"
+  },
+  {
+    "key": "ai_afrobeat_generator",
+    "slug": "ai-afrobeat-generator",
+    "title": "AI Afrobeat Generator",
+    "href": "/tools/ai-afrobeat-generator",
+    "category": "generators",
+    "description": "Produce warm Lagos Afropop bounce, 16th cabasa shaker grooves, and woody Amapiano log-drum instrumentals online.",
+    "labelKey": "card_label",
+    "logoSrc": "",
+    "accent": "#10b981",
+    "surface": "#10b98124",
+    "edge": "#10b98144"
+  },
+  {
+    "key": "ai_reggaeton_beat_generator",
+    "slug": "ai-reggaeton-beat-generator",
+    "title": "AI Reggaeton Beat Generator",
+    "href": "/tools/ai-reggaeton-beat-generator",
+    "category": "generators",
+    "description": "Generate punchy 3+3+2 dembow rhythms, perreo club grooves, and melodic Latin urban instrumentals with two takes per run.",
+    "labelKey": "card_label",
+    "logoSrc": "",
+    "accent": "#c084fc",
+    "surface": "#c084fc24",
+    "edge": "#c084fc44"
+  },
+  {
     "key": "ai_trap_beat_generator",
     "slug": "ai-trap-beat-generator",
     "title": "AI Trap Beat Generator",

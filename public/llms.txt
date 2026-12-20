@@ -18,6 +18,9 @@
 - [AI Producer Tag Generator](https://www.producerai.art/tools/producer-tag-generator): Studio for custom vocal beat tags and DJ drops.
 - [AI Trap Beat Generator](https://www.producerai.art/tools/ai-trap-beat-generator): Generator for 128–162 BPM trap and drill beats.
 - [AI Hip Hop Beat Generator](https://www.producerai.art/tools/ai-hip-hop-beat-generator): Generator for 84–128 BPM boom-bap and rap beats.
+- [AI Drill Beat Generator](https://www.producerai.art/tools/ai-drill-beat-generator): Studio for 138–150 BPM UK & NY drill instrumentals with sliding 808 glides and beat-four counter-snares.
+- [AI Afrobeat Generator](https://www.producerai.art/tools/ai-afrobeat-generator): Studio for 100–116 BPM Lagos Afropop, shaker grooves, highlife guitar plucks, and Amapiano log-drum beats.
+- [AI Reggaeton Beat Generator](https://www.producerai.art/tools/ai-reggaeton-beat-generator): Studio for 88–104 BPM 3+3+2 dembow rhythms, perreo club grooves, and melodic Latin urban instrumentals.
 - [AI Lyrics Generator](https://www.producerai.art/tools/ai-lyrics-generator): Lyric writer for verses, hooks, and bridges.
 - [AI Music Tools](https://www.producerai.art/tools): Directory of audio tools and AI music models.
 - [Pricing](https://www.producerai.art/pricing): Subscription tiers, credit packs, and plan limits.

@@ -21,8 +21,11 @@ type NavItem = { title: string; icon: any; href: any; badge?: NavBadge };
 
 const CREATE_ITEMS: NavItem[] = [
   { title: "Home", icon: Home, href: "/" as any },
-  { title: "AI Trap Beat Generator", icon: Music, href: "/tools/ai-trap-beat-generator" as any, badge: "NEW" },
-  { title: "AI Hip Hop Beat Generator", icon: Music2, href: "/tools/ai-hip-hop-beat-generator" as any, badge: "NEW" },
+  { title: "AI Drill Beat Generator", icon: AudioWaveform, href: "/tools/ai-drill-beat-generator" as any, badge: "NEW" },
+  { title: "AI Afrobeat Generator", icon: AudioLines, href: "/tools/ai-afrobeat-generator" as any, badge: "NEW" },
+  { title: "AI Reggaeton Beat Generator", icon: Sliders, href: "/tools/ai-reggaeton-beat-generator" as any, badge: "NEW" },
+  { title: "AI Trap Beat Generator", icon: Music, href: "/tools/ai-trap-beat-generator" as any },
+  { title: "AI Hip Hop Beat Generator", icon: Music2, href: "/tools/ai-hip-hop-beat-generator" as any },
   { title: "AI Producer Tag Generator", icon: Mic2, href: "/tools/producer-tag-generator" as any },
   { title: "AI Lyrics Generator", icon: FileText, href: "/tools/ai-lyrics-generator" as any },
 ];

@@ -1,0 +1,320 @@
+{
+  "slug": "ai-reggaeton-beat-generator",
+  "route": "/tools/ai-reggaeton-beat-generator",
+  "ogImage": "/imgs/pages/og-ai-reggaeton-beat-generator.webp",
+  "metaTitle": "AI Reggaeton Beat Generator – Dembow & Perreo Beats",
+  "metaDescription": "Craft punchy 3+3+2 dembow rhythms, perreo club grooves, and melodic Latin urban instrumentals online with two studio variations per prompt run.",
+  "eyebrow": "Dembow & Latin Urban Studio",
+  "h1": "AI Reggaeton Beat Generator",
+  "heroLead": "Prompt crisp dembow snare syncopation, tight sub bass, and sunlit Latin plucks to generate two original reggaeton beats per studio session.",
+  "trustBadges": [
+    "90–98 BPM Dembow Engine",
+    "2 Club Variations Per Run",
+    "Instrumental & Lyrics Tabs",
+    "Commercial MP3 on Paid Plans"
+  ],
+  "defaultPrompt": "Hard club reggaeton perreo instrumental at 94 BPM in A minor, crisp 3+3+2 dembow snare syncopation, four-on-the-floor punchy kick, warm sub bassline, dark brass stabs, plucky synth hook, spacious pocket for Spanish vocals",
+  "splitIntro": {
+    "heading": "Why Latin Producers Choose an AI Reggaeton Beat Generator",
+    "lead": "Reggaeton hinges on relentless hip-level drive—locking a tight four-on-the-floor kick against the classic 3+3+2 snare pull without cluttering the hook.",
+    "paragraphs": [
+      "Dialing in club-ready dembow transient snap from generic sample packs takes careful drum tuning. Opening an ai reggaeton beat generator in your browser lets you prompt exact snare crack, sub warmth, and melodic Latin plucks while your vocal melody is still ringing.",
+      "Each 10-credit session outputs two separate variations from one prompt. Comparing a stripped underground perreo groove beside a melodic romantic arrangement turns Producer AI into a responsive reggaeton beat maker for rapid songwriting.",
+      "Whether you are polishing spanish vocal topline sketches or prepping fresh reggaeton dj transitions, controlling BPM and brass density in plain English gets usable backing beds fast."
+    ],
+    "specStack": [
+      {
+        "label": "Core Dembow Range",
+        "value": "88 – 100 BPM"
+      },
+      {
+        "label": "Takes Per Prompt",
+        "value": "2 Variations (10 cr)"
+      },
+      {
+        "label": "Rhythmic Accent",
+        "value": "3 + 3 + 2 Syncopation"
+      },
+      {
+        "label": "Commercial Export",
+        "value": "Paid MP3 Download"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "src": "/imgs/pages/reggaeton-dembow-332-grid.webp",
+      "alt": "16-step 3+3+2 reggaeton dembow rhythm matrix showing four-on-the-floor sub kick and off-beat snare hits at 94 BPM",
+      "caption": "3+3+2 Dembow Grid — Steps 4, 7, 12, and 15 anchor unmistakable Latin club bounce"
+    },
+    {
+      "src": "/imgs/pages/reggaeton-subgenre-bpm-bands.webp",
+      "alt": "Tempo comparison chart spanning romantic reggaeton, classic perreo, reggaeton-trap crossover, and tropical moombahton",
+      "caption": "Sub-Genre Tempo Windows — Dial exact speed from 88 BPM romantico to 106 BPM moombahton"
+    },
+    {
+      "src": "/imgs/pages/reggaeton-club-mix-headroom.webp",
+      "alt": "Frequency response curve showing sub kick weight at 55 Hz, dembow body, and open Spanish vocal presence pocket",
+      "caption": "Club Headroom Curve — Clean 2 kHz midrange keeps Spanish vocals cutting through heavy bass"
+    }
+  ],
+  "recipesSection": {
+    "heading": "Dembow Rhythm Pattern & Perreo Club Hooks: 6 Ready Prompts",
+    "intro": "Load any prompt card straight into the live studio above to test a classic dembow rhythm pattern, tweak instrumentation, and audition two distinct grooves.",
+    "items": [
+      {
+        "tag": "94 BPM • A Minor",
+        "title": "Underground Club Perreo Dembow",
+        "style": "Pop",
+        "instrumental": true,
+        "prompt": "Gritty underground reggaeton perreo beat at 94 BPM in A minor, hard snappy 3+3+2 dembow snare, deep punchy four-on-the-floor kick, pulsing synth bass, sharp minor brass stabs, raw club atmosphere",
+        "bestFor": "perreo club hooks, late-night party choruses, and high-impact reels"
+      },
+      {
+        "tag": "90 BPM • D Minor",
+        "title": "Romantico Nylon Guitar Reggaeton",
+        "style": "Pop",
+        "instrumental": true,
+        "prompt": "Melodic romantic reggaeton instrumental at 90 BPM in D minor, warm Spanish nylon guitar arpeggios, smooth filtered dembow drums, lush synth pad, round warm sub bass, intimate vocal space",
+        "bestFor": "spanish vocal topline sessions, melodic duet sketches, and sunset playlists"
+      },
+      {
+        "tag": "96 BPM • F# Minor",
+        "title": "Dark Reggaeton-Trap Crossover",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Modern Latin trap reggaeton crossover at 96 BPM in F sharp minor, gliding 808 sub bass layered under crisp dembow snare switch-ups, eerie bell plucks, sharp hi-hat bursts, moody arena mix",
+        "bestFor": "latin urban tracks, rap-sung verses, and bold intro drops"
+      },
+      {
+        "tag": "104 BPM • C Minor",
+        "title": "Tropical Moombahton Festival Bounce",
+        "style": "Electronic",
+        "instrumental": true,
+        "prompt": "Energetic tropical moombahton reggaeton beat at 104 BPM in C minor, bright synth horn lead, driving dancehall percussion, punchy club kick, crisp timbale fills, uplifting festival drop",
+        "bestFor": "summer festival intros, dance workouts, and energetic DJ sets"
+      },
+      {
+        "tag": "92 BPM • G Minor",
+        "title": "Old-School 2000s Classic Perreo",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Nostalgic 2000s classic reggaeton instrumental at 92 BPM in G minor, gritty lo-fi dembow drum loop, staccato synth strings, punchy air-horn brass hits, retro club low end, raw street energy",
+        "bestFor": "Throwback mixtapes, reggaeton dj transitions, and perreo type beat catalogs"
+      },
+      {
+        "tag": "95 BPM • E Minor",
+        "title": "Caribbean Dancehall-Reggaeton Fusion",
+        "style": "Pop",
+        "instrumental": true,
+        "prompt": "Sunlit dancehall reggaeton fusion instrumental at 95 BPM in E minor, crisp steel-drum marimba hook, snappy rimshot dembow pattern, bouncy round bassline, warm ocean-breeze pads",
+        "bestFor": "dancehall fusion loops, travel vlogs, and breezy vocal choruses"
+      }
+    ]
+  },
+  "stepsSection": {
+    "heading": "How to Make a Reggaeton Beat With Our AI Reggaeton Beat Generator",
+    "intro": "Mastering how to make a reggaeton beat inside Producer AI comes down to three deliberate prompt choices.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Lock BPM, Snare Snap, and Melodic Flavor",
+        "detail": "Write a tight brief setting tempo between 90 and 98 BPM, naming the 3+3+2 dembow drum feel, and choosing one lead anchor such as nylon guitar, dark brass, or plucky synths."
+      },
+      {
+        "num": "02",
+        "title": "Generate Two Takes With Starter Credits",
+        "detail": "Run our reggaeton beat maker free test using eligible welcome credits. Auditioning both renders reveals which mix delivers punchier kick-and-snare separation."
+      },
+      {
+        "num": "03",
+        "title": "Download MP3 and Track Vocals or Stems",
+        "detail": "Export your chosen reggaeton instrumental mp3 on any paid plan, drop it into FL Studio, Ableton, or BandLab, and track clean vocals straight into the open midrange."
+      }
+    ]
+  },
+  "stylesSection": {
+    "heading": "Comparing Reggaeton Beat Maker Online Styles & Reggaeton Instrumental Beats",
+    "intro": "Small shifts in tempo and drum grit separate nostalgic perreo from glossy radio pop. Use this guide to steer our reggaeton beat maker online toward your exact lane.",
+    "styles": [
+      {
+        "name": "Classic Perreo",
+        "bpm": "90 – 96 BPM",
+        "drums": "Tight dry kick + gritty layered snare on steps 4, 7, 12, and 15.",
+        "melody": "Staccato brass stabs, gritty saw plucks, minimal chord clutter.",
+        "cue": "Prompt cue: 'gritty club dembow snare, minor brass hits, punchy sub'"
+      },
+      {
+        "name": "Romantico Melodic",
+        "bpm": "86 – 92 BPM",
+        "drums": "Softer rounded kick + brushed percussion + warm filtered dembow.",
+        "melody": "Spanish acoustic guitar, mellow electric piano, atmospheric pads.",
+        "cue": "Prompt cue: 'nylon acoustic guitar arpeggio, warm filtered dembow, soft sub'"
+      },
+      {
+        "name": "Reggaeton-Trap Hybrid",
+        "bpm": "94 – 100 BPM",
+        "drums": "Dembow verse alternating with rapid trap hat rolls and 808 glides.",
+        "melody": "Dark detuned bells, moody vocal chops, brooding synth bass.",
+        "cue": "Prompt cue: 'dembow and trap drum switch-up, dark bell pluck, deep 808'"
+      },
+      {
+        "name": "Tropical Moombahton",
+        "bpm": "102 – 108 BPM",
+        "drums": "Driving club kick + heavy timbale fills + bright dancehall snaps.",
+        "melody": "Festival horn leads, steelpan plucks, upbeat major-minor riffs.",
+        "cue": "Prompt cue: '104 BPM tropical moombahton, bright synth horns, crisp timbales'"
+      }
+    ]
+  },
+  "checklistSection": {
+    "heading": "What You Can Craft Inside a Browser Reggaeton Beat Maker",
+    "intro": "Built for Latin songwriters, club DJs, and beat producers seeking crisp dembow bounce without setup friction.",
+    "items": [
+      {
+        "title": "Authentic 3+3+2 Dembow Skeletons",
+        "detail": "Use our dembow beat maker cues to keep snare accents sharp and sub kick impact clean across full verse-and-chorus progressions."
+      },
+      {
+        "title": "Bilingual Lyrics-to-Track Sketches",
+        "detail": "Paste Spanish or Spanglish hooks into Custom Lyrics mode to run our reggaeton song generator and hear vocal syncopation on beat."
+      },
+      {
+        "title": "Zero-Cost Starter Pocket Tests",
+        "detail": "Audit a free reggaeton instrumental idea with eligible starter credits before committing to a monthly plan or non-expiring credit pack."
+      },
+      {
+        "title": "Rapid Reggaeton Beat Making",
+        "detail": "Accelerate daily reggaeton beat making by generating two arrangements per prompt, then picking the tighter bassline to expand in your DAW."
+      },
+      {
+        "title": "Cross-Genre Latin Urban Fusion",
+        "detail": "Combine this latin beat maker with dancehall, pop, or trap elements in plain text without hunting for niche VST expansions."
+      },
+      {
+        "title": "Complete Post-Export Toolchain",
+        "detail": "Move finished tracks from this reggaeton music maker directly into Producer AI's Stem Splitter, Audio Cutter, or Key & BPM Finder."
+      }
+    ]
+  },
+  "fitSection": {
+    "heading": "Where an AI Reggaeton Beat Generator Shines — And Where DAWs Finish the Mix",
+    "intro": "Pair rapid browser prototyping with hands-on DAW finishing so every release hits club speakers with clarity.",
+    "goodFitTitle": "Fast Wins in the Browser Studio",
+    "goodFit": [
+      "Auditioning multiple reggaeton instrumental beats at 90, 94, and 98 BPM to find the exact pocket for a written chorus.",
+      "Drafting perreo type beat concepts and Spanish vocal sketches in minutes rather than spending hours auditioning snares.",
+      "Generating royalty-free commercial backing beds for travel edits, fitness classes, and Latin lifestyle channels on paid plans.",
+      "Creating custom vocal intro drops with our Producer Tag Generator to brand your instrumental catalog cleanly."
+    ],
+    "boundaryTitle": "Finish Inside Your DAW",
+    "boundaries": [
+      "Club-system sub-bass phase alignment and precision kick-to-bass sidechain ducking belong in Ableton, FL Studio, or Logic.",
+      "Recording live acoustic nylon guitar solos, timbale breaks, or bespoke artist vocals requires hands-on multitrack engineering.",
+      "Final streaming loudness optimization and multi-band vocal de-essing should be performed after exporting your paid MP3."
+    ]
+  },
+  "personasSection": {
+    "heading": "Who Writes Latin Urban Tracks and Spanish Vocal Topline Hooks Here",
+    "intro": "Real weekly scenarios where vocalists, DJs, and creators turn text prompts into playable club grooves.",
+    "items": [
+      {
+        "role": "Latin Urban Vocalists",
+        "pain": "Struggling to find fresh perreo pockets that are not already leased to dozens of competing singers.",
+        "outcome": "Render original grooves in our ai reggaeton beat generator, write two verses right away, and download clean paid MP3s for booth tracking."
+      },
+      {
+        "role": "Club & Mixshow DJs",
+        "pain": "Needing short custom percussive loops and intros for smooth reggaeton dj transitions between sets.",
+        "outcome": "Build tailored 94 BPM instrumentals, verify tempo with Key & BPM Finder, and trim clean 8-bar bridges in the Audio Cutter."
+      },
+      {
+        "role": "Fitness & Dance Creators",
+        "pain": "Losing ad revenue when mainstream Latin hits trigger copyright claims on Zumba and choreography uploads.",
+        "outcome": "Produce upbeat commercial-licensed beats with our ai reggaeton music generator on a paid plan for worry-free publishing."
+      }
+    ]
+  },
+  "reviewsSection": {
+    "heading": "Producer Notes on Our AI Reggaeton Music Generator",
+    "intro": "Hands-on impressions from Latin songwriters, editors, and beatmakers using Producer AI each week.",
+    "featured": {
+      "tag": "San Juan Vocal Session",
+      "quote": "A lot of web music tools turn reggaeton prompts into generic pop drums. Asking for 94 BPM 3+3+2 dembow snares and nylon guitar here locked the bounce immediately, and getting two takes per run helped our singer settle the chorus melody in ten minutes.",
+      "name": "Diego M.",
+      "role": "Latin Urban Songwriter & Vocal Producer"
+    },
+    "secondary": [
+      {
+        "tag": "Perreo Club Prep",
+        "quote": "Using this ai reggaeton music generator to sketch brass stabs and gritty old-school drums before opening FL Studio cuts my blank-screen prep time in half.",
+        "name": "Camila R.",
+        "role": "Beatmaker & DJ"
+      },
+      {
+        "tag": "Choreography Channel",
+        "quote": "Our weekly Latin dance workouts needed punchy 96 BPM tracks with clear commercial licensing. Non-expiring credit packs and clean MP3 exports made the workflow straightforward to repeat.",
+        "name": "Valeria S.",
+        "role": "Dance Fitness Creator"
+      }
+    ]
+  },
+  "faqSection": {
+    "heading": "AI Reggaeton Beat Generator FAQ",
+    "items": [
+      {
+        "q": "Can I test the AI reggaeton beat generator for free?",
+        "a": "Yes. Eligible new accounts start with welcome credits to run the studio—10 credits generate two distinct reggaeton beat takes. Free-tier renders are for personal evaluation only, while paid subscriptions and one-time credit packs provide MP3 downloads and commercial licensing."
+      },
+      {
+        "q": "How do I get an authentic 3+3+2 dembow snare pattern in my prompt?",
+        "a": "Include explicit cues such as '94 BPM', 'classic 3+3+2 dembow snare syncopation', 'four-on-the-floor punchy kick', and your lead timbre like 'Spanish nylon guitar' or 'dark club brass stabs'. Switch on Instrumental when you want vocal-free beats."
+      },
+      {
+        "q": "What is the best BPM range for perreo versus romantic reggaeton?",
+        "a": "Hard club perreo hits hardest between 92 and 96 BPM. Romantic melodic reggaeton glides smoothly at 86–92 BPM, reggaeton-trap crossovers sit around 94–100 BPM, and tropical moombahton pushes faster at 102–108 BPM."
+      },
+      {
+        "q": "Can I monetize songs made with paid reggaeton beats on YouTube and Spotify?",
+        "a": "Yes. Beats created while on an active paid subscription or paid credit pack include a royalty-free commercial license covering YouTube monetization, streaming releases, podcasts, and client videos, and those commercial rights remain valid after cancellation."
+      },
+      {
+        "q": "Can I write Spanish or bilingual lyrics and generate vocals over the beat?",
+        "a": "Yes. Open the Custom Lyrics tab in the studio form above, enter your Spanish or bilingual verses and hook, keep Instrumental switched off, and describe the vocal tone and reggaeton groove in your style prompt."
+      },
+      {
+        "q": "Can I split drums and bass from a generated reggaeton instrumental?",
+        "a": "Yes. After downloading your paid MP3, run it through Producer AI's AI Stem Splitter to isolate drums, bass, vocals, and melodic layers, or trim intro bars inside our browser Audio Cutter."
+      }
+    ]
+  },
+  "relatedTools": [
+    {
+      "badge": "Afropop & Log Drum",
+      "title": "AI Afrobeat Generator",
+      "description": "Explore 104–116 BPM Lagos shaker pockets, Amapiano log drums, and clean palm-muted guitar riffs.",
+      "href": "/tools/ai-afrobeat-generator",
+      "cta": "Open Afrobeat Studio →"
+    },
+    {
+      "badge": "Sliding 808s",
+      "title": "AI Drill Beat Generator",
+      "description": "Prompt 140–146 BPM UK and NY drill instrumentals with octave bass glides and counter-snares.",
+      "href": "/tools/ai-drill-beat-generator",
+      "cta": "Open Drill Beat Studio →"
+    },
+    {
+      "badge": "Stem Separation",
+      "title": "AI Stem Splitter",
+      "description": "Split any generated beat into isolated drums, bass, vocals, and instruments for DAW remixing.",
+      "href": "/ai-stem-splitter",
+      "cta": "Split Track Stems →"
+    }
+  ],
+  "notice": {
+    "title": "Independent Studio Notice & Licensing",
+    "body": "Producer AI operates independently at producerai.art and is unaffiliated with Google or external record labels. Paid subscriptions and one-time packs grant commercial rights and MP3 downloads.",
+    "ctaHref": "/commercial-license",
+    "ctaLabel": "Read Commercial Rights"
+  }
+}

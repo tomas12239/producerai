@@ -15,6 +15,9 @@ Producer AI (`https://www.producerai.art/`) is an independently developed and op
 - **Custom AI Producer Tag Generator** (`https://www.producerai.art/tools/producer-tag-generator`): Create custom beat tags, vocal signatures, and DJ drops for hip-hop, trap, drill, EDM, and podcast intros.
 - AI Trap Beat Generator (https://www.producerai.art/tools/ai-trap-beat-generator): Generates 128–162 BPM dark Atlanta trap, UK/NY drill, melodic guitar trap, and rage synth instrumentals with 2 takes per 10-credit run.
 - AI Hip Hop Beat Generator (https://www.producerai.art/tools/ai-hip-hop-beat-generator): Generates 84–128 BPM boom-bap swing loops, West Coast synth bounce, jazz-hop chops, and conscious rap instrumentals with open vocal midrange.
+- AI Drill Beat Generator (https://www.producerai.art/tools/ai-drill-beat-generator): Generates 138–150 BPM UK London, Bronx sample, Brooklyn melodic, and grime-crossover drill instrumentals with octave-sliding 808 glides and counter-snare timing.
+- AI Afrobeat Generator (https://www.producerai.art/tools/ai-afrobeat-generator): Generates 100–116 BPM Lagos Afropop, Amapiano log-drum drops, Alté Afro-soul, and UK Afro-swing instrumentals with 16th cabasa shaker bounce.
+- AI Reggaeton Beat Generator (https://www.producerai.art/tools/ai-reggaeton-beat-generator): Generates 88–104 BPM classic 3+3+2 dembow club perreo, romantic nylon-guitar reggaeton, reggaeton-trap crossovers, and tropical moombahton instrumentals.
 - **AI Lyrics Generator** (`https://www.producerai.art/tools/ai-lyrics-generator`): Draft structured verses, choruses, and bridges ready to paste into the song generator.
 - **Track Extension & Audio Upload** (paid tiers): Extend existing tracks or upload reference audio (MP3/WAV/M4A/MP4) to build new continuations.
 - **Download Format**: Generated tracks are delivered as downloadable MP3 files on paid plans (WAV export is not currently offered).
@@ -58,6 +61,11 @@ Full reference: `https://www.producerai.art/commercial-license`
 
 ## 6. Site Navigation Map
 - Home Studio: https://www.producerai.art/
+- AI Drill Beat Generator: https://www.producerai.art/tools/ai-drill-beat-generator
+- AI Afrobeat Generator: https://www.producerai.art/tools/ai-afrobeat-generator
+- AI Reggaeton Beat Generator: https://www.producerai.art/tools/ai-reggaeton-beat-generator
+- AI Trap Beat Generator: https://www.producerai.art/tools/ai-trap-beat-generator
+- AI Hip Hop Beat Generator: https://www.producerai.art/tools/ai-hip-hop-beat-generator
 - AI Producer Tag Generator: https://www.producerai.art/tools/producer-tag-generator
 - AI Lyrics Generator: https://www.producerai.art/tools/ai-lyrics-generator
 - AI Music Tools Hub: https://www.producerai.art/tools

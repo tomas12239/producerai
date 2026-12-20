@@ -9,6 +9,9 @@ const ENGLISH_ONLY_PATHS = new Set([
   "/tools/producer-tag-generator",
   "/tools/ai-trap-beat-generator",
   "/tools/ai-hip-hop-beat-generator",
+  "/tools/ai-drill-beat-generator",
+  "/tools/ai-afrobeat-generator",
+  "/tools/ai-reggaeton-beat-generator",
   "/use-cases/youtube-music",
   "/guides/producer-ai-vs-suno",
 ]);

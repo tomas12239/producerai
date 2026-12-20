@@ -1,0 +1,319 @@
+{
+  "slug": "ai-afrobeat-generator",
+  "route": "/tools/ai-afrobeat-generator",
+  "ogImage": "/imgs/pages/og-ai-afrobeat-generator.webp",
+  "metaTitle": "AI Afrobeat Generator – Afropop & Amapiano Beats",
+  "metaDescription": "Produce warm Afrobeats instrumentals, syncopated shaker grooves, and log-drum Amapiano pockets in your browser with two takes per generation run.",
+  "eyebrow": "Lagos Afropop & Amapiano Desk",
+  "h1": "AI Afrobeat Generator Studio",
+  "heroLead": "Shape Lagos-style percussion pockets, mellow guitar plucks, and deep log drums directly from text prompts with two fresh takes each run.",
+  "trustBadges": [
+    "104–116 BPM Groove Control",
+    "2 Original Takes Per Prompt",
+    "Vocal & Instrumental Modes",
+    "Commercial Rights on Paid Plans"
+  ],
+  "defaultPrompt": "Sun-drenched Lagos Afrobeats instrumental at 108 BPM in D minor, crisp 16th cabasa shaker loop, syncopated 3-2 rimshot clave, warm woody Amapiano log drum bassline, palm-muted highlife guitar plucks, open pocket for smooth vocals",
+  "splitIntro": {
+    "heading": "Why Songwriters Turn to an AI Afrobeat Generator for Warm Bounce",
+    "lead": "Great Afrobeats grooves breathe—leaving rhythmic air between crisp rimshots, continuous shakers, and woody bass accents so vocal melodies glide.",
+    "paragraphs": [
+      "Programming authentic West African percussion swing from scratch often turns a spontaneous chorus idea into an afternoon of tedious shaker nudging. Opening an ai afrobeat generator in your browser lets you call up interlocking 3-2 clave patterns, muted guitar licks, and warm pads while the topline melody is still fresh.",
+      "Every 10-credit generation renders two complete variations side by side. Auditioning a laid-back Alté groove against a livelier club arrangement gives artists an agile afrobeat beat maker without leaving a browser tab."
+    ],
+    "metrics": [
+      {
+        "label": "Sweet-Spot Tempo",
+        "value": "100 – 116 BPM"
+      },
+      {
+        "label": "Takes Per Render",
+        "value": "2 Variations (10 cr)"
+      },
+      {
+        "label": "Core Groove Engine",
+        "value": "Shaker + Rim + Log Drum"
+      },
+      {
+        "label": "Paid Audio Delivery",
+        "value": "Commercial MP3"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "src": "/imgs/pages/afrobeat-polyrhythm-wheel.webp",
+      "alt": "Circular 16-step Afrobeat polyrhythm wheel mapping 16th shakers, 3-2 rimshot clave, and log drum accents at 108 BPM",
+      "caption": "3-2 Polyrhythm Compass — Interlocking rimshots and continuous shakers create natural sway"
+    },
+    {
+      "src": "/imgs/pages/afrobeat-logdrum-spectrum.webp",
+      "alt": "Frequency balance chart separating sub warmth, woody log drum knock, highlife guitar plucks, and vocal pocket",
+      "caption": "Log-Drum & Guitar Balance — Woody 120 Hz knock leaves clean space for smooth hooks"
+    },
+    {
+      "src": "/imgs/pages/afrobeat-arrangement-arc.webp",
+      "alt": "64-bar Afropop and Amapiano song arrangement timeline rising from shaker intro into full chorus log-drum drop",
+      "caption": "64-Bar Energy Arc — Build from sparse percussion intro into full log-drum chorus"
+    }
+  ],
+  "recipesSection": {
+    "heading": "Afrobeat Drum Pattern & Amapiano Afrobeat Instrumental Blueprints",
+    "intro": "Pick any groove card below to load a tailored prompt straight into the studio above, adjust BPM or guitar texture, and compare two freshly synthesized renders.",
+    "items": [
+      {
+        "tag": "108 BPM • D Minor",
+        "title": "Lagos Sunset Afropop Bounce",
+        "style": "Pop",
+        "instrumental": true,
+        "prompt": "Warm modern Lagos Afropop instrumental at 108 BPM in D minor, lively 16th cabasa shaker, tight woody rimshot clave, palm-muted clean highlife electric guitar, round sub bass, lush electric piano chords",
+        "bestFor": "lagos afropop hooks, romantic verses, and radio-ready vocal sketches"
+      },
+      {
+        "tag": "113 BPM • F Minor",
+        "title": "Johannesburg Amapiano Log-Drum Drop",
+        "style": "Electronic",
+        "instrumental": true,
+        "prompt": "Groovy amapiano afrobeat instrumental at 113 BPM in F minor, deep woody log drum percussion accents, crisp persistent shaker, soulful Rhodes ninth chords, subtle whistle motif, hypnotic dancefloor bounce",
+        "bestFor": "Club transitions, summer dance reels, and hypnotic percussive hooks"
+      },
+      {
+        "tag": "102 BPM • G Minor",
+        "title": "Midnight Alté Afro-Soul Pocket",
+        "style": "R&B",
+        "instrumental": true,
+        "prompt": "Smooth Alté Afro-soul beat at 102 BPM in G minor, laid-back rim clicks, mellow sax phrase, soft vintage tape Rhodes, deep rounded bassline, sparse acoustic percussion, airy late-night mood",
+        "bestFor": "afrobeats vocal sessions, soulful falsetto verses, and intimate storytelling"
+      },
+      {
+        "tag": "106 BPM • A Minor",
+        "title": "UK Afro-Swing & Marimba Groove",
+        "style": "Hip Hop",
+        "instrumental": true,
+        "prompt": "Bouncy UK Afro-swing instrumental at 106 BPM in A minor, bright wooden marimba plucks, punchy crisp clap, bouncy sliding sub bass, syncopated Afro-Caribbean percussion, clean hook headroom",
+        "bestFor": "Melodic rap-singing flows, London summer visuals, and dj remix warmups"
+      },
+      {
+        "tag": "115 BPM • C Major",
+        "title": "High-Energy Afro-Dancehall Party",
+        "style": "Funk",
+        "instrumental": true,
+        "prompt": "Vibrant Afro-dancehall party beat at 115 BPM in C major, punchy brass horn stabs, driving talking-drum fills, brisk shekere shaker, upbeat synth plucks, festival-ready percussive energy",
+        "bestFor": "Festival walkouts, choreography clips, and energetic channel intros"
+      },
+      {
+        "tag": "100 BPM • E Minor",
+        "title": "Acoustic Palm-Wine Guitar Afro-Ballad",
+        "style": "Folk",
+        "instrumental": true,
+        "prompt": "Intimate acoustic Afrobeat instrumental at 100 BPM in E minor, fingerpicked nylon guitar melody, gentle djembe and soft shaker groove, warm upright bass hum, romantic sunrise ambience",
+        "bestFor": "bandlab beat sketches, acoustic vocal covers, and travel storytelling"
+      }
+    ]
+  },
+  "stepsSection": {
+    "heading": "How Our AI Afrobeat Generator Builds Groove Layers in Three Moves",
+    "intro": "Turn a percussive groove idea into a balanced backing bed without hunting through dozens of sample folders.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Name Your Percussion, Tempo, and Melodic Lead",
+        "detail": "Specify BPM (104 to 114 BPM suits most danceable Afropop), shaker density, log drum percussion, and one signature melodic instrument such as clean guitar or marimba."
+      },
+      {
+        "num": "02",
+        "title": "Compare Two Renders With Starter Credits",
+        "detail": "Try the afrobeat ai music generator free path with eligible starter credits. Reviewing two variations per run makes it simple to pick the tighter rhythmic swing."
+      },
+      {
+        "num": "03",
+        "title": "Export Commercial MP3 for Vocals or Video",
+        "detail": "Download your winning afrobeat instrumental beat on a paid plan, drop it into BandLab, FL Studio, or Premiere, and record vocal harmonies straight into the clear midrange."
+      }
+    ]
+  },
+  "polyrhythmSection": {
+    "heading": "How to Make Afrobeat Drums & Choose the Right Afrobeat Instrumental Pocket",
+    "intro": "Understanding how to make afrobeat drums feel alive comes down to balancing tempo against space. Reference these four groove profiles when drafting your next prompt.",
+    "profiles": [
+      {
+        "style": "Modern Lagos Afropop",
+        "bpm": "104 – 110 BPM",
+        "groove": "3-2 rimshot clave over steady kick and rolling 16th cabasa shaker.",
+        "instrumentation": "Palm-muted electric guitar, warm Rhodes chords, crisp sub.",
+        "promptTip": "Ask for 'swung 16th cabasa shaker, warm clean guitar pluck, airy chorus pad'"
+      },
+      {
+        "style": "Amapiano Crossover",
+        "bpm": "110 – 116 BPM",
+        "groove": "Hypnotic four-on-the-floor pulse anchored by pitched wooden log-drum riffs.",
+        "instrumentation": "Jazzy minor ninth keys, soft atmospheric pads, sharp whistle accents.",
+        "promptTip": "Ask for 'woody pitched log-drum drop, persistent shaker loop, deep lounge keys'"
+      },
+      {
+        "style": "Alté & Afro-Soul",
+        "bpm": "96 – 104 BPM",
+        "groove": "Relaxed late-night percussion with sparse congas and brushed rim clicks.",
+        "instrumentation": "Muted trumpet or alto sax, lush electric piano, warm bass.",
+        "promptTip": "Ask for 'minimalist djembe hits, mellow saxophone lick, warm analog tape feel'"
+      },
+      {
+        "style": "UK Afro-Swing",
+        "bpm": "104 – 112 BPM",
+        "groove": "Snappy UK bashment bounce blending marimba riffs with tight sub glides.",
+        "instrumentation": "Wooden marimba, steelpan chords, crisp snare crack.",
+        "promptTip": "Ask for 'bright marimba arpeggio, crisp off-beat snare, bouncy bass pocket'"
+      }
+    ]
+  },
+  "checklistSection": {
+    "heading": "What You Can Create With an AI Afrobeat Music Generator",
+    "intro": "Practical studio workflows designed for vocalists, dancers, beatmakers, and digital creators.",
+    "items": [
+      {
+        "title": "Full-Length Sung Afropop Drafts",
+        "detail": "Paste original lyrics into Custom Lyrics mode to run our ai afrobeat song generator and hear vocal phrasing locked directly to the percussion groove."
+      },
+      {
+        "title": "Clean Backing Tracks for Topline Writing",
+        "detail": "Toggle Instrumental on inside this afrobeat music generator to keep the center mix open for melodic hooks, ad-libs, and stacked chorus harmonies."
+      },
+      {
+        "title": "Amapiano Log-Drum Variations",
+        "detail": "Explore syncopated bass patterns quickly using an ai afrobeat maker workflow before recreating your favorite rhythmic phrasing in your DAW."
+      },
+      {
+        "title": "Zero-Friction Starter Prototypes",
+        "detail": "Run a free afrobeat music generator test using eligible welcome credits so you can judge groove authenticity before subscribing."
+      },
+      {
+        "title": "How-To Arrangement Reference Beds",
+        "detail": "Study how to make afrobeat instrumental intros and chorus drops flow naturally by comparing two contrasting arrangements from the same prompt."
+      },
+      {
+        "title": "Stem Isolation & Custom Beat Tags",
+        "detail": "Pair our afrobeat song maker with Producer AI's Stem Splitter and Key & BPM Finder to extract percussion stems for DJ transitions."
+      }
+    ]
+  },
+  "fitSection": {
+    "heading": "When to Use an AI Afrobeat Generator vs Full Multitrack Tracking",
+    "intro": "Knowing where browser synthesis saves hours and where live musicianship shines keeps your release quality consistent.",
+    "goodFitTitle": "Where Browser Synthesis Excels",
+    "goodFit": [
+      "Drafting multiple afrobeat drum pattern feels during songwriting camps without losing vocal momentum.",
+      "Spinning up original grooves inside an afrobeats beat maker for choreography reels, travel vlogs, and podcast beds.",
+      "Testing major-versus-minor emotional lifts across two renders per 10-credit run before committing to studio booking.",
+      "Combining quick instrumental beds with our AI Lyrics Generator to complete hook-and-verse concepts in one sitting."
+    ],
+    "boundaryTitle": "Where Live DAW Production Wins",
+    "boundaries": [
+      "Recording live talking drums, real West African horn sections, or bespoke nylon guitar solos still requires mic'd tracking.",
+      "Precision multitrack bus compression and stereo widening on individual percussion channels belong inside Ableton, Logic, or FL Studio.",
+      "Distribution-grade mastering and custom vocal tuning chains happen after exporting your paid MP3."
+    ]
+  },
+  "personasSection": {
+    "heading": "Built for Afrobeats Vocal Sessions, Producers, and Summer Dance Reels",
+    "intro": "See how independent artists and creators weave Producer AI into their weekly release pipelines.",
+    "items": [
+      {
+        "role": "Afropop Singers & Topliners",
+        "pain": "Spending hours trawling beat marketplaces only to find busy melodies that crowd out chorus hooks.",
+        "outcome": "Generate open, spacious pockets in our ai afrobeat music generator and test melodies immediately in BandLab or your home booth."
+      },
+      {
+        "role": "Dance Choreographers & Reel Creators",
+        "pain": "Getting travel edits or choreography showcases muted over unlicensed commercial singles.",
+        "outcome": "Render upbeat log-drum grooves with clear commercial usage rights on paid plans, delivering crisp rhythm for summer dance reels."
+      },
+      {
+        "role": "Bedroom Beatmakers & Remix DJs",
+        "pain": "Needing fresh chord progressions and shaker textures for dj remix warmups without buying pricey loop subscriptions.",
+        "outcome": "Spark original arrangements with our afrobeat beat maker, then separate drums and bass using the AI Stem Splitter."
+      }
+    ]
+  },
+  "reviewsSection": {
+    "heading": "Creator Impressions From Our Afrobeat Music Maker Community",
+    "intro": "Direct studio feedback from vocalists, DJs, and video producers working with Afropop and Amapiano prompts.",
+    "items": [
+      {
+        "tag": "Lagos Topline",
+        "quote": "Getting a shaker loop that swings naturally instead of sounding robotic is rare in browser studios. My second prompt gave me a 108 BPM guitar pocket that carried an entire chorus on the first take.",
+        "name": "Tunde A.",
+        "role": "Afropop Vocalist & Writer"
+      },
+      {
+        "tag": "Amapiano Reels",
+        "quote": "We cut weekly choreography clips and needed woody log-drum drops that we could actually monetize on YouTube. Using this afrobeat music maker on a paid credit pack solved our licensing headaches.",
+        "name": "Amara O.",
+        "role": "Dance Director & Editor"
+      },
+      {
+        "tag": "BandLab Workflow",
+        "quote": "I draft vocal ideas on my phone before hitting a proper booth. Having two instrumental takes per 10-credit run lets me pick the cleaner drum balance and start tracking right away.",
+        "name": "Jordan E.",
+        "role": "Independent Songwriter"
+      }
+    ]
+  },
+  "faqSection": {
+    "heading": "AI Afrobeat Generator FAQ",
+    "items": [
+      {
+        "q": "Can I try the AI afrobeat generator without paying upfront?",
+        "a": "Yes. Eligible new accounts receive starter credits to test the studio, with each 10-credit run returning two original Afrobeat takes. Free-tier renders are for personal evaluation only; paid subscriptions and one-time credit packs include MP3 downloads and royalty-free commercial rights."
+      },
+      {
+        "q": "What BPM range works best for Afrobeats and Amapiano prompts?",
+        "a": "Classic Lagos Afropop sits comfortably between 102 and 110 BPM. Amapiano log-drum tracks typically shine at 110–116 BPM, while laid-back Alté Afro-soul grooves work beautifully around 96–102 BPM."
+      },
+      {
+        "q": "How do I get clean woody log drums and lively shakers in my beat?",
+        "a": "Name those percussion elements explicitly in your prompt—such as 'crisp 16th cabasa shaker, syncopated 3-2 rimshot clave, pitched woody Amapiano log drum bassline'—and turn on the Instrumental switch for vocal-free backing beds."
+      },
+      {
+        "q": "Are Afrobeat tracks generated on paid plans cleared for YouTube and Spotify?",
+        "a": "Yes. Tracks created under an active paid plan or paid one-time credit pack carry a royalty-free commercial license for YouTube monetization, streaming platforms, podcasts, and client campaigns. Commercial permissions for paid tracks remain valid even if you cancel later."
+      },
+      {
+        "q": "Can I generate an Afrobeat track with custom sung vocals?",
+        "a": "Yes. Switch to the Custom Lyrics tab inside the studio form above, paste your verse and chorus lyrics, leave Instrumental turned off, and include vocal direction like 'smooth warm male Afropop vocals' in your style description."
+      },
+      {
+        "q": "Can I pull separate drum and bass stems from my Afrobeat export?",
+        "a": "Yes. Once you download your paid MP3, upload it to Producer AI's AI Stem Splitter to isolate drums, bass, vocals, and melodic layers for remixing inside FL Studio, Ableton Live, or BandLab."
+      }
+    ]
+  },
+  "relatedTools": [
+    {
+      "badge": "Dembow & Latin",
+      "title": "AI Reggaeton Beat Generator",
+      "description": "Blend sunlit tropical grooves with punchy 94 BPM 3+3+2 dembow snares and perreo club basslines.",
+      "href": "/tools/ai-reggaeton-beat-generator",
+      "cta": "Open Reggaeton Studio →"
+    },
+    {
+      "badge": "UK & NY Drill",
+      "title": "AI Drill Beat Generator",
+      "description": "Switch pace to 144 BPM octave-sliding 808 glides, dark minor keys, and syncopated counter-snares.",
+      "href": "/tools/ai-drill-beat-generator",
+      "cta": "Open Drill Beat Studio →"
+    },
+    {
+      "badge": "Tempo & Key",
+      "title": "Key and BPM Finder",
+      "description": "Detect exact BPM, musical scale, and Camelot DJ code locally in your browser before mixing.",
+      "href": "/key-bpm-finder",
+      "cta": "Analyze Track BPM →"
+    }
+  ],
+  "notice": {
+    "title": "Platform Independence & Usage Rights",
+    "body": "Producer AI (producerai.art) is an independent browser studio unaffiliated with Google or third-party labels. Free starter generations are non-commercial; paid subscriptions and credit packs include MP3 export and commercial usage rights.",
+    "ctaHref": "/commercial-license",
+    "ctaLabel": "View Commercial License"
+  }
+}
