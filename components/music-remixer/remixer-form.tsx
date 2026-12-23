@@ -14,7 +14,10 @@ import { SampleWorks } from "@/components/music/sample-works";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
+import { clearToolDraft, loadToolDraft, saveToolDraft } from "@/lib/tool-draft-storage";
 import type { MusicRemixerCopy } from "./copy";
+
+const DRAFT_KEY = "producerai_draft_remixer_v1";
 
 const MAX_BYTES = 10 * 1024 * 1024;
 const MAX_SECONDS = 8 * 60;
@@ -128,7 +131,23 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
     { value: "R&B", label: t("genres.r_and_b") },
   ];
 
+  const draftLoadedRef = useRef(false);
   useEffect(() => { audioARef.current = audioA; }, [audioA]);
+  useEffect(() => {
+    const saved = loadToolDraft<{ prompt?: string; musicStyles?: string[]; instrumental?: boolean }>(DRAFT_KEY);
+    if (saved) {
+      if (typeof saved.prompt === "string" && saved.prompt) setPrompt(saved.prompt.slice(0, MAX_PROMPT_LENGTH));
+      if (Array.isArray(saved.musicStyles) && saved.musicStyles.length) setMusicStyles(saved.musicStyles.slice(0, MAX_STYLE_SELECTIONS));
+      if (typeof saved.instrumental === "boolean") setInstrumental(saved.instrumental);
+    }
+    draftLoadedRef.current = true;
+  }, []);
+  useEffect(() => {
+    if (!draftLoadedRef.current) return;
+    if (prompt.trim() || musicStyles.length > 0 || instrumental) {
+      saveToolDraft(DRAFT_KEY, { prompt, musicStyles, instrumental });
+    }
+  }, [prompt, musicStyles, instrumental]);
   useEffect(() => () => {
     if (audioARef.current) URL.revokeObjectURL(audioARef.current.previewUrl);
   }, []);
@@ -224,8 +243,17 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
       });
       const payload = await response.json();
       if (!response.ok || !payload?.success) {
-        if ([402, 403].includes(response.status)) openPricingModal("ai_music_remixer", { reason: payload?.error || "credits", tool: "ai_music_remixer" });
-        const message = payload?.error === "insufficient_credits" ? copy.credits
+        const isPaywallError =
+          [402, 403].includes(response.status) ||
+          payload?.error === "insufficient_credits" ||
+          payload?.error === "free_users_use_runware" ||
+          payload?.error === "paid_account_required";
+        if (isPaywallError) openPricingModal("ai_music_remixer", { reason: payload?.error || "credits", tool: "ai_music_remixer" });
+        const message =
+          payload?.error === "insufficient_credits" ||
+          payload?.error === "free_users_use_runware" ||
+          payload?.error === "paid_account_required"
+            ? copy.credits
           : payload?.error === "too_many_active_generations" ? copy.tooMany
           : payload?.error === "prompt_too_short" ? copy.promptTooShort
           : payload?.error === "prompt_too_long" ? copy.promptTooLong
@@ -235,8 +263,16 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
           : payload?.error === "submission_unknown" && payload?.generation_id ? copy.generating
           : copy.provider;
         if (payload?.generation_id) { setGenerationId(payload.generation_id); setStage("processing"); return; }
+        if (isPaywallError) {
+          setStage("failed");
+          toast.error(<span>{message}</span>, {
+            action: { label: "Upgrade", onClick: () => openPricingModal("ai_music_remixer_toast", { reason: payload?.error || "credits", tool: "ai_music_remixer" }) },
+          });
+          return;
+        }
         throw new Error(message);
       }
+      clearToolDraft(DRAFT_KEY);
       setGenerationId(payload.generation_id); setStage("processing");
     } catch (error) {
       setStage("failed");

@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import { loadToolPageMessages } from "@/i18n/tool-page-messages";
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
 import { GeneratorForm } from "@/components/music/generator-form";
@@ -63,6 +64,8 @@ export default async function MusicGPTPage({ params }: { params: Promise<{ local
         <RelatedMusicTools currentHref="/tools/music-gpt" />
 
         <Transformations />
+
+        <PricingI18n />
 
         <FAQ />
       </div>

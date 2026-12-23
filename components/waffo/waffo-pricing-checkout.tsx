@@ -176,12 +176,12 @@ export function WaffoPricingCheckout({
       </button>
       {failed && <p role="alert" className="text-center text-sm text-red-300">{t("checkout_failed")}</p>}
       {(!isAuthenticated || app.user?.signin_type === "guest") && (
-        <p className="flex items-center justify-center gap-1 text-xs font-medium text-stone-300">
+        <p className="pointer-events-none select-none flex items-center justify-center gap-1 text-xs font-medium text-stone-300">
           <Lock className="h-3 w-3 shrink-0 text-emerald-400" />
           <span>{t("guest_checkout_hint")}</span>
         </p>
       )}
-      <p className="text-center text-xs leading-4 text-stone-300 md:hidden">{t("wallet_hint")}</p>
+      <p className="pointer-events-none select-none text-center text-[11px] leading-4 text-stone-400 md:hidden"><span>{t("wallet_hint")}</span></p>
     </div>
   );
 }

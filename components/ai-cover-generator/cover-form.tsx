@@ -13,7 +13,10 @@ import { SampleWorks } from "@/components/music/sample-works";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
+import { clearToolDraft, loadToolDraft, saveToolDraft } from "@/lib/tool-draft-storage";
 import type { AiCoverCopy } from "./copy";
+
+const DRAFT_KEY = "producerai_draft_cover_v1";
 
 const MAX_BYTES = 10 * 1024 * 1024;
 const MAX_SECONDS = 8 * 60;
@@ -157,7 +160,22 @@ export function AiCoverForm({ copy }: { copy: AiCoverCopy }) {
   const stylePrefix = musicStyles.length ? `Style direction: ${musicStyles.join(", ")}.` : "";
   const combinedPromptLength = [stylePrefix, prompt.trim()].filter(Boolean).join(" ").length;
 
+  const draftLoadedRef = useRef(false);
   useEffect(() => { audioRef.current = audio; }, [audio]);
+  useEffect(() => {
+    const saved = loadToolDraft<{ prompt?: string; musicStyles?: string[] }>(DRAFT_KEY);
+    if (saved) {
+      if (typeof saved.prompt === "string" && saved.prompt) setPrompt(saved.prompt.slice(0, MAX_PROMPT_LENGTH));
+      if (Array.isArray(saved.musicStyles) && saved.musicStyles.length) setMusicStyles(saved.musicStyles.slice(0, MAX_STYLE_SELECTIONS));
+    }
+    draftLoadedRef.current = true;
+  }, []);
+  useEffect(() => {
+    if (!draftLoadedRef.current) return;
+    if (prompt.trim() || musicStyles.length > 0) {
+      saveToolDraft(DRAFT_KEY, { prompt, musicStyles });
+    }
+  }, [prompt, musicStyles]);
   useEffect(() => () => {
     if (audioRef.current) URL.revokeObjectURL(audioRef.current.previewUrl);
   }, []);
@@ -268,13 +286,22 @@ export function AiCoverForm({ copy }: { copy: AiCoverCopy }) {
       });
       const payload = await response.json();
       if (!response.ok || !payload?.success) {
-        if ([402, 403].includes(response.status)) {
+        const isPaywallError =
+          [402, 403].includes(response.status) ||
+          payload?.error === "insufficient_credits" ||
+          payload?.error === "free_users_use_runware" ||
+          payload?.error === "paid_account_required";
+        if (isPaywallError) {
           openPricingModal("ai_cover_generator", {
             reason: payload?.error || "credits",
             tool: "ai_cover_generator",
           });
         }
-        const message = payload?.error === "insufficient_credits" ? copy.credits
+        const message =
+          payload?.error === "insufficient_credits" ||
+          payload?.error === "free_users_use_runware" ||
+          payload?.error === "paid_account_required"
+            ? copy.credits
           : payload?.error === "too_many_active_generations" ? copy.tooMany
           : payload?.error === "prompt_too_short" ? copy.promptTooShort
           : payload?.error === "prompt_too_long" ? copy.promptTooLong
@@ -288,8 +315,23 @@ export function AiCoverForm({ copy }: { copy: AiCoverCopy }) {
           setStage("processing");
           return;
         }
+        if (isPaywallError) {
+          setStage("failed");
+          toast.error(<span>{message}</span>, {
+            action: {
+              label: "Upgrade",
+              onClick: () =>
+                openPricingModal("ai_cover_generator_toast", {
+                  reason: payload?.error || "credits",
+                  tool: "ai_cover_generator",
+                }),
+            },
+          });
+          return;
+        }
         throw new Error(message);
       }
+      clearToolDraft(DRAFT_KEY);
       setGenerationId(payload.generation_id);
       setStage("processing");
     } catch (error) {

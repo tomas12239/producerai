@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Download, Pause, Play, RotateCcw, Scissors, Upload } from "lucide-react";
+import { Download, Lock, Pause, Play, RotateCcw, Scissors, Upload } from "lucide-react";
 import { toast } from "sonner";
+import { useAppContext } from "@/contexts/app";
+import { canDownloadGeneratedMusic } from "@/lib/music-download-gate";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { encodeAudioBufferToWavBlob, extractWaveformPeaks, trimAudioBuffer } from "@/lib/web-audio-utils";
@@ -39,6 +41,8 @@ function safeCloseAudioContext(ctx: AudioContext | null | undefined) {
 }
 
 export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
+  const { user, openPricingModal } = useAppContext();
+  const [fromStudioHandoff, setFromStudioHandoff] = useState(false);
   const [fileName, setFileName] = useState("");
   const [audioBuffer, setAudioBuffer] = useState<AudioBuffer | null>(null);
   const [peaks, setPeaks] = useState<number[]>([]);
@@ -64,7 +68,7 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
     if (exportedRef.current) URL.revokeObjectURL(exportedRef.current);
   }, []);
 
-  const decodeFile = async (file: File) => {
+  const decodeFile = async (file: File, isHandoff = false) => {
     setDecoding(true);
     let ctx: AudioContext | null = null;
     try {
@@ -74,6 +78,7 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
       safeCloseAudioContext(ctx);
       ctx = null;
       setAudioBuffer(decoded);
+      setFromStudioHandoff(isHandoff);
       setFileName(file.name);
       setPeaks(extractWaveformPeaks(decoded, 96));
       setStartSec(0);
@@ -99,7 +104,7 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
     void fetchHandoffAudioAsFile(handoff.audioUrl, handoff.title, handoff.r2Key)
       .then((file) => {
         if (!cancelled) {
-          void decodeFile(file);
+          void decodeFile(file, true);
           toast.success(<span>Loaded track from Studio into Audio Cutter</span>);
         }
       })
@@ -150,6 +155,13 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
 
   const handleExport = () => {
     if (!audioBuffer) return;
+    if (fromStudioHandoff && !canDownloadGeneratedMusic(user)) {
+      openPricingModal("audio_cutter_handoff_download_gate", {
+        reason: "download_requires_paid",
+        tool: "audio_cutter",
+      });
+      return;
+    }
     const trimmed = trimAudioBuffer(audioBuffer, startSec, endSec, fadeIn, fadeOut);
     const wavBlob = encodeAudioBufferToWavBlob(trimmed);
     if (exportedUrl) URL.revokeObjectURL(exportedUrl);
@@ -171,7 +183,7 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
   return (
     <section id="audio-cutter-workspace" translate="no" className="notranslate pb-8 pt-2 sm:pb-10">
       <div className="mx-auto max-w-5xl rounded-2xl border border-stone-700 bg-[#171513] p-5 shadow-[0_22px_70px_rgba(0,0,0,.22)] sm:p-8">
-        <input ref={inputRef} type="file" accept=".mp3,.wav,.m4a,.ogg,.flac,audio/*" className="sr-only" onChange={(e) => { const f = e.target.files?.[0]; if (f) void decodeFile(f); }} />
+        <input ref={inputRef} type="file" accept=".mp3,.wav,.m4a,.ogg,.flac,audio/*" className="sr-only" onChange={(e) => { const f = e.target.files?.[0]; if (f) void decodeFile(f, false); }} />
         {!audioBuffer ? (
           <button
             type="button"
@@ -272,7 +284,7 @@ export function AudioCutterWorkspace({ copy }: { copy: AudioCutterCopy }) {
                 <span>{isPlaying ? copy.stopBtn : copy.previewBtn}</span>
               </Button>
               <Button type="button" onClick={handleExport} className="h-12 flex-1 !bg-[#ff9f0a] text-base font-black !text-stone-950 hover:!bg-[#ffb239]">
-                <Scissors className="mr-2 size-5" />
+                {fromStudioHandoff && !canDownloadGeneratedMusic(user) ? <Lock className="mr-2 size-5" /> : <Scissors className="mr-2 size-5" />}
                 <span>{copy.exportBtn}</span>
               </Button>
             </div>

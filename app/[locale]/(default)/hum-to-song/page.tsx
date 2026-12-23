@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import type { Metadata } from "next";
 import Crumb from "@/components/blocks/crumb";
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
@@ -77,6 +78,8 @@ export default async function HumToSongPage({ params }: { params: Promise<{ loca
         </div>
       </section>
       <StudioToolSeoSection data={seo} layoutVariant="bento" relatedTools={<RelatedMusicTools currentHref={path} />} />
+    
+      <PricingI18n />
     </main>
   );
 }

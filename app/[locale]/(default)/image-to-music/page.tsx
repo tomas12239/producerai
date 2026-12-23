@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import type { Metadata } from "next";
 
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
@@ -49,5 +50,7 @@ export default async function ImageToMusicPage({ params }: { params: Promise<{ l
       </div>
     </section>
     <ImageToMusicSeoContent copy={seo} relatedTools={<RelatedMusicTools currentHref={path} />} />
-  </main>;
+  
+      <PricingI18n />
+    </main>;
 }

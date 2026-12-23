@@ -15,7 +15,10 @@ import { versionStaticAudio } from "@/lib/static-media";
 import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-handoff";
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
+import { clearToolDraft, loadToolDraft, saveToolDraft } from "@/lib/tool-draft-storage";
 import type { AddVocalsCopy } from "./copy";
+
+const DRAFT_KEY = "producerai_draft_add_vocals_v1";
 
 const MAX_BYTES = 10 * 1024 * 1024;
 const MAX_SECONDS = 8 * 60;
@@ -152,7 +155,24 @@ export function AddVocalsForm({ copy }: { copy: AddVocalsCopy }) {
     { value: "Electronic", label: t("genres.electronic") }, { value: "Folk", label: t("genres.folk") }, { value: "Hip Hop", label: t("genres.hip_hop") }, { value: "Classical", label: t("genres.classical") },
   ];
 
+  const draftLoadedRef = useRef(false);
   useEffect(() => { audioRef.current = audio; }, [audio]);
+  useEffect(() => {
+    const saved = loadToolDraft<{ title?: string; lyrics?: string; style?: string; styleTags?: string[] }>(DRAFT_KEY);
+    if (saved) {
+      if (typeof saved.title === "string" && saved.title) setTitle(saved.title.slice(0, MAX_TITLE_LENGTH));
+      if (typeof saved.lyrics === "string" && saved.lyrics) setLyrics(saved.lyrics.slice(0, MAX_LYRICS_LENGTH));
+      if (typeof saved.style === "string" && saved.style) setStyle(saved.style.slice(0, MAX_STYLE_LENGTH));
+      if (Array.isArray(saved.styleTags) && saved.styleTags.length) setStyleTags(saved.styleTags.slice(0, MAX_STYLE_SELECTIONS));
+    }
+    draftLoadedRef.current = true;
+  }, []);
+  useEffect(() => {
+    if (!draftLoadedRef.current) return;
+    if (title.trim() || lyrics.trim() || style.trim() || styleTags.length > 0) {
+      saveToolDraft(DRAFT_KEY, { title, lyrics, style, styleTags });
+    }
+  }, [title, lyrics, style, styleTags]);
   useEffect(() => () => { if (audioRef.current) URL.revokeObjectURL(audioRef.current.previewUrl); }, []);
   useEffect(() => {
     const handoff = consumeStudioHandoff();
@@ -238,11 +258,20 @@ export function AddVocalsForm({ copy }: { copy: AddVocalsCopy }) {
       const response = await fetch("/api/add-vocals-to-music/generate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ source_audio_url: sourceUrl, source_audio_duration: audio.duration, title: normalizedTitle, lyrics: normalizedLyrics, style: normalizedStyle, style_tags: styleTags, client_request_id: crypto.randomUUID().replaceAll("-", "") }) });
       const payload = await response.json();
       if (!response.ok || !payload?.success) {
-        if ([402, 403].includes(response.status)) openPricingModal("add_vocals_to_music", { reason: payload?.error || "credits", tool: "add_vocals_to_music" });
-        const messages: Record<string, string> = { insufficient_credits: copy.credits, paid_account_required: copy.paidAccount, too_many_active_generations: copy.tooMany, title_required: copy.titleRequired, title_too_long: copy.titleTooLong, lyrics_too_short: copy.lyricsTooShort, lyrics_too_long: copy.lyricsTooLong, style_too_short: copy.styleTooShort, style_too_long: copy.styleTooLong, invalid_style_tags: copy.styleTooMany, invalid_audio_duration: copy.tooLong, lyrics_rejected: copy.lyricsRejected, audio_matched_existing_work: copy.matchedAudio, provider_rate_limited: copy.providerRate, submission_unknown: copy.generating };
+        const isPaywallError = [402, 403].includes(response.status) || payload?.error === "insufficient_credits" || payload?.error === "paid_account_required" || payload?.error === "free_users_use_runware";
+        if (isPaywallError) openPricingModal("add_vocals_to_music", { reason: payload?.error || "credits", tool: "add_vocals_to_music" });
+        const messages: Record<string, string> = { insufficient_credits: copy.credits, paid_account_required: copy.paidAccount, free_users_use_runware: copy.paidAccount, too_many_active_generations: copy.tooMany, title_required: copy.titleRequired, title_too_long: copy.titleTooLong, lyrics_too_short: copy.lyricsTooShort, lyrics_too_long: copy.lyricsTooLong, style_too_short: copy.styleTooShort, style_too_long: copy.styleTooLong, invalid_style_tags: copy.styleTooMany, invalid_audio_duration: copy.tooLong, lyrics_rejected: copy.lyricsRejected, audio_matched_existing_work: copy.matchedAudio, provider_rate_limited: copy.providerRate, submission_unknown: copy.generating };
         if (payload?.generation_id && payload?.error === "submission_unknown") { setGenerationId(payload.generation_id); setStage("processing"); return; }
+        if (isPaywallError) {
+          setStage("failed");
+          toast.error(<span>{messages[payload?.error] || copy.credits}</span>, {
+            action: { label: "Upgrade", onClick: () => openPricingModal("add_vocals_to_music_toast", { reason: payload?.error || "credits", tool: "add_vocals_to_music" }) },
+          });
+          return;
+        }
         throw new Error(messages[payload?.error] || copy.provider);
       }
+      clearToolDraft(DRAFT_KEY);
       setGenerationId(payload.generation_id); setStage("processing");
     } catch (error) {
       setStage("failed");

@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 import { Link } from "@/i18n/routing";
+import { useAppContext } from "@/contexts/app";
 import { User } from "@/types/user";
 import { signOut } from "next-auth/react";
 import { useLocale, useTranslations } from "next-intl";
@@ -21,7 +22,9 @@ import { useLocale, useTranslations } from "next-intl";
 export default function SignUser({ user }: { user: User }) {
   const locale = useLocale();
   const t = useTranslations();
+  const { openSignModal } = useAppContext();
   const homePath = locale === "en" ? "/" : `/${locale}`;
+  const isGuest = user.signin_type === "guest";
 
   return (
     <DropdownMenu>
@@ -34,12 +37,26 @@ export default function SignUser({ user }: { user: User }) {
         </Avatar>
       </DropdownMenuTrigger>
       <DropdownMenuContent className="mx-4">
-        <DropdownMenuLabel className="text-center truncate">
-          {user.nickname}
-        </DropdownMenuLabel>
+        {isGuest ? (
+          <DropdownMenuItem
+            className="flex justify-center cursor-pointer font-semibold text-amber-400 focus:text-amber-300"
+            onClick={() => openSignModal("guest_avatar_menu")}
+          >
+            <span>{t("user.sign_in")}</span>
+          </DropdownMenuItem>
+        ) : (
+          <DropdownMenuLabel className="text-center truncate">
+            <span>{user.nickname}</span>
+          </DropdownMenuLabel>
+        )}
         <DropdownMenuSeparator />
 
-        <DropdownMenuItem className="flex justify-center cursor-pointer">
+        <DropdownMenuItem asChild className="flex justify-center cursor-pointer">
+          <Link href={"/pricing" as any}><span>{t("footer.pricing")}</span></Link>
+        </DropdownMenuItem>
+        <DropdownMenuSeparator />
+
+        <DropdownMenuItem asChild className="flex justify-center cursor-pointer">
           <Link href={"/my-orders" as any}><span>{t("user.user_center")}</span></Link>
         </DropdownMenuItem>
         <DropdownMenuSeparator />

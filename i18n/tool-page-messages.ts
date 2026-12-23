@@ -66,5 +66,10 @@ export async function loadToolPageMessages(toolName: string, locale: string) {
     ).default;
   }
 
-  return mergeMessages(globalMessages, toolMessages);
+  // Always keep globalMessages.pricing as the single source of truth so stale
+  // per-tool JSON pricing blocks never contradict live checkout SKUs/credits.
+  const { pricing: _staleToolPricing, ...safeToolMessages } =
+    toolMessages as Record<string, any>;
+
+  return mergeMessages(globalMessages, safeToolMessages);
 }

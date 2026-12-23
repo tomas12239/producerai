@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import { loadToolPageMessages } from "@/i18n/tool-page-messages";
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
 import { GeneratorForm } from "@/components/music/generator-form";
@@ -60,6 +61,8 @@ export default async function UdioMusicPage({ params }: { params: Promise<{ loca
         <PowerfulFeatures />
         <HowItWorks />
         <TestimonialsScroll />
+        <PricingI18n />
+
         <FAQ />
       </div>
     </NextIntlClientProvider>

@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import type { Metadata } from "next";
 
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
@@ -101,6 +102,8 @@ export default async function AiMusicRemixerPage({ params }: { params: Promise<{
         copy={seoCopy}
         relatedTools={<RelatedMusicTools currentHref={REMIXER_PATH} />}
       />
+    
+      <PricingI18n />
     </main>
   );
 }

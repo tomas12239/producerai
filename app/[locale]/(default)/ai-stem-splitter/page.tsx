@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import type { Metadata } from "next";
 import Crumb from "@/components/blocks/crumb";
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
@@ -84,6 +85,8 @@ export default async function AiStemSplitterPage({ params }: { params: Promise<{
         </div>
       </section>
       <StudioToolSeoSection data={seo} layoutVariant="editorial" relatedTools={<RelatedMusicTools currentHref={path} />} />
+    
+      <PricingI18n />
     </main>
   );
 }

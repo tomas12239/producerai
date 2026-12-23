@@ -1,3 +1,4 @@
+import PricingI18n from "@/components/blocks/pricing-i18n";
 import type { Metadata } from "next";
 import RelatedMusicTools from "@/components/blocks/related-music-tools";
 import { AddVocalsForm } from "@/components/add-vocals-to-music/add-vocals-form";
@@ -36,5 +37,7 @@ export default async function AddVocalsToMusicPage({ params }: { params: Promise
       <AddVocalsForm copy={formCopy} />
     </div></section>
     <AddVocalsSeoContent copy={seo} relatedTools={<RelatedMusicTools currentHref="/add-vocals-to-music" />} />
-  </main>;
+  
+      <PricingI18n />
+    </main>;
 }
