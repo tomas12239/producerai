@@ -1,8 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { waitUntilMediaWork } from "@/lib/r2-media-storage";
-import { findMusicRemixerByUuid } from "@/models/music-remixer";
+import { findMusicRemixerByUuid, transitionMusicRemixer } from "@/models/music-remixer";
 import { getUserUuid } from "@/services/user";
 import { failMusicRemixer, finalizeMusicRemixer } from "@/services/music-remixer-finalizer";
+import {
+  attemptRunwareCommercialFallback,
+  isRunwareAudioTaskId,
+  pollRunwareAudioTransform,
+} from "@/services/runware-audio-transform";
 
 const fallbackPollCache = new Map<string, number>();
 const FALLBACK_MIN_INTERVAL_MS = 30_000;
@@ -15,9 +20,18 @@ function shouldQueryKie(taskId: string) {
   return true;
 }
 
+async function reconcileWithRunware(record: NonNullable<Awaited<ReturnType<typeof findMusicRemixerByUuid>>>) {
+  const poll = await pollRunwareAudioTransform(record.task_id, "AI Music Remix", record.updated_at);
+  if (poll.status === "completed") {
+    await finalizeMusicRemixer(record, poll.tracks);
+  } else if (poll.status === "failed") {
+    await failMusicRemixer(record, poll.error);
+  }
+}
+
 async function reconcileWithKie(record: NonNullable<Awaited<ReturnType<typeof findMusicRemixerByUuid>>>) {
   const kieApiKey = process.env.KIE_API_KEY || process.env.SUNO_API_KEY;
-  if (!kieApiKey || !record.task_id) return;
+  if (!kieApiKey || !record.task_id || isRunwareAudioTaskId(record.task_id)) return;
   const response = await fetch(
     `${(process.env.KIE_API_BASE_URL || "https://kieai.erweima.ai").replace(/\/$/, "")}/api/v1/generate/record-info?taskId=${encodeURIComponent(record.task_id)}`,
     { headers: { Authorization: `Bearer ${kieApiKey}`, Accept: "application/json" }, signal: AbortSignal.timeout(10_000) },
@@ -32,7 +46,21 @@ async function reconcileWithKie(record: NonNullable<Awaited<ReturnType<typeof fi
     return;
   }
   if (["CREATE_TASK_FAILED", "GENERATE_AUDIO_FAILED", "CALLBACK_EXCEPTION", "SENSITIVE_WORD_ERROR"].includes(status)) {
-    await failMusicRemixer(record, payload.data.errorMessage || status.toLowerCase());
+    const errMsg = payload.data.errorMessage || status.toLowerCase();
+    const fb = await attemptRunwareCommercialFallback({
+      currentTaskId: record.task_id,
+      sourceAudioUrl: record.source_audio_url,
+      prompt: [record.music_style, record.prompt].filter(Boolean).join(". "),
+      instrumental: record.instrumental,
+      errorMessage: errMsg,
+      statusCode: Number(payload.data.errorCode || 0) || null,
+      claimFallback: (expectedTaskId, pendingTaskId) =>
+        transitionMusicRemixer({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: pendingTaskId }),
+      commitTaskId: (expectedTaskId, runwareTaskId) =>
+        transitionMusicRemixer({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: runwareTaskId }),
+    });
+    if (fb === "claimed_and_submitted" || fb === "already_claimed") return;
+    await failMusicRemixer(record, errMsg);
   }
 }
 
@@ -46,9 +74,14 @@ export async function GET(req: NextRequest) {
     if (!record || record.user_uuid !== userUuid) {
       return NextResponse.json({ success: false, error: "record_not_found" }, { status: 404 });
     }
-    if (record.status === "processing" && record.task_id && shouldQueryKie(record.task_id)) {
-      await waitUntilMediaWork(reconcileWithKie(record).catch((error) => console.error("music remixer Kie reconciliation failed:", error)));
-      record = (await findMusicRemixerByUuid(generationId)) || record;
+    if (record.status === "processing" && record.task_id) {
+      if (isRunwareAudioTaskId(record.task_id)) {
+        await reconcileWithRunware(record).catch((error) => console.error("music remixer Runware poll failed:", error));
+        record = (await findMusicRemixerByUuid(generationId)) || record;
+      } else if (shouldQueryKie(record.task_id)) {
+        await waitUntilMediaWork(reconcileWithKie(record).catch((error) => console.error("music remixer Kie reconciliation failed:", error)));
+        record = (await findMusicRemixerByUuid(generationId)) || record;
+      }
     }
     return NextResponse.json({
       success: true,

@@ -28,8 +28,7 @@ export async function POST(req: NextRequest) {
     if (!userUuid) return NextResponse.json({ success: false, error: "sign_in_required" }, { status: 401 });
 
     const credits = await getUserCredits(userUuid);
-    if (!credits?.is_recharged) return NextResponse.json({ success: false, error: "paid_account_required" }, { status: 403 });
-    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser: true });
+    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser: Boolean(credits?.is_recharged) });
     if (vpnProxyRejection) return vpnProxyRejection;
 
     const formData = await req.formData();

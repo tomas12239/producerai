@@ -4,7 +4,12 @@ import { getUuid } from "@/lib/hash";
 import { copyUrlToMediaStorage } from "@/lib/r2-media-storage";
 import { getTaskByUuid, updateTaskResult, updateTaskStatus } from "@/models/task";
 import { getUserUuid } from "@/services/user";
-import { getVocalRemoverPrediction, parseVocalRemoverTracks, type VocalRemoverMode } from "@/services/replicate-vocal-remover";
+import {
+  getVocalRemoverPrediction,
+  parseVocalRemoverTracks,
+  type VocalRemoverMode,
+  type VocalRemoverProvider,
+} from "@/services/replicate-vocal-remover";
 import { refundVocalRemoverCreditsOnce } from "@/services/vocal-remover-credits";
 
 async function persistTracks(
@@ -42,7 +47,9 @@ export async function GET(req: NextRequest) {
     if (task.status === "completed") return NextResponse.json({ success: true, data: { status: "completed", ...task.result } });
     if (task.status === "failed") return NextResponse.json({ success: false, error: task.error_message || "provider_failed", data: { status: "failed" } }, { status: 422 });
 
-    const prediction = await getVocalRemoverPrediction(task.task_id);
+    const provider: VocalRemoverProvider =
+      task.input_params?.provider === "replicate" ? "replicate" : "kie";
+    const prediction = await getVocalRemoverPrediction(task.task_id, provider);
     if (prediction.status === "starting" || prediction.status === "processing") {
       return NextResponse.json({ success: true, data: { status: "processing" } });
     }

@@ -7,6 +7,7 @@ import {
   transitionAiVoiceChanger,
 } from "@/models/ai-voice-changer";
 import { failAiVoiceChanger, finalizeAiVoiceChanger } from "@/services/ai-voice-changer-finalizer";
+import { attemptRunwareCommercialFallback } from "@/services/runware-audio-transform";
 
 export async function POST(req: NextRequest) {
   const requestId = `ai-voice-changer-webhook-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
@@ -62,6 +63,22 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: true });
     }
     if (callbackType === "error" || callbackCode !== 200) {
+      const genderHint = record.vocal_gender === "m" ? "Male lead vocalist." : record.vocal_gender === "f" ? "Female lead vocalist." : "";
+      const fb = await attemptRunwareCommercialFallback({
+        currentTaskId: record.task_id,
+        sourceAudioUrl: record.source_audio_url,
+        prompt: [genderHint, record.prompt].filter(Boolean).join(" ").trim(),
+        instrumental: false,
+        errorMessage: callbackMessage,
+        statusCode: callbackCode,
+        claimFallback: (expectedTaskId, pendingTaskId) =>
+          transitionAiVoiceChanger({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: pendingTaskId }),
+        commitTaskId: (expectedTaskId, runwareTaskId) =>
+          transitionAiVoiceChanger({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: runwareTaskId }),
+      });
+      if (fb === "claimed_and_submitted" || fb === "already_claimed") {
+        return NextResponse.json({ success: true, fallback: "runware" });
+      }
       const refund = await failAiVoiceChanger(record, callbackMessage || "generation_failed");
       return NextResponse.json({ success: true, refund: refund.result });
     }

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 import { getUuid } from "@/lib/hash";
 import { assertSafeRemoteMediaUrl } from "@/lib/safe-remote-media-url";
+import { rejectVpnProxyRequest } from "@/lib/vpn-proxy-guard";
 import { insertTask } from "@/models/task";
 import { CreditsAmount, CreditsTransType, decreaseCredits, getUserCredits } from "@/services/credit";
 import { cancelVocalRemoverPrediction, createVocalRemoverPrediction } from "@/services/replicate-vocal-remover";
@@ -28,6 +29,8 @@ export async function POST(req: NextRequest) {
     assertSafeRemoteMediaUrl(sourceUrl);
 
     const credits = await getUserCredits(userUuid);
+    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser: Boolean(credits?.is_recharged) });
+    if (vpnProxyRejection) return vpnProxyRejection;
     if (credits.left_credits < CREDITS_COST) {
       return NextResponse.json({ success: false, error: "insufficient_credits", creditsReserved: false }, { status: 402 });
     }
@@ -48,7 +51,13 @@ export async function POST(req: NextRequest) {
         uuid: generationId,
         user_uuid: userUuid,
         tool_type: "ai-vocal-remover",
-        input_params: { sourceUrl, duration, mode, clientRequestId: String(body?.clientRequestId || "") },
+        input_params: {
+          sourceUrl,
+          duration,
+          mode,
+          provider: prediction.provider || "replicate",
+          clientRequestId: String(body?.clientRequestId || ""),
+        },
         result: null,
         status: "processing",
         task_id: prediction.id,

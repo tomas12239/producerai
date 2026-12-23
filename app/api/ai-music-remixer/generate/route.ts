@@ -10,6 +10,11 @@ import {
   reserveMusicGenerationCredits,
 } from "@/services/music-generation-credits";
 import { attachMusicRemixerInput, transitionMusicRemixer } from "@/models/music-remixer";
+import {
+  isCopyrightCatalogRejection,
+  isRunwareAudioTransformConfigured,
+  submitRunwareAudioTransform,
+} from "@/services/runware-audio-transform";
 
 const MAX_CONCURRENT_REMIXERS = 2;
 const MAX_AUDIO_SECONDS = 8 * 60;
@@ -52,10 +57,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "sign_in_required", creditStatus: "not_charged" }, { status: 401 });
     }
     const userCredits = await getUserCredits(userUuid);
-    if (!userCredits?.is_recharged) {
-      return NextResponse.json({ success: false, error: "free_users_use_runware", creditStatus: "not_charged" }, { status: 403 });
-    }
-    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser: true });
+    const isPaidUser = Boolean(userCredits?.is_recharged);
+    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser });
     if (vpnProxyRejection) return vpnProxyRejection;
 
     const body = await req.json();
@@ -98,7 +101,10 @@ export async function POST(req: NextRequest) {
 
     const kieApiKey = process.env.KIE_API_KEY || process.env.SUNO_API_KEY;
     const callbackSecret = process.env.AUTH_SECRET || process.env.NEXTAUTH_SECRET;
-    if (!kieApiKey || !callbackSecret) {
+    if (isPaidUser && (!kieApiKey || !callbackSecret)) {
+      return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
+    }
+    if (!isPaidUser && !isRunwareAudioTransformConfigured()) {
       return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
     }
     const configuredModel = process.env.AI_MUSIC_REMIXER_MODEL || "V5";
@@ -148,7 +154,19 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "database_update_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: 500 });
     }
 
-    const callbackToken = await createKieCallbackToken({ generationId, secret: callbackSecret });
+    const runwarePrompt = [musicStyle, prompt].filter(Boolean).join(". ");
+    if (!isPaidUser) {
+      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, instrumental });
+      if (!rw.ok) {
+        const refunded = await refund(userUuid, generationId, rw.error);
+        return NextResponse.json({ success: false, error: rw.retryable ? "provider_rate_limited" : "generation_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: rw.retryable ? 503 : 502 });
+      }
+      const submitted = await transitionMusicRemixer({ uuid: generationId, from: ["pending_submission"], to: "processing", taskId: rw.taskId });
+      if (!submitted) throw new Error("generation_submission_state_conflict");
+      return NextResponse.json({ success: true, generation_id: generationId, status: "processing", status_endpoint: "/api/ai-music-remixer/status" });
+    }
+
+    const callbackToken = await createKieCallbackToken({ generationId, secret: callbackSecret! });
     const response = await fetch(`${(process.env.KIE_API_BASE_URL || "https://kieai.erweima.ai").replace(/\/$/, "")}/api/v1/generate/upload-cover`, {
       method: "POST",
       headers: { Authorization: `Bearer ${kieApiKey}`, "Content-Type": "application/json", Accept: "application/json" },
@@ -179,6 +197,15 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "submission_unknown", creditStatus: "reservation_held", generation_id: generationId }, { status: 503 });
     }
     if (!response.ok || payload?.code !== 200) {
+      if (isRunwareAudioTransformConfigured() && isCopyrightCatalogRejection(payload?.msg, Number(payload?.code || response.status))) {
+        const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, instrumental });
+        if (rw.ok) {
+          const submitted = await transitionMusicRemixer({ uuid: generationId, from: ["pending_submission"], to: "processing", taskId: rw.taskId });
+          if (submitted) {
+            return NextResponse.json({ success: true, generation_id: generationId, status: "processing", status_endpoint: "/api/ai-music-remixer/status" });
+          }
+        }
+      }
       const refunded = await refund(userUuid, generationId, payload?.msg || "provider_input_rejected");
       return NextResponse.json({ success: false, error: response.status === 429 ? "provider_rate_limited" : "provider_input_rejected", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: response.status === 429 ? 503 : 502 });
     }

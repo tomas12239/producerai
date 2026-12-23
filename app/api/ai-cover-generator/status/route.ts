@@ -1,8 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { waitUntilMediaWork } from "@/lib/r2-media-storage";
-import { findAiCoverByUuid } from "@/models/ai-cover-generator";
+import { findAiCoverByUuid, transitionAiCover } from "@/models/ai-cover-generator";
 import { getUserUuid } from "@/services/user";
 import { failAiCover, finalizeAiCover } from "@/services/ai-cover-finalizer";
+import {
+  attemptRunwareCommercialFallback,
+  isRunwareAudioTaskId,
+  pollRunwareAudioTransform,
+} from "@/services/runware-audio-transform";
 
 const fallbackPollCache = new Map<string, number>();
 const FALLBACK_MIN_INTERVAL_MS = 30_000;
@@ -15,9 +20,18 @@ function shouldQueryKie(taskId: string) {
   return true;
 }
 
+async function reconcileWithRunware(record: NonNullable<Awaited<ReturnType<typeof findAiCoverByUuid>>>) {
+  const poll = await pollRunwareAudioTransform(record.task_id, "AI Song Cover", record.updated_at);
+  if (poll.status === "completed") {
+    await finalizeAiCover(record, poll.tracks);
+  } else if (poll.status === "failed") {
+    await failAiCover(record, poll.error);
+  }
+}
+
 async function reconcileWithKie(record: NonNullable<Awaited<ReturnType<typeof findAiCoverByUuid>>>) {
   const kieApiKey = process.env.KIE_API_KEY || process.env.SUNO_API_KEY;
-  if (!kieApiKey || !record.task_id) return;
+  if (!kieApiKey || !record.task_id || isRunwareAudioTaskId(record.task_id)) return;
   const response = await fetch(
     `${(process.env.KIE_API_BASE_URL || "https://kieai.erweima.ai").replace(/\/$/, "")}/api/v1/generate/record-info?taskId=${encodeURIComponent(record.task_id)}`,
     {
@@ -35,7 +49,21 @@ async function reconcileWithKie(record: NonNullable<Awaited<ReturnType<typeof fi
     return;
   }
   if (["CREATE_TASK_FAILED", "GENERATE_AUDIO_FAILED", "CALLBACK_EXCEPTION", "SENSITIVE_WORD_ERROR"].includes(status)) {
-    await failAiCover(record, payload.data.errorMessage || status.toLowerCase());
+    const errMsg = payload.data.errorMessage || status.toLowerCase();
+    const fb = await attemptRunwareCommercialFallback({
+      currentTaskId: record.task_id,
+      sourceAudioUrl: record.source_audio_url,
+      prompt: record.prompt,
+      instrumental: false,
+      errorMessage: errMsg,
+      statusCode: Number(payload.data.errorCode || 0) || null,
+      claimFallback: (expectedTaskId, pendingTaskId) =>
+        transitionAiCover({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: pendingTaskId }),
+      commitTaskId: (expectedTaskId, runwareTaskId) =>
+        transitionAiCover({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: runwareTaskId }),
+    });
+    if (fb === "claimed_and_submitted" || fb === "already_claimed") return;
+    await failAiCover(record, errMsg);
   }
 }
 
@@ -49,11 +77,16 @@ export async function GET(req: NextRequest) {
     if (!record || record.user_uuid !== userUuid) {
       return NextResponse.json({ success: false, error: "record_not_found" }, { status: 404 });
     }
-    if (record.status === "processing" && record.task_id && shouldQueryKie(record.task_id)) {
-      await waitUntilMediaWork(
-        reconcileWithKie(record).catch((error) => console.error("AI cover Kie reconciliation failed:", error)),
-      );
-      record = (await findAiCoverByUuid(generationId)) || record;
+    if (record.status === "processing" && record.task_id) {
+      if (isRunwareAudioTaskId(record.task_id)) {
+        await reconcileWithRunware(record).catch((error) => console.error("AI cover Runware poll failed:", error));
+        record = (await findAiCoverByUuid(generationId)) || record;
+      } else if (shouldQueryKie(record.task_id)) {
+        await waitUntilMediaWork(
+          reconcileWithKie(record).catch((error) => console.error("AI cover Kie reconciliation failed:", error)),
+        );
+        record = (await findAiCoverByUuid(generationId)) || record;
+      }
     }
     return NextResponse.json({
       success: true,

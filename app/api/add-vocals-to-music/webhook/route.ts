@@ -3,6 +3,7 @@ import { verifyKieCallbackToken } from "@/lib/kie-callback-token";
 import { waitUntilMediaWork } from "@/lib/r2-media-storage";
 import { findAddVocalsByTaskId, findAddVocalsByUuid, transitionAddVocals } from "@/models/add-vocals-to-music";
 import { failAddVocals, finalizeAddVocals } from "@/services/add-vocals-finalizer";
+import { attemptRunwareCommercialFallback } from "@/services/runware-audio-transform";
 
 export async function POST(req: NextRequest) {
   const requestId = `add-vocals-webhook-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
@@ -37,6 +38,22 @@ export async function POST(req: NextRequest) {
     if (callbackType === "text" || callbackType === "first") return NextResponse.json({ success: true });
     if (callbackType === "error" || callbackCode !== 200) {
       const errorCode = callbackCode === 400 ? "lyrics_rejected" : callbackCode === 408 ? "provider_rate_limited" : callbackCode === 413 ? "audio_matched_existing_work" : callbackCode === 531 ? "generation_failed_refunded" : callbackMessage || "generation_failed";
+      const fb = await attemptRunwareCommercialFallback({
+        currentTaskId: record.task_id,
+        sourceAudioUrl: record.source_audio_url,
+        prompt: `${record.singing_style || "Pop"}. Add expressive studio lead vocals over the uploaded instrumental.`,
+        lyrics: record.prompt,
+        instrumental: false,
+        errorMessage: callbackMessage || errorCode,
+        statusCode: callbackCode,
+        claimFallback: (expectedTaskId, pendingTaskId) =>
+          transitionAddVocals({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: pendingTaskId }),
+        commitTaskId: (expectedTaskId, runwareTaskId) =>
+          transitionAddVocals({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: runwareTaskId }),
+      });
+      if (fb === "claimed_and_submitted" || fb === "already_claimed") {
+        return NextResponse.json({ success: true, fallback: "runware" });
+      }
       const refund = await failAddVocals(record, errorCode);
       return NextResponse.json({ success: true, refund: refund.result });
     }

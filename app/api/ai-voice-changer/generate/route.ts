@@ -10,6 +10,11 @@ import {
   reserveMusicGenerationCredits,
 } from "@/services/music-generation-credits";
 import { attachAiVoiceChangerInput, transitionAiVoiceChanger } from "@/models/ai-voice-changer";
+import {
+  isCopyrightCatalogRejection,
+  isRunwareAudioTransformConfigured,
+  submitRunwareAudioTransform,
+} from "@/services/runware-audio-transform";
 
 const MAX_CONCURRENT_VOICE_CHANGES = 2;
 const MAX_AUDIO_SECONDS = 8 * 60;
@@ -60,10 +65,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "sign_in_required", creditStatus: "not_charged" }, { status: 401 });
     }
     const userCredits = await getUserCredits(userUuid);
-    if (!userCredits?.is_recharged) {
-      return NextResponse.json({ success: false, error: "free_users_use_runware", creditStatus: "not_charged" }, { status: 403 });
-    }
-    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser: true });
+    const isPaidUser = Boolean(userCredits?.is_recharged);
+    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser });
     if (vpnProxyRejection) return vpnProxyRejection;
 
     const body = await req.json();
@@ -109,7 +112,10 @@ export async function POST(req: NextRequest) {
 
     const kieApiKey = process.env.KIE_API_KEY || process.env.SUNO_API_KEY;
     const callbackSecret = process.env.AUTH_SECRET || process.env.NEXTAUTH_SECRET;
-    if (!kieApiKey || !callbackSecret) {
+    if (isPaidUser && (!kieApiKey || !callbackSecret)) {
+      return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
+    }
+    if (!isPaidUser && !isRunwareAudioTransformConfigured()) {
       return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
     }
 
@@ -157,10 +163,23 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "database_update_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: 500 });
     }
 
+    const genderHint = vocalGender === "m" ? "Male lead vocalist." : vocalGender === "f" ? "Female lead vocalist." : "";
+    const runwarePrompt = [genderHint, prompt].filter(Boolean).join(" ").trim();
+    if (!isPaidUser) {
+      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, instrumental: false });
+      if (!rw.ok) {
+        const refunded = await refund(userUuid, generationId, rw.error);
+        return NextResponse.json({ success: false, error: rw.retryable ? "provider_rate_limited" : "generation_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: rw.retryable ? 503 : 502 });
+      }
+      const submitted = await transitionAiVoiceChanger({ uuid: generationId, from: ["pending_submission"], to: "processing", taskId: rw.taskId });
+      if (!submitted) throw new Error("generation_submission_state_conflict");
+      return NextResponse.json({ success: true, generation_id: generationId, status: "processing", status_endpoint: "/api/ai-voice-changer/status" });
+    }
+
     const configuredModel = process.env.AI_VOICE_CHANGER_MODEL || "V5";
     const model = ALLOWED_MODELS.has(configuredModel) ? configuredModel : "V5";
     const useCustomGenderMode = vocalGender === "m" || vocalGender === "f";
-    const callbackToken = await createKieCallbackToken({ generationId, secret: callbackSecret });
+    const callbackToken = await createKieCallbackToken({ generationId, secret: callbackSecret! });
     const response = await fetch(`${(process.env.KIE_API_BASE_URL || "https://kieai.erweima.ai").replace(/\/$/, "")}/api/v1/generate/upload-cover`, {
       method: "POST",
       headers: {
@@ -217,6 +236,15 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "submission_unknown", creditStatus: "reservation_held", generation_id: generationId }, { status: 503 });
     }
     if (!response.ok || payload?.code !== 200) {
+      if (isRunwareAudioTransformConfigured() && isCopyrightCatalogRejection(payload?.msg, Number(payload?.code || response.status))) {
+        const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, instrumental: false });
+        if (rw.ok) {
+          const submitted = await transitionAiVoiceChanger({ uuid: generationId, from: ["pending_submission"], to: "processing", taskId: rw.taskId });
+          if (submitted) {
+            return NextResponse.json({ success: true, generation_id: generationId, status: "processing", status_endpoint: "/api/ai-voice-changer/status" });
+          }
+        }
+      }
       const refunded = await refund(userUuid, generationId, payload?.msg || "provider_input_rejected");
       return NextResponse.json({
         success: false,

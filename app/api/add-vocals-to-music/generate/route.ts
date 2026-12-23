@@ -7,6 +7,11 @@ import { getUserUuid } from "@/services/user";
 import { CreditsAmount, getUserCredits } from "@/services/credit";
 import { refundMusicGenerationCreditsOnce, reserveMusicGenerationCredits } from "@/services/music-generation-credits";
 import { attachAddVocalsInput, transitionAddVocals } from "@/models/add-vocals-to-music";
+import {
+  isCopyrightCatalogRejection,
+  isRunwareAudioTransformConfigured,
+  submitRunwareAudioTransform,
+} from "@/services/runware-audio-transform";
 
 const MAX_CONCURRENT_TASKS = 2;
 const MAX_AUDIO_SECONDS = 8 * 60;
@@ -45,8 +50,8 @@ export async function POST(req: NextRequest) {
     userUuid = (await getUserUuid()) || "";
     if (!userUuid) return NextResponse.json({ success: false, error: "sign_in_required", creditStatus: "not_charged" }, { status: 401 });
     const userCredits = await getUserCredits(userUuid);
-    if (!userCredits?.is_recharged) return NextResponse.json({ success: false, error: "paid_account_required", creditStatus: "not_charged" }, { status: 403 });
-    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser: true });
+    const isPaidUser = Boolean(userCredits?.is_recharged);
+    const vpnProxyRejection = await rejectVpnProxyRequest(req, { isPaidUser });
     if (vpnProxyRejection) return vpnProxyRejection;
 
     const body = await req.json();
@@ -77,7 +82,8 @@ export async function POST(req: NextRequest) {
 
     const kieApiKey = process.env.KIE_API_KEY || process.env.SUNO_API_KEY;
     const callbackSecret = process.env.AUTH_SECRET || process.env.NEXTAUTH_SECRET;
-    if (!kieApiKey || !callbackSecret) return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
+    if (isPaidUser && (!kieApiKey || !callbackSecret)) return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
+    if (!isPaidUser && !isRunwareAudioTransformConfigured()) return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
 
     generationId = getUuid();
     const reservation = await reserveMusicGenerationCredits({
@@ -104,7 +110,19 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: false, error: "database_update_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: 500 });
     }
 
-    const callbackToken = await createKieCallbackToken({ generationId, secret: callbackSecret });
+    const runwarePrompt = `${style}. Add expressive studio lead vocals over the uploaded instrumental.`;
+    if (!isPaidUser) {
+      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, lyrics, instrumental: false });
+      if (!rw.ok) {
+        const refunded = await refund(userUuid, generationId, rw.error);
+        return NextResponse.json({ success: false, error: rw.retryable ? "provider_rate_limited" : "generation_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: rw.retryable ? 503 : 502 });
+      }
+      const submitted = await transitionAddVocals({ uuid: generationId, from: ["pending_submission"], to: "processing", taskId: rw.taskId });
+      if (!submitted) throw new Error("generation_submission_state_conflict");
+      return NextResponse.json({ success: true, generation_id: generationId, status: "processing", status_endpoint: "/api/add-vocals-to-music/status" });
+    }
+
+    const callbackToken = await createKieCallbackToken({ generationId, secret: callbackSecret! });
     const response = await fetch(`${(process.env.KIE_API_BASE_URL || "https://kieai.erweima.ai").replace(/\/$/, "")}/api/v1/generate/add-vocals`, {
       method: "POST",
       headers: { Authorization: `Bearer ${kieApiKey}`, "Content-Type": "application/json", Accept: "application/json" },
@@ -130,12 +148,21 @@ export async function POST(req: NextRequest) {
     const responseText = await response.text();
     let payload: any = null;
     try { payload = JSON.parse(responseText); } catch {}
-    if (response.status >= 500 || (response.ok && !payload?.data?.taskId)) {
+    if (response.status >= 500 || (response.ok && (payload?.code === 200 || payload?.code == null) && !payload?.data?.taskId)) {
       await transitionAddVocals({ uuid: generationId, from: ["pending_submission"], to: "submission_unknown", errorMessage: "submission_unknown" });
       return NextResponse.json({ success: false, error: "submission_unknown", creditStatus: "reservation_held", generation_id: generationId }, { status: 503 });
     }
     if (!response.ok || payload?.code !== 200) {
       const providerCode = Number(payload?.code || response.status);
+      if (isRunwareAudioTransformConfigured() && isCopyrightCatalogRejection(payload?.msg, providerCode)) {
+        const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, lyrics, instrumental: false });
+        if (rw.ok) {
+          const submitted = await transitionAddVocals({ uuid: generationId, from: ["pending_submission"], to: "processing", taskId: rw.taskId });
+          if (submitted) {
+            return NextResponse.json({ success: true, generation_id: generationId, status: "processing", status_endpoint: "/api/add-vocals-to-music/status" });
+          }
+        }
+      }
       const reason = providerCode === 400 ? "lyrics_rejected" : providerCode === 413 ? "audio_matched_existing_work" : payload?.msg || "provider_input_rejected";
       const refunded = await refund(userUuid, generationId, reason);
       return NextResponse.json({ success: false, error: providerCode === 408 || response.status === 429 ? "provider_rate_limited" : reason, creditStatus: refunded ? "refunded" : "reservation_held" }, { status: providerCode === 408 || response.status === 429 ? 503 : 502 });

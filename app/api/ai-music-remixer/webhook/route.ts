@@ -7,6 +7,7 @@ import {
   transitionMusicRemixer,
 } from "@/models/music-remixer";
 import { failMusicRemixer, finalizeMusicRemixer } from "@/services/music-remixer-finalizer";
+import { attemptRunwareCommercialFallback } from "@/services/runware-audio-transform";
 
 export async function POST(req: NextRequest) {
   const requestId = `remixer-webhook-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
@@ -53,6 +54,21 @@ export async function POST(req: NextRequest) {
     }
     if (callbackType === "text" || callbackType === "first") return NextResponse.json({ success: true });
     if (callbackType === "error" || callbackCode !== 200) {
+      const fb = await attemptRunwareCommercialFallback({
+        currentTaskId: record.task_id,
+        sourceAudioUrl: record.source_audio_url,
+        prompt: [record.music_style, record.prompt].filter(Boolean).join(". "),
+        instrumental: record.instrumental,
+        errorMessage: callbackMessage,
+        statusCode: callbackCode,
+        claimFallback: (expectedTaskId, pendingTaskId) =>
+          transitionMusicRemixer({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: pendingTaskId }),
+        commitTaskId: (expectedTaskId, runwareTaskId) =>
+          transitionMusicRemixer({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: runwareTaskId }),
+      });
+      if (fb === "claimed_and_submitted" || fb === "already_claimed") {
+        return NextResponse.json({ success: true, fallback: "runware" });
+      }
       const refund = await failMusicRemixer(record, callbackMessage || "generation_failed");
       return NextResponse.json({ success: true, refund: refund.result });
     }

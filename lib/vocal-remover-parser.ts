@@ -78,12 +78,12 @@ export function buildVocalRemoverTracks(
     ? ["vocals", "other"]
     : [
         "vocals",
-        "other",
-        "backing_vocals",
         "drums",
         "bass",
         "guitar",
         "piano",
+        "other",
+        "backing_vocals",
         "keyboard",
         "percussion",
         "strings",
@@ -98,8 +98,12 @@ export function buildVocalRemoverTracks(
   return order.flatMap((id) => {
     const value = output[id];
     if (typeof value !== "string" || !value) return [];
+    const title =
+      id === "other" && mode === "split_stem"
+        ? "Other Instruments"
+        : TRACK_TITLES[id] || id;
     try {
-      return [{ id, title: TRACK_TITLES[id] || id, url: validateUrl(value).toString() }];
+      return [{ id, title, url: validateUrl(value).toString() }];
     } catch {
       return [];
     }

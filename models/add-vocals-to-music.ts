@@ -19,6 +19,9 @@ export type AddVocalsRecord = {
   status: string;
   prompt: string;
   task_id: string;
+  source_audio_url: string;
+  singing_style: string;
+  song_title: string;
   generated_music_url: string;
   error_message: string;
   created_at: string;
@@ -42,6 +45,9 @@ function mapRow(row: any): AddVocalsRecord | undefined {
     status: row.status,
     prompt: row.elements || "",
     task_id: row.kie_task_id || "",
+    source_audio_url: typeof theme.source_audio_url === "string" ? theme.source_audio_url : "",
+    singing_style: typeof theme.singing_style === "string" ? theme.singing_style : "",
+    song_title: typeof theme.song_title === "string" ? theme.song_title : (typeof theme.title === "string" ? theme.title : "Add Vocals to Music"),
     generated_music_url: row.generated_image_url || row.r2_url || "",
     error_message: row.error_message || "",
     created_at: row.created_at,
@@ -110,6 +116,7 @@ export async function transitionAddVocals(input: {
   from: string[];
   to: string;
   taskId?: string;
+  expectedTaskId?: string;
   errorMessage?: string;
 }) {
   const updates: Record<string, unknown> = { status: input.to, updated_at: new Date().toISOString() };
@@ -118,13 +125,16 @@ export async function transitionAddVocals(input: {
     updates.active_external_task_id = input.taskId;
   }
   if (input.errorMessage !== undefined) updates.error_message = input.errorMessage;
-  const { data, error } = await getSupabaseAdminClient()
+  let query = getSupabaseAdminClient()
     .from(getTableName("image_generations"))
     .update(updates)
     .eq("uuid", input.uuid)
     .eq("provider", "suno")
-    .in("status", input.from)
-    .select("uuid");
+    .in("status", input.from);
+  if (input.expectedTaskId !== undefined) {
+    query = query.eq("kie_task_id", input.expectedTaskId);
+  }
+  const { data, error } = await query.select("uuid");
   if (error) throw error;
   return Boolean(data?.length);
 }

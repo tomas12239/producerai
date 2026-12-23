@@ -7,6 +7,7 @@ import {
   transitionAiCover,
 } from "@/models/ai-cover-generator";
 import { failAiCover, finalizeAiCover } from "@/services/ai-cover-finalizer";
+import { attemptRunwareCommercialFallback } from "@/services/runware-audio-transform";
 
 export async function POST(req: NextRequest) {
   const requestId = `ai-cover-webhook-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
@@ -62,6 +63,21 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: true });
     }
     if (callbackType === "error" || callbackCode !== 200) {
+      const fb = await attemptRunwareCommercialFallback({
+        currentTaskId: record.task_id,
+        sourceAudioUrl: record.source_audio_url,
+        prompt: record.prompt,
+        instrumental: false,
+        errorMessage: callbackMessage,
+        statusCode: callbackCode,
+        claimFallback: (expectedTaskId, pendingTaskId) =>
+          transitionAiCover({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: pendingTaskId }),
+        commitTaskId: (expectedTaskId, runwareTaskId) =>
+          transitionAiCover({ uuid: record.uuid, from: ["processing"], to: "processing", expectedTaskId, taskId: runwareTaskId }),
+      });
+      if (fb === "claimed_and_submitted" || fb === "already_claimed") {
+        return NextResponse.json({ success: true, fallback: "runware" });
+      }
       const refund = await failAiCover(record, callbackMessage || "generation_failed");
       return NextResponse.json({ success: true, refund: refund.result });
     }
