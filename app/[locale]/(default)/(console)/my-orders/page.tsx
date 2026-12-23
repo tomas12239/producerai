@@ -1,6 +1,7 @@
 
 
 import { getOrdersByPaidEmail, getOrdersByUserUuid } from "@/models/order";
+import { reconcilePendingStripeOrdersForUser } from "@/services/order";
 import { getUserEmail, getUserUuid } from "@/services/user";
 
 import { TableColumn } from "@/types/blocks/table";
@@ -40,6 +41,9 @@ export default async function MyOrdersPage({
     redirect(`${signInPath}?callbackUrl=${encodeURIComponent(callbackUrl)}`);
   }
 
+  await reconcilePendingStripeOrdersForUser(user_uuid).catch((err) =>
+    console.warn("[Stripe][Reconcile] my-orders skipped:", err),
+  );
   let orders = await getOrdersByUserUuid(user_uuid);
   if (!orders || orders.length === 0) {
     orders = await getOrdersByPaidEmail(user_email);

@@ -4,6 +4,7 @@ import { respData, respErr, respJson } from "@/lib/resp";
 import { findUserByUuid } from "@/models/user";
 import { getUserUuid } from "@/services/user";
 import { getUserCredits } from "@/services/credit";
+import { reconcilePendingStripeOrdersForUser } from "@/services/order";
 
 export async function POST(req: Request) {
   try {
@@ -17,6 +18,9 @@ export async function POST(req: Request) {
       return respErr("user not exist");
     }
 
+    await reconcilePendingStripeOrdersForUser(user_uuid).catch((err) =>
+      console.warn("[Stripe][Reconcile] get-user-info skipped:", err),
+    );
     user.credits = await getUserCredits(user_uuid);
 
     return respData(user);

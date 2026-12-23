@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "Jährliche Abrechnung mit mehr Vorteilen",
-        "price": "11,90 $",
+        "price": "7,90 $",
         "unit": "/Monat",
         "group": "yearly",
         "label": "20% RABATT",
@@ -951,7 +951,7 @@
         ],
         "button_title": "Jetzt abonnieren",
         "tip": "Sparen Sie 20 % bei jährlicher Abrechnung",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "Kostenlos",

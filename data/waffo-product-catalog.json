@@ -153,14 +153,14 @@
       "businessProductId": "lite_yearly",
       "localProductId": "lite_yearly",
       "name": "Producer AI | Lite Yearly",
-      "amount": 14280,
+      "amount": 9480,
       "currency": "usd",
       "credits": 12000,
       "validMonths": 12,
       "type": "subscription",
       "billingPeriod": "yearly",
       "taxCategory": "saas",
-      "waffoProductId": "PROD_1AffkW2k7OyPc4KJ1Of1lU"
+      "waffoProductId": "PROD_5FBuVYM6qghKJjZD6oSK5G"
     },
     {
       "businessProductId": "pro_yearly_28680",

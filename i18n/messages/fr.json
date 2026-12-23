@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "Facturation annuelle avec plus d'avantages",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/month",
         "group": "yearly",
         "label": "20% DE RABAIS",
@@ -951,7 +951,7 @@
         ],
         "button_title": "S'abonner maintenant",
         "tip": "Économisez 20% avec la facturation annuelle",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "Gratuit",

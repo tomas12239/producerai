@@ -923,7 +923,7 @@
       {
         "title": "라이트",
         "description": "더 많은 혜택이 포함된 연간 청구",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/월",
         "group": "yearly",
         "label": "20% 할인",
@@ -951,7 +951,7 @@
         ],
         "button_title": "지금 구독하기",
         "tip": "연간 청구로 20% 절약하세요",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "무료",

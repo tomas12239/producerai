@@ -13,6 +13,8 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { useAppContext } from "@/contexts/app";
+import { collectDeviceInfo } from "@/lib/device-info";
+import { getClientBrowserFingerprint } from "@/lib/guest-client";
 import { recoverCheckoutAttempt } from "@/lib/payment/checkout-recovery-client";
 import { buildCheckoutExitReturnUrl } from "@/lib/payment/checkout-exit-return";
 import {
@@ -155,13 +157,19 @@ async function startStripeCheckout(
   });
 
   let response: Response;
+  const browserFp = getClientBrowserFingerprint();
   try {
     response = await fetch("/api/checkout", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        ...(browserFp ? { "x-guest-browser-fp": browserFp } : {}),
+      },
       body: JSON.stringify({
         ...product,
         locale,
+        device_info: collectDeviceInfo(),
+        browser_fp: browserFp || undefined,
         cancel_url: cancelUrl,
         checkout_attempt_id: checkoutAttemptId,
         analytics_context: analyticsContext,
@@ -378,7 +386,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
   };
 
   const handleStripeCheckout = async () => {
-    if (!user) return requireLogin();
+    // Allow direct guest Stripe checkout (1-tap Apple Pay / Google Pay / Card) without forced login.
     if (!selectedProduct || isLoading || checkoutInFlightRef.current) return;
     checkoutInFlightRef.current = true;
     let redirectStarted = false;

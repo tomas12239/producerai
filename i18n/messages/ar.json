@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "فوترة سنوية بمزايا أكثر",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/month",
         "group": "yearly",
         "label": "خصم 20%",
@@ -951,7 +951,7 @@
         ],
         "button_title": "اشترك الآن",
         "tip": "وفّر 20% مع الفوترة السنوية",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "مجانًا",

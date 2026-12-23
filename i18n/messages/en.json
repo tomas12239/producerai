@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "Annual billing with more benefits",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/month",
         "group": "yearly",
         "label": "20% OFF",
@@ -950,8 +950,8 @@
           "Priority email support"
         ],
         "button_title": "Subscribe Now",
-        "tip": "1,000 credits/month · billed annually",
-        "discount_percent": 0
+        "tip": "Save 20% · 1,000 credits/month · billed annually",
+        "discount_percent": 20
       },
       {
         "title": "Free",

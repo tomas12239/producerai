@@ -1,6 +1,7 @@
 
 import { respErr, respData } from "@/lib/resp";
 import { getUserCredits } from "@/services/credit";
+import { reconcilePendingStripeOrdersForUser } from "@/services/order";
 import { getUserUuid } from "@/services/user";
 
 export async function POST(req: Request) {
@@ -10,6 +11,9 @@ export async function POST(req: Request) {
       return respErr("no auth");
     }
 
+    await reconcilePendingStripeOrdersForUser(user_uuid).catch((err) =>
+      console.warn("[Stripe][Reconcile] get-user-credits skipped:", err),
+    );
     const credits = await getUserCredits(user_uuid);
 
     return respData(credits);

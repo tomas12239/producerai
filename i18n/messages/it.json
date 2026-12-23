@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "Fatturazione annuale con più vantaggi",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/month",
         "group": "yearly",
         "label": "20% DI SCONTO",
@@ -951,7 +951,7 @@
         ],
         "button_title": "Iscriviti Ora",
         "tip": "Risparmia 20% con la fatturazione annuale",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "Gratuito",

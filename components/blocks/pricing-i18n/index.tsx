@@ -1,6 +1,14 @@
 "use client";
 
-import { LITE_MONTHLY_CREDITS, LITE_MONTHLY_USD_CENTS, STARTER_PACK_CREDITS, STARTER_PACK_USD_CENTS } from "@/lib/pricing-plans";
+import {
+  LITE_MONTHLY_CREDITS,
+  LITE_MONTHLY_USD_CENTS,
+  LITE_YEARLY_CREDITS,
+  LITE_YEARLY_USD_CENTS,
+  STARTER_PACK_CREDITS,
+  STARTER_PACK_USD_CENTS,
+} from "@/lib/pricing-plans";
+import { getClientBrowserFingerprint } from "@/lib/guest-client";
 import { WaffoPricingCheckout } from "@/components/waffo/waffo-pricing-checkout";
 import { getWaffoBusinessProductId } from "@/lib/waffo-pricing";
 import {
@@ -146,9 +154,9 @@ export const productData = {
     {
       product_id: "lite_yearly",
       product_name: "Lite Yearly",
-      amount: 14280, // $142.80/year ($11.90×12)
+      amount: LITE_YEARLY_USD_CENTS, // $94.80/year ($7.90×12, 20% off $9.90/mo)
       currency: "usd",
-      credits: 12000, // 1000积分/月 × 12月 (不变)
+      credits: LITE_YEARLY_CREDITS, // 1000积分/月 × 12月 (12,000 credits/year)
       valid_months: 12,
       interval: "year",
       is_free: false,
@@ -669,10 +677,8 @@ export default function PricingI18n({
         is_authenticated: Boolean(user),
       });
 
-      if (!user) {
-        openSignModal("payment_stripe_pricing");
-        return;
-      }
+      // Allow direct guest Stripe checkout (1-tap Apple Pay / Google Pay / Card) without login modal.
+      const browserFp = getClientBrowserFingerprint();
 
       checkoutAttemptId = createCheckoutAttemptId("stripe");
       const exitProductId = isSliderPlan
@@ -694,6 +700,7 @@ export default function PricingI18n({
         valid_months: productInfo.valid_months,
         locale: locale, // 添加 locale 参数
         device_info: collectDeviceInfo(),
+        browser_fp: browserFp || undefined,
         checkout_attempt_id: checkoutAttemptId,
         cancel_url: cancelUrl,
         analytics_context: checkoutAnalytics,
@@ -708,6 +715,7 @@ export default function PricingI18n({
           method: "POST",
           headers: {
             "Content-Type": "application/json",
+            ...(browserFp ? { "x-guest-browser-fp": browserFp } : {}),
           },
           body: JSON.stringify(params),
         });
@@ -1105,8 +1113,7 @@ export default function PricingI18n({
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-300/35 bg-[#2a2114] px-3 py-1 text-xs font-bold text-[#ffc44d]">
                 <Sparkles className="size-3.5" />
                 <span>
-                  {selectedDetails?.productInfo.product_id === "lite_monthly" ||
-                  selectedDetails?.productInfo.product_id === "lite_yearly"
+                  {selectedDetails?.productInfo.product_id === "lite_monthly"
                     ? selectedPlan?.title
                     : selectedPlan?.label || selectedPlan?.title}
                 </span>
@@ -1209,8 +1216,7 @@ export default function PricingI18n({
                       ? `${details.finalCredits.toLocaleString()} credits/week`
                       : `${details.finalCredits.toLocaleString()} credits/month`;
                 const hideLiteDiscountBadge =
-                  details.productInfo.product_id === "lite_monthly" ||
-                  details.productInfo.product_id === "lite_yearly";
+                  details.productInfo.product_id === "lite_monthly";
                 const modalPlanLabel = hideLiteDiscountBadge ? "" : plan.label;
                 const originalPriceLabel = hideLiteDiscountBadge
                   ? ""
@@ -1298,36 +1304,43 @@ export default function PricingI18n({
                 data-pricing-cta-container=""
                 className="sticky bottom-0 z-20 -mx-1 mt-4 space-y-3 border-t border-white/10 bg-[#0f0e0d]/95 px-1 pb-1 pt-3 backdrop-blur-sm"
               >
-                {WAFFO_CHECKOUT_ENABLED && (
-                  <WaffoPricingCheckout
-                    productId={getWaffoBusinessProductId(
-                      selectedDetails.productInfo.product_id,
-                      selectedDetails.finalAmount,
-                    )}
-                    isAuthenticated={Boolean(user)}
-                    onRequireLogin={() => openSignModal("payment_waffo_pricing")}
-                    label={selectedPlan?.button_title}
-                  />
-                )}
-                {STRIPE_CHECKOUT_ENABLED && (
-                  <Button
-                    data-prehydration-checkout={buildPrehydrationCheckoutKey(
-                      "stripe",
-                      selectedDetails.productInfo.product_id,
-                    )}
-                    className="relative h-[52px] w-full overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] text-base font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.35)] ring-2 ring-amber-300/35 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_44px_rgba(255,154,0,0.46)] active:scale-95"
-                    disabled={isLoading}
-                    onClick={() => {
-                      if (isLoading) return;
-                      handleCheckout(activePlanIndex);
-                    }}
-                  >
-                    <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
-                    {isSelectedStripeLoading && <Loader className="mr-2 h-4 w-4 animate-spin" />}
-                    {!isSelectedStripeLoading && <Sparkles className="mr-2 h-4 w-4" />}
-                    <span className="relative">{selectedPlan?.button_title}</span>
-                  </Button>
-                )}
+                <div className="flex flex-col-reverse gap-2.5 md:flex-col">
+                  {WAFFO_CHECKOUT_ENABLED && (
+                    <WaffoPricingCheckout
+                      productId={getWaffoBusinessProductId(
+                        selectedDetails.productInfo.product_id,
+                        selectedDetails.finalAmount,
+                      )}
+                      isAuthenticated={Boolean(user)}
+                      onRequireLogin={() => openSignModal("payment_waffo_pricing")}
+                      label={selectedPlan?.button_title}
+                    />
+                  )}
+                  {STRIPE_CHECKOUT_ENABLED && (
+                    <div className="flex w-full flex-col gap-1">
+                      <Button
+                        data-prehydration-checkout={buildPrehydrationCheckoutKey(
+                          "stripe",
+                          selectedDetails.productInfo.product_id,
+                        )}
+                        className="relative h-[52px] w-full overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] text-base font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.35)] ring-2 ring-amber-300/35 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_44px_rgba(255,154,0,0.46)] active:scale-95"
+                        disabled={isLoading}
+                        onClick={() => {
+                          if (isLoading) return;
+                          handleCheckout(activePlanIndex);
+                        }}
+                      >
+                        <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
+                        {isSelectedStripeLoading && <Loader className="mr-2 h-4 w-4 animate-spin" />}
+                        {!isSelectedStripeLoading && <Sparkles className="mr-2 h-4 w-4" />}
+                        <span className="relative">{selectedPlan?.button_title}</span>
+                      </Button>
+                      <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4]">
+                        <span>Apple Pay · Google Pay · Card</span>
+                      </p>
+                    </div>
+                  )}
+                </div>
                 {STRIPE_CHECKOUT_ENABLED && PAYPAL_CHECKOUT_ENABLED && (
                   <div
                     aria-hidden="true"
@@ -1567,9 +1580,9 @@ export default function PricingI18n({
               }
               const planDetails = getPlanDetails(index);
               const rawDiscountPercent = getDiscountPercent(plan);
-              // 避免月付出现高于年付的矛盾折扣角标，且不对 Waffo 固定 $142.80 (12,000分/年) 的 lite_yearly 显示与月付 $9.90 (800分/月) 冲突的折扣角标
+              // 避免月付出现高于年付的矛盾折扣角标；年付 lite_yearly 已同步修正为 $94.80/yr ($7.90/mo，实打实 20% OFF)
               const hideLiteDiscountBadge =
-                productInfo?.product_id === "lite_monthly" || productInfo?.product_id === "lite_yearly";
+                productInfo?.product_id === "lite_monthly";
               const discountPercent = hideLiteDiscountBadge ? null : rawDiscountPercent;
               const displayPlanLabel = hideLiteDiscountBadge ? "" : plan.label;
               const originalPriceLabel =
@@ -1760,7 +1773,7 @@ export default function PricingI18n({
                       {/* 购买按钮移到这里 - 紧接在积分信息下方 */}
                       {!productInfo?.is_free && (
                         <div className="mb-3 space-y-2" data-pricing-cta-container="">
-                          <div className="space-y-2.5">
+                          <div className="flex flex-col-reverse gap-2.5 md:flex-col">
                             {WAFFO_CHECKOUT_ENABLED && (
                               <WaffoPricingCheckout
                                 productId={getWaffoBusinessProductId(
@@ -1773,58 +1786,62 @@ export default function PricingI18n({
                               />
                             )}
                             {STRIPE_CHECKOUT_ENABLED && (
-                              <Button
-                                data-prehydration-checkout={buildPrehydrationCheckoutKey(
-                                  "stripe",
-                                  productInfo.product_id,
-                                )}
-                                className={`relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] py-4 text-sm font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.32)] ring-2 ring-amber-300/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_46px_rgba(255,154,0,0.46)] active:scale-95 md:py-5 md:text-base ${
-                                  productInfo?.is_featured
-                                    ? "scale-[1.02]"
-                                    : ""
-                                }`}
-                                disabled={isLoading}
-                                onClick={() => {
-                                  if (isLoading) return;
-                                  handleCheckout(index);
-                                }}
-                              >
-                                <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
-                                {!isLoading && <Sparkles className="relative h-4 w-4" />}
-                                <span className="relative">{plan.button_title}</span>
-                                {isLoading && productId === productInfo?.product_id && (
-                                  <Loader className="relative h-4 w-4 animate-spin" />
-                                )}
-                              </Button>
-                            )}
-
-                            {STRIPE_CHECKOUT_ENABLED && PAYPAL_CHECKOUT_ENABLED && (
-                              <div
-                                aria-hidden="true"
-                                className="h-px w-full bg-gradient-to-r from-transparent via-[#3a3327] to-transparent"
-                              />
-                            )}
-
-                            {PAYPAL_CHECKOUT_ENABLED && (
-                              <PayPalPricingCheckout
-                                mode={group === "one-time" ? "order" : "subscription"}
-                                productId={productInfo.product_id}
-                                priceTier={productInfo.is_slider && group !== "one-time" ? customPrice[group] : undefined}
-                                locale={locale}
-                                isAuthenticated={Boolean(user)}
-                                onRequireLogin={() => openSignModal("payment_paypal_pricing")}
-                                onSuccess={refreshUserAfterPayPal}
-                                analyticsContext={{
-                                  ...pricingModalContext,
-                                  source: pricingSource,
-                                  pricing_surface: pricingSurface,
-                                }}
-                                amountMinor={planDetails?.finalAmount || productInfo.amount}
-                                currency={productInfo.currency}
-                                pricingGroup={group}
-                              />
+                              <div className="flex w-full flex-col gap-1">
+                                <Button
+                                  data-prehydration-checkout={buildPrehydrationCheckoutKey(
+                                    "stripe",
+                                    productInfo.product_id,
+                                  )}
+                                  className={`relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] py-4 text-sm font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.32)] ring-2 ring-amber-300/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_46px_rgba(255,154,0,0.46)] active:scale-95 md:py-5 md:text-base ${
+                                    productInfo?.is_featured
+                                      ? "scale-[1.02]"
+                                      : ""
+                                  }`}
+                                  disabled={isLoading}
+                                  onClick={() => {
+                                    if (isLoading) return;
+                                    handleCheckout(index);
+                                  }}
+                                >
+                                  <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
+                                  {!isLoading && <Sparkles className="relative h-4 w-4" />}
+                                  <span className="relative">{plan.button_title}</span>
+                                  {isLoading && productId === productInfo?.product_id && (
+                                    <Loader className="relative h-4 w-4 animate-spin" />
+                                  )}
+                                </Button>
+                                <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4]">
+                                  <span>Apple Pay · Google Pay · Card</span>
+                                </p>
+                              </div>
                             )}
                           </div>
+                          {STRIPE_CHECKOUT_ENABLED && PAYPAL_CHECKOUT_ENABLED && (
+                            <div
+                              aria-hidden="true"
+                              className="h-px w-full bg-gradient-to-r from-transparent via-[#3a3327] to-transparent"
+                            />
+                          )}
+
+                          {PAYPAL_CHECKOUT_ENABLED && (
+                            <PayPalPricingCheckout
+                              mode={group === "one-time" ? "order" : "subscription"}
+                              productId={productInfo.product_id}
+                              priceTier={productInfo.is_slider && group !== "one-time" ? customPrice[group] : undefined}
+                              locale={locale}
+                              isAuthenticated={Boolean(user)}
+                              onRequireLogin={() => openSignModal("payment_paypal_pricing")}
+                              onSuccess={refreshUserAfterPayPal}
+                              analyticsContext={{
+                                ...pricingModalContext,
+                                source: pricingSource,
+                                pricing_surface: pricingSurface,
+                              }}
+                              amountMinor={planDetails?.finalAmount || productInfo.amount}
+                              currency={productInfo.currency}
+                              pricingGroup={group}
+                            />
+                          )}
                           {plan.tip && (
                             <p className="mt-2 text-sm font-medium text-[#b8b0a4]">
                               {plan.tip}

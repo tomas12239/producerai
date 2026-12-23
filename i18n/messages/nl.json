@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "Jaarlijkse facturatie met meer voordelen",
-        "price": "$11,90",
+        "price": "$7,90",
         "unit": "/maand",
         "group": "yearly",
         "label": "20% KORTING",
@@ -951,7 +951,7 @@
         ],
         "button_title": "Abonneer u nu",
         "tip": "Bespaar 20% met jaarlijkse betaling",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "Gratis",

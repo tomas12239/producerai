@@ -923,7 +923,7 @@
       {
         "title": "ライト",
         "description": "お得な特典付き年額課金",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/month",
         "group": "yearly",
         "label": "20%オフ",
@@ -951,7 +951,7 @@
         ],
         "button_title": "今すぐ購入",
         "tip": "年払いで20%お得",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "フリー",

@@ -613,6 +613,30 @@ export async function findInitialSubscriptionOrder(
   return data;
 }
 
+export async function findRecentPendingStripeOrdersByUserUuid(
+  user_uuid: string,
+  limit = 3,
+): Promise<Order[]> {
+  const since = new Date(Date.now() - 72 * 60 * 60 * 1000).toISOString();
+  const supabase = getSupabaseClient();
+  const { data, error } = await supabase
+    .from(getTableName("orders"))
+    .select("*")
+    .eq("user_uuid", user_uuid)
+    .eq("payment_provider", "stripe")
+    .eq("status", "created")
+    .not("stripe_session_id", "is", null)
+    .gte("created_at", since)
+    .order("created_at", { ascending: false })
+    .limit(limit);
+
+  if (error || !data) {
+    return [];
+  }
+
+  return data;
+}
+
 export async function getPaiedOrders(
   page: number,
   limit: number

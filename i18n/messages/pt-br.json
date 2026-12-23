@@ -923,7 +923,7 @@
       {
         "title": "Lite",
         "description": "Plano anual com mais benefícios",
-        "price": "$11.90",
+        "price": "$7.90",
         "unit": "/mês",
         "group": "yearly",
         "label": "20% DE DESCONTO",
@@ -951,7 +951,7 @@
         ],
         "button_title": "Inscreva-se agora",
         "tip": "Economize 20% com faturamento anual",
-        "discount_percent": 0
+        "discount_percent": 20
       },
       {
         "title": "Grátis",

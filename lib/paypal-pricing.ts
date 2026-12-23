@@ -1,6 +1,8 @@
 import {
   LITE_MONTHLY_CREDITS,
   LITE_MONTHLY_USD_CENTS,
+  LITE_YEARLY_CREDITS,
+  LITE_YEARLY_USD_CENTS,
   STARTER_PACK_CREDITS,
   STARTER_PACK_USD_CENTS,
 } from "@/lib/pricing-plans";
@@ -74,9 +76,9 @@ const PAYPAL_PRODUCTS: Record<string, PayPalProductDefinition> = {
   lite_yearly: {
     productId: "lite_yearly",
     productName: "Lite Yearly",
-    amount: 14280,
+    amount: LITE_YEARLY_USD_CENTS,
     currency: "usd",
-    credits: 12000,
+    credits: LITE_YEARLY_CREDITS,
     interval: "year",
     validMonths: 12,
   },
