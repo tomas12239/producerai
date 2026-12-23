@@ -1,0 +1,77 @@
+name: Deploy Cloudflare Worker (Production)
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "docs/**"
+      - "*.md"
+  workflow_dispatch:
+
+concurrency:
+  group: producerai-worker-prod-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-deploy:
+    name: Build & Deploy producerai-worker-prod
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Enforce clean prod env (no dev .env files)
+        run: rm -f .env .env.local .env.development.local .env.production .env.production.local .env.cloudflare.build
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build OpenNext Worker with anti-localhost guards
+        run: node scripts/build-worker-prod.mjs
+
+      - name: Deploy to Cloudflare Workers (producerai-worker-prod)
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: ./node_modules/.bin/wrangler deploy --env production --keep-vars
+
+      - name: Post-deploy live verification
+        run: |
+          sleep 6
+          for path in "/" "/pricing" "/tools/ai-drill-beat-generator" "/imgs/highlights/highlight-1.webp"; do
+            ok=0
+            for attempt in 1 2 3; do
+              code=$(curl -sS -o /tmp/page.out -w "%{http_code}" --max-time 20 -H "User-Agent: Mozilla/5.0" "https://www.producerai.art${path}")
+              echo "LIVE attempt=${attempt} HTTP=${code} https://www.producerai.art${path}"
+              if [ "${code}" = "200" ]; then
+                ok=1
+                break
+              fi
+              sleep 4
+            done
+            if [ "${ok}" != "1" ]; then
+              echo "ERROR: Expected HTTP 200 on ${path} after 3 attempts"
+              exit 1
+            fi
+            if [ "${path}" = "/" ]; then
+              if grep -qiE "localhost:3000|127\.0\.0\.1|ngrok-free\.app|ngrok\.io" /tmp/page.out; then
+                echo "ERROR: Forbidden localhost/ngrok leak detected in live homepage HTML"
+                exit 1
+              fi
+            fi
+          done
