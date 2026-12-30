@@ -3,10 +3,19 @@ export const STRIPE_STATEMENT_DESCRIPTOR_SUFFIX = "PRODUCERAI";
 export const STRIPE_BRANDING_API_VERSION = "2025-09-30.clover";
 
 export const STRIPE_CHECKOUT_GUEST_SUBMIT_MESSAGE =
-  "No sign-up needed — your Producer AI credits unlock in this browser immediately, plus we email a recovery link.";
+  "No sign-up needed — your Producer AI credits unlock in this browser immediately, plus we email a recovery link. Secure billing processed via Flow AI.";
 
 export const STRIPE_CHECKOUT_SIGNED_IN_SUBMIT_MESSAGE =
-  "Instant delivery to your Producer AI account right after payment.";
+  "Instant delivery to your Producer AI account right after payment. Secure billing processed via Flow AI.";
+
+export function formatStripeBrandLineItemDescription(
+  credits?: number | null,
+): string {
+  if (typeof credits === "number" && Number.isFinite(credits) && credits > 0) {
+    return `${credits.toLocaleString("en-US")} Producer AI credits · Instant commercial MP3 download unlock`;
+  }
+  return "Instant Producer AI credits & commercial MP3 download unlock";
+}
 
 export function isSyntheticGuestEmailValue(email?: string | null): boolean {
   if (!email) return false;

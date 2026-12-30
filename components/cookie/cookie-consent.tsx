@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import CookieConsent from "react-cookie-consent";
 import { Button } from "@/components/ui/button";
 import { X, Settings } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -21,6 +20,7 @@ export default function CookieConsentBanner({
 }: CookieConsentBannerProps) {
   const t = useTranslations('cookie');
   const [showSettings, setShowSettings] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
   const [preferences, setPreferences] = useState(DEFAULT_COOKIE_PREFERENCES);
 
   // Check if user has already made consent choices
@@ -46,6 +46,7 @@ export default function CookieConsentBanner({
   }, [onAcceptAnalytics]);
 
   const handleAcceptAll = () => {
+    setDismissed(true);
     const consent = {
       necessary: true,
       analytics: true,
@@ -55,10 +56,11 @@ export default function CookieConsentBanner({
     localStorage.setItem('cookie-consent', JSON.stringify(consent));
     localStorage.setItem('cookie-consent-timestamp', new Date().toISOString());
     setPreferences(consent);
-    onAcceptAnalytics();
+    window.requestAnimationFrame(() => onAcceptAnalytics());
   };
 
   const handleDeclineAll = () => {
+    setDismissed(true);
     const consent = {
       necessary: true,
       analytics: false,
@@ -68,7 +70,7 @@ export default function CookieConsentBanner({
     localStorage.setItem('cookie-consent', JSON.stringify(consent));
     localStorage.setItem('cookie-consent-timestamp', new Date().toISOString());
     setPreferences(consent);
-    onDeclineAnalytics();
+    window.requestAnimationFrame(() => onDeclineAnalytics());
   };
 
   const handleSavePreferences = () => {
@@ -178,10 +180,18 @@ export default function CookieConsentBanner({
     </div>
   );
 
+  if (dismissed && !showSettings) {
+    return null;
+  }
+
   return (
     <>
       {/* Elegant bottom-right Cookie banner */}
-      <div className="fixed bottom-4 right-4 z-[9998] max-w-sm">
+      {!dismissed && (
+      <div
+        className="fixed bottom-3 inset-x-3 sm:bottom-4 sm:left-auto sm:right-4 z-[9998] sm:max-w-sm"
+        style={{ contain: "layout style" }}
+      >
         <div className="bg-white rounded-lg shadow-xl border border-gray-200 p-4">
           <div className="flex items-start gap-3">
             <div className="flex-1">
@@ -226,6 +236,7 @@ export default function CookieConsentBanner({
           </div>
         </div>
       </div>
+      )}
 
       {showSettings && <CookieSettingsModal />}
     </>

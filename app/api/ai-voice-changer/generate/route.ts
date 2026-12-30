@@ -15,6 +15,7 @@ import {
   isRunwareAudioTransformConfigured,
   submitRunwareAudioTransform,
 } from "@/services/runware-audio-transform";
+import { validateRunwareAudioInput } from "@/lib/runware-audio-helpers";
 
 const MAX_CONCURRENT_VOICE_CHANGES = 2;
 const MAX_AUDIO_SECONDS = 8 * 60;
@@ -118,6 +119,21 @@ export async function POST(req: NextRequest) {
     if (!isPaidUser && !isRunwareAudioTransformConfigured()) {
       return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
     }
+    if (!isPaidUser) {
+      const rwCheck = validateRunwareAudioInput({ sourceAudioUrl, sourceDuration });
+      if (!rwCheck.ok) {
+        return NextResponse.json(
+          {
+            success: false,
+            error: rwCheck.error === "runware_unsupported_audio_format" ? "invalid_audio_format" : "invalid_audio_duration",
+            detail: rwCheck.error,
+            maxSeconds: 300,
+            creditStatus: "not_charged",
+          },
+          { status: 400 },
+        );
+      }
+    }
 
     generationId = getUuid();
     const reservation = await reserveMusicGenerationCredits({
@@ -166,7 +182,7 @@ export async function POST(req: NextRequest) {
     const genderHint = vocalGender === "m" ? "Male lead vocalist." : vocalGender === "f" ? "Female lead vocalist." : "";
     const runwarePrompt = [genderHint, prompt].filter(Boolean).join(" ").trim();
     if (!isPaidUser) {
-      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, instrumental: false });
+      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, sourceDuration, prompt: runwarePrompt, instrumental: false });
       if (!rw.ok) {
         const refunded = await refund(userUuid, generationId, rw.error);
         return NextResponse.json({ success: false, error: rw.retryable ? "provider_rate_limited" : "generation_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: rw.retryable ? 503 : 502 });

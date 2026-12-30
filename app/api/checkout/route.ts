@@ -1,5 +1,6 @@
 import { createAnywayCheckoutSession, isAnywayConfigured } from "@/lib/payment/anyway";
 import {
+  formatStripeBrandLineItemDescription,
   formatStripeBrandLineItemName,
   formatStripeSubmitMessage,
   isStripeOptionalBrandingRejection,
@@ -275,6 +276,10 @@ export async function POST(req: Request) {
     // line_items
     params.append("line_items[0][price_data][currency]", currency);
     params.append("line_items[0][price_data][product_data][name]", formatStripeBrandLineItemName(product_name));
+    params.append(
+      "line_items[0][price_data][product_data][description]",
+      formatStripeBrandLineItemDescription(credits),
+    );
     params.append("line_items[0][price_data][unit_amount]", amount.toString());
     if (is_subscription) {
       params.append("line_items[0][price_data][recurring][interval]", interval);

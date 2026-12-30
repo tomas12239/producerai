@@ -15,6 +15,7 @@ import {
   isRunwareAudioTransformConfigured,
   submitRunwareAudioTransform,
 } from "@/services/runware-audio-transform";
+import { validateRunwareAudioInput } from "@/lib/runware-audio-helpers";
 
 const MAX_CONCURRENT_COVERS = 2;
 const MAX_AUDIO_SECONDS = 8 * 60;
@@ -117,6 +118,21 @@ export async function POST(req: NextRequest) {
     if (!isPaidUser && !isRunwareAudioTransformConfigured()) {
       return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
     }
+    if (!isPaidUser) {
+      const rwCheck = validateRunwareAudioInput({ sourceAudioUrl, sourceDuration });
+      if (!rwCheck.ok) {
+        return NextResponse.json(
+          {
+            success: false,
+            error: rwCheck.error === "runware_unsupported_audio_format" ? "invalid_audio_format" : "invalid_audio_duration",
+            detail: rwCheck.error,
+            maxSeconds: 300,
+            creditStatus: "not_charged",
+          },
+          { status: 400 },
+        );
+      }
+    }
 
     generationId = getUuid();
     const reservation = await reserveMusicGenerationCredits({
@@ -163,7 +179,7 @@ export async function POST(req: NextRequest) {
 
     // Free users run on Runware ACE-Step audio-to-audio (~$0.0045/run, works on commercial audio, download gated).
     if (!isPaidUser) {
-      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt, instrumental: false });
+      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, sourceDuration, prompt, instrumental: false });
       if (!rw.ok) {
         const refunded = await refund(userUuid, generationId, rw.error);
         return NextResponse.json({ success: false, error: rw.retryable ? "provider_rate_limited" : "generation_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: rw.retryable ? 503 : 502 });

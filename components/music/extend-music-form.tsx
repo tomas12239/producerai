@@ -13,6 +13,11 @@ import { useMusicGeneration } from "@/contexts/music-generation-context";
 import { getInsufficientCreditsDelayMsForUser, hasInsufficientCredits, runInsufficientCreditsFakeLoading } from "@/lib/insufficient-credits-flow";
 import { shouldShowLyricsFallbackForUser } from "@/lib/low-credit-lyrics-fallback";
 import { trackAnalyticsEvent } from "@/lib/analytics";
+import {
+  KIE_MAX_SECONDS,
+  prepareAudioFileForStudio,
+} from "@/lib/client-audio-transcode";
+import { EXTEND_AUDIO_MIN_SECONDS } from "@/lib/runware-audio-helpers";
 
 const MOODS = ["auto", "energetic", "calm", "sad", "happy"];
 
@@ -59,6 +64,7 @@ export function ExtendMusicForm() {
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const generationIdRef = useRef<string | null>(null);
+  const extendingRef = useRef(false);
 
   const tr = (key: string, fallback: string) => {
     try {
@@ -124,17 +130,38 @@ export function ExtendMusicForm() {
       toast.error(<span>{t("file_type_error")}</span>);
       return;
     }
-    if (file.size > 10 * 1024 * 1024) {
-      toast.error(<span>{t("file_too_large")}</span>);
-      return;
-    }
 
-    setAudioFile(file);
     setUploading(true);
-
     try {
+      const prepared = await prepareAudioFileForStudio(file, {
+        maxBytes: 10 * 1024 * 1024,
+        minSeconds: EXTEND_AUDIO_MIN_SECONDS,
+        maxSeconds: KIE_MAX_SECONDS,
+        transcodeM4aMp4: true,
+      });
+      if (!prepared.ok) {
+        if (prepared.reason === "too_large") {
+          toast.error(<span>{t("file_too_large")}</span>);
+        } else if (prepared.reason === "too_short") {
+          toast.error(
+            <span>
+              {tr(
+                "audio_too_short",
+                `Audio must be at least ${EXTEND_AUDIO_MIN_SECONDS} seconds long to extend.`,
+              )}
+            </span>,
+          );
+        } else if (prepared.reason === "too_long") {
+          toast.error(<span>{tr("audio_too_long", "Audio must be under 8 minutes.")}</span>);
+        } else {
+          toast.error(<span>{t("file_type_error")}</span>);
+        }
+        return;
+      }
+
+      setAudioFile(prepared.file);
       const formData = new FormData();
-      formData.append("audio", file);
+      formData.append("audio", prepared.file);
 
       const res = await fetch("/api/upload/audio", {
         method: "POST",
@@ -163,11 +190,12 @@ export function ExtendMusicForm() {
   };
 
   const handleExtend = async () => {
+    if (extendingRef.current) return;
     if (!audioUrl) {
       toast.error(<span>{tr("error_upload_first", "Please upload an audio file first.")}</span>);
       return;
     }
-    if (!lyrics) {
+    if (!lyrics.trim() && !instrumental) {
       toast.error(<span>{tr("error_prompt_required", "Please describe the extension first.")}</span>);
       return;
     }
@@ -176,6 +204,7 @@ export function ExtendMusicForm() {
       return;
     }
 
+    extendingRef.current = true;
     setIsExtending(true);
     setIsGenerating(true);
 
@@ -233,6 +262,7 @@ export function ExtendMusicForm() {
       toast.error(<span>{`${tr("extend_failed", "Extend failed")}: ${e.message}`}</span>);
       setIsGenerating(false);
     } finally {
+      extendingRef.current = false;
       setIsExtending(false);
     }
   };

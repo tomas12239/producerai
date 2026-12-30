@@ -14,6 +14,10 @@ import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-hand
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import { clearToolDraft, loadToolDraft, saveToolDraft } from "@/lib/tool-draft-storage";
+import {
+  prepareAudioFileForStudio,
+  RUNWARE_SAFE_MAX_SECONDS,
+} from "@/lib/client-audio-transcode";
 import type { AiVoiceChangerCopy } from "./copy";
 
 const DRAFT_KEY = "producerai_draft_voice_changer_v1";
@@ -46,21 +50,39 @@ function readDuration(file: File) {
   });
 }
 
-function AudioPicker({ value, copy, disabled, onChange }: {
+function AudioPicker({ value, copy, disabled, maxSeconds, onChange }: {
   value: PickedAudio | null;
   copy: AiVoiceChangerCopy;
   disabled: boolean;
+  maxSeconds: number;
   onChange: (value: PickedAudio | null) => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const selectFile = async (file?: File) => {
     if (!file) return;
     if (!ALLOWED_EXTENSION.test(file.name)) return toast.error(<span>{copy.invalidFormat}</span>);
-    if (file.size >= MAX_BYTES) return toast.error(<span>{copy.tooLarge}</span>);
     try {
-      const duration = await readDuration(file);
-      if (duration <= 0 || duration >= MAX_SECONDS) return toast.error(<span>{copy.tooLong}</span>);
-      const next = { file, duration, previewUrl: URL.createObjectURL(file) };
+      const prepared = await prepareAudioFileForStudio(file, {
+        maxBytes: MAX_BYTES,
+        minSeconds: 1,
+        maxSeconds,
+        transcodeM4aMp4: true,
+      });
+      if (!prepared.ok) {
+        if (prepared.reason === "too_large") return toast.error(<span>{copy.tooLarge}</span>);
+        if (prepared.reason === "too_long") {
+          return toast.error(
+            <span>
+              {maxSeconds <= RUNWARE_SAFE_MAX_SECONDS
+                ? `${copy.tooLong} (max 5:00 for free preview)`
+                : copy.tooLong}
+            </span>,
+          );
+        }
+        if (prepared.reason === "unsupported_format") return toast.error(<span>{copy.invalidFormat}</span>);
+        return toast.error(<span>{copy.unreadable}</span>);
+      }
+      const next = { file: prepared.file, duration: prepared.duration, previewUrl: URL.createObjectURL(prepared.file) };
       if (value) URL.revokeObjectURL(value.previewUrl);
       onChange(next);
     } catch {
@@ -133,7 +155,9 @@ function AudioPicker({ value, copy, disabled, onChange }: {
 export function AiVoiceChangerForm({ copy }: { copy: AiVoiceChangerCopy }) {
   const t = useTranslations("upload");
   const { status: sessionStatus } = useSession();
-  const { openSignModal, openPricingModal } = useAppContext();
+  const { openSignModal, openPricingModal, user } = useAppContext();
+  const isPaidUser = Boolean(user?.credits?.is_recharged);
+  const maxAudioSeconds = isPaidUser ? MAX_SECONDS : RUNWARE_SAFE_MAX_SECONDS;
   const [audio, setAudio] = useState<PickedAudio | null>(null);
   const [prompt, setPrompt] = useState("");
   const [musicStyles, setMusicStyles] = useState<string[]>([]);
@@ -310,6 +334,7 @@ export function AiVoiceChangerForm({ copy }: { copy: AiVoiceChangerCopy }) {
           : payload?.error === "prompt_too_long" ? copy.promptTooLong
           : payload?.error === "voice_direction_required" ? copy.directionRequired
           : payload?.error === "too_many_music_styles" ? copy.styleTooMany
+          : payload?.error === "invalid_audio_format" ? copy.invalidFormat
           : payload?.error === "invalid_audio_duration" ? copy.tooLong
           : payload?.error === "submission_unknown" && payload?.generation_id ? copy.generating
           : copy.provider;
@@ -365,7 +390,7 @@ export function AiVoiceChangerForm({ copy }: { copy: AiVoiceChangerCopy }) {
         <div className="flex min-h-0 flex-1 flex-col">
           <div className="min-h-0 flex-1 overflow-y-auto pr-1">
             <div className="space-y-5 pr-1 sm:space-y-6">
-              <AudioPicker value={audio} copy={copy} disabled={busy} onChange={setAudio} />
+              <AudioPicker value={audio} copy={copy} disabled={busy} maxSeconds={maxAudioSeconds} onChange={setAudio} />
               <p className="text-center text-xs text-white/45"><span>{copy.uploadLimits}</span></p>
 
               <div className="space-y-2">

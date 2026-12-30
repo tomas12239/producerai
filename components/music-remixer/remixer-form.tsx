@@ -15,6 +15,10 @@ import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-hand
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import { clearToolDraft, loadToolDraft, saveToolDraft } from "@/lib/tool-draft-storage";
+import {
+  prepareAudioFileForStudio,
+  RUNWARE_SAFE_MAX_SECONDS,
+} from "@/lib/client-audio-transcode";
 import type { MusicRemixerCopy } from "./copy";
 
 const DRAFT_KEY = "producerai_draft_remixer_v1";
@@ -46,19 +50,40 @@ function readDuration(file: File) {
   });
 }
 
-function AudioPicker({ label, hint, value, copy, disabled, loadingHandoff, onChange }: {
-  label: string; hint: string; value: PickedAudio | null; copy: MusicRemixerCopy; disabled: boolean; loadingHandoff?: boolean;
+function AudioPicker({ label, hint, value, copy, disabled, loadingHandoff, maxSeconds, onChange }: {
+  label: string; hint: string; value: PickedAudio | null; copy: MusicRemixerCopy; disabled: boolean; loadingHandoff?: boolean; maxSeconds: number;
   onChange: (value: PickedAudio | null) => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const selectFile = async (file?: File) => {
     if (!file) return;
     if (!ALLOWED_EXTENSION.test(file.name)) return toast.error(<span>{copy.invalidFormat}</span>);
-    if (file.size >= MAX_BYTES) return toast.error(<span>{copy.tooLarge}</span>);
     try {
-      const duration = await readDuration(file);
-      if (duration <= 0 || duration >= MAX_SECONDS) return toast.error(<span>{copy.tooLong}</span>);
-      const next = { file, duration, previewUrl: URL.createObjectURL(file) };
+      const prepared = await prepareAudioFileForStudio(file, {
+        maxBytes: MAX_BYTES,
+        minSeconds: 1,
+        maxSeconds,
+        transcodeM4aMp4: true,
+      });
+      if (!prepared.ok) {
+        if (prepared.reason === "too_large") return toast.error(<span>{copy.tooLarge}</span>);
+        if (prepared.reason === "too_long") {
+          return toast.error(
+            <span>
+              {maxSeconds <= RUNWARE_SAFE_MAX_SECONDS
+                ? `${copy.tooLong} (max 5:00 for free preview)`
+                : copy.tooLong}
+            </span>,
+          );
+        }
+        if (prepared.reason === "unsupported_format") return toast.error(<span>{copy.invalidFormat}</span>);
+        return toast.error(<span>{copy.unreadable}</span>);
+      }
+      const next = {
+        file: prepared.file,
+        duration: prepared.duration,
+        previewUrl: URL.createObjectURL(prepared.file),
+      };
       if (value) URL.revokeObjectURL(value.previewUrl);
       onChange(next);
     } catch {
@@ -103,7 +128,9 @@ function AudioPicker({ label, hint, value, copy, disabled, loadingHandoff, onCha
 export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
   const t = useTranslations("upload");
   const { status: sessionStatus } = useSession();
-  const { openSignModal, openPricingModal } = useAppContext();
+  const { openSignModal, openPricingModal, user } = useAppContext();
+  const isPaidUser = Boolean(user?.credits?.is_recharged);
+  const maxAudioSeconds = isPaidUser ? MAX_SECONDS : RUNWARE_SAFE_MAX_SECONDS;
   const [audioA, setAudioA] = useState<PickedAudio | null>(null);
   const [loadingHandoff, setLoadingHandoff] = useState(false);
   const [prompt, setPrompt] = useState("");
@@ -186,7 +213,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
     let stopped = false;
     let tries = 0;
     const poll = async () => {
-      if (stopped || ++tries > 300) { if (!stopped) { setStage("failed"); toast.error(<span>{copy.timeout}</span>); } return; }
+      if (stopped || ++tries > 165) { if (!stopped) { setStage("failed"); toast.error(<span>{copy.timeout}</span>); } return; }
       try {
         const response = await fetch(`/api/ai-music-remixer/status?generation_id=${encodeURIComponent(generationId)}`);
         const payload = await response.json();
@@ -259,6 +286,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
           : payload?.error === "prompt_too_long" ? copy.promptTooLong
           : payload?.error === "invalid_music_style" ? copy.filesRequired
           : payload?.error === "too_many_music_styles" ? copy.styleTooMany
+          : payload?.error === "invalid_audio_format" ? copy.invalidFormat
           : payload?.error === "invalid_audio_duration" ? copy.tooLong
           : payload?.error === "submission_unknown" && payload?.generation_id ? copy.generating
           : copy.provider;
@@ -300,7 +328,7 @@ export function RemixerForm({ copy }: { copy: MusicRemixerCopy }) {
         <div className="flex min-h-0 flex-1 flex-col">
           <div className="min-h-0 flex-1 overflow-y-auto pr-1">
             <div className="space-y-5 pr-1 sm:space-y-6">
-              <AudioPicker label={copy.audioA} hint={copy.audioAHint} value={audioA} copy={copy} disabled={busy || loadingHandoff} loadingHandoff={loadingHandoff} onChange={setAudioA} />
+              <AudioPicker label={copy.audioA} hint={copy.audioAHint} value={audioA} copy={copy} disabled={busy || loadingHandoff} loadingHandoff={loadingHandoff} maxSeconds={maxAudioSeconds} onChange={setAudioA} />
               <p className="text-center text-xs text-white/45"><span>{copy.uploadLimits}</span></p>
 
               <div className="space-y-3">

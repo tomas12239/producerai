@@ -16,6 +16,10 @@ import { consumeStudioHandoff, fetchHandoffAudioAsFile } from "@/lib/studio-hand
 import { StudioHandoffBar } from "@/components/music/studio-handoff-bar";
 import { GatedTrackDownloadButton } from "@/components/music/gated-track-download-button";
 import { clearToolDraft, loadToolDraft, saveToolDraft } from "@/lib/tool-draft-storage";
+import {
+  prepareAudioFileForStudio,
+  RUNWARE_SAFE_MAX_SECONDS,
+} from "@/lib/client-audio-transcode";
 import type { AddVocalsCopy } from "./copy";
 
 const DRAFT_KEY = "producerai_draft_add_vocals_v1";
@@ -58,16 +62,33 @@ function readDuration(file: File) {
   });
 }
 
-function AudioPicker({ value, copy, disabled, onChange }: { value: PickedAudio | null; copy: AddVocalsCopy; disabled: boolean; onChange: (value: PickedAudio | null) => void }) {
+function AudioPicker({ value, copy, disabled, maxSeconds, onChange }: { value: PickedAudio | null; copy: AddVocalsCopy; disabled: boolean; maxSeconds: number; onChange: (value: PickedAudio | null) => void }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const selectFile = async (file?: File) => {
     if (!file) return;
     if (!ALLOWED_EXTENSION.test(file.name)) return toast.error(<span>{copy.invalidFormat}</span>);
-    if (file.size >= MAX_BYTES) return toast.error(<span>{copy.tooLarge}</span>);
     try {
-      const duration = await readDuration(file);
-      if (duration <= 0 || duration >= MAX_SECONDS) return toast.error(<span>{copy.tooLong}</span>);
-      const next = { file, duration, previewUrl: URL.createObjectURL(file) };
+      const prepared = await prepareAudioFileForStudio(file, {
+        maxBytes: MAX_BYTES,
+        minSeconds: 1,
+        maxSeconds,
+        transcodeM4aMp4: true,
+      });
+      if (!prepared.ok) {
+        if (prepared.reason === "too_large") return toast.error(<span>{copy.tooLarge}</span>);
+        if (prepared.reason === "too_long") {
+          return toast.error(
+            <span>
+              {maxSeconds <= RUNWARE_SAFE_MAX_SECONDS
+                ? `${copy.tooLong} (max 5:00 for free preview)`
+                : copy.tooLong}
+            </span>,
+          );
+        }
+        if (prepared.reason === "unsupported_format") return toast.error(<span>{copy.invalidFormat}</span>);
+        return toast.error(<span>{copy.unreadable}</span>);
+      }
+      const next = { file: prepared.file, duration: prepared.duration, previewUrl: URL.createObjectURL(prepared.file) };
       if (value) URL.revokeObjectURL(value.previewUrl);
       onChange(next);
     } catch {
@@ -137,7 +158,9 @@ export function AddVocalsForm({ copy }: { copy: AddVocalsCopy }) {
   const t = useTranslations("upload");
   const commonT = useTranslations("common");
   const { status: sessionStatus } = useSession();
-  const { openSignModal, openPricingModal } = useAppContext();
+  const { openSignModal, openPricingModal, user } = useAppContext();
+  const isPaidUser = Boolean(user?.credits?.is_recharged);
+  const maxAudioSeconds = isPaidUser ? MAX_SECONDS : RUNWARE_SAFE_MAX_SECONDS;
   const [audio, setAudio] = useState<PickedAudio | null>(null);
   const [title, setTitle] = useState("");
   const [lyrics, setLyrics] = useState("");
@@ -286,7 +309,7 @@ export function AddVocalsForm({ copy }: { copy: AddVocalsCopy }) {
   return <div className="grid min-w-0 w-full grid-cols-1 gap-4 md:gap-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:gap-8">
     <div className="flex min-w-0 flex-col overflow-hidden rounded-lg border bg-card shadow-sm lg:h-[760px]" style={{ padding: "clamp(1rem, 2vw, 1.75rem)" }}>
       <div className="flex min-h-0 flex-1 flex-col"><div className="min-h-0 flex-1 overflow-y-auto pr-1"><div className="space-y-5 pr-1 sm:space-y-6">
-        <AudioPicker value={audio} copy={copy} disabled={busy} onChange={setAudio} /><p className="text-center text-xs text-white/45"><span>{copy.uploadLimits}</span></p>
+        <AudioPicker value={audio} copy={copy} disabled={busy} maxSeconds={maxAudioSeconds} onChange={setAudio} /><p className="text-center text-xs text-white/45"><span>{copy.uploadLimits}</span></p>
         <div className="space-y-2"><div className="flex items-center justify-between gap-3"><Label htmlFor="add-vocals-title" className="text-lg font-black text-[#f4efe7]"><span>{copy.songTitle}</span></Label><span className={`text-xs ${title.length > MAX_TITLE_LENGTH ? "text-red-400" : "text-[#aebb9e]"}`}><span>{title.length}</span><span>/</span><span>{MAX_TITLE_LENGTH}</span></span></div><Input id="add-vocals-title" value={title} disabled={busy} maxLength={MAX_TITLE_LENGTH + 20} placeholder={copy.songTitlePlaceholder} onChange={(event) => setTitle(event.target.value)} className="h-12 rounded-[10px] border-[#334128] bg-[#0f0e0d] text-[#f4efe7] placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a]" /></div>
         <div className="space-y-2"><div className="flex items-start justify-between gap-3"><div><Label htmlFor="add-vocals-lyrics" className="text-lg font-black text-[#f4efe7]"><span>{copy.lyrics}</span></Label><p className="mt-1 text-xs text-white/50"><span>{copy.lyricsHint}</span></p></div><span className={`shrink-0 text-xs ${lyrics.length > MAX_LYRICS_LENGTH ? "text-red-400" : "text-[#aebb9e]"}`}><span>{lyrics.length}</span><span>/</span><span>{MAX_LYRICS_LENGTH}</span></span></div><Textarea id="add-vocals-lyrics" value={lyrics} disabled={busy} rows={8} placeholder={copy.lyricsPlaceholder} onChange={(event) => setLyrics(event.target.value)} className="min-h-44 resize-y rounded-[10px] border-[#334128] bg-[#0f0e0d] text-[#f4efe7] placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a]" /></div>
         <div className="space-y-2"><div className="flex items-start justify-between gap-3"><div><Label htmlFor="add-vocals-style" className="text-lg font-black text-[#f4efe7]"><span>{copy.singingStyle}</span></Label><p className="mt-1 text-xs text-white/50"><span>{copy.singingStyleHint}</span></p></div><span className={`shrink-0 text-xs ${style.length > MAX_STYLE_LENGTH ? "text-red-400" : "text-[#aebb9e]"}`}><span>{style.length}</span><span>/</span><span>{MAX_STYLE_LENGTH}</span></span></div><Textarea id="add-vocals-style" value={style} disabled={busy} rows={4} placeholder={copy.singingStylePlaceholder} onChange={(event) => setStyle(event.target.value)} className="min-h-28 resize-none rounded-[10px] border-[#334128] bg-[#0f0e0d] text-[#f4efe7] placeholder:text-[#575d51] focus-visible:ring-[#ff9f0a]" /></div>

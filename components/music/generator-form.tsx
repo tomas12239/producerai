@@ -922,7 +922,7 @@ export function GeneratorForm({
 
           {/* 音乐风格（单选） */}
           <div className="space-y-2">
-            <Label className="text-lg font-black text-[#f4efe7]"><span>{t("music_style_label")}</span></Label>
+            <div className="pointer-events-none select-none text-lg font-black text-[#f4efe7]"><span>{t("music_style_label")}</span></div>
             <div className="flex flex-wrap gap-2">
               {MUSIC_STYLES.map((style) => (
                 <button
@@ -1075,7 +1075,7 @@ export function GeneratorForm({
 
           {/* 音乐风格（单选） */}
           <div className="space-y-2">
-            <Label className="text-lg font-black text-[#f4efe7]"><span>{t("music_style_label")}</span></Label>
+            <div className="pointer-events-none select-none text-lg font-black text-[#f4efe7]"><span>{t("music_style_label")}</span></div>
             <div className="flex flex-wrap gap-2">
               {MUSIC_STYLES.map((style) => (
                 <button

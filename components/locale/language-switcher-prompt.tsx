@@ -140,6 +140,15 @@ export default function LanguageSwitcherPrompt({
     const detectedLang =
       languageMapping[browserLang] || languageMapping[baseLanguage];
 
+    // Avoid interrupting visitors who are actively typing a music prompt or lyrics.
+    const activeEl = document.activeElement;
+    if (
+      activeEl &&
+      (activeEl.tagName === "TEXTAREA" || activeEl.tagName === "INPUT")
+    ) {
+      return;
+    }
+
     // Check if detected language is supported and different from current
     if (
       detectedLang &&
@@ -187,6 +196,7 @@ export default function LanguageSwitcherPrompt({
     <div
       role="region"
       aria-label={messages.title}
+      style={{ contain: "layout style" }}
       className="fixed bottom-4 inset-x-3 sm:bottom-5 sm:right-5 sm:left-auto z-40 mx-auto sm:mx-0 max-w-md rounded-xl border border-amber-500/30 bg-zinc-950/95 px-4 py-3 text-white shadow-xl backdrop-blur-md"
     >
       <div className="flex items-center justify-between gap-3">

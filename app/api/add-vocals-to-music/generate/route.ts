@@ -12,6 +12,7 @@ import {
   isRunwareAudioTransformConfigured,
   submitRunwareAudioTransform,
 } from "@/services/runware-audio-transform";
+import { validateRunwareAudioInput } from "@/lib/runware-audio-helpers";
 
 const MAX_CONCURRENT_TASKS = 2;
 const MAX_AUDIO_SECONDS = 8 * 60;
@@ -84,6 +85,21 @@ export async function POST(req: NextRequest) {
     const callbackSecret = process.env.AUTH_SECRET || process.env.NEXTAUTH_SECRET;
     if (isPaidUser && (!kieApiKey || !callbackSecret)) return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
     if (!isPaidUser && !isRunwareAudioTransformConfigured()) return NextResponse.json({ success: false, error: "service_not_configured", creditStatus: "not_charged" }, { status: 503 });
+    if (!isPaidUser) {
+      const rwCheck = validateRunwareAudioInput({ sourceAudioUrl, sourceDuration });
+      if (!rwCheck.ok) {
+        return NextResponse.json(
+          {
+            success: false,
+            error: rwCheck.error === "runware_unsupported_audio_format" ? "invalid_audio_format" : "invalid_audio_duration",
+            detail: rwCheck.error,
+            maxSeconds: 300,
+            creditStatus: "not_charged",
+          },
+          { status: 400 },
+        );
+      }
+    }
 
     generationId = getUuid();
     const reservation = await reserveMusicGenerationCredits({
@@ -112,7 +128,7 @@ export async function POST(req: NextRequest) {
 
     const runwarePrompt = `${style}. Add expressive studio lead vocals over the uploaded instrumental.`;
     if (!isPaidUser) {
-      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, prompt: runwarePrompt, lyrics, instrumental: false });
+      const rw = await submitRunwareAudioTransform({ sourceAudioUrl, sourceDuration, prompt: runwarePrompt, lyrics, instrumental: false });
       if (!rw.ok) {
         const refunded = await refund(userUuid, generationId, rw.error);
         return NextResponse.json({ success: false, error: rw.retryable ? "provider_rate_limited" : "generation_failed", creditStatus: refunded ? "refunded" : "reservation_held" }, { status: rw.retryable ? 503 : 502 });

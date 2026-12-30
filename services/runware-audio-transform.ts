@@ -6,6 +6,8 @@ import {
   extractRunwareAudioTaskUuid,
   isCopyrightCatalogRejection,
   isRunwareAudioTaskId,
+  isRunwareAudioTaskTimedOut,
+  validateRunwareAudioInput,
 } from "@/lib/runware-audio-helpers";
 import {
   RUNWARE_MUSIC_MODEL,
@@ -27,6 +29,7 @@ export function isRunwareAudioTransformConfigured(): boolean {
 
 export async function submitRunwareAudioTransform(input: {
   sourceAudioUrl: string;
+  sourceDuration?: number | null;
   prompt: string;
   lyrics?: string;
   instrumental?: boolean;
@@ -41,6 +44,13 @@ export async function submitRunwareAudioTransform(input: {
   }
 
   assertSafeRemoteMediaUrl(input.sourceAudioUrl);
+  const precheck = validateRunwareAudioInput({
+    sourceAudioUrl: input.sourceAudioUrl,
+    sourceDuration: input.sourceDuration,
+  });
+  if (!precheck.ok) {
+    return { ok: false, error: precheck.error, retryable: false };
+  }
 
   const taskUUID = getUuid();
   const baseUrl = (process.env.RUNWARE_API_BASE_URL || "https://api.runware.ai").replace(/\/$/, "");
@@ -151,6 +161,9 @@ export async function pollRunwareAudioTransform(
   }
   if (result.kind === "failed" && !result.retryable) {
     return { status: "failed", error: result.message || result.code || "generation_failed" };
+  }
+  if (isRunwareAudioTaskTimedOut(updatedAt)) {
+    return { status: "failed", error: "runware_generation_timeout" };
   }
   return { status: "processing" };
 }

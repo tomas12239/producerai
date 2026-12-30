@@ -1333,7 +1333,11 @@ export default function PricingI18n({
                         <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
                         {isSelectedStripeLoading && <Loader className="mr-2 h-4 w-4 animate-spin" />}
                         {!isSelectedStripeLoading && <Sparkles className="mr-2 h-4 w-4" />}
-                        <span className="relative">{selectedPlan?.button_title}</span>
+                        <span className="relative">
+                          {WAFFO_CHECKOUT_ENABLED
+                            ? `${selectedPlan?.button_title} · Apple Pay / Card`
+                            : selectedPlan?.button_title}
+                        </span>
                       </Button>
                       <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4]">
                         <span>Apple Pay · Google Pay · Card</span>
@@ -1805,7 +1809,11 @@ export default function PricingI18n({
                                 >
                                   <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
                                   {!isLoading && <Sparkles className="relative h-4 w-4" />}
-                                  <span className="relative">{plan.button_title}</span>
+                                  <span className="relative">
+                                    {WAFFO_CHECKOUT_ENABLED
+                                      ? `${plan.button_title} · Apple Pay / Card`
+                                      : plan.button_title}
+                                  </span>
                                   {isLoading && productId === productInfo?.product_id && (
                                     <Loader className="relative h-4 w-4 animate-spin" />
                                   )}
