@@ -6,11 +6,16 @@ import { ArrowRight, Music2, Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect } from "react";
 
-export default function CreationsUpgradeBanner() {
+export default function CreationsUpgradeBanner({
+  initialHide = false,
+}: {
+  initialHide?: boolean;
+}) {
   const t = useTranslations("creations.upgrade_banner");
   const { openPricingModal, user } = useAppContext();
   const isPaidWithCredits =
-    Boolean(user?.credits?.is_recharged) && Number(user?.credits?.left_credits ?? 0) >= 50;
+    initialHide ||
+    (Boolean(user?.credits?.is_recharged) && Number(user?.credits?.left_credits ?? 0) >= 50);
 
   useEffect(() => {
     if (isPaidWithCredits) return;

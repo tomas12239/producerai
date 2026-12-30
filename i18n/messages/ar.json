@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "قد يتوفر Apple Pay أو Google Pay بعد تأكيد بلدك.",
     "checkout_cta": "متابعة الدفع",
-    "guest_checkout_hint": "أدخل بريدك الإلكتروني في Waffo. لا حاجة إلى حساب.",
+    "guest_checkout_hint": "دفع فوري وآمن · لا حاجة لحساب.",
     "no_renewal": "بدون تجديد تلقائي",
     "renews_monthly": "يتجدد شهريًا",
     "choose_title": "واصل الإبداع",
@@ -225,7 +225,11 @@
     "signing_in": "جارٍ تسجيل الدخول...",
     "secure_login": "تسجيل دخول آمن · لا حاجة لبطاقة ائتمان · إلغاء في أي وقت",
     "terms_prefix": "بالتسجيل، فإنك توافق على",
-    "terms_and": "و"
+    "terms_and": "و",
+    "webview_warning_title": "افتح الرابط في Safari أو Chrome لتسجيل الدخول",
+    "webview_warning_description": "يحظر المتصفح الداخلي في {app} تسجيل الدخول عبر Google. انسخ هذا الرابط وافتحه في Safari أو Chrome لتسجيل الدخول بنقرة واحدة.",
+    "webview_copy_link": "نسخ الرابط للفتح في المتصفح",
+    "webview_link_copied": "تم نسخ الرابط — الصقه في Safari أو Chrome"
   },
   "auth_error": {
     "title": "لم يكتمل تسجيل الدخول",

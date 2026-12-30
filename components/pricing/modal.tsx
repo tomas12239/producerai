@@ -82,7 +82,7 @@ export default function PricingModal({ initialOneTime }: { initialOneTime?: bool
           translate="no"
           className="notranslate max-w-[94vw] lg:max-w-[920px] xl:max-w-[980px] max-h-[90vh] overflow-y-auto p-5 bg-background border-border !z-[10000]"
         >
-          <DialogHeader className="mb-0 pb-0 relative z-[10000]">
+          <DialogHeader className="mb-0 pb-0 relative z-[10000] pointer-events-none select-none">
             <DialogTitle className="text-center text-lg mb-1 text-foreground flex items-center justify-center gap-2">
               {isDownloadGate ? (
                 <>
@@ -108,7 +108,7 @@ export default function PricingModal({ initialOneTime }: { initialOneTime?: bool
   }
 
   return (
-    <Drawer open={showPricingModal} onOpenChange={handleOpenChange}>
+    <Drawer open={showPricingModal} onOpenChange={handleOpenChange} repositionInputs={false}>
       <DrawerContent
         translate="no"
         className="notranslate max-h-[95vh] bg-background border-border"
@@ -122,10 +122,13 @@ export default function PricingModal({ initialOneTime }: { initialOneTime?: bool
             </span>
           </DrawerTitle>
         </DrawerHeader>
-        <div className="max-h-[74vh] overflow-y-auto px-6">
+        <div
+          data-vaul-no-drag=""
+          className="max-h-[74vh] overflow-y-auto px-6 touch-manipulation"
+        >
           <PricingI18n variant="modal" initialOneTime={initialOneTime} />
         </div>
-        <DrawerFooter className="pt-4">
+        <DrawerFooter data-vaul-no-drag="" className="pt-4 touch-manipulation">
           <DrawerClose asChild>
             <Button variant="outline">
               <span>{t("sign_modal.close_title")}</span>

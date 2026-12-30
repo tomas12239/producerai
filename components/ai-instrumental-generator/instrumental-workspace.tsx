@@ -101,8 +101,11 @@ export function InstrumentalWorkspace({ copy }: { copy: InstrumentalCopy }) {
   const [tracks, setTracks] = useState<MusicTrack[]>([]);
   const [playingId, setPlayingId] = useState<string | null>(null);
   const [progress, setProgress] = useState(0);
+  const [inlineError, setInlineError] = useState<string | null>(null);
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
   const pollTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const submitInFlightRef = useRef(false);
+  const promptTextareaRef = useRef<HTMLTextAreaElement | null>(null);
 
   const isBusy = taskState === "uploading" || taskState === "processing";
   const combinedPrompt = useMemo(
@@ -115,7 +118,11 @@ export function InstrumentalWorkspace({ copy }: { copy: InstrumentalCopy }) {
   );
 
   const showError = useCallback(
-    (key?: string) => toast.error(<span>{errorMessage(copy, key)}</span>),
+    (key?: string) => {
+      const msg = errorMessage(copy, key);
+      setInlineError(msg);
+      toast.error(<span>{msg}</span>);
+    },
     [copy],
   );
 
@@ -275,9 +282,38 @@ export function InstrumentalWorkspace({ copy }: { copy: InstrumentalCopy }) {
   }
 
   async function handleSubmit() {
-    if (isBusy) return;
+    if (isBusy || submitInFlightRef.current) return;
+    setInlineError(null);
+
+    // Synchronous validation before flipping busy state so error banner & field focus are instant.
+    if (mode === "text") {
+      if (combinedPrompt.length < MIN_PROMPT_LENGTH) {
+        showError("prompt_too_short");
+        promptTextareaRef.current?.focus();
+        promptTextareaRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+      if (combinedPrompt.length > MAX_PROMPT_LENGTH) {
+        showError("prompt_too_long");
+        promptTextareaRef.current?.focus();
+        promptTextareaRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+    } else {
+      if (!file) { showError("audio_file_required"); return; }
+      if (!title.trim()) { showError("title_required"); return; }
+      if (title.trim().length > MAX_TITLE_LENGTH) { showError("title_too_long"); return; }
+      if (combinedStyle.length < 3) { showError("style_too_short"); return; }
+      if (combinedStyle.length > 1000) { showError("style_too_long"); return; }
+      if (negativeTags.trim().length > 1000) { showError("negative_tags_too_long"); return; }
+    }
+
+    // Immediately enter busy/processing state BEFORE network dispatch so the preserved 15s
+    // pre-generation hold never looks frozen or triggers Clarity dead clicks / double submits.
+    submitInFlightRef.current = true;
     setTracks([]);
     setProgress(8);
+    setTaskState(mode === "add" ? "uploading" : "processing");
     try {
       const { id, statusEndpoint } = mode === "text" ? await submitTextMode() : await submitAddMode();
       setGenerationId(id);
@@ -291,11 +327,15 @@ export function InstrumentalWorkspace({ copy }: { copy: InstrumentalCopy }) {
       if (key === "insufficient_credits" || key === "free_users_use_runware" || key === "paid_account_required") {
         openPricingModal("ai_instrumental_generator", { reason: key, tool: "ai_instrumental_generator" });
       }
+    } finally {
+      submitInFlightRef.current = false;
     }
   }
 
   function reset() {
     if (pollTimer.current) clearTimeout(pollTimer.current);
+    submitInFlightRef.current = false;
+    setInlineError(null);
     setTaskState("idle");
     setProgress(0);
     setGenerationId("");
@@ -339,7 +379,7 @@ export function InstrumentalWorkspace({ copy }: { copy: InstrumentalCopy }) {
                 <div className="space-y-5">
                   <label className="block">
                     <span className="mb-2 flex items-center justify-between gap-3 text-base font-black text-stone-100"><span>{copy.promptLabel}</span><span className={prompt.length > MAX_PROMPT_LENGTH ? "text-red-400" : "text-stone-400"}>{prompt.length}/{MAX_PROMPT_LENGTH}</span></span>
-                    <textarea value={prompt} onChange={(event) => setPrompt(event.target.value)} placeholder={copy.promptPlaceholder} aria-invalid={prompt.length > MAX_PROMPT_LENGTH} className="min-h-40 w-full resize-y rounded-xl border border-[#334128] bg-[#0f0e0d] p-4 text-base leading-relaxed text-stone-100 outline-none transition placeholder:text-stone-600 focus:border-[#ff9f0a] focus:ring-2 focus:ring-[#ff9f0a]/20 aria-[invalid=true]:border-red-500" />
+                    <textarea ref={promptTextareaRef} value={prompt} onChange={(event) => { setPrompt(event.target.value); if (inlineError) setInlineError(null); }} placeholder={copy.promptPlaceholder} aria-invalid={prompt.length > MAX_PROMPT_LENGTH} className="min-h-40 w-full resize-y rounded-xl border border-[#334128] bg-[#0f0e0d] p-4 text-base leading-relaxed text-stone-100 outline-none transition placeholder:text-stone-600 focus:border-[#ff9f0a] focus:ring-2 focus:ring-[#ff9f0a]/20 aria-[invalid=true]:border-red-500" />
                   </label>
                   {Object.entries(optionGroups).map(([key, values]) => (
                     <fieldset key={key} className="space-y-2">
@@ -370,7 +410,16 @@ export function InstrumentalWorkspace({ copy }: { copy: InstrumentalCopy }) {
               )}
             </div>
 
-            <Button type="button" onClick={handleSubmit} disabled={isBusy} className="mt-5 min-h-14 w-full rounded-xl !bg-[#ff9f0a] text-base font-black !text-stone-950 shadow-[0_16px_36px_rgba(255,159,10,0.22)] hover:!bg-[#ffb239] disabled:opacity-60">
+            {inlineError && (
+              <div
+                role="alert"
+                className="mt-4 rounded-xl border border-red-400/40 bg-red-500/15 px-3.5 py-2.5 text-sm font-medium text-red-200"
+              >
+                <span>{inlineError}</span>
+              </div>
+            )}
+
+            <Button type="button" onClick={handleSubmit} disabled={isBusy} className="mt-4 min-h-14 w-full rounded-xl !bg-[#ff9f0a] text-base font-black !text-stone-950 shadow-[0_16px_36px_rgba(255,159,10,0.22)] hover:!bg-[#ffb239] disabled:opacity-60">
               {isBusy ? <LoaderCircle className="mr-2 size-5 animate-spin" /> : <Sparkles className="mr-2 size-5" />}
               <span>{isBusy ? copy.generating : mode === "text" ? copy.generateText : copy.generateAdd}</span>
             </Button>

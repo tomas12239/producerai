@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "Na bevestiging van je land kun je mogelijk Apple Pay of Google Pay kiezen.",
     "checkout_cta": "Naar afrekenen",
-    "guest_checkout_hint": "Vul je e-mailadres in bij Waffo. Geen account nodig.",
+    "guest_checkout_hint": "Direct en veilig afrekenen · Geen account nodig.",
     "no_renewal": "Geen automatische verlenging",
     "renews_monthly": "Maandelijkse verlenging",
     "choose_title": "Blijf creëren",
@@ -225,7 +225,11 @@
     "signing_in": "Aan het inloggen...",
     "secure_login": "Veilig inloggen · Geen creditcard vereist · Altijd opzeggen mogelijk",
     "terms_prefix": "Door je aan te melden, ga je akkoord met onze",
-    "terms_and": "en"
+    "terms_and": "en",
+    "webview_warning_title": "Open in Safari of Chrome om in te loggen",
+    "webview_warning_description": "De in-app browser van {app} blokkeert inloggen met Google. Kopieer deze link en open hem in Safari of Chrome om direct in te loggen.",
+    "webview_copy_link": "Link kopiëren om in browser te openen",
+    "webview_link_copied": "Link gekopieerd — plak in Safari of Chrome"
   },
   "auth_error": {
     "title": "Aanmelden is niet voltooid",

@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "Após confirmar o país, você poderá ver se há Apple Pay ou Google Pay.",
     "checkout_cta": "Ir para o pagamento",
-    "guest_checkout_hint": "Informe seu e-mail na Waffo. Não precisa criar conta.",
+    "guest_checkout_hint": "Checkout instantâneo e seguro · Sem precisar de conta.",
     "no_renewal": "Sem renovação automática",
     "renews_monthly": "Renovação mensal",
     "choose_title": "Continue criando",
@@ -225,7 +225,11 @@
     "signing_in": "Conectando-se...",
     "secure_login": "Login seguro · Sem necessidade de cartão de crédito · Cancelar a qualquer momento",
     "terms_prefix": "Ao se inscrever, você concorda com nossos",
-    "terms_and": "e"
+    "terms_and": "e",
+    "webview_warning_title": "Abra no Safari ou Chrome para fazer login",
+    "webview_warning_description": "O navegador interno do {app} bloqueia o login com Google. Copie este link e abra no Safari ou Chrome para entrar em 1 toque.",
+    "webview_copy_link": "Copiar link para abrir no navegador",
+    "webview_link_copied": "Link copiado — cole no Safari ou Chrome"
   },
   "auth_error": {
     "title": "Login não concluído",

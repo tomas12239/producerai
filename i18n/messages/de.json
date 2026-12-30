@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "Nach der Länderwahl sind ggf. Apple Pay oder Google Pay verfügbar.",
     "checkout_cta": "Weiter zur Kasse",
-    "guest_checkout_hint": "E-Mail bei Waffo eingeben. Kein Konto nötig.",
+    "guest_checkout_hint": "Sofortiger, sicherer Checkout · Kein Konto nötig.",
     "no_renewal": "Keine automatische Verlängerung",
     "renews_monthly": "Monatliche Verlängerung",
     "choose_title": "Weiter erstellen",
@@ -225,7 +225,11 @@
     "signing_in": "Anmeldung läuft…",
     "secure_login": "Sichere Anmeldung · Keine Kreditkarte erforderlich · Jederzeit kündbar",
     "terms_prefix": "Durch die Anmeldung stimmen Sie unseren",
-    "terms_and": "und"
+    "terms_and": "und",
+    "webview_warning_title": "Zum Anmelden in Safari oder Chrome öffnen",
+    "webview_warning_description": "Der In-App-Browser von {app} blockiert die Google-Anmeldung. Kopiere diesen Link und öffne ihn in Safari oder Chrome für 1-Klick-Login.",
+    "webview_copy_link": "Link kopieren & im Browser öffnen",
+    "webview_link_copied": "Link kopiert — in Safari oder Chrome einfügen"
   },
   "auth_error": {
     "title": "Anmeldung nicht abgeschlossen",

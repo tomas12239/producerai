@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "国を確認後、対応している場合は Apple Pay または Google Pay を選べます。",
     "checkout_cta": "お支払いへ",
-    "guest_checkout_hint": "次にWaffoでメールアドレスを入力します。登録不要です。",
+    "guest_checkout_hint": "即時・安全な決済 · アカウント登録不要。",
     "no_renewal": "自動更新なし",
     "renews_monthly": "毎月自動更新",
     "choose_title": "創作を続ける",
@@ -225,7 +225,11 @@
     "signing_in": "サインイン中...",
     "secure_login": "安全なログイン · クレジットカード不要 · いつでも解約可能",
     "terms_prefix": "サインアップすると、以下の条件に同意したことになります：",
-    "terms_and": "および"
+    "terms_and": "および",
+    "webview_warning_title": "Safari または Chrome で開いてログインしてください",
+    "webview_warning_description": "{app} のアプリ内ブラウザは Google ログインをブロックします。リンクをコピーして Safari または Chrome で開くとワンタップでログインできます。",
+    "webview_copy_link": "リンクをコピーしてブラウザで開く",
+    "webview_link_copied": "コピーしました — Safari / Chrome に貼り付けてください"
   },
   "auth_error": {
     "title": "サインインが完了しませんでした",

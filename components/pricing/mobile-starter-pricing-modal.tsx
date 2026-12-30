@@ -18,6 +18,7 @@ import { getClientBrowserFingerprint } from "@/lib/guest-client";
 import { recoverCheckoutAttempt } from "@/lib/payment/checkout-recovery-client";
 import { buildCheckoutExitReturnUrl } from "@/lib/payment/checkout-exit-return";
 import {
+  isStripeCheckoutAllowedForInterval,
   PAYPAL_CHECKOUT_ENABLED,
   STRIPE_CHECKOUT_ENABLED,
   WAFFO_CHECKOUT_ENABLED,
@@ -238,6 +239,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
     defaultPlanIndex(eligibleProducts(DEFAULT_PURCHASE_TYPE === "one-time" ? "one-time" : DEFAULT_SUBSCRIPTION_PERIOD)),
   );
   const [isLoading, setIsLoading] = useState(false);
+  const [ctaHighlighted, setCtaHighlighted] = useState(false);
   const [showPayPal, setShowPayPal] = useState(false);
   const [detectedCountryCode, setDetectedCountryCode] = useState<string | null>(
     null,
@@ -246,6 +248,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
   const stripeRedirectPendingRef = useRef(false);
   const checkoutInFlightRef = useRef(false);
   const checkoutFooterRef = useRef<HTMLElement | null>(null);
+  const highlightTimerRef = useRef<number | null>(null);
   const effectiveCountryCode = user?.country_code || detectedCountryCode;
 
   useEffect(() => {
@@ -412,25 +415,40 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
     }
   };
 
+  useEffect(() => {
+    return () => {
+      if (highlightTimerRef.current !== null) {
+        window.clearTimeout(highlightTimerRef.current);
+      }
+    };
+  }, []);
+
   const triggerPrimaryCheckout = () => {
-    if (STRIPE_CHECKOUT_ENABLED) {
-      void handleStripeCheckout();
-      return;
-    }
+    // Guide users who tap the Selected Plan / Credits info cards down to the sticky checkout
+    // CTA instead of immediately hijacking them to Stripe checkout (Clarity accidental-bounce fix).
+    checkoutFooterRef.current?.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest",
+    });
     const primaryBtn = checkoutFooterRef.current?.querySelector<HTMLButtonElement>(
       "button:not(:disabled)",
     );
-    if (primaryBtn) {
-      primaryBtn.click();
-    } else {
-      checkoutFooterRef.current?.scrollIntoView({
-        behavior: "smooth",
-        block: "nearest",
-      });
+    primaryBtn?.focus({ preventScroll: true });
+    setCtaHighlighted(true);
+    if (highlightTimerRef.current !== null) {
+      window.clearTimeout(highlightTimerRef.current);
     }
+    highlightTimerRef.current = window.setTimeout(() => {
+      setCtaHighlighted(false);
+      highlightTimerRef.current = null;
+    }, 900);
   };
 
   if (!selectedProduct) return null;
+
+  const allowStripeForSelected = isStripeCheckoutAllowedForInterval(
+    selectedProduct.interval,
+  );
 
   const selectedTitle =
     selectedLocalizedPlan?.title || selectedProduct.product_name;
@@ -607,10 +625,13 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
               <ArrowRight className="h-4 w-4 shrink-0 text-fuchsia-200/80" aria-hidden="true" />
             </button>
 
-            {(STRIPE_CHECKOUT_ENABLED || PAYPAL_CHECKOUT_ENABLED) && (
+            {((allowStripeForSelected && WAFFO_CHECKOUT_ENABLED) || PAYPAL_CHECKOUT_ENABLED) && (
               <section className="mt-4">
-                {STRIPE_CHECKOUT_ENABLED && WAFFO_CHECKOUT_ENABLED && (
+                {allowStripeForSelected && WAFFO_CHECKOUT_ENABLED && (
                   <div className="mb-3">
+                    <span className="mb-2 block text-[10px] font-black uppercase tracking-[0.16em] text-zinc-500">
+                      {t("other_payment_methods")}
+                    </span>
                     <WaffoPricingCheckout
                       productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
                       isAuthenticated={Boolean(user)}
@@ -697,15 +718,17 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
             </section>
           </div>
 
-          {(STRIPE_CHECKOUT_ENABLED || WAFFO_CHECKOUT_ENABLED) && (
+          {(allowStripeForSelected || WAFFO_CHECKOUT_ENABLED) && (
             <footer
               ref={checkoutFooterRef}
               className="shrink-0 border-t border-white/10 bg-[#101014]/95 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 shadow-[0_-16px_40px_rgba(0,0,0,0.46)] backdrop-blur-xl min-[390px]:px-5"
             >
-              {STRIPE_CHECKOUT_ENABLED ? (
+              {allowStripeForSelected ? (
                 <>
                   <Button
-                    className="min-h-[54px] w-full whitespace-normal rounded-xl border border-white bg-white px-3 font-mono text-sm font-black text-black hover:bg-zinc-200 disabled:opacity-60"
+                    className={`min-h-[54px] w-full whitespace-normal rounded-xl border border-white bg-white px-3 font-mono text-sm font-black text-black hover:bg-zinc-200 disabled:opacity-60 transition-all ${
+                      ctaHighlighted ? "ring-4 ring-amber-400/80 scale-[1.01]" : ""
+                    }`}
                     disabled={isLoading}
                     onClick={handleStripeCheckout}
                     type="button"
@@ -719,13 +742,15 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
                   <p className="mt-1.5 text-center text-[11px] font-medium leading-4 text-zinc-300"><span>Apple Pay · Google Pay · Card · Instant unlock</span></p><p className="mt-0.5 text-center text-[10px] leading-4 text-zinc-400"><span>Instant credit unlock right after checkout · Secure Stripe billing</span></p>
                 </>
               ) : (
-                <WaffoPricingCheckout
-                  productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
-                  isAuthenticated={Boolean(user)}
-                  onRequireLogin={requireLogin}
-                  label={`${t("checkout_cta")} · ${actualCharge}`}
-                  loadingLabel={t("processing")}
-                />
+                <div className={ctaHighlighted ? "rounded-xl ring-4 ring-amber-400/80 transition-all" : "transition-all"}>
+                  <WaffoPricingCheckout
+                    productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
+                    isAuthenticated={Boolean(user)}
+                    onRequireLogin={requireLogin}
+                    label={`${t("checkout_cta")} · ${actualCharge}`}
+                    loadingLabel={t("processing")}
+                  />
+                </div>
               )}
               <div className="mt-1.5 flex items-center justify-center gap-1.5 text-center text-[10px] font-medium text-zinc-500">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-400" />

@@ -15,6 +15,11 @@ function ensureResetListener() {
   window.addEventListener("pageshow", () => {
     googleOAuthStartInFlight = false;
   });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") {
+      googleOAuthStartInFlight = false;
+    }
+  });
 }
 
 export function sanitizeAuthCallbackPath(

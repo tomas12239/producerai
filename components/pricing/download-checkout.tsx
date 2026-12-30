@@ -14,6 +14,7 @@ import {
   createProviderCheckoutAttemptId,
 } from "@/lib/payment/checkout-exit-return";
 import {
+  isStripeCheckoutAllowedForInterval,
   STRIPE_CHECKOUT_ENABLED,
   WAFFO_CHECKOUT_ENABLED,
 } from "@/lib/payment/provider-availability";
@@ -33,6 +34,9 @@ export default function DownloadCheckout({ onMore }: { onMore: (oneTime: boolean
   const money = (plan: typeof plans[number]) =>
     new Intl.NumberFormat(locale, { style: "currency", currency: plan.currency }).format(plan.amount / 100);
   const current = plans.find(plan => plan.businessProductId === selected)!;
+  const currentInterval = current.type === "onetime" ? "one-time" : "month";
+  const showStripeForCurrent =
+    STRIPE_CHECKOUT_ENABLED && isStripeCheckoutAllowedForInterval(currentInterval);
   const anyBusy = busy || stripeBusy;
   const close = () => {
     if (anyBusy) return;
@@ -135,25 +139,34 @@ export default function DownloadCheckout({ onMore }: { onMore: (oneTime: boolean
             );
           })}
         </div>
-        {/* Mobile: Stripe 1-tap Apple Pay / Google Pay first; Desktop: Waffo first, Stripe backup */}
+        {/* Mobile: Stripe 1-tap Apple Pay / Google Pay first for one-time; Desktop: Waffo primary first; Subscriptions stay on Waffo */}
         <div className="flex flex-col-reverse gap-2.5 md:flex-col">
           {WAFFO_CHECKOUT_ENABLED && (
             <WaffoPricingCheckout productId={selected} isAuthenticated={Boolean(user && user.signin_type !== "guest")}
               onBusyChange={setBusy} onRequireLogin={() => { setShowPricingModal(false); openSignModal("download_gate"); }}
               label={`${t("checkout_cta")} · ${money(current)}`} />
           )}
-          {STRIPE_CHECKOUT_ENABLED && (
+          {showStripeForCurrent && (
             <div className="flex flex-col gap-1">
               <Button
                 type="button"
                 disabled={anyBusy}
                 onClick={handleStripeCheckout}
-                className="min-h-[48px] w-full rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] px-4 py-3 text-sm font-black text-stone-950 shadow-[0_12px_28px_rgba(255,154,0,0.3)] hover:brightness-105 disabled:opacity-60"
+                className="min-h-[48px] w-full rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] px-4 py-3 text-sm font-black text-stone-950 shadow-[0_12px_28px_rgba(255,154,0,0.3)] hover:brightness-105 disabled:opacity-60 md:min-h-[44px] md:border-white/20 md:bg-none md:bg-white/[0.06] md:font-bold md:text-stone-100 md:shadow-none md:hover:bg-white/[0.12]"
               >
                 {stripeBusy ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
-                <span>{stripeBusy ? t("processing") : `${t("checkout_cta")} · ${money(current)}`}</span>
+                <span>
+                  {stripeBusy ? (
+                    t("processing")
+                  ) : (
+                    <>
+                      <span translate="no">Apple Pay / Card</span>
+                      <span translate="no"> · {money(current)}</span>
+                    </>
+                  )}
+                </span>
               </Button>
-              <p className="pointer-events-none select-none text-center text-[11px] leading-4 text-stone-300">
+              <p className="pointer-events-none select-none text-center text-[11px] leading-4 text-stone-300 md:hidden">
                 <span>Apple Pay · Google Pay · Card</span>
               </p>
             </div>

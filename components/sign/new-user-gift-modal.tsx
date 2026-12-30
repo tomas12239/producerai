@@ -19,11 +19,12 @@ import {
   trackAnalyticsEvent,
 } from "@/lib/analytics";
 import { startGoogleOAuthSignIn } from "@/lib/google-oauth-signin";
+import { WebViewOAuthGuard } from "@/components/sign/webview-oauth-guard";
 
 type Translator = (key: string, values?: Record<string, unknown>) => string;
 
 const STORAGE_KEY = "producer-ai-new-user-gift-dismissed";
-const SHOW_DELAY_MS = 10_000;
+const SHOW_DELAY_MS = 20_000;
 
 const THEME = {
   dialog: "overflow-hidden border-[#ff9f0a]/35 bg-[#0d0b08] px-5 py-6 text-foreground shadow-[0_24px_90px_rgba(255,159,10,0.22)] sm:max-w-[460px] sm:px-7 sm:py-7",
@@ -147,10 +148,19 @@ export function NewUserGiftModal({ className }: NewUserGiftModalProps) {
         markEngaged();
       }
     };
+    const handlePointerInteract = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (!target) return;
+      if (target.closest("main")) {
+        markEngaged();
+      }
+    };
     window.addEventListener("input", handleInput, true);
+    window.addEventListener("pointerdown", handlePointerInteract, true);
     window.addEventListener("producerai:user-engaged", markEngaged);
     return () => {
       window.removeEventListener("input", handleInput, true);
+      window.removeEventListener("pointerdown", handlePointerInteract, true);
       window.removeEventListener("producerai:user-engaged", markEngaged);
     };
   }, []);
@@ -304,7 +314,9 @@ export function NewUserGiftModal({ className }: NewUserGiftModalProps) {
             </span>
           </div>
 
-          <Button className={`mt-6 w-full max-w-[390px] ${THEME.button}`} disabled={isSigningIn} onClick={handleSignIn}>
+          <WebViewOAuthGuard className="mt-5 max-w-[390px]" />
+
+          <Button className={`mt-5 w-full max-w-[390px] ${THEME.button}`} disabled={isSigningIn} onClick={handleSignIn}>
             <span>{signInLabel}</span>
           </Button>
 

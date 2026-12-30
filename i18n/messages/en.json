@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "Apple Pay or Google Pay may be available after you confirm your country.",
     "checkout_cta": "Continue to checkout",
-    "guest_checkout_hint": "Next, enter your email on Waffo. No account needed.",
+    "guest_checkout_hint": "Instant secure checkout · No account needed.",
     "no_renewal": "No automatic renewal",
     "renews_monthly": "Renews monthly",
     "choose_title": "Keep creating",
@@ -225,7 +225,11 @@
     "signing_in": "Signing in...",
     "secure_login": "Secure login · No credit card required · Cancel anytime",
     "terms_prefix": "By signing up, you agree to our",
-    "terms_and": "and"
+    "terms_and": "and",
+    "webview_warning_title": "Open in Safari or Chrome to sign in",
+    "webview_warning_description": "{app}'s in-app browser blocks Google sign-in. Copy this link and open it in Safari or Chrome for 1-tap login.",
+    "webview_copy_link": "Copy link to open in browser",
+    "webview_link_copied": "Link copied — paste in Safari or Chrome"
   },
   "auth_error": {
     "title": "Sign-in did not complete",

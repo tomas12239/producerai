@@ -1,5 +1,6 @@
 import { getMusicGenerationsByUserUuid } from "@/models/music-generation";
 import { getCompletedAudioTasksByUserUuid } from "@/models/task";
+import { getUserCredits } from "@/services/credit";
 import { getUserUuid } from "@/services/user";
 import { getTranslations } from "next-intl/server";
 import Empty from "@/components/blocks/empty";
@@ -19,10 +20,14 @@ export default async function CreationsPage() {
     return <CreationsClient />;
   }
 
-  const [rawGenerations, audioTasks] = await Promise.all([
+  const [rawGenerations, audioTasks, userCredits] = await Promise.all([
     getMusicGenerationsByUserUuid(user_uuid),
     getCompletedAudioTasksByUserUuid(user_uuid, 30),
+    getUserCredits(user_uuid),
   ]);
+  const initialHideUpgradeBanner =
+    Boolean(userCredits?.is_recharged) &&
+    Number(userCredits?.left_credits ?? 0) >= 50;
 
   const stemGenerations: MusicGeneration[] = audioTasks
     .map((task) => {
@@ -102,7 +107,7 @@ export default async function CreationsPage() {
       <h1 className="text-2xl md:text-3xl font-bold mb-6 text-white">
         {t("title")}
       </h1>
-      <CreationsUpgradeBanner />
+      <CreationsUpgradeBanner initialHide={initialHideUpgradeBanner} />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-4">
         {musicGenerations.map((generation: MusicGeneration) => (

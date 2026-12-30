@@ -75,7 +75,11 @@ export default function LoginUpgradeOfferModal({
             {t("subtitle")}
           </p>
 
-          <div className="mt-5 grid w-full grid-cols-[1fr_auto_1fr] items-center rounded-2xl border border-[#3a3327] bg-black/35 px-4 py-4 shadow-[inset_0_0_24px_rgba(255,159,10,0.08)] sm:px-6">
+          <button
+            type="button"
+            onClick={onUpgrade}
+            className="mt-5 grid w-full grid-cols-[1fr_auto_1fr] items-center rounded-2xl border border-[#3a3327] bg-black/35 px-4 py-4 shadow-[inset_0_0_24px_rgba(255,159,10,0.08)] transition-colors hover:border-amber-300/45 hover:bg-black/50 sm:px-6"
+          >
             <span className="text-right text-sm font-semibold text-[#b8b0a4]">
               {t("current_balance")}
             </span>
@@ -85,12 +89,16 @@ export default function LoginUpgradeOfferModal({
             <span className="text-left text-sm font-semibold text-[#b8b0a4]">
               {t("credits")}
             </span>
-          </div>
+          </button>
 
-          <div className="mt-4 inline-flex max-w-full items-center justify-center gap-2 rounded-2xl border border-[#ffc44d]/30 bg-[#2a2114] px-4 py-3 text-sm font-extrabold text-[#ffc44d] shadow-[0_0_30px_rgba(255,159,10,0.10)] sm:px-6 sm:text-base">
+          <button
+            type="button"
+            onClick={onUpgrade}
+            className="mt-4 inline-flex max-w-full items-center justify-center gap-2 rounded-2xl border border-[#ffc44d]/30 bg-[#2a2114] px-4 py-3 text-sm font-extrabold text-[#ffc44d] shadow-[0_0_30px_rgba(255,159,10,0.10)] transition-colors hover:border-[#ffc44d]/60 hover:bg-[#382b18] sm:px-6 sm:text-base"
+          >
             <ArrowUpRight className="h-5 w-5 shrink-0" />
             <span>{t("offer_line")}</span>
-          </div>
+          </button>
 
           <p className="mt-4 max-w-[430px] text-sm font-medium leading-6 text-[#b8b0a4]">
             {t("body")}

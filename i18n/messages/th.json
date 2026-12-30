@@ -2,7 +2,7 @@
   "mobile_starter_pricing_modal": {
     "wallet_hint": "หลังยืนยันประเทศแล้ว อาจเลือก Apple Pay หรือ Google Pay ได้หากรองรับ",
     "checkout_cta": "ดำเนินการชำระเงิน",
-    "guest_checkout_hint": "กรอกอีเมลที่ Waffo ในขั้นตอนถัดไป ไม่ต้องสมัครบัญชี",
+    "guest_checkout_hint": "ชำระเงินทันทีอย่างปลอดภัย · ไม่ต้องสมัครบัญชี",
     "no_renewal": "ไม่ต่ออายุอัตโนมัติ",
     "renews_monthly": "ต่ออายุทุกเดือน",
     "choose_title": "ต่อไปสร้างสรรค์",
@@ -225,7 +225,11 @@
     "signing_in": "กำลังลงชื่อเข้าใช้...",
     "secure_login": "เข้าสู่ระบบอย่างปลอดภัย · ไม่ต้องบัตรเครดิต · ยกเลิกได้ทุกเวลา",
     "terms_prefix": "โดยการสมัครสมาชิก คุณยอมรับ",
-    "terms_and": "และ"
+    "terms_and": "และ",
+    "webview_warning_title": "เปิดใน Safari หรือ Chrome เพื่อเข้าสู่ระบบ",
+    "webview_warning_description": "เบราว์เซอร์ภายในแอป {app} บล็อกการเข้าสู่ระบบด้วย Google คัดลอกลิงก์นี้แล้วเปิดใน Safari หรือ Chrome เพื่อเข้าสู่ระบบทันที",
+    "webview_copy_link": "คัดลอกลิงก์เพื่อเปิดในเบราว์เซอร์",
+    "webview_link_copied": "คัดลอกลิงก์แล้ว — วางใน Safari หรือ Chrome"
   },
   "auth_error": {
     "title": "การเข้าสู่ระบบไม่เสร็จสิ้น",

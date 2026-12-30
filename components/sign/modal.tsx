@@ -35,6 +35,7 @@ import {
   trackAnalyticsEvent,
 } from "@/lib/analytics";
 import { startGoogleOAuthSignIn } from "@/lib/google-oauth-signin";
+import { WebViewOAuthGuard } from "@/components/sign/webview-oauth-guard";
 
 export default function SignModal() {
   const t = useTranslations();
@@ -147,6 +148,9 @@ export default function SignModal() {
               </div>
             )}
 
+            {/* In-app WebView OAuth Guard (Google App / FB / IG / TikTok / LINE / WeChat) */}
+            {googleAuthEnabled && <WebViewOAuthGuard className="max-w-md" />}
+
             {/* Primary Google Sign In Button promoted above features */}
             {googleAuthEnabled && (
               <Button
@@ -226,9 +230,12 @@ export default function SignModal() {
   }
 
   return (
-    <Drawer open={showSignModal} onOpenChange={handleOpenChange}>
+    <Drawer open={showSignModal} onOpenChange={handleOpenChange} repositionInputs={false}>
       <DrawerContent className="bg-gradient-to-b from-slate-900 to-slate-800 border-slate-700 pb-6">
-        <div className="flex flex-col items-center text-center space-y-3 px-4 pt-4">
+        <div
+          data-vaul-no-drag=""
+          className="flex flex-col items-center text-center space-y-3 px-4 pt-4 touch-manipulation"
+        >
           {/* Music Icon */}
           <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center shadow-xl">
             <Music className="w-7 h-7 text-white" />
@@ -270,11 +277,15 @@ export default function SignModal() {
             </div>
           )}
 
+          {/* In-app WebView OAuth Guard (Google App / FB / IG / TikTok / LINE / WeChat) */}
+          {googleAuthEnabled && <WebViewOAuthGuard />}
+
           {/* Primary Google Sign In Button promoted above features */}
           {googleAuthEnabled && (
             <Button
               variant="default"
-              className="w-full bg-gradient-to-r from-lime-600 to-lime-700 hover:from-lime-700 hover:to-lime-800 text-white font-semibold py-5 rounded-xl shadow-xl"
+              data-vaul-no-drag=""
+              className="w-full bg-gradient-to-r from-lime-600 to-lime-700 hover:from-lime-700 hover:to-lime-800 text-white font-semibold py-5 rounded-xl shadow-xl touch-manipulation"
               onClick={() => {
                 handleSignIn("google");
               }}

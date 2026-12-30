@@ -12,6 +12,7 @@ import { getClientBrowserFingerprint } from "@/lib/guest-client";
 import { WaffoPricingCheckout } from "@/components/waffo/waffo-pricing-checkout";
 import { getWaffoBusinessProductId } from "@/lib/waffo-pricing";
 import {
+  isStripeCheckoutAllowedForInterval,
   PAYPAL_CHECKOUT_ENABLED,
   STRIPE_CHECKOUT_ENABLED,
   WAFFO_CHECKOUT_ENABLED,
@@ -1316,21 +1317,22 @@ export default function PricingI18n({
                       label={selectedPlan?.button_title}
                     />
                   )}
-                  {STRIPE_CHECKOUT_ENABLED && (
+                  {STRIPE_CHECKOUT_ENABLED &&
+                    isStripeCheckoutAllowedForInterval(selectedDetails.productInfo.interval) && (
                     <div className="flex w-full flex-col gap-1">
                       <Button
                         data-prehydration-checkout={buildPrehydrationCheckoutKey(
                           "stripe",
                           selectedDetails.productInfo.product_id,
                         )}
-                        className="relative h-[52px] w-full overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] text-base font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.35)] ring-2 ring-amber-300/35 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_44px_rgba(255,154,0,0.46)] active:scale-95"
+                        className="relative h-[52px] w-full overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] text-base font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.35)] ring-2 ring-amber-300/35 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_44px_rgba(255,154,0,0.46)] active:scale-95 md:h-[44px] md:border-white/20 md:bg-none md:bg-white/[0.06] md:text-sm md:font-bold md:text-[#f4efe7] md:shadow-none md:ring-0 md:hover:translate-y-0 md:hover:bg-white/[0.12] md:hover:shadow-none"
                         disabled={isLoading}
                         onClick={() => {
                           if (isLoading) return;
                           handleCheckout(activePlanIndex);
                         }}
                       >
-                        <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
+                        <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60 md:hidden" />
                         {isSelectedStripeLoading && <Loader className="mr-2 h-4 w-4 animate-spin" />}
                         {!isSelectedStripeLoading && <Sparkles className="mr-2 h-4 w-4" />}
                         <span className="relative">
@@ -1339,7 +1341,7 @@ export default function PricingI18n({
                             : selectedPlan?.button_title}
                         </span>
                       </Button>
-                      <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4]">
+                      <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4] md:hidden">
                         <span>Apple Pay · Google Pay · Card</span>
                       </p>
                     </div>
@@ -1789,14 +1791,15 @@ export default function PricingI18n({
                                 label={plan.button_title}
                               />
                             )}
-                            {STRIPE_CHECKOUT_ENABLED && (
+                            {STRIPE_CHECKOUT_ENABLED &&
+                              isStripeCheckoutAllowedForInterval(productInfo.interval) && (
                               <div className="flex w-full flex-col gap-1">
                                 <Button
                                   data-prehydration-checkout={buildPrehydrationCheckoutKey(
                                     "stripe",
                                     productInfo.product_id,
                                   )}
-                                  className={`relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] py-4 text-sm font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.32)] ring-2 ring-amber-300/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_46px_rgba(255,154,0,0.46)] active:scale-95 md:py-5 md:text-base ${
+                                  className={`relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] py-4 text-sm font-black text-stone-950 shadow-[0_16px_34px_rgba(255,154,0,0.32)] ring-2 ring-amber-300/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_46px_rgba(255,154,0,0.46)] active:scale-95 md:scale-100 md:border-white/20 md:bg-none md:bg-white/[0.06] md:py-3 md:text-sm md:font-bold md:text-[#f4efe7] md:shadow-none md:ring-0 md:hover:translate-y-0 md:hover:bg-white/[0.12] md:hover:shadow-none ${
                                     productInfo?.is_featured
                                       ? "scale-[1.02]"
                                       : ""
@@ -1807,7 +1810,7 @@ export default function PricingI18n({
                                     handleCheckout(index);
                                   }}
                                 >
-                                  <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60" />
+                                  <span className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent,rgba(255,255,255,0.42),transparent)] opacity-60 md:hidden" />
                                   {!isLoading && <Sparkles className="relative h-4 w-4" />}
                                   <span className="relative">
                                     {WAFFO_CHECKOUT_ENABLED
@@ -1818,7 +1821,7 @@ export default function PricingI18n({
                                     <Loader className="relative h-4 w-4 animate-spin" />
                                   )}
                                 </Button>
-                                <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4]">
+                                <p className="pointer-events-none select-none text-center text-[11px] font-medium leading-4 text-[#d8d0c4] md:hidden">
                                   <span>Apple Pay · Google Pay · Card</span>
                                 </p>
                               </div>

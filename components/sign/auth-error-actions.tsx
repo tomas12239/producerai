@@ -14,6 +14,7 @@ import {
   getSavedAuthReturnPath,
   startGoogleOAuthSignIn,
 } from "@/lib/google-oauth-signin";
+import { WebViewOAuthGuard } from "@/components/sign/webview-oauth-guard";
 
 export default function AuthErrorActions({ errorCode }: { errorCode?: string }) {
   const locale = useLocale();
@@ -80,28 +81,35 @@ export default function AuthErrorActions({ errorCode }: { errorCode?: string }) 
   };
 
   return (
-    <div className="flex w-full flex-col gap-3 sm:flex-row">
+    <div className="flex w-full flex-col gap-3">
       {process.env.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED === "true" && (
+        <WebViewOAuthGuard />
+      )}
+      <div className="flex w-full flex-col gap-3 sm:flex-row">
+        {process.env.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED === "true" && (
+          <Button
+            type="button"
+            className="h-11 w-full"
+            onClick={handleGoogleSignIn}
+            disabled={Boolean(signingProvider)}
+          >
+            <SiGoogle className="h-4 w-4" />
+            <span>
+              {signingProvider === "google" ? signT("signing_in") : t("retry_google")}
+            </span>
+          </Button>
+        )}
         <Button
           type="button"
+          variant="outline"
           className="h-11 w-full"
-          onClick={handleGoogleSignIn}
-          disabled={Boolean(signingProvider)}
+          onClick={() => {
+            window.location.href = homePath;
+          }}
         >
-          <SiGoogle className="h-4 w-4" />
-          {signingProvider === "google" ? signT("signing_in") : t("retry_google")}
+          <span>{t("back_home")}</span>
         </Button>
-      )}
-      <Button
-        type="button"
-        variant="outline"
-        className="h-11 w-full"
-        onClick={() => {
-          window.location.href = homePath;
-        }}
-      >
-        <span>{t("back_home")}</span>
-      </Button>
+      </div>
     </div>
   );
 }
