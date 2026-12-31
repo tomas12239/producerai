@@ -239,6 +239,7 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
     defaultPlanIndex(eligibleProducts(DEFAULT_PURCHASE_TYPE === "one-time" ? "one-time" : DEFAULT_SUBSCRIPTION_PERIOD)),
   );
   const [isLoading, setIsLoading] = useState(false);
+  const [waffoBusy, setWaffoBusy] = useState(false);
   const [ctaHighlighted, setCtaHighlighted] = useState(false);
   const [showPayPal, setShowPayPal] = useState(false);
   const [detectedCountryCode, setDetectedCountryCode] = useState<string | null>(
@@ -632,13 +633,22 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
                     <span className="mb-2 block text-[10px] font-black uppercase tracking-[0.16em] text-zinc-500">
                       {t("other_payment_methods")}
                     </span>
-                    <WaffoPricingCheckout
-                      productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
-                      isAuthenticated={Boolean(user)}
-                      onRequireLogin={requireLogin}
-                      label={`${t("checkout_cta")} · ${actualCharge}`}
-                      loadingLabel={t("processing")}
-                    />
+                    <Button
+                      className="min-h-[46px] w-full whitespace-normal rounded-xl border border-white/18 bg-white/[0.06] px-3 text-sm font-bold text-white hover:bg-white/[0.12] disabled:opacity-60"
+                      disabled={isLoading || waffoBusy}
+                      onClick={handleStripeCheckout}
+                      type="button"
+                    >
+                      <span aria-hidden="true">
+                        {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
+                      </span>
+                      {isLoading ? (
+                        <span>{t("processing")}</span>
+                      ) : (
+                        <span translate="no">Apple Pay / Card</span>
+                      )}
+                      {!isLoading && <span translate="no">· {actualCharge}</span>}
+                    </Button>
                   </div>
                 )}
                 {PAYPAL_CHECKOUT_ENABLED && (
@@ -723,7 +733,18 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
               ref={checkoutFooterRef}
               className="shrink-0 border-t border-white/10 bg-[#101014]/95 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 shadow-[0_-16px_40px_rgba(0,0,0,0.46)] backdrop-blur-xl min-[390px]:px-5"
             >
-              {allowStripeForSelected ? (
+              {WAFFO_CHECKOUT_ENABLED ? (
+                <div className={ctaHighlighted ? "rounded-xl ring-4 ring-amber-400/80 transition-all" : "transition-all"}>
+                  <WaffoPricingCheckout
+                    productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
+                    isAuthenticated={Boolean(user)}
+                    onBusyChange={setWaffoBusy}
+                    onRequireLogin={requireLogin}
+                    label={`${t("checkout_cta")} · ${actualCharge}`}
+                    loadingLabel={t("processing")}
+                  />
+                </div>
+              ) : (
                 <>
                   <Button
                     className={`min-h-[54px] w-full whitespace-normal rounded-xl border border-white bg-white px-3 font-mono text-sm font-black text-black hover:bg-zinc-200 disabled:opacity-60 transition-all ${
@@ -736,21 +757,10 @@ export default function MobileStarterPricingModal({ initialOneTime }: { initialO
                     <span aria-hidden="true">
                       {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
                     </span>
-                    <span>{isLoading ? t("processing") : `Unlock ${selectedProduct.credits.toLocaleString(locale)} Credits`}</span>
+                    <span>{isLoading ? t("processing") : `${t("checkout_cta")}`}</span>
                     {!isLoading && <span translate="no">· {actualCharge}</span>}
                   </Button>
-                  <p className="mt-1.5 text-center text-[11px] font-medium leading-4 text-zinc-300"><span>Apple Pay · Google Pay · Card · Instant unlock</span></p><p className="mt-0.5 text-center text-[10px] leading-4 text-zinc-400"><span>Instant credit unlock right after checkout · Secure Stripe billing</span></p>
                 </>
-              ) : (
-                <div className={ctaHighlighted ? "rounded-xl ring-4 ring-amber-400/80 transition-all" : "transition-all"}>
-                  <WaffoPricingCheckout
-                    productId={getWaffoBusinessProductId(selectedProduct.product_id, selectedProduct.amount)}
-                    isAuthenticated={Boolean(user)}
-                    onRequireLogin={requireLogin}
-                    label={`${t("checkout_cta")} · ${actualCharge}`}
-                    loadingLabel={t("processing")}
-                  />
-                </div>
               )}
               <div className="mt-1.5 flex items-center justify-center gap-1.5 text-center text-[10px] font-medium text-zinc-500">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-400" />

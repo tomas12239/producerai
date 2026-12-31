@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, FileAudio, Loader2, Music2, Trash2, Upload } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { toast } from "sonner";
 import { useSession } from "next-auth/react";
 import { useAppContext } from "@/contexts/app";
@@ -19,6 +19,10 @@ import {
   prepareAudioFileForStudio,
   RUNWARE_SAFE_MAX_SECONDS,
 } from "@/lib/client-audio-transcode";
+import {
+  fetchSampleStudioAudioFile,
+  getSampleAudioCtaCopy,
+} from "@/lib/studio-sample-audio";
 import type { MusicRemixerCopy } from "./copy";
 
 const DRAFT_KEY = "producerai_draft_remixer_v1";
@@ -55,6 +59,10 @@ function AudioPicker({ label, hint, value, copy, disabled, loadingHandoff, maxSe
   onChange: (value: PickedAudio | null) => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
+  const locale = useLocale();
+  const sampleCopy = getSampleAudioCtaCopy(locale);
+  const [loadingSample, setLoadingSample] = useState(false);
+  const loadingSampleRef = useRef(false);
   const selectFile = async (file?: File) => {
     if (!file) return;
     if (!ALLOWED_EXTENSION.test(file.name)) return toast.error(<span>{copy.invalidFormat}</span>);
@@ -117,9 +125,35 @@ function AudioPicker({ label, hint, value, copy, disabled, loadingHandoff, maxSe
           <span>Loading track from Studio...</span>
         </div>
       ) : (
-        <Button type="button" variant="outline" className="h-28 w-full rounded-[10px] border-dashed border-white/20 bg-black/15 hover:border-[#ff9f0a]/70 hover:bg-white/5" disabled={disabled} onClick={() => inputRef.current?.click()}>
-          <span className="flex flex-col items-center gap-2"><Upload className="size-5" />{copy.chooseFile}</span>
-        </Button>
+        <div className="space-y-2">
+          <Button type="button" variant="outline" className="h-28 w-full rounded-[10px] border-dashed border-white/20 bg-black/15 hover:border-[#ff9f0a]/70 hover:bg-white/5" disabled={disabled || loadingSample} onClick={() => inputRef.current?.click()}>
+            <span className="flex flex-col items-center gap-2"><Upload className="size-5" />{copy.chooseFile}</span>
+          </Button>
+          <Button
+            type="button"
+            variant="ghost"
+            data-try-sample-audio=""
+            className="min-h-10 w-full rounded-[10px] border border-[#ff9f0a]/30 bg-[#ff9f0a]/10 text-xs font-bold text-[#ffd27d] hover:bg-[#ff9f0a]/20 hover:text-white"
+            disabled={disabled || loadingSample}
+            onClick={async () => {
+              if (loadingSampleRef.current) return;
+              loadingSampleRef.current = true;
+              setLoadingSample(true);
+              try {
+                const sampleFile = await fetchSampleStudioAudioFile();
+                await selectFile(sampleFile);
+              } catch {
+                toast.error(<span>{copy.unreadable}</span>);
+              } finally {
+                loadingSampleRef.current = false;
+                setLoadingSample(false);
+              }
+            }}
+          >
+            {loadingSample ? <Loader2 className="mr-1.5 size-4 animate-spin" /> : <Music2 className="mr-1.5 size-4" />}
+            <span>{loadingSample ? sampleCopy.loading : sampleCopy.idle}</span>
+          </Button>
+        </div>
       )}
     </section>
   );

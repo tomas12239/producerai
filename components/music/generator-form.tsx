@@ -918,6 +918,36 @@ export function GeneratorForm({
                 </div>
               </div>
             </div>
+            {!prompt.trim() && (() => {
+              const rawPrompts = t.raw("random_prompts");
+              const quickPrompts = Array.isArray(rawPrompts)
+                ? (rawPrompts as string[]).filter((item) => typeof item === "string" && item.trim()).slice(0, 3)
+                : [];
+              if (quickPrompts.length === 0) return null;
+              return (
+                <div className="flex flex-wrap items-center gap-1.5 pt-1" data-quick-prompt-chips="">
+                  {quickPrompts.map((samplePrompt, idx) => (
+                    <button
+                      key={`quick-prompt-${idx}`}
+                      type="button"
+                      disabled={isGenerating || isPreparingSession}
+                      onClick={() => {
+                        setPrompt(samplePrompt.slice(0, TEXT_PROMPT_MAX_LENGTH));
+                        trackAnalyticsEvent("QuickPromptChipClicked", {
+                          tool: "music_generator",
+                          chip_index: idx,
+                        });
+                        promptTextareaRef.current?.focus();
+                      }}
+                      className="max-w-full truncate rounded-full border border-[#334128] bg-[#141a12] px-3 py-1 text-xs font-semibold text-[#c9d4bc] transition-colors hover:border-[#ff9f0a]/70 hover:bg-[#1e261b] hover:text-white disabled:opacity-50"
+                      title={samplePrompt}
+                    >
+                      <span>{samplePrompt.length > 42 ? `${samplePrompt.slice(0, 42)}…` : samplePrompt}</span>
+                    </button>
+                  ))}
+                </div>
+              );
+            })()}
           </div>
 
           {/* 音乐风格（单选） */}

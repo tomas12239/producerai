@@ -23,6 +23,7 @@ export function GenerationProgress() {
   const t = useTranslations("upload");
   const failureT = useTranslations("upload");
   const commonT = useTranslations("common");
+  const signT = useTranslations("sign_modal");
   const locale = useLocale();
   const {
     isGenerating,
@@ -34,15 +35,26 @@ export function GenerationProgress() {
     generationError,
     resetGeneration,
   } = useMusicGeneration();
-  const { user, openPricingModal } = useAppContext();
+  const { user, openPricingModal, openSignModal } = useAppContext();
   const canDownload = canDownloadGeneratedMusic(user);
+  const isGuestUser =
+    !user ||
+    user.signin_type === "guest" ||
+    Boolean(user.email?.startsWith("guest_"));
 
   // 多音轨播放控制
   const [playingTrackId, setPlayingTrackId] = useState<string | null>(null);
   const [currentTrackIndex, setCurrentTrackIndex] = useState(0);
   const [currentTime, setCurrentTime] = useState(0);
   const [isPlayerVisible, setIsPlayerVisible] = useState(true);
+  const [hasAuditionedTrack, setHasAuditionedTrack] = useState(false);
   const audioRefs = useRef<{ [key: string]: HTMLAudioElement }>({});
+
+  const activeTrackKey =
+    generatedMusicTracks[currentTrackIndex]?.id || generatedMusicUrl || "";
+  useEffect(() => {
+    setHasAuditionedTrack(false);
+  }, [activeTrackKey]);
 
   // 获取显示的音轨列表
   const displayTracks = generatedMusicTracks.length > 0
@@ -124,16 +136,19 @@ export function GenerationProgress() {
     if (playingTrackId === trackId) {
       setPlayingTrackId(null);
     }
+    setHasAuditionedTrack(true);
   };
 
   const handleUpgradeClick = () => {
     trackAnalyticsEvent("PricingEntryClicked", {
       source: "after_generation",
       tool: "music_generator",
-      pricing_surface: "pricing_page",
+      pricing_surface: "modal",
     });
-    const pricingPath = locale === "en" ? "/pricing" : `/${locale}/pricing`;
-    window.location.href = `${pricingPath}?from=after_generation`;
+    openPricingModal("after_generation", {
+      reason: "download_requires_paid",
+      tool: "music_generator",
+    });
   };
 
   const handleFailureUpgradeClick = () => {
@@ -511,7 +526,11 @@ export function GenerationProgress() {
               }}
               onTimeUpdate={(e) => {
                 if (playingTrackId === currentTrack.id) {
-                  setCurrentTime((e.target as HTMLAudioElement).currentTime);
+                  const nextTime = (e.target as HTMLAudioElement).currentTime;
+                  setCurrentTime(nextTime);
+                  if (!hasAuditionedTrack && nextTime >= 8) {
+                    setHasAuditionedTrack(true);
+                  }
                 }
               }}
               preload="auto"
@@ -657,6 +676,38 @@ export function GenerationProgress() {
                   </span>
                 </span>
               </div>
+
+              {!canDownload && hasAuditionedTrack && (
+                <div
+                  data-post-audition-cta=""
+                  className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-2.5"
+                >
+                  <button
+                    type="button"
+                    onClick={() => requirePaidDownload("player_audition_cta")}
+                    className="inline-flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-xl bg-amber-300 px-3 py-1.5 text-xs font-black text-stone-950 shadow-[0_8px_20px_rgba(251,191,36,0.22)] transition-colors hover:bg-amber-200 sm:flex-initial"
+                  >
+                    <Lock className="h-3.5 w-3.5 shrink-0" />
+                    <span>{t("generation_progress.download_music")}</span>
+                  </button>
+                  {isGuestUser && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        trackAnalyticsEvent("GuestSaveSignInClicked", {
+                          source: "after_first_song_audition",
+                          tool: "music_generator",
+                        });
+                        openSignModal("after_first_song_save");
+                      }}
+                      className="inline-flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-xl border border-white/20 bg-white/[0.07] px-3 py-1.5 text-xs font-bold text-white transition-colors hover:bg-white/[0.14] sm:flex-initial"
+                    >
+                      <Sparkles className="h-3.5 w-3.5 shrink-0 text-amber-300" />
+                      <span>{signT("sign_in_title")}</span>
+                    </button>
+                  )}
+                </div>
+              )}
             </div>
           </div>
         )}

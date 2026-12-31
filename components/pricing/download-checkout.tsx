@@ -139,8 +139,8 @@ export default function DownloadCheckout({ onMore }: { onMore: (oneTime: boolean
             );
           })}
         </div>
-        {/* Mobile: Stripe 1-tap Apple Pay / Google Pay first for one-time; Desktop: Waffo primary first; Subscriptions stay on Waffo */}
-        <div className="flex flex-col-reverse gap-2.5 md:flex-col">
+        {/* Waffo primary first across Desktop & Mobile (proven 100% paid conversion); Stripe secondary for one-time */}
+        <div className="flex flex-col gap-2.5">
           {WAFFO_CHECKOUT_ENABLED && (
             <WaffoPricingCheckout productId={selected} isAuthenticated={Boolean(user && user.signin_type !== "guest")}
               onBusyChange={setBusy} onRequireLogin={() => { setShowPricingModal(false); openSignModal("download_gate"); }}
@@ -152,7 +152,7 @@ export default function DownloadCheckout({ onMore }: { onMore: (oneTime: boolean
                 type="button"
                 disabled={anyBusy}
                 onClick={handleStripeCheckout}
-                className="min-h-[48px] w-full rounded-xl border border-amber-200/70 bg-gradient-to-r from-[#ff8a00] via-[#ffb000] to-[#ffd166] px-4 py-3 text-sm font-black text-stone-950 shadow-[0_12px_28px_rgba(255,154,0,0.3)] hover:brightness-105 disabled:opacity-60 md:min-h-[44px] md:border-white/20 md:bg-none md:bg-white/[0.06] md:font-bold md:text-stone-100 md:shadow-none md:hover:bg-white/[0.12]"
+                className="min-h-[44px] w-full rounded-xl border border-white/20 bg-white/[0.06] px-4 py-3 text-sm font-bold text-stone-100 shadow-none hover:bg-white/[0.12] disabled:opacity-60"
               >
                 {stripeBusy ? <Loader2 className="h-4 w-4 animate-spin" /> : <CreditCard className="h-4 w-4" />}
                 <span>
@@ -166,9 +166,6 @@ export default function DownloadCheckout({ onMore }: { onMore: (oneTime: boolean
                   )}
                 </span>
               </Button>
-              <p className="pointer-events-none select-none text-center text-[11px] leading-4 text-stone-300 md:hidden">
-                <span>Apple Pay · Google Pay · Card</span>
-              </p>
             </div>
           )}
         </div>
